@@ -69,19 +69,49 @@ def _rate_delta(base_rate: str, delta_pct: int) -> str:
 
 
 async def _synth_scene_tts(text: str, voice: str, rate: str, pitch: str, out_mp3: Path) -> list[dict[str, Any]]:
-    comm = edge_tts.Communicate(text=text, voice=voice, rate=rate, pitch=pitch, boundary="WordBoundary")
-    words: list[dict[str, Any]] = []
-    with open(out_mp3, "wb") as fh:
-        async for chunk in comm.stream():
-            if chunk.get("type") == "audio":
-                fh.write(chunk["data"])
-            elif chunk.get("type") == "WordBoundary":
-                st = chunk["offset"] / 10_000_000.0
-                du = chunk["duration"] / 10_000_000.0
-                wt = (chunk.get("text") or "").strip()
-                if wt:
-                    words.append({"word": wt, "start": st, "end": st + max(0.06, du)})
-    return words
+    import re as _re
+
+    clean_text = _re.sub(r"[\x00-\x1f\x7f]+", " ", (text or "")).strip()
+    clean_text = _re.sub(r"\s+", " ", clean_text)
+    if not clean_text:
+        clean_text = "Here is a wild fact."
+
+    fallback_voices = [v for v in ("en-US-AndrewNeural", "en-US-GuyNeural", "en-US-BrianNeural", "en-US-AriaNeural") if v != voice]
+    attempts: list[tuple[str, str, str, float]] = [
+        (voice, rate, pitch, 0.0),
+        (voice, rate, pitch, 0.9),
+        (voice, rate, "+0Hz", 1.8),
+        *[(fv, rate, "+0Hz", 1.2) for fv in fallback_voices],
+    ]
+    last_exc: Exception | None = None
+    for idx, (v_try, r_try, p_try, delay_s) in enumerate(attempts):
+        if delay_s > 0:
+            await asyncio.sleep(delay_s)
+        try:
+            comm = edge_tts.Communicate(text=clean_text, voice=v_try, rate=r_try, pitch=p_try, boundary="WordBoundary")
+            words: list[dict[str, Any]] = []
+            audio_bytes = 0
+            with open(out_mp3, "wb") as fh:
+                async for chunk in comm.stream():
+                    if chunk.get("type") == "audio":
+                        data = chunk["data"]
+                        fh.write(data)
+                        audio_bytes += len(data)
+                    elif chunk.get("type") == "WordBoundary":
+                        st = chunk["offset"] / 10_000_000.0
+                        du = chunk["duration"] / 10_000_000.0
+                        wt = (chunk.get("text") or "").strip()
+                        if wt:
+                            words.append({"word": wt, "start": st, "end": st + max(0.06, du)})
+            if audio_bytes > 200:
+                if idx > 0:
+                    print(f"[05_audio] Edge-TTS recovered on attempt {idx + 1} via {v_try} (pitch={p_try})", flush=True)
+                return words
+            last_exc = RuntimeError(f"Empty audio ({audio_bytes}B) from {v_try}")
+        except Exception as exc:
+            last_exc = exc
+            print(f"[05_audio] Edge-TTS warn attempt {idx + 1} ({v_try}): {exc}", flush=True)
+    raise RuntimeError(f"Edge-TTS failed after {len(attempts)} attempts: {last_exc}")
 
 
 def _synth_sfx(kind: str) -> np.ndarray:

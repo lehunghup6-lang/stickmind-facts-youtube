@@ -18,15 +18,17 @@
     }
   },
   "20261129_090501_s2_the-dam-that-literally-slowed-do": {
-    "updated_at": "2026-11-29T09:06:07Z",
+    "updated_at": "2026-11-29T09:58:33Z",
     "video_title": "The Dam That Literally Slowed Down Earth's Rotation #Shorts",
     "facebook": {
       "ok": true,
       "platform": "facebook",
       "kind": "reel",
-      "video_id": "29964191339844632",
-      "post_id": "960450923813153",
-      "url": "https://www.facebook.com/reel/29964191339844632"
+      "video_state": "SCHEDULED",
+      "scheduled_for": "2026-11-29 16:30 UTC",
+      "video_id": "1686969669495160",
+      "post_id": "960487020476210",
+      "url": "https://www.facebook.com/reel/1686969669495160"
     },
     "tiktok": {
       "ok": true,
@@ -36,15 +38,17 @@
     }
   },
   "20261129_090638_s3_the-secret-reason-men-ignore-you": {
-    "updated_at": "2026-11-29T09:07:45Z",
+    "updated_at": "2026-11-29T09:58:47Z",
     "video_title": "The Secret Reason Men Ignore You While Multitasking #Shorts",
     "facebook": {
       "ok": true,
       "platform": "facebook",
       "kind": "reel",
-      "video_id": "1139527568787999",
-      "post_id": "960451983813047",
-      "url": "https://www.facebook.com/reel/1139527568787999"
+      "video_state": "SCHEDULED",
+      "scheduled_for": "2026-11-29 20:00 UTC",
+      "video_id": "1511204312077598",
+      "post_id": "960487217142857",
+      "url": "https://www.facebook.com/reel/1511204312077598"
     },
     "tiktok": {
       "ok": true,
@@ -54,15 +58,17 @@
     }
   },
   "20261129_090940_s4_why-are-there-two-graves-directl": {
-    "updated_at": "2026-11-29T09:10:32Z",
+    "updated_at": "2026-11-29T09:58:58Z",
     "video_title": "Why Are There Two Graves Directly Inside This Busy Airport Runway? #Shorts",
     "facebook": {
       "ok": true,
       "platform": "facebook",
       "kind": "reel",
-      "video_id": "1450940603918555",
-      "post_id": "960453883812857",
-      "url": "https://www.facebook.com/reel/1450940603918555"
+      "video_state": "SCHEDULED",
+      "scheduled_for": "2026-11-29 23:30 UTC",
+      "video_id": "1638823357391493",
+      "post_id": "960487360476176",
+      "url": "https://www.facebook.com/reel/1638823357391493"
     },
     "tiktok": {
       "ok": true,
@@ -72,15 +78,78 @@
     }
   },
   "20261129_091121_s5_why-wombats-are-natures-only-bri": {
-    "updated_at": "2026-11-29T09:12:29Z",
+    "updated_at": "2026-11-29T09:59:09Z",
     "video_title": "Why Wombats Are Nature's Only Bricklayers #Shorts",
     "facebook": {
       "ok": true,
       "platform": "facebook",
       "kind": "reel",
-      "video_id": "1158320590115093",
-      "post_id": "960455250479387",
-      "url": "https://www.facebook.com/reel/1158320590115093"
+      "video_state": "SCHEDULED",
+      "scheduled_for": "2026-11-30 02:00 UTC",
+      "video_id": "1698601615213208",
+      "post_id": "960487527142826",
+      "url": "https://www.facebook.com/reel/1698601615213208"
+    }
+  },
+  "20261129_043611_s1_why-you-cant-hum-while-pinching": {
+    "updated_at": "2026-11-29T09:03:01Z",
+    "video_title": "Why You Can't Hum While Pinching Your Nose #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1153123094126817",
+      "post_id": "960448560480056",
+      "url": "https://www.facebook.com/reel/1153123094126817"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7713516220380727316"
+    }
+  },
+  "20261129_050042_s3_the-time-australia-lost-a-war-to": {
+    "updated_at": "2026-11-29T09:03:30Z",
+    "video_title": "The Time Australia Lost a War to Emus #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "SCHEDULED",
+      "scheduled_for": "2026-11-30 23:30 UTC",
+      "video_id": "1011204004782954",
+      "post_id": "960448950480017",
+      "url": "https://www.facebook.com/reel/1011204004782954"
+    }
+  },
+  "20261129_050304_s4_why-silence-can-make-you-halluci": {
+    "updated_at": "2026-11-29T09:03:42Z",
+    "video_title": "Why Silence Can Make You Hallucinate #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "SCHEDULED",
+      "scheduled_for": "2026-12-01 06:00 UTC",
+      "video_id": "1728968175483109",
+      "post_id": "960449147146664",
+      "url": "https://www.facebook.com/reel/1728968175483109"
+    }
+  },
+  "20261129_043917_long_how-skyscraper-infinity-pools-su": {
+    "updated_at": "2026-11-29T09:03:49Z",
+    "video_title": "How Skyscraper Infinity Pools Survive Earthquakes & Fires",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "video",
+      "video_state": "SCHEDULED",
+      "scheduled_for": "2026-12-01 23:30 UTC",
+      "video_id": "1005892508704087",
+      "url": "https://www.facebook.com/116752784845309/videos/1005892508704087"
     }
   }
 }

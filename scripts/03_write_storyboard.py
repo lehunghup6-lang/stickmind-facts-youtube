@@ -39,6 +39,7 @@ from config.settings import (
 from storage.store import (
     export_git_registries,
     get_recent_hooks_and_voices,
+    list_uploaded_videos,
     mark_item_status,
     pick_best_approved_item,
     slugify,
@@ -193,6 +194,17 @@ def run_storyboard(slot: int = 1, fmt: str = "short") -> dict[str, Any]:
     topic_eval = json.loads(item["topic_eval_json"]) if item.get("topic_eval_json") else {"total_score": max(75, item.get("viral_topic_score", 78)), "verdict": item.get("topic_verdict", "approve")}
     recent_hooks, recent_voices = get_recent_hooks_and_voices(limit=6)
     hook, voice = _pick_hook_and_voice(recent_hooks, recent_voices, item["pillar"])
+    published_titles = [
+        re.sub(r"#shorts\b", "", v.get("video_title", ""), flags=re.I).strip()
+        for v in list_uploaded_videos(limit=40)
+        if v.get("video_title")
+    ]
+    avoid_block = (
+        "\nALREADY PUBLISHED VIDEOS ON THIS CHANNEL (DO NOT REPEAT THE SAME CORE FACT OR ANGLE — if the source covers multiple facts, pick a completely DIFFERENT unused fact!):\n- "
+        + "\n- ".join(published_titles[:30])
+        if published_titles
+        else ""
+    )
 
     if fmt == "long":
         format_brief = (
@@ -229,7 +241,7 @@ TOPIC INPUT:
 {article_ctx if article_ctx else '(Use verified mainstream real-world scientific/historical facts matching the summary.)'}
 
 HOOK FRAMEWORK: {hook['name']} — {hook['instruction']}
-
+{avoid_block}
 STRICT ANTI-AI & RETENTION RULES:
 1. Natural, witty spoken American English with contractions ("didn't", "here's", "turns out"), punchy short reactions ("Yep.", "Wait—seriously?", "Sounds fake, right?").
 2. BANNED AI PHRASES: NEVER use "delve", "tapestry", "unravel", "testament", "embark", "realm", "buckle up", "picture this", "did you know", "ever wondered", "let's dive in", "fascinating world", "in conclusion".
