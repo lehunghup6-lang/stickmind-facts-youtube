@@ -38,11 +38,11 @@ s11 = importlib.import_module("scripts.11_compile_weekly_top5")
 s13 = importlib.import_module("scripts.13_crosspost_social")
 
 
-def _safe_crosspost(job_dir: Path, backend: str) -> dict[str, Any]:
+def _safe_crosspost(job_dir: Path, backend: str, scheduled_for: str = "") -> dict[str, Any]:
     if backend == "dry-run":
         return {"skipped": True, "reason": "dry-run"}
     try:
-        return s13.run_crosspost(job_dir, dry_run=False)
+        return s13.run_crosspost(job_dir, dry_run=False, scheduled_for=scheduled_for)
     except Exception as exc:
         print(f"[orchestrator] Crosspost warn (non-fatal): {exc}", flush=True)
         return {"ok": False, "error": str(exc)}
@@ -54,7 +54,7 @@ def produce_slot(slot: int, fmt: str, backend: str, mode: str, notify: bool, all
             comp = s11.build_compilation_job(segments_count=5, allow_online=allow_online_visuals)
             if comp.get("ok"):
                 r8 = s08.run_publish(Path(comp["job_dir"]), backend=backend, mode=mode, notify=notify)
-                r13 = _safe_crosspost(Path(comp["job_dir"]), backend)
+                r13 = _safe_crosspost(Path(comp["job_dir"]), backend, scheduled_for=r8.get("scheduled_for", ""))
                 return {**comp, "format": "compilation", "slot": DAILY_LONG_SLOT["slot"], "publish": r8, "crosspost": r13}
             return {"ok": False, "format": "compilation", "slot": DAILY_LONG_SLOT["slot"], "error": "Compilation QC failed"}
         except Exception as exc:
@@ -81,7 +81,7 @@ def produce_slot(slot: int, fmt: str, backend: str, mode: str, notify: bool, all
                 print(f"[orchestrator] Attempt {attempt} blocked: {last_err}", flush=True)
                 continue
             r8 = s08.run_publish(job_dir, backend=backend, mode=mode, notify=notify)
-            r13 = _safe_crosspost(job_dir, backend)
+            r13 = _safe_crosspost(job_dir, backend, scheduled_for=r8.get("scheduled_for", ""))
             return {
                 "ok": True,
                 "format": fmt,

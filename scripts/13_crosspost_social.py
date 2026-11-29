@@ -176,7 +176,39 @@ def _r2_delete_temp_mp4(key: str) -> None:
 # ---------------------------------------------------------------------------
 # 1. FACEBOOK PAGE REELS (9:16) & VIDEOS (16:9) — Official Meta Graph API
 # ---------------------------------------------------------------------------
-def publish_facebook(mp4_path: Path, script: dict[str, Any], dry_run: bool = False) -> dict[str, Any]:
+def _parse_scheduled_unix(scheduled_for: str) -> int | None:
+    """Parse 'YYYY-MM-DD HH:MM UTC' or ISO-8601 into Unix timestamp if 15 min..28 days in the future."""
+    raw = (scheduled_for or "").strip()
+    if not raw:
+        return None
+    dt = None
+    for fmt_str in ("%Y-%m-%d %H:%M UTC", "%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%d %H:%M:%S UTC"):
+        try:
+            dt = datetime.strptime(raw, fmt_str).replace(tzinfo=timezone.utc)
+            break
+        except ValueError:
+            continue
+    if dt is None:
+        try:
+            dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+        except ValueError:
+            return None
+    now_ts = int(time.time())
+    ts = int(dt.timestamp())
+    # Meta Graph API requires scheduled_publish_time between 10 minutes and 29 days in the future
+    if now_ts + 900 <= ts <= now_ts + 28 * 86400:
+        return ts
+    return None
+
+
+def publish_facebook(
+    mp4_path: Path,
+    script: dict[str, Any],
+    dry_run: bool = False,
+    scheduled_for: str = "",
+) -> dict[str, Any]:
     page_id = os.environ.get("FB_PAGE_ID", "").strip()
     token = os.environ.get("FB_PAGE_ACCESS_TOKEN", "").strip()
     if not page_id or not token:
@@ -185,12 +217,21 @@ def publish_facebook(mp4_path: Path, script: dict[str, Any], dry_run: bool = Fal
     fmt = script.get("format", "short")
     caption = _clean_caption(script, max_len=2000)
     raw_title = re.sub(r"#shorts\b", "", script.get("video_title", ""), flags=re.I).strip()[:100]
+    sched_str = (scheduled_for or script.get("scheduled_for") or "").strip()
+    sched_ts = _parse_scheduled_unix(sched_str)
 
     if dry_run:
-        return {"ok": True, "dry_run": True, "platform": "facebook", "kind": "reel" if fmt == "short" else "video", "page_id": page_id}
+        return {
+            "ok": True,
+            "dry_run": True,
+            "platform": "facebook",
+            "kind": "reel" if fmt == "short" else "video",
+            "page_id": page_id,
+            "scheduled_for": sched_str if sched_ts else "immediate",
+        }
 
     if fmt == "short":
-        # Official 3-Step Facebook Reels Direct Binary Upload API
+        # Official 3-Step Facebook Reels Direct Binary Upload API (supports native SCHEDULED!)
         r1 = requests.post(
             f"{GRAPH_BASE}/{page_id}/video_reels",
             data={"upload_phase": "start", "access_token": token},
@@ -219,40 +260,87 @@ def publish_facebook(mp4_path: Path, script: dict[str, Any], dry_run: bool = Fal
         if r2.status_code != 200 or not r2.json().get("success", True):
             return {"ok": False, "platform": "facebook", "step": "upload", "status_code": r2.status_code, "error": r2.text[:260]}
 
-        r3 = requests.post(
-            f"{GRAPH_BASE}/{page_id}/video_reels",
-            data={
-                "upload_phase": "finish",
-                "video_id": video_id,
-                "video_state": "PUBLISHED",
-                "title": raw_title,
-                "description": caption,
-                "access_token": token,
-            },
-            timeout=60,
-        )
+        finish_data: dict[str, str] = {
+            "upload_phase": "finish",
+            "video_id": video_id,
+            "video_state": "SCHEDULED" if sched_ts else "PUBLISHED",
+            "title": raw_title,
+            "description": caption,
+            "access_token": token,
+        }
+        if sched_ts:
+            finish_data["scheduled_publish_time"] = str(sched_ts)
+
+        r3 = requests.post(f"{GRAPH_BASE}/{page_id}/video_reels", data=finish_data, timeout=60)
+        actual_state = finish_data["video_state"]
+        if r3.status_code != 200 and sched_ts:
+            # Safe fallback to immediate PUBLISHED if Meta rejects scheduling window
+            print(f"[13_crosspost] FB Reel schedule warn ({r3.text[:140]}), falling back to PUBLISHED", flush=True)
+            finish_data.pop("scheduled_publish_time", None)
+            finish_data["video_state"] = "PUBLISHED"
+            actual_state = "PUBLISHED"
+            r3 = requests.post(f"{GRAPH_BASE}/{page_id}/video_reels", data=finish_data, timeout=60)
         if r3.status_code != 200:
             return {"ok": False, "platform": "facebook", "step": "finish", "status_code": r3.status_code, "error": r3.text[:260]}
 
         post_id = r3.json().get("post_id") or video_id
         reel_url = f"https://www.facebook.com/reel/{video_id}"
-        print(f"[13_crosspost] Facebook REEL published OK: {reel_url}", flush=True)
-        return {"ok": True, "platform": "facebook", "kind": "reel", "video_id": video_id, "post_id": post_id, "url": reel_url}
+        print(f"[13_crosspost] Facebook REEL {actual_state} OK: {reel_url} ({sched_str if actual_state == 'SCHEDULED' else 'now'})", flush=True)
+        return {
+            "ok": True,
+            "platform": "facebook",
+            "kind": "reel",
+            "video_state": actual_state,
+            "scheduled_for": sched_str if actual_state == "SCHEDULED" else "",
+            "video_id": video_id,
+            "post_id": post_id,
+            "url": reel_url,
+        }
 
-    # 16:9 Long / Compilation -> Standard Facebook Page Video
+    # 16:9 Long / Compilation -> Standard Facebook Page Video (supports native scheduling!)
+    vid_data: dict[str, str] = {
+        "title": raw_title,
+        "description": caption,
+        "published": "false" if sched_ts else "true",
+        "access_token": token,
+    }
+    if sched_ts:
+        vid_data["scheduled_publish_time"] = str(sched_ts)
+
     with open(mp4_path, "rb") as fh:
         rv = requests.post(
             f"{GRAPH_VIDEO_BASE}/{page_id}/videos",
-            data={"title": raw_title, "description": caption, "published": "true", "access_token": token},
+            data=vid_data,
             files={"source": (mp4_path.name, fh, "video/mp4")},
             timeout=240,
         )
+    actual_state = "SCHEDULED" if sched_ts else "PUBLISHED"
+    if rv.status_code != 200 and sched_ts:
+        print(f"[13_crosspost] FB Video schedule warn ({rv.text[:140]}), falling back to published=true", flush=True)
+        vid_data.pop("scheduled_publish_time", None)
+        vid_data["published"] = "true"
+        actual_state = "PUBLISHED"
+        with open(mp4_path, "rb") as fh:
+            rv = requests.post(
+                f"{GRAPH_VIDEO_BASE}/{page_id}/videos",
+                data=vid_data,
+                files={"source": (mp4_path.name, fh, "video/mp4")},
+                timeout=240,
+            )
     if rv.status_code != 200:
         return {"ok": False, "platform": "facebook", "step": "video_upload", "status_code": rv.status_code, "error": rv.text[:260]}
     vid_id = rv.json().get("id", "")
     fb_url = f"https://www.facebook.com/{page_id}/videos/{vid_id}"
-    print(f"[13_crosspost] Facebook VIDEO published OK: {fb_url}", flush=True)
-    return {"ok": True, "platform": "facebook", "kind": "video", "video_id": vid_id, "url": fb_url}
+    print(f"[13_crosspost] Facebook VIDEO {actual_state} OK: {fb_url} ({sched_str if actual_state == 'SCHEDULED' else 'now'})", flush=True)
+    return {
+        "ok": True,
+        "platform": "facebook",
+        "kind": "video",
+        "video_state": actual_state,
+        "scheduled_for": sched_str if actual_state == "SCHEDULED" else "",
+        "video_id": vid_id,
+        "url": fb_url,
+    }
 
 
 # ---------------------------------------------------------------------------
@@ -435,7 +523,12 @@ def publish_tiktok(mp4_path: Path, script: dict[str, Any], dry_run: bool = False
 # ---------------------------------------------------------------------------
 # Orchestrator & Token Helpers
 # ---------------------------------------------------------------------------
-def run_crosspost(job_dir: Path, dry_run: bool = False, public_video_url: str = "") -> dict[str, Any]:
+def run_crosspost(
+    job_dir: Path,
+    dry_run: bool = False,
+    public_video_url: str = "",
+    scheduled_for: str = "",
+) -> dict[str, Any]:
     script = json.loads((job_dir / "script.json").read_text(encoding="utf-8"))
     job_id = script["job_id"]
     mp4_path = job_dir / f"{job_id}.mp4"
@@ -449,7 +542,7 @@ def run_crosspost(job_dir: Path, dry_run: bool = False, public_video_url: str = 
     if prev.get("facebook", {}).get("ok"):
         results["facebook"] = {"ok": True, "skipped": True, "reason": "already_posted"}
     else:
-        results["facebook"] = publish_facebook(mp4_path, script, dry_run=dry_run)
+        results["facebook"] = publish_facebook(mp4_path, script, dry_run=dry_run, scheduled_for=scheduled_for)
 
     if prev.get("instagram", {}).get("ok"):
         results["instagram"] = {"ok": True, "skipped": True, "reason": "already_posted"}
@@ -546,6 +639,7 @@ def main() -> None:
     parser.add_argument("--job-dir", type=str, default="", help="Job directory containing script.json & <job_id>.mp4")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--public-video-url", type=str, default="")
+    parser.add_argument("--scheduled-for", type=str, default="", help="Optional UTC schedule time ('YYYY-MM-DD HH:MM UTC') for native FB scheduling")
     parser.add_argument("--check-config", action="store_true", help="Verify configured social tokens without uploading")
     parser.add_argument("--exchange-fb-token", type=str, default="", help="Short-lived Meta User Token to exchange for Permanent Page Token")
     parser.add_argument("--fb-app-id", type=str, default=os.environ.get("FB_APP_ID", ""))
@@ -564,7 +658,19 @@ def main() -> None:
 
     if not args.job_dir:
         parser.error("--job-dir is required")
-    print(json.dumps(run_crosspost(Path(args.job_dir), dry_run=args.dry_run, public_video_url=args.public_video_url), ensure_ascii=False, indent=2), flush=True)
+    print(
+        json.dumps(
+            run_crosspost(
+                Path(args.job_dir),
+                dry_run=args.dry_run,
+                public_video_url=args.public_video_url,
+                scheduled_for=args.scheduled_for,
+            ),
+            ensure_ascii=False,
+            indent=2,
+        ),
+        flush=True,
+    )
 
 
 if __name__ == "__main__":
