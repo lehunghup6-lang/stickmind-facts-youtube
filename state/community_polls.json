@@ -17,5 +17,23 @@
     "answer_reveal_comment": "Answer: It invents noise to replace missing sensory input! 🧠 When deprived of sound, your brain turns up its internal volume so high that it creates noise out of nothing. Watch our full animated mystery here 👇 https://youtube.com/shorts/q6FuOb8n97U",
     "posted": true,
     "post_url": "https://www.youtube.com/post/Ugkx8RSmjEyrPlMQ20vhSQpQ5z2Yy4RwIFmq"
+  },
+  {
+    "id": "poll_0002",
+    "created_at": "2026-11-29T09:13:38Z",
+    "pillar": "animals",
+    "source_title": "Why Wombats Are Nature's Only Bricklayers #Shorts",
+    "related_url": "https://youtube.com/shorts/BL7vULVz-vA",
+    "question": "No Googling! 🧠 Wombats are famous for producing what bizarrely shaped natural object that helps them mark their territory?",
+    "options": [
+      "Square-shaped cubes",
+      "Neon-glowing droppings",
+      "Perfect glass spheres",
+      "Star-shaped pellets"
+    ],
+    "correct_index": 0,
+    "correct_option": "Square-shaped cubes",
+    "answer_reveal_comment": "Answer: Square-shaped cubes! 🧱 Their intestines have varying elasticity to shape their poop so it doesn't roll away. Watch the full animated story on our channel: https://youtube.com/shorts/BL7vULVz-vA",
+    "posted": false
   }
 ]
