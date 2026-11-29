@@ -1,5 +1,26 @@
 [
   {
+    "job_id": "20261129_043917_long_how-skyscraper-infinity-pools-su",
+    "item_id": 110,
+    "slot": 6,
+    "pillar": "science",
+    "hook_id": "absurd_contradiction",
+    "voice_id": "en-US-AndrewNeural",
+    "video_title": "How Skyscraper Infinity Pools Survive Earthquakes & Fires",
+    "youtube_video_id": "IulJ-qXug-A",
+    "youtube_url": "https://youtu.be/IulJ-qXug-A",
+    "publish_mode": "scheduled",
+    "scheduled_for": "2026-11-29 18:00 UTC",
+    "topic_score": 87,
+    "viral_qc_score": 95,
+    "viral_tier": "S-TIER (HIGH VIRAL BREAKOUT)",
+    "duration_sec": 77.27,
+    "status": "uploaded",
+    "created_at": "2026-11-29T04:39:17Z",
+    "updated_at": "2026-11-29T04:40:58Z",
+    "format": "long"
+  },
+  {
     "job_id": "20261129_043611_s1_why-you-cant-hum-while-pinching",
     "item_id": 26,
     "slot": 1,
