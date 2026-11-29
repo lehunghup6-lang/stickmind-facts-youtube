@@ -8,12 +8,20 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: stickmind-state-sync
+  cancel-in-progress: false
+
 jobs:
   refill-and-evaluate:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - run: git pull --ff-only origin main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
