@@ -1,5 +1,26 @@
 [
   {
+    "job_id": "20261129_043611_s1_why-you-cant-hum-while-pinching",
+    "item_id": 26,
+    "slot": 1,
+    "pillar": "brain_body",
+    "hook_id": "secret_blueprint",
+    "voice_id": "en-US-GuyNeural",
+    "video_title": "Why You Can't Hum While Pinching Your Nose #Shorts",
+    "youtube_video_id": "gAtRzHBXYLc",
+    "youtube_url": "https://youtube.com/shorts/gAtRzHBXYLc",
+    "publish_mode": "scheduled",
+    "scheduled_for": "2026-11-29 12:30 UTC",
+    "topic_score": 98,
+    "viral_qc_score": 100,
+    "viral_tier": "S-TIER (HIGH VIRAL BREAKOUT)",
+    "duration_sec": 32.52,
+    "status": "uploaded",
+    "created_at": "2026-11-29T04:36:11Z",
+    "updated_at": "2026-11-29T04:36:47Z",
+    "format": "short"
+  },
+  {
     "job_id": "20261129_041845_long_how-skyscraper-infinity-pools-do",
     "item_id": 110,
     "slot": 6,
