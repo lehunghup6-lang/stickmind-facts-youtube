@@ -80,13 +80,27 @@ jobs:
             python -m scripts.02_evaluate_topics --limit 25 || true
           fi
 
-      - name: Run 8-Stage Stickman Production Pipeline
+      - name: Run 8-Stage Stickman Production Pipeline (+ Official FB / IG / TikTok Cross-Post)
         env:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           YT_OAUTH_TOKEN_B64: ${{ secrets.YT_OAUTH_TOKEN_B64 }}
           YT_OAUTH_TOKEN_B64_LONG: ${{ secrets.YT_OAUTH_TOKEN_B64_LONG }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_PUBLIC_BASE_URL: ${{ secrets.R2_PUBLIC_BASE_URL }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TIKTOK_MODE: ${{ secrets.TIKTOK_MODE }}
+          TIKTOK_PRIVACY: ${{ secrets.TIKTOK_PRIVACY }}
         run: |
           SLOT="${{ github.event.inputs.slot || '0' }}"
           FORMAT="${{ github.event.inputs.format || 'daily_full' }}"
@@ -147,7 +161,7 @@ jobs:
           git config user.name "StickMindFacts Bot"
           git config user.email "bot@stickmindfacts.local"
           git add state/content_hub.db state/topic_evaluations.json state/registry_items.json state/registry_videos.json state/playlist_cache.json
-          git add -f state/growth_insights.json state/community_polls.json state/latest_community_poll.txt state/replied_comments.json state/recent_scripts/ 2>/dev/null || true
+          git add -f state/growth_insights.json state/community_polls.json state/latest_community_poll.txt state/replied_comments.json state/crosspost_log.json state/recent_scripts/ 2>/dev/null || true
           if ! git diff --staged --quiet; then
             git commit -m "chore(state): sync registry & growth boosters after daily run [skip ci]"
             for i in 1 2 3; do

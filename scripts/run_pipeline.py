@@ -35,6 +35,17 @@ s06 = importlib.import_module("scripts.06_render_video")
 s07 = importlib.import_module("scripts.07_audit_viral_qc")
 s08 = importlib.import_module("scripts.08_publish_youtube")
 s11 = importlib.import_module("scripts.11_compile_weekly_top5")
+s13 = importlib.import_module("scripts.13_crosspost_social")
+
+
+def _safe_crosspost(job_dir: Path, backend: str) -> dict[str, Any]:
+    if backend == "dry-run":
+        return {"skipped": True, "reason": "dry-run"}
+    try:
+        return s13.run_crosspost(job_dir, dry_run=False)
+    except Exception as exc:
+        print(f"[orchestrator] Crosspost warn (non-fatal): {exc}", flush=True)
+        return {"ok": False, "error": str(exc)}
 
 
 def produce_slot(slot: int, fmt: str, backend: str, mode: str, notify: bool, allow_online_visuals: bool = True) -> dict[str, Any]:
@@ -43,7 +54,8 @@ def produce_slot(slot: int, fmt: str, backend: str, mode: str, notify: bool, all
             comp = s11.build_compilation_job(segments_count=5, allow_online=allow_online_visuals)
             if comp.get("ok"):
                 r8 = s08.run_publish(Path(comp["job_dir"]), backend=backend, mode=mode, notify=notify)
-                return {**comp, "format": "compilation", "slot": DAILY_LONG_SLOT["slot"], "publish": r8}
+                r13 = _safe_crosspost(Path(comp["job_dir"]), backend)
+                return {**comp, "format": "compilation", "slot": DAILY_LONG_SLOT["slot"], "publish": r8, "crosspost": r13}
             return {"ok": False, "format": "compilation", "slot": DAILY_LONG_SLOT["slot"], "error": "Compilation QC failed"}
         except Exception as exc:
             return {"ok": False, "format": "compilation", "slot": DAILY_LONG_SLOT["slot"], "error": str(exc)}
@@ -69,6 +81,7 @@ def produce_slot(slot: int, fmt: str, backend: str, mode: str, notify: bool, all
                 print(f"[orchestrator] Attempt {attempt} blocked: {last_err}", flush=True)
                 continue
             r8 = s08.run_publish(job_dir, backend=backend, mode=mode, notify=notify)
+            r13 = _safe_crosspost(job_dir, backend)
             return {
                 "ok": True,
                 "format": fmt,
@@ -81,6 +94,7 @@ def produce_slot(slot: int, fmt: str, backend: str, mode: str, notify: bool, all
                 "viral_score": r7["viral_assessment"]["total_score"],
                 "viral_tier": r7["viral_assessment"]["viral_tier"],
                 "publish": r8,
+                "crosspost": r13,
             }
         except Exception as exc:
             last_err = str(exc)
