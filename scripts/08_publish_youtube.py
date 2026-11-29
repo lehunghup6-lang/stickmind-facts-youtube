@@ -293,6 +293,7 @@ def main() -> None:
     parser.add_argument("--mode", choices=["scheduled", "public", "unlisted", "private"], default="scheduled")
     parser.add_argument("--no-notify", action="store_true")
     parser.add_argument("--auth-api", action="store_true")
+    parser.add_argument("--no-browser", action="store_true", help="Print OAuth URL without launching OS default browser")
     args = parser.parse_args()
 
     if args.auth_api:
@@ -313,13 +314,13 @@ def main() -> None:
                 "https://www.googleapis.com/auth/youtube.force-ssl",
             ],
         )
-        print("IMPORTANT: Login with lehunghup@gmail.com and select Brand Account 'StickMind Facts' (UC1lLqs297A1j1wnriP8rF9Q)!")
-        creds = flow.run_local_server(port=0, access_type="offline", prompt="consent")
+        print("IMPORTANT: Login with lehunghup@gmail.com and select Brand Account 'StickMind Facts' (UC1lLqs297A1j1wnriP8rF9Q)!", flush=True)
+        creds = flow.run_local_server(port=0, access_type="offline", prompt="consent", open_browser=not args.no_browser)
         tok = STATE_DIR / "yt_oauth_token.json"
         tok.write_text(creds.to_json(), encoding="utf-8")
         b64 = base64.b64encode(tok.read_bytes()).decode("ascii")
         tok.with_suffix(".b64").write_text(b64, encoding="utf-8")
-        print(f"Saved {tok} and Base64 ({len(b64)} chars) -> {tok.with_suffix('.b64')}")
+        print(f"Saved {tok} and Base64 ({len(b64)} chars) -> {tok.with_suffix('.b64')}", flush=True)
         return
 
     if not args.job_dir:
