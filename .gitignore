@@ -1,0 +1,16 @@
+# Local private docs & working media (NEVER publish personal guides or heavy videos to public Git)
+docs/
+jobs/
+__pycache__/
+*.pyc
+*.mp4
+*.wav
+*.mp3
+*.log
+
+# NEVER commit OAuth tokens, cookies, API keys, or secrets!
+*.b64
+state/client_secrets.json
+state/yt_oauth_token.json
+.env
+*.session

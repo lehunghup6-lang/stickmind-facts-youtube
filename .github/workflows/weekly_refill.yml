@@ -1,0 +1,37 @@
+name: StickMind Facts — Weekly Scrape & Viral Topic Evaluation
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 6 * * 0'
+
+permissions:
+  contents: write
+
+jobs:
+  refill-and-evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+      - run: pip install -r requirements.txt
+      - name: Scrape New Topics & Score Viral Potential
+        env:
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+        run: |
+          python -m scripts.01_scrape_articles
+          python -m scripts.02_evaluate_topics --limit 25
+      - name: Sync Updated Topic Bank
+        run: |
+          git config user.name "StickMindFacts Bot"
+          git config user.email "bot@stickmindfacts.local"
+          git add state/content_hub.db state/topic_evaluations.json state/registry_items.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(bank): weekly scrape & viral evaluation [skip ci]"
+            git pull --rebase origin main
+            git push
+          fi

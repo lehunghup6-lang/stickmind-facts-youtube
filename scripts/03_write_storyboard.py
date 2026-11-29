@@ -1,0 +1,413 @@
+"""Script 03 — Lên Kịch Bản Tiếng Anh & Phân Cảnh Hoạt Hình Hình Que (Hỗ Trợ Short 30-50s & Long 16:9 <= 2 phút).
+
+Creates an isolated project folder `jobs/<job_id>/` containing:
+  - `topic_eval.json` : Topic viral evaluation scorecard
+  - `script.json`     : Full English spoken script + stickman choreography + online image queries + chapters
+  - `caption.txt`     : A/B titles, SEO description, and pinned comment bait
+
+Usage:
+    python -m scripts.03_write_storyboard --slot 1 --format short
+    python -m scripts.03_write_storyboard --slot 6 --format long
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from datetime import datetime, timezone
+from typing import Any
+
+import requests
+from bs4 import BeautifulSoup
+
+from config.settings import (
+    CHANNEL_NAME,
+    DAILY_LONG_SLOT,
+    DAILY_SLOTS_5,
+    ENGLISH_VOICE_POOL,
+    FORMAT_SPECS,
+    GEMINI_MODELS,
+    HOOK_FRAMEWORKS,
+    JOBS_DIR,
+    PILLAR_BADGES,
+    PILLAR_PLAYLISTS,
+    PILLAR_THEME_MAP,
+    load_gemini_keys,
+)
+from storage.store import (
+    export_git_registries,
+    get_recent_hooks_and_voices,
+    mark_item_status,
+    pick_best_approved_item,
+    slugify,
+    upsert_video_record,
+)
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
+
+ALLOWED_POSES = [
+    "shocked_jump", "pointing_board", "thinking_scratch", "walk_in",
+    "running_panic", "eureka_bulb", "shrug_confused", "whisper_secret",
+    "measuring_inspect", "laughing", "mind_blown", "facepalm",
+]
+ALLOWED_EXPRESSIONS = ["shocked", "curious", "smug", "happy", "scared", "deadpan", "mindblown", "angry"]
+ALLOWED_PROPS = [
+    "earth_globe", "dam_water", "airplane_runway", "brain_gears", "clock_fast",
+    "magnifying_glass", "money_stack", "pyramid", "ocean_deep", "rocket_space",
+    "skull_danger", "lightbulb_idea", "bar_chart", "question_marks", "newspaper_clip",
+    "heart_beat", "microscope", "map_pin", "lightning_bolt", "trophy_crown",
+    "warning_sign", "vs_split",
+]
+ALLOWED_CAMERAS = ["steady", "zoom_in", "zoom_punch", "shake", "pan_right", "dutch_pop"]
+ALLOWED_SFX = ["pop", "whoosh", "boing", "boom", "ding", "scribble", "gasp", "cash", "tick", "none"]
+
+AI_CLICHE_BANLIST = [
+    "delve", "tapestry", "unravel", "testament", "embark on a journey",
+    "in the realm of", "let's dive in", "buckle up", "picture this",
+    "did you know that", "in conclusion", "fascinating world of",
+    "mind-blowing journey", "ever wondered why",
+]
+
+
+def _fetch_article_context(url: str) -> str:
+    if not url or not url.startswith("http"):
+        return ""
+    try:
+        r = requests.get(
+            url,
+            headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/134.0 Safari/537.36"},
+            timeout=12,
+        )
+        if r.status_code != 200 or len(r.text) < 400:
+            return ""
+        soup = BeautifulSoup(r.text, "html.parser")
+        for tag in soup(["script", "style", "nav", "header", "footer", "aside", "form", "iframe"]):
+            tag.decompose()
+        body = soup.select_one("div.content-detail, div#article-body, article, div.mw-parser-output, main") or soup.body
+        paras = [re.sub(r"\s+", " ", p.get_text(" ", strip=True)) for p in body.find_all("p")]
+        return "\n".join([p for p in paras if len(p) > 40][:12])[:3000]
+    except Exception:
+        return ""
+
+
+def _call_gemini_json(prompt: str) -> dict[str, Any]:
+    keys = load_gemini_keys()
+    if not keys:
+        raise RuntimeError("No Gemini API keys configured.")
+    last_err = ""
+    for kid, api_key in keys:
+        for model in GEMINI_MODELS:
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+            try:
+                r = requests.post(
+                    url,
+                    json={
+                        "contents": [{"parts": [{"text": prompt}]}],
+                        "generationConfig": {"temperature": 0.82, "topP": 0.92, "responseMimeType": "application/json"},
+                    },
+                    timeout=55,
+                )
+                if r.status_code == 200:
+                    txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+                    txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", txt.strip())
+                    parsed = json.loads(txt)
+                    print(f"[03_script] Gemini OK via {kid}/{model}", flush=True)
+                    return parsed
+                last_err = f"{kid}/{model} HTTP {r.status_code}"
+            except Exception as exc:
+                last_err = f"{kid}/{model} err: {exc}"
+    raise RuntimeError(f"All Gemini keys failed: {last_err}")
+
+
+def _pick_hook_and_voice(recent_hooks: list[str], recent_voices: list[str], pillar: str) -> tuple[dict[str, Any], dict[str, Any]]:
+    avail_h = [h for h in HOOK_FRAMEWORKS if h["id"] not in recent_hooks[:5]] or HOOK_FRAMEWORKS
+    hook = avail_h[datetime.now(timezone.utc).toordinal() % len(avail_h)]
+    avail_v = [v for v in ENGLISH_VOICE_POOL if v["voice"] not in recent_voices[:2]] or ENGLISH_VOICE_POOL
+    if pillar == "mysteries":
+        pref = next((v for v in avail_v if v["voice"] == "en-US-ChristopherNeural"), None)
+        if pref:
+            return hook, pref
+    if pillar == "history":
+        pref = next((v for v in avail_v if v["voice"] == "en-GB-RyanNeural"), None)
+        if pref:
+            return hook, pref
+    return hook, avail_v[0]
+
+
+def _clean_narr(text: str) -> str:
+    out = re.sub(r"\[[^\]]+\]", "", re.sub(r"\s+", " ", (text or ""))).strip()
+    for bad in AI_CLICHE_BANLIST:
+        out = re.sub(re.escape(bad), "", out, flags=re.I)
+    return re.sub(r"\s{2,}", " ", out).strip()
+
+
+def run_storyboard(slot: int = 1, fmt: str = "short") -> dict[str, Any]:
+    fmt = "long" if fmt == "long" else "short"
+    spec = FORMAT_SPECS[fmt]
+    if fmt == "long":
+        slot_cfg = DAILY_LONG_SLOT
+        # Rotate preferred pillar by weekday so each day's 16:9 mini-doc covers a fresh pillar!
+        day_pillars = DAILY_LONG_SLOT["preferred_pillars"]
+        rot = datetime.now(timezone.utc).weekday() % len(day_pillars)
+        pref_pillars = day_pillars[rot:] + day_pillars[:rot]
+    else:
+        slot_cfg = next((s for s in DAILY_SLOTS_5 if s["slot"] == slot), DAILY_SLOTS_5[0])
+        pref_pillars = slot_cfg["preferred_pillars"]
+
+    item = pick_best_approved_item(pref_pillars)
+    if not item:
+        raise RuntimeError("No approved/new topics available! Run 01_scrape_articles & 02_evaluate_topics first.")
+
+    article_ctx = _fetch_article_context(item.get("url", ""))
+    topic_eval = json.loads(item["topic_eval_json"]) if item.get("topic_eval_json") else {"total_score": max(75, item.get("viral_topic_score", 78)), "verdict": item.get("topic_verdict", "approve")}
+    recent_hooks, recent_voices = get_recent_hooks_and_voices(limit=6)
+    hook, voice = _pick_hook_and_voice(recent_hooks, recent_voices, item["pillar"])
+
+    if fmt == "long":
+        format_brief = (
+            f"ONE punchy 16:9 Widescreen Mini-Explainer YouTube Video — STRICTLY 90 to 112 seconds "
+            f"(NEVER exceed 2 minutes! Strictly {spec['min_words']}-{spec['max_words']} total spoken words across 10-12 fast animated scenes, "
+            f"grouped into 3 clear Chapters: 'The Mystery', 'The Real Reason', 'The Wild Payoff').\n"
+            f"- Include `online_photo` with a crisp `visual_query` on 4-5 key proof scenes so real public-domain photos appear beside our stickman.\n"
+            f"- Include a punchy `fact_note` (short 3-6 word sticky-note takeaway) for each scene to display on our widescreen comic chalkboard!"
+        )
+        scene_word_guide = "20-30 natural spoken words per scene (10-12 scenes total -> 240-305 words total, ~95-112s)"
+        title_guide = "Curiosity-driven 16:9 YouTube title 36-68 chars (DO NOT include #Shorts)"
+        hashtags_default = ["#FunFacts", "#WeirdScience", "#StickmanAnimation", "#Explained", "#StickMindFacts"]
+    else:
+        format_brief = (
+            f"ONE ultra-viral vertical 9:16 YouTube Short — STRICTLY 32 to 48 seconds "
+            f"(Strictly {spec['min_words']}-{spec['max_words']} total spoken words across 6-8 fast animated scenes).\n"
+            f"- Include `online_photo` with a crisp `visual_query` on 2-3 factual proof scenes."
+        )
+        scene_word_guide = "13-22 natural spoken words per scene (6-8 scenes total -> 100-140 words total, ~32-48s)"
+        title_guide = "Punchy curiosity English Short title 32-64 chars (DO NOT include #Shorts; pipeline appends it)"
+        hashtags_default = ["#Shorts", "#FunFacts", "#DidYouKnow", "#StickmanAnimation", "#StickMindFacts"]
+
+    prompt = f"""You are the Head Writer & Animation Director for "{CHANNEL_NAME}", an American English stickman-cartoon YouTube channel (Casually Explained + Sam O'Nella + MinuteEarth + Zack D. Films style).
+
+TASK: Turn the verified real-world topic below into {format_brief}
+
+TOPIC INPUT:
+- Pillar: {item['pillar']} ({PILLAR_PLAYLISTS[item['pillar']]})
+- Raw Topic: {item['title']}
+- Summary: {item.get('summary', '')}
+- Suggested Viral Angle: {topic_eval.get('english_angle', '')}
+- Source Context:
+{article_ctx if article_ctx else '(Use verified mainstream real-world scientific/historical facts matching the summary.)'}
+
+HOOK FRAMEWORK: {hook['name']} — {hook['instruction']}
+
+STRICT ANTI-AI & RETENTION RULES:
+1. Natural, witty spoken American English with contractions ("didn't", "here's", "turns out"), punchy short reactions ("Yep.", "Wait—seriously?", "Sounds fake, right?").
+2. BANNED AI PHRASES: NEVER use "delve", "tapestry", "unravel", "testament", "embark", "realm", "buckle up", "picture this", "did you know", "ever wondered", "let's dive in", "fascinating world", "in conclusion".
+3. Scene 1 (Hook) MUST be <= 18 words (under 5 seconds) and hit an immediate scroll-stopping curiosity bomb.
+4. Keep every single scene moving visually with distinct poses, expressions, props, and real-world numbers/comparisons.
+5. Final scene ends on a memorable payoff + playful 1-line comment-bait question.
+6. 100% YouTube Advertiser-Safe.
+
+ENUMS (exact values only):
+- stickman_pose: {json.dumps(ALLOWED_POSES)}
+- expression: {json.dumps(ALLOWED_EXPRESSIONS)}
+- secondary_character: ["none", "crowd", "skeptic", "scientist", "tiny_animal"]
+- prop: {json.dumps(ALLOWED_PROPS)}
+- camera: {json.dumps(ALLOWED_CAMERAS)}
+- sfx: {json.dumps(ALLOWED_SFX)}
+
+RETURN STRICT JSON ONLY:
+{{
+  "video_title": "{title_guide}",
+  "title_ab_alt": "Alternative A/B title 32-66 chars",
+  "cover_headline": "2-4 BOLD UPPERCASE WORDS for Thumbnail & Cover",
+  "hero_photo_query": "2-4 clean English Wikipedia keywords for main real-world photo",
+  "description_hook": "1 engaging summary sentence",
+  "comment_bait": "Fun polarizing question to trigger comments",
+  "pinned_comment": "Casual pinned comment from creator",
+  "hashtags": {json.dumps(hashtags_default)},
+  "tags": ["10-14 lowercase English YouTube search tags"],
+  "scenes": [
+    {{
+      "chapter": "Short chapter title e.g. 'The Mystery' (group scenes into 3 chapters for long format)",
+      "role": "hook | setup | context | twist | proof | visual_gag | deeper_fact | payoff | loop_cta",
+      "narration": "{scene_word_guide}",
+      "screen_label": "2-4 WORD COMIC HEADER",
+      "fact_note": "Short 3-6 word sticky-note fact callout (used on 16:9 widescreen chalkboard)",
+      "visual_mode": "cartoon_prop | online_photo",
+      "visual_query": "optional 2-4 word Wikimedia photo query if visual_mode is online_photo else empty string",
+      "stickman_pose": "one of ALLOWED_POSES",
+      "expression": "one of ALLOWED_EXPRESSIONS",
+      "secondary_character": "none | crowd | skeptic | scientist | tiny_animal",
+      "prop": "one of ALLOWED_PROPS",
+      "prop_text": "1-3 word callout label e.g. '+0.06 us'",
+      "camera": "one of ALLOWED_CAMERAS",
+      "sfx": "one of ALLOWED_SFX",
+      "speech_bubble": "optional 1-2 word comic bubble like 'WAIT?!' or ''"
+    }}
+  ]
+}}
+"""
+
+    raw = _call_gemini_json(prompt)
+    scenes: list[dict[str, Any]] = []
+    for idx, sc in enumerate((raw.get("scenes") or [])[: spec["max_scenes"]], start=1):
+        narr = _clean_narr(sc.get("narration", ""))
+        if not narr:
+            continue
+        pose = sc.get("stickman_pose") if sc.get("stickman_pose") in ALLOWED_POSES else ALLOWED_POSES[idx % len(ALLOWED_POSES)]
+        expr = sc.get("expression") if sc.get("expression") in ALLOWED_EXPRESSIONS else "curious"
+        prop = sc.get("prop") if sc.get("prop") in ALLOWED_PROPS else "lightbulb_idea"
+        cam = sc.get("camera") if sc.get("camera") in ALLOWED_CAMERAS else ("zoom_in" if idx in (1, 4) else "steady")
+        sfx = sc.get("sfx") if sc.get("sfx") in ALLOWED_SFX else "pop"
+        sec = sc.get("secondary_character") if sc.get("secondary_character") in ("none", "crowd", "skeptic", "scientist", "tiny_animal") else "none"
+        vmode = "online_photo" if sc.get("visual_mode") == "online_photo" and sc.get("visual_query") else "cartoon_prop"
+        scenes.append(
+            {
+                "scene_id": idx,
+                "chapter": (sc.get("chapter") or ("Intro" if idx == 1 else "The Story")).strip()[:36],
+                "role": sc.get("role", "story"),
+                "narration": narr,
+                "screen_label": (sc.get("screen_label") or "").upper()[:30],
+                "fact_note": (sc.get("fact_note") or "").strip()[:48],
+                "visual_mode": vmode,
+                "visual_query": (sc.get("visual_query") or "").strip()[:60],
+                "stickman_pose": pose,
+                "expression": expr,
+                "secondary_character": sec,
+                "prop": prop,
+                "prop_text": (sc.get("prop_text") or "").upper()[:20],
+                "camera": cam,
+                "sfx": sfx,
+                "speech_bubble": (sc.get("speech_bubble") or "").upper()[:16],
+            }
+        )
+    if len(scenes) < spec["min_scenes"] - 1:
+        raise ValueError(f"Storyboard produced only {len(scenes)} valid scenes for {fmt} (need >= {spec['min_scenes'] - 1}).")
+
+    raw_title = re.sub(r"#shorts\b", "", (raw.get("video_title") or item["title"]).strip(), flags=re.I).strip()
+    if len(raw_title) > 68:
+        raw_title = raw_title[:65].rsplit(" ", 1)[0].strip()
+    video_title = f"{raw_title} #Shorts" if fmt == "short" else raw_title
+
+    ch = " ".join((raw.get("cover_headline") or "WAIT... REALLY?!").upper().split()[:4])
+    hashtags = [h if h.startswith("#") else f"#{h}" for h in (raw.get("hashtags") or hashtags_default)[:6]]
+    if fmt == "short" and "#Shorts" not in hashtags:
+        hashtags.insert(0, "#Shorts")
+    if fmt == "long":
+        hashtags = [h for h in hashtags if h.lower() != "#shorts"]
+    if "#StickMindFacts" not in hashtags:
+        hashtags.append("#StickMindFacts")
+
+    tags = [str(t).strip().lower() for t in (raw.get("tags") or []) if str(t).strip()]
+    base_tags = ["fun facts", "did you know", "stickman animation", "weird facts", "mind blowing facts", "stickmind facts"]
+    if fmt == "short":
+        base_tags.extend(["animated shorts", "youtube shorts"])
+    else:
+        base_tags.extend(["explained", "mini documentary", "weird science"])
+    for bt in base_tags:
+        if bt not in tags:
+            tags.append(bt)
+
+    comment_bait = (raw.get("comment_bait") or "Did you know this before today? Drop your reaction below!").strip()
+    pinned_comment = (raw.get("pinned_comment") or f"{comment_bait} 👇").strip()
+    pillar = item["pillar"]
+    desc_hook = (raw.get("description_hook") or scenes[0]["narration"]).strip()
+    video_description = (
+        f"{desc_hook}\n\n"
+        f"💬 {comment_bait}\n\n"
+        f"Subscribe to {CHANNEL_NAME} for 5 animated Shorts + 1 deep-dive mini-explainer every single day — real mysteries, weird science, hidden history, brain tricks, and wild nature!\n\n"
+        f"📂 Playlist: {PILLAR_PLAYLISTS[pillar]}\n"
+        f"{' '.join(hashtags)}"
+    )
+
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
+    tag_prefix = "long" if fmt == "long" else f"s{slot_cfg['slot']}"
+    job_id = f"{stamp}_{tag_prefix}_{slugify(raw_title, max_len=32)}"
+    job_dir = JOBS_DIR / job_id
+    job_dir.mkdir(parents=True, exist_ok=True)
+
+    # Slightly calmer narration speed (+8%) on 16:9 mini-explainers vs snappy (+12%) on Shorts
+    v_rate = "+8%" if fmt == "long" else voice["rate"]
+    word_count = len(" ".join(s["narration"] for s in scenes).split())
+
+    script = {
+        "job_id": job_id,
+        "format": fmt,
+        "item_id": item["id"],
+        "topic_score": int(topic_eval.get("total_score", 80)),
+        "source": item["source"],
+        "source_url": item.get("url", ""),
+        "pillar": pillar,
+        "pillar_badge": PILLAR_BADGES[pillar],
+        "playlist": PILLAR_PLAYLISTS[pillar],
+        "theme_id": PILLAR_THEME_MAP.get(pillar, "sketchbook"),
+        "slot": slot_cfg["slot"],
+        "scheduled_time_utc": slot_cfg["time_utc"],
+        "audience_wave": slot_cfg["audience_wave"],
+        "hook_id": hook["id"],
+        "hook_name": hook["name"],
+        "voice_id": voice["voice"],
+        "voice_rate": v_rate,
+        "voice_pitch": voice["pitch"],
+        "voice_style": voice["style"],
+        "hero_photo_query": (raw.get("hero_photo_query") or raw_title[:45]).strip(),
+        "video_title": video_title,
+        "title_ab_alt": (raw.get("title_ab_alt") or raw_title)[:72],
+        "cover_headline": ch,
+        "comment_bait": comment_bait,
+        "pinned_comment": pinned_comment,
+        "video_description": video_description,
+        "hashtags": hashtags,
+        "tags": tags[:15],
+        "word_count": word_count,
+        "scenes": scenes,
+    }
+
+    (job_dir / "topic_eval.json").write_text(json.dumps(topic_eval, ensure_ascii=False, indent=2), encoding="utf-8")
+    (job_dir / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=2), encoding="utf-8")
+    (job_dir / "caption.txt").write_text(
+        f"FORMAT: {fmt.upper()} ({spec['width']}x{spec['height']})\n"
+        f"TITLE: {script['video_title']}\n"
+        f"ALT TITLE (A/B): {script['title_ab_alt']}\n"
+        f"THUMBNAIL / COVER HEADLINE: {script['cover_headline']}\n"
+        f"TOPIC VIRAL SCORE: {script['topic_score']}/100 | WORDS: {word_count}\n"
+        f"PLAYLIST: {script['playlist']}\n"
+        f"VOICE: {script['voice_id']} | HOOK: {script['hook_name']}\n"
+        f"PEAK SLOT: #{slot_cfg['slot']} ({slot_cfg['time_utc']} UTC / {slot_cfg['label_est']} / {slot_cfg['label_vn']})\n\n"
+        f"--- DESCRIPTION ---\n{script['video_description']}\n\n"
+        f"--- PINNED COMMENT ---\n{script['pinned_comment']}\n",
+        encoding="utf-8",
+    )
+
+    mark_item_status(int(item["id"]), "scripted")
+    upsert_video_record(
+        {
+            "job_id": job_id,
+            "item_id": item["id"],
+            "format": fmt,
+            "slot": slot_cfg["slot"],
+            "pillar": pillar,
+            "hook_id": hook["id"],
+            "voice_id": voice["voice"],
+            "video_title": video_title,
+            "topic_score": script["topic_score"],
+            "status": "scripted",
+        }
+    )
+    export_git_registries()
+
+    print(f"[03_script] Created {fmt.upper()} job {job_id} | topic={script['topic_score']}/100 | {word_count} words | {len(scenes)} scenes", flush=True)
+    return {"stage": "03_write_storyboard", "format": fmt, "job_id": job_id, "job_dir": str(job_dir), "topic_score": script["topic_score"], "scenes": len(scenes)}
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Script 03: Write Viral English Script & Stickman Storyboard (Short or <=2m Long)")
+    parser.add_argument("--slot", type=int, default=1, choices=[1, 2, 3, 4, 5, 6])
+    parser.add_argument("--format", dest="fmt", choices=["short", "long"], default="short")
+    args = parser.parse_args()
+    print(json.dumps(run_storyboard(slot=args.slot, fmt=args.fmt), ensure_ascii=False, indent=2), flush=True)
+
+
+if __name__ == "__main__":
+    main()

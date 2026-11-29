@@ -1,0 +1,107 @@
+name: StickMind Facts — Auto Produce & Publish (5 Shorts 30-50s + 1 Long <=2m/Day)
+
+on:
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Target Peak Slot (1..5 = Short 30-50s | 6 = Long 16:9 <=2m | 0 = batch)'
+        required: false
+        default: '1'
+      format:
+        description: 'Video format (auto | short | long)'
+        required: false
+        default: 'auto'
+      count:
+        description: 'Number of Shorts if slot=0 (1..5)'
+        required: false
+        default: '5'
+      backend:
+        description: 'Publish backend (auto | api | dry-run)'
+        required: false
+        default: 'auto'
+      mode:
+        description: 'Visibility mode (scheduled | unlisted | public | private)'
+        required: false
+        default: 'scheduled'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stickmind-state-sync
+  cancel-in-progress: false
+
+jobs:
+  produce-stickman-video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository & anti-dup state
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run 8-Stage Stickman Production Pipeline
+        env:
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          YT_OAUTH_TOKEN_B64: ${{ secrets.YT_OAUTH_TOKEN_B64 }}
+          YT_OAUTH_TOKEN_B64_LONG: ${{ secrets.YT_OAUTH_TOKEN_B64_LONG }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          SLOT="${{ github.event.inputs.slot || '1' }}"
+          FORMAT="${{ github.event.inputs.format || 'auto' }}"
+          COUNT="${{ github.event.inputs.count || '5' }}"
+          BACKEND="${{ github.event.inputs.backend || 'auto' }}"
+          MODE="${{ github.event.inputs.mode || 'scheduled' }}"
+          if [ "$BACKEND" = "auto" ]; then
+            if [ -n "$YT_OAUTH_TOKEN_B64" ]; then
+              BACKEND="api"
+            else
+              BACKEND="dry-run"
+            fi
+          fi
+          python -m scripts.run_pipeline --slot "$SLOT" --format "$FORMAT" --count "$COUNT" --backend "$BACKEND" --mode "$MODE"
+
+      - name: Upload Rendered Video, Thumbnail, Cover & Viral QC Sheet (7 days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: stickmind-slot${{ github.event.inputs.slot || '1' }}-${{ github.run_id }}
+          path: |
+            jobs/*/*.mp4
+            jobs/*/cover_1080x1920.png
+            jobs/*/thumbnail_1280x720.jpg
+            jobs/*/qc_sheet_3x3.png
+            jobs/*/viral_qc_report.json
+            jobs/*/topic_eval.json
+            jobs/*/caption.txt
+            jobs/*/captions_en.srt
+          retention-days: 7
+
+      - name: Commit updated Anti-Duplication State back to GitHub
+        if: always()
+        run: |
+          git config user.name "StickMindFacts Bot"
+          git config user.email "bot@stickmindfacts.local"
+          git add state/content_hub.db state/topic_evaluations.json state/registry_items.json state/registry_videos.json state/playlist_cache.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(state): sync registry after slot ${{ github.event.inputs.slot || '1' }} [skip ci]"
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              sleep 3
+            done
+          fi
