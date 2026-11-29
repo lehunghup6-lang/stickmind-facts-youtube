@@ -16,6 +16,7 @@ import argparse
 import importlib
 import json
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -33,9 +34,20 @@ s05 = importlib.import_module("scripts.05_produce_audio")
 s06 = importlib.import_module("scripts.06_render_video")
 s07 = importlib.import_module("scripts.07_audit_viral_qc")
 s08 = importlib.import_module("scripts.08_publish_youtube")
+s11 = importlib.import_module("scripts.11_compile_weekly_top5")
 
 
 def produce_slot(slot: int, fmt: str, backend: str, mode: str, notify: bool, allow_online_visuals: bool = True) -> dict[str, Any]:
+    if fmt == "compilation":
+        try:
+            comp = s11.build_compilation_job(segments_count=5, allow_online=allow_online_visuals)
+            if comp.get("ok"):
+                r8 = s08.run_publish(Path(comp["job_dir"]), backend=backend, mode=mode, notify=notify)
+                return {**comp, "format": "compilation", "slot": DAILY_LONG_SLOT["slot"], "publish": r8}
+            return {"ok": False, "format": "compilation", "slot": DAILY_LONG_SLOT["slot"], "error": "Compilation QC failed"}
+        except Exception as exc:
+            return {"ok": False, "format": "compilation", "slot": DAILY_LONG_SLOT["slot"], "error": str(exc)}
+
     fmt = "long" if (fmt == "long" or slot == 6) else "short"
     slot_cfg = DAILY_LONG_SLOT if fmt == "long" else next((s for s in DAILY_SLOTS_5 if s["slot"] == slot), DAILY_SLOTS_5[0])
     counts = count_ready_by_pillar()
@@ -78,10 +90,11 @@ def produce_slot(slot: int, fmt: str, backend: str, mode: str, notify: bool, all
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="StickMind Facts 8-Stage Orchestrator (5 Shorts 30-50s + 1 Long <=2m)")
-    parser.add_argument("--slot", type=int, default=0, choices=[0, 1, 2, 3, 4, 5, 6], help="1..5 = Short slot, 6 = Long 16:9 slot, 0 = batch")
-    parser.add_argument("--format", dest="fmt", choices=["auto", "short", "long"], default="auto")
+    parser.add_argument("--slot", type=int, default=0, choices=[0, 1, 2, 3, 4, 5, 6], help="1..5 = Short slot, 6 = Long/Compilation slot, 0 = batch")
+    parser.add_argument("--format", dest="fmt", choices=["auto", "short", "long", "compilation"], default="auto")
     parser.add_argument("--count", type=int, default=5, help="Shorts count if slot=0")
-    parser.add_argument("--daily-full", action="store_true", help="Run full daily slate: 5 Shorts + 1 Long (<=2m)")
+    parser.add_argument("--daily-full", action="store_true", help="Run full daily slate: 5 Shorts + 1 Long (or Sunday Top 5 Compilation)")
+    parser.add_argument("--sunday-top5", action="store_true", help="On Sundays in --daily-full, replace Slot 6 Long with Weekly Top 5 Compilation")
     parser.add_argument("--backend", choices=["api", "dry-run"], default="dry-run")
     parser.add_argument("--mode", choices=["scheduled", "public", "unlisted", "private"], default="scheduled")
     parser.add_argument("--skip-scrape", action="store_true")
@@ -97,7 +110,11 @@ def main() -> None:
 
     tasks: list[tuple[int, str]] = []
     if args.daily_full:
-        tasks = [(1, "short"), (2, "short"), (3, "short"), (4, "short"), (5, "short"), (6, "long")]
+        is_sunday = datetime.now(timezone.utc).weekday() == 6
+        slot6_fmt = "compilation" if (args.sunday_top5 and is_sunday) else "long"
+        tasks = [(1, "short"), (2, "short"), (3, "short"), (4, "short"), (5, "short"), (6, slot6_fmt)]
+    elif args.fmt == "compilation":
+        tasks = [(6, "compilation")]
     elif args.slot > 0:
         resolved_fmt = ("long" if args.slot == 6 else "short") if args.fmt == "auto" else args.fmt
         tasks = [(args.slot, resolved_fmt)]

@@ -91,10 +91,18 @@ def get_conn() -> sqlite3.Connection:
         )
         """
     )
-    # Safe schema migration for existing DBs created before format column existed
+    # Safe schema migration for existing DBs created before format/analytics columns existed
     cols = {r["name"] for r in conn.execute("PRAGMA table_info(videos)").fetchall()}
     if "format" not in cols:
         conn.execute("ALTER TABLE videos ADD COLUMN format TEXT DEFAULT 'short'")
+    if "views" not in cols:
+        conn.execute("ALTER TABLE videos ADD COLUMN views INTEGER DEFAULT 0")
+    if "likes" not in cols:
+        conn.execute("ALTER TABLE videos ADD COLUMN likes INTEGER DEFAULT 0")
+    if "comments" not in cols:
+        conn.execute("ALTER TABLE videos ADD COLUMN comments INTEGER DEFAULT 0")
+    if "last_synced_at" not in cols:
+        conn.execute("ALTER TABLE videos ADD COLUMN last_synced_at TEXT DEFAULT ''")
     conn.commit()
     return conn
 
@@ -316,6 +324,40 @@ def upsert_video_record(rec: dict[str, Any]) -> None:
                     rec.get("duration_sec", 0.0), rec.get("status", "planned"), ts, ts,
                 ),
             )
+        conn.commit()
+    finally:
+        conn.close()
+
+
+def list_uploaded_videos(limit: int = 100) -> list[dict[str, Any]]:
+    init_db()
+    conn = get_conn()
+    try:
+        rows = conn.execute(
+            """
+            SELECT * FROM videos
+            WHERE youtube_video_id IS NOT NULL AND youtube_video_id != ''
+            ORDER BY created_at DESC LIMIT ?
+            """,
+            (limit,),
+        ).fetchall()
+        return [dict(r) for r in rows]
+    finally:
+        conn.close()
+
+
+def update_video_metrics(youtube_video_id: str, views: int, likes: int, comments: int) -> None:
+    init_db()
+    conn = get_conn()
+    try:
+        conn.execute(
+            """
+            UPDATE videos
+            SET views = ?, likes = ?, comments = ?, last_synced_at = ?
+            WHERE youtube_video_id = ?
+            """,
+            (int(views), int(likes), int(comments), now_iso(), youtube_video_id),
+        )
         conn.commit()
     finally:
         conn.close()

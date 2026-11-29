@@ -101,8 +101,9 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
 
     # 2) Prepare per-scene visuals (online Polaroid photo cutout OR procedural cartoon prop)
     fmt = script.get("format", "short")
-    max_online = 5 if fmt == "long" else 3
-    pol_w, pol_h = (470, 440) if fmt == "long" else (410, 410)
+    is_wide = fmt in ("long", "compilation")
+    max_online = 10 if fmt == "compilation" else (5 if fmt == "long" else 3)
+    pol_w, pol_h = (470, 440) if is_wide else (410, 410)
     scene_visuals: dict[str, Any] = {}
     online_count = 0
     for sc in script["scenes"]:

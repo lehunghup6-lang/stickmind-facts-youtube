@@ -48,7 +48,8 @@ def compute_schedule_utc(preferred_slot: int = 1, fmt: str = "short") -> tuple[d
         except Exception:
             pass
 
-    if fmt == "long":
+    is_wide = fmt in ("long", "compilation")
+    if is_wide:
         all_times = [DAILY_LONG_SLOT["time_utc"]]
     else:
         slot_cfg = next((s for s in DAILY_SLOTS_5 if s["slot"] == preferred_slot), DAILY_SLOTS_5[0])
@@ -121,7 +122,7 @@ def _resolve_playlist_id(yt: Any, title: str) -> str:
 
 def _build_final_description(job_dir: Path, script: dict[str, Any]) -> str:
     desc = script["video_description"]
-    if script.get("format") == "long":
+    if script.get("format") in ("long", "compilation"):
         am_path = job_dir / "audio_manifest.json"
         if am_path.exists():
             chapters = json.loads(am_path.read_text(encoding="utf-8")).get("chapters", [])
@@ -138,19 +139,17 @@ def publish_via_youtube_api(mp4_path: Path, script: dict[str, Any], mode: str = 
     from googleapiclient.http import MediaFileUpload
 
     fmt = script.get("format", "short")
-    # Support optional separate OAuth token for Long videos (2nd free GCP project) to avoid 9,950/10,000 tightness!
+    is_wide = fmt in ("long", "compilation")
+    # Support optional separate OAuth token for Long/Compilation videos (2nd free GCP project) to avoid 9,950/10,000 tightness!
     token_path = None
-    if fmt == "long":
+    if is_wide:
         token_path = _materialize_b64("YT_OAUTH_TOKEN_B64_LONG", STATE_DIR / "yt_oauth_token_long.json")
     if not token_path:
         token_path = _materialize_b64("YT_OAUTH_TOKEN_B64", STATE_DIR / "yt_oauth_token.json")
     if not token_path:
         raise FileNotFoundError("Missing YT_OAUTH_TOKEN_B64 or state/yt_oauth_token.json. Run `--auth-api` once locally.")
 
-    creds = Credentials.from_authorized_user_file(
-        str(token_path),
-        ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube"],
-    )
+    creds = Credentials.from_authorized_user_file(str(token_path))
     if creds.expired and creds.refresh_token:
         creds.refresh(Request())
         token_path.write_text(creds.to_json(), encoding="utf-8")
@@ -187,10 +186,10 @@ def publish_via_youtube_api(mp4_path: Path, script: dict[str, Any], mode: str = 
     vid_id = resp["id"]
     print(f"[08_publish] YouTube API {fmt.upper()} upload OK: {vid_id} | publishAt={sched_str or mode}", flush=True)
 
-    # Upload custom 1280x720 Thumbnail ONLY for 16:9 Long videos (50 units — keeps 5 Shorts + 1 Long = 9,950/10,000 units/day!)
+    # Upload custom 1280x720 Thumbnail ONLY for 16:9 Long/Compilation videos (50 units — keeps 5 Shorts + 1 Long = 9,950/10,000 units/day!)
     thumb_ok = False
     thumb_file = mp4_path.parent / "thumbnail_1280x720.jpg"
-    if fmt == "long" and thumb_file.exists():
+    if is_wide and thumb_file.exists():
         try:
             yt.thumbnails().set(videoId=vid_id, media_body=MediaFileUpload(str(thumb_file), mimetype="image/jpeg")).execute()
             thumb_ok = True
@@ -211,7 +210,7 @@ def publish_via_youtube_api(mp4_path: Path, script: dict[str, Any], mode: str = 
         except Exception as exc:
             print(f"[08_publish] playlist warn (non-fatal): {exc}", flush=True)
 
-    yt_url = f"https://youtu.be/{vid_id}" if fmt == "long" else f"https://youtube.com/shorts/{vid_id}"
+    yt_url = f"https://youtu.be/{vid_id}" if is_wide else f"https://youtube.com/shorts/{vid_id}"
     return {
         "ok": True,
         "backend": "api",
@@ -264,8 +263,9 @@ def run_publish(job_dir: Path, backend: str = "dry-run", mode: str = "scheduled"
 
     if notify:
         va = qc.get("viral_assessment", {})
-        badge = "16:9 LONG (<=2m)" if fmt == "long" else "9:16 SHORT (30-50s)"
+        badge = "16:9 TOP 5 COMPILATION" if fmt == "compilation" else ("16:9 LONG (<=2m)" if fmt == "long" else "9:16 SHORT (30-50s)")
         icon = "✅ AUTO-PUBLISHED" if uploaded_ok else ("⚠️ MANUAL FALLBACK" if err else "🧪 DRY-RUN READY")
+        xp_cap = script.get("cross_platform_caption", "").strip()
         msg = (
             f"🎬 {CHANNEL_NAME} [{badge}] — {icon}\n"
             f"• Title: {script['video_title']}\n"
@@ -275,9 +275,11 @@ def run_publish(job_dir: Path, backend: str = "dry-run", mode: str = "scheduled"
             f"• Link: {res.get('youtube_url') or mp4_path.name}"
             + (f"\n• Err: {err[:160]}" if err else "")
             + f"\n\n💬 Pinned Comment:\n{script.get('pinned_comment', '')}"
+            + (f"\n\n📱 TikTok / FB / IG Reels Caption (Copy & Repost):\n{xp_cap}" if xp_cap else "")
         )
         attach = [job_dir / "thumbnail_1280x720.jpg", job_dir / "qc_sheet_3x3.png"]
-        if (not uploaded_ok) and mp4_path.exists() and mp4_path.stat().st_size <= 46 * 1024 * 1024:
+        # Always attach clean watermark-free Short MP4 (<=46MB) for instant 1-tap TikTok/FB/IG Reels cross-posting!
+        if mp4_path.exists() and mp4_path.stat().st_size <= 46 * 1024 * 1024 and (fmt == "short" or not uploaded_ok):
             attach.append(mp4_path)
         send_telegram_alert(msg, files=[p for p in attach if p.exists()])
 
@@ -305,7 +307,11 @@ def main() -> None:
                 raise FileNotFoundError(f"Place client_secrets.json at {secrets}")
         flow = InstalledAppFlow.from_client_secrets_file(
             str(secrets),
-            ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube"],
+            [
+                "https://www.googleapis.com/auth/youtube.upload",
+                "https://www.googleapis.com/auth/youtube",
+                "https://www.googleapis.com/auth/youtube.force-ssl",
+            ],
         )
         print("IMPORTANT: Login with lehunghup@gmail.com and select Brand Account 'StickMind Facts' (UC1lLqs297A1j1wnriP8rF9Q)!")
         creds = flow.run_local_server(port=0, access_type="offline", prompt="consent")

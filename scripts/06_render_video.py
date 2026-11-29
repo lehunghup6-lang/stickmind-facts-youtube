@@ -29,9 +29,11 @@ from engine.stickman_rig import (
     INK_BLACK,
     WHITE,
     YELLOW,
+    draw_ambient_environment,
     draw_cartoon_prop,
     draw_secondary_character,
     draw_stickman,
+    draw_stickman_closeup,
 )
 from storage.store import export_git_registries, mark_item_status, upsert_video_record
 
@@ -216,7 +218,7 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
     vis_m = json.loads(vis_m_path.read_text(encoding="utf-8")) if vis_m_path.exists() else {"scenes": {}}
 
     fmt = script.get("format", "short")
-    is_long = (fmt == "long")
+    is_long = fmt in ("long", "compilation")
     W, H = (1920, 1080) if is_long else (1080, 1920)
     if is_long:
         STAGE_X0, STAGE_Y0, STAGE_X1, STAGE_Y1 = 68, 148, 1852, 892
@@ -320,29 +322,43 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                 d.rounded_rectangle([STAGE_X0, 62, STAGE_X0 + bpw, 114], radius=24, fill=theme["accent2"], outline=INK_BLACK, width=4)
                 d.text((STAGE_X0 + 20, 69), badge, font=fonts["pill"], fill=WHITE)
 
-                # Chapter chip next to pillar pill
-                ch_txt = (sc.get("chapter") or "").upper()[:24]
+                # Chapter chip next to pillar pill (compact so it never crowds center header!)
+                ch_right = STAGE_X0 + bpw
+                ch_txt = (sc.get("chapter") or "").upper()[:18].rstrip(" -—")
                 if ch_txt:
                     cb_ch = d.textbbox((0, 0), ch_txt, font=fonts["small"])
-                    chw = (cb_ch[2] - cb_ch[0]) + 34
-                    cx0 = STAGE_X0 + bpw + 18
+                    chw = (cb_ch[2] - cb_ch[0]) + 32
+                    cx0 = STAGE_X0 + bpw + 16
                     d.rounded_rectangle([cx0, 66, cx0 + chw, 112], radius=22, fill=YELLOW, outline=INK_BLACK, width=3)
-                    d.text((cx0 + 17, 73), ch_txt, font=fonts["small"], fill=INK_BLACK)
-
-                # Centered Comic Scene Header
-                s_lbl = sc.get("screen_label", "").upper()
-                if s_lbl:
-                    sb = d.textbbox((0, 0), s_lbl, font=fonts["header"])
-                    hx = W // 2 - (sb[2] - sb[0]) // 2 + 40
-                    d.text((hx + 3, 66), s_lbl, font=fonts["header"], fill=INK_BLACK if not theme["dark_mode"] else (10, 12, 18))
-                    d.text((hx, 62), s_lbl, font=fonts["header"], fill=theme["accent"] if theme["dark_mode"] else theme["ink"])
+                    d.text((cx0 + 16, 73), ch_txt, font=fonts["small"], fill=INK_BLACK)
+                    ch_right = cx0 + chw
 
                 # Scene counter chip top-right
                 cnt_txt = f"{sc['scene_id']:02d}/{len(timings):02d}"
                 cb = d.textbbox((0, 0), cnt_txt, font=fonts["small"])
                 cw_chip = (cb[2] - cb[0]) + 30
-                d.rounded_rectangle([STAGE_X1 - cw_chip, 66, STAGE_X1, 110], radius=20, fill=theme["card_bg"], outline=theme["ink"], width=3)
-                d.text((STAGE_X1 - cw_chip + 15, 73), cnt_txt, font=fonts["small"], fill=theme["ink"])
+                cnt_left = STAGE_X1 - cw_chip
+                d.rounded_rectangle([cnt_left, 66, STAGE_X1, 110], radius=20, fill=theme["card_bg"], outline=theme["ink"], width=3)
+                d.text((cnt_left + 15, 73), cnt_txt, font=fonts["small"], fill=theme["ink"])
+
+                # Centered Comic Scene Header guaranteed inside safe gap [ch_right + 28 .. cnt_left - 28]
+                s_lbl = sc.get("screen_label", "").upper()
+                if s_lbl:
+                    safe_l, safe_r = ch_right + 28, cnt_left - 28
+                    avail_w = max(200, safe_r - safe_l)
+                    h_font = fonts["header"]
+                    for sz in (46, 42, 38, 34, 30):
+                        cand_f = _font("comic_bold", sz)
+                        bb_c = d.textbbox((0, 0), s_lbl, font=cand_f)
+                        if (bb_c[2] - bb_c[0]) <= avail_w:
+                            h_font = cand_f
+                            break
+                    sb = d.textbbox((0, 0), s_lbl, font=h_font)
+                    lw_h = sb[2] - sb[0]
+                    hx = max(safe_l, min(safe_r - lw_h, safe_l + (avail_w - lw_h) // 2))
+                    hy_h = 62 + (46 - (sb[3] - sb[1])) // 2
+                    d.text((hx + 3, hy_h + 4), s_lbl, font=h_font, fill=INK_BLACK if not theme["dark_mode"] else (10, 12, 18))
+                    d.text((hx, hy_h), s_lbl, font=h_font, fill=theme["accent"] if theme["dark_mode"] else theme["ink"])
             else:
                 d.rounded_rectangle([STAGE_X0 + 4, 114, STAGE_X0 + bpw + 4, 166], radius=26, fill=INK_BLACK)
                 d.rounded_rectangle([STAGE_X0, 110, STAGE_X0 + bpw, 162], radius=26, fill=theme["accent2"], outline=INK_BLACK, width=4)
@@ -361,69 +377,130 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                     d.text((hx + 3, 193), s_lbl, font=fonts["header"], fill=INK_BLACK if not theme["dark_mode"] else (10, 12, 18))
                     d.text((hx, 189), s_lbl, font=fonts["header"], fill=theme["accent"] if theme["dark_mode"] else theme["ink"])
 
-            # 2) Animated Stage Panel
+            # 2) Animated Stage Panel (with Ambient Environment VFX + Dramatic Close-Up Cut-Ins!)
             st = stage_bg.copy()
             sd = ImageDraw.Draw(st)
-            pip_left = (sc["scene_id"] % 2 == 1)
-            facing = 1 if pip_left else -1
-            sec_char = sc.get("secondary_character", "none")
-
-            if is_long:
-                # 3-zone cinematic 16:9 widescreen choreography!
-                pip_x = 340 if pip_left else 1445
-                prop_x = 920 if pip_left else 860
-                prop_y = 335
-                note_x = 1495 if pip_left else 295
-                note_y = 250
-                if sc["stickman_pose"] == "walk_in":
-                    ent = min(1.0, sc_t / 0.55)
-                    pip_x += (-240 if pip_left else 240) * ((1.0 - ent) ** 3)
-
-                # Sticky-note fact card in outer column (never overlaps Pip or center prop!)
-                if sc.get("fact_note"):
-                    _draw_sticky_note(sd, note_x, note_y, sc["fact_note"], fonts["sticky"], sc_t)
-
-                # Optional secondary character standing cleanly below sticky-note column!
-                if sec_char != "none":
-                    draw_secondary_character(sd, sec_char, note_x, ground_y_local, sc_t, theme, boil_tick)
-            else:
-                pip_x = 240 if pip_left else 660
-                prop_x = 640 if pip_left else 270
-                prop_y = 370
-                if sc["stickman_pose"] == "walk_in":
-                    ent = min(1.0, sc_t / 0.55)
-                    pip_x += (-190 if pip_left else 190) * ((1.0 - ent) ** 3)
-                if sec_char != "none":
-                    draw_secondary_character(sd, sec_char, 695 if pip_left else 210, ground_y_local, sc_t, theme, boil_tick)
-                    prop_y = 215
-
-            # Draw Online Wikimedia Polaroid Photo OR Procedural Animated Cartoon Prop
-            if sc["scene_id"] in polaroid_cache:
-                pol = polaroid_cache[sc["scene_id"]]
-                u = min(1.0, max(0.08, sc_t / 0.30))
-                scale_p = max(0.2, min(1.05, 1.0 + 2.2 * ((u - 1.0) ** 3) + 1.2 * ((u - 1.0) ** 2)))
-                if (not is_long) and sec_char != "none":
-                    scale_p *= 0.84
-                pw_s, ph_s = int(pol.width * scale_p), int(pol.height * scale_p)
-                pol_s = pol.resize((pw_s, ph_s), Image.Resampling.BILINEAR)
-                fy = int(math.sin(sc_t * 3.5) * 7.0)
-                st.paste(pol_s, (int(prop_x - pw_s // 2), int(prop_y - ph_s // 2 + fy)), pol_s)
-            else:
-                draw_cartoon_prop(
-                    sd, sc.get("prop", "lightbulb_idea"), prop_x, prop_y,
-                    prop_text=sc.get("prop_text", ""), t=sc_t, theme=theme,
-                    font_label=fonts["prop_lbl"], font_big=fonts["prop_big"],
-                )
-
-            draw_stickman(
-                sd, pip_x, ground_y_local, scale=1.22 if is_long else 1.28,
-                pose=sc.get("stickman_pose", "pointing_board"),
-                expression=sc.get("expression", "curious"),
-                t=sc_t, lip_open=lip, theme=theme, boil_tick=boil_tick,
-                is_hero=True, facing=facing,
-                speech_bubble=sc.get("speech_bubble", ""),
-                font_bubble=fonts["bubble"],
+            draw_ambient_environment(
+                sd, STAGE_W, STAGE_H,
+                pillar=script.get("pillar", "science"),
+                prop=sc.get("prop", "lightbulb_idea"),
+                t=t, theme=theme,
             )
+
+            # Dramatic Close-Up Cut-In for 1.15s on key twist/mind_blown shock beats (huge visual retention spike!)
+            use_closeup = (
+                sc.get("role") == "twist"
+                and sc.get("expression") in ("shocked", "mindblown", "scared")
+                and sc_t < 1.15
+                and sc["scene_id"] not in polaroid_cache
+            )
+            if sc.get("role") == "countdown_bumper":
+                # Full-stage bold comic countdown card (#5 -> #1) for Weekly Top 5 Compilations!
+                cx_b, cy_b = STAGE_W // 2 + 120, STAGE_H // 2 - 40
+                ray_col = (46, 56, 80) if theme["dark_mode"] else (254, 240, 184)
+                for ri in range(16):
+                    a0 = math.radians(ri * 22.5 + sc_t * 14.0)
+                    a1 = a0 + math.radians(10.0)
+                    sd.polygon(
+                        [
+                            (cx_b, cy_b),
+                            (cx_b + math.cos(a0) * 1400, cy_b + math.sin(a0) * 1400),
+                            (cx_b + math.cos(a1) * 1400, cy_b + math.sin(a1) * 1400),
+                        ],
+                        fill=ray_col,
+                    )
+                pop_u = min(1.0, sc_t / 0.28)
+                rank_sz = int(170 + 60 * (1.0 - (1.0 - pop_u) ** 3))
+                f_rank = _font("bangers", rank_sz)
+                rk_txt = (sc.get("prop_text") or "#5").upper()
+                rb = sd.textbbox((0, 0), rk_txt, font=f_rank)
+                rw, rh = rb[2] - rb[0], rb[3] - rb[1]
+                sd.text((cx_b - rw // 2 + 10, cy_b - rh // 2 - 42 + 10), rk_txt, font=f_rank, fill=INK_BLACK)
+                sd.text((cx_b - rw // 2, cy_b - rh // 2 - 42), rk_txt, font=f_rank, fill=YELLOW, stroke_width=10, stroke_fill=INK_BLACK)
+
+                ft_txt = (sc.get("fact_note") or sc.get("screen_label") or "").upper()[:44]
+                if ft_txt:
+                    f_sub = _font("comic_bold", 44)
+                    fb = sd.textbbox((0, 0), ft_txt, font=f_sub)
+                    fw = fb[2] - fb[0]
+                    bx0, bx1 = cx_b - fw // 2 - 32, cx_b + fw // 2 + 32
+                    by0, by1 = cy_b + 115, cy_b + 195
+                    sd.rounded_rectangle([bx0 + 6, by0 + 8, bx1 + 6, by1 + 8], radius=24, fill=INK_BLACK)
+                    sd.rounded_rectangle([bx0, by0, bx1, by1], radius=24, fill=CORAL, outline=INK_BLACK, width=5)
+                    sd.text((cx_b - fw // 2, by0 + 14), ft_txt, font=f_sub, fill=WHITE)
+
+                draw_stickman(
+                    sd, 340, ground_y_local, scale=1.34,
+                    pose=sc.get("stickman_pose", "shocked_jump"),
+                    expression=sc.get("expression", "shocked"),
+                    t=sc_t, lip_open=lip, theme=theme, boil_tick=boil_tick,
+                    is_hero=True, facing=1,
+                    speech_bubble=sc.get("speech_bubble", "NEXT UP!"),
+                    font_bubble=fonts["bubble"],
+                )
+            elif use_closeup:
+                draw_stickman_closeup(
+                    sd, STAGE_W, STAGE_H,
+                    expression=sc.get("expression", "shocked"),
+                    t=sc_t, lip_open=lip, theme=theme, boil_tick=boil_tick,
+                    callout=sc.get("speech_bubble") or sc.get("screen_label", "WAIT WHAT?!"),
+                    font_big=fonts["prop_big"],
+                )
+            else:
+                pip_left = (sc["scene_id"] % 2 == 1)
+                facing = 1 if pip_left else -1
+                sec_char = sc.get("secondary_character", "none")
+
+                if is_long:
+                    pip_x = 340 if pip_left else 1445
+                    prop_x = 920 if pip_left else 860
+                    prop_y = 335
+                    note_x = 1495 if pip_left else 295
+                    note_y = 250
+                    if sc["stickman_pose"] == "walk_in":
+                        ent = min(1.0, sc_t / 0.55)
+                        pip_x += (-240 if pip_left else 240) * ((1.0 - ent) ** 3)
+                    if sc.get("fact_note"):
+                        _draw_sticky_note(sd, note_x, note_y, sc["fact_note"], fonts["sticky"], sc_t)
+                    if sec_char != "none":
+                        draw_secondary_character(sd, sec_char, note_x, ground_y_local, sc_t, theme, boil_tick)
+                else:
+                    pip_x = 240 if pip_left else 660
+                    prop_x = 640 if pip_left else 270
+                    prop_y = 370
+                    if sc["stickman_pose"] == "walk_in":
+                        ent = min(1.0, sc_t / 0.55)
+                        pip_x += (-190 if pip_left else 190) * ((1.0 - ent) ** 3)
+                    if sec_char != "none":
+                        draw_secondary_character(sd, sec_char, 695 if pip_left else 210, ground_y_local, sc_t, theme, boil_tick)
+                        prop_y = 215
+
+                if sc["scene_id"] in polaroid_cache:
+                    pol = polaroid_cache[sc["scene_id"]]
+                    u = min(1.0, max(0.08, sc_t / 0.30))
+                    scale_p = max(0.2, min(1.05, 1.0 + 2.2 * ((u - 1.0) ** 3) + 1.2 * ((u - 1.0) ** 2)))
+                    if (not is_long) and sec_char != "none":
+                        scale_p *= 0.84
+                    pw_s, ph_s = int(pol.width * scale_p), int(pol.height * scale_p)
+                    pol_s = pol.resize((pw_s, ph_s), Image.Resampling.BILINEAR)
+                    fy = int(math.sin(sc_t * 3.5) * 7.0)
+                    st.paste(pol_s, (int(prop_x - pw_s // 2), int(prop_y - ph_s // 2 + fy)), pol_s)
+                else:
+                    draw_cartoon_prop(
+                        sd, sc.get("prop", "lightbulb_idea"), prop_x, prop_y,
+                        prop_text=sc.get("prop_text", ""), t=sc_t, theme=theme,
+                        font_label=fonts["prop_lbl"], font_big=fonts["prop_big"],
+                    )
+
+                draw_stickman(
+                    sd, pip_x, ground_y_local, scale=1.22 if is_long else 1.28,
+                    pose=sc.get("stickman_pose", "pointing_board"),
+                    expression=sc.get("expression", "curious"),
+                    t=sc_t, lip_open=lip, theme=theme, boil_tick=boil_tick,
+                    is_hero=True, facing=facing,
+                    speech_bubble=sc.get("speech_bubble", ""),
+                    font_bubble=fonts["bubble"],
+                )
 
             st = _apply_camera(st, sc.get("camera", "steady"), sc_t, sc_dur)
 

@@ -18,7 +18,11 @@
     "status": "uploaded",
     "created_at": "2026-11-29T05:09:01Z",
     "updated_at": "2026-11-29T05:09:01Z",
-    "format": "short"
+    "format": "short",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "last_synced_at": "2026-11-29T06:09:10Z"
   },
   {
     "job_id": "20261129_050042_s3_the-time-australia-lost-a-war-to",
@@ -39,7 +43,11 @@
     "status": "uploaded",
     "created_at": "2026-11-29T05:00:43Z",
     "updated_at": "2026-11-29T05:01:51Z",
-    "format": "short"
+    "format": "short",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "last_synced_at": "2026-11-29T06:09:11Z"
   },
   {
     "job_id": "20261129_045812_s2_how-one-dam-actually-slowed-down",
@@ -60,7 +68,11 @@
     "status": "uploaded",
     "created_at": "2026-11-29T04:58:12Z",
     "updated_at": "2026-11-29T04:58:56Z",
-    "format": "short"
+    "format": "short",
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "last_synced_at": "2026-11-29T06:09:11Z"
   },
   {
     "job_id": "20261129_043917_long_how-skyscraper-infinity-pools-su",
@@ -81,7 +93,11 @@
     "status": "uploaded",
     "created_at": "2026-11-29T04:39:17Z",
     "updated_at": "2026-11-29T04:40:58Z",
-    "format": "long"
+    "format": "long",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "last_synced_at": "2026-11-29T06:09:11Z"
   },
   {
     "job_id": "20261129_043611_s1_why-you-cant-hum-while-pinching",
@@ -102,7 +118,11 @@
     "status": "uploaded",
     "created_at": "2026-11-29T04:36:11Z",
     "updated_at": "2026-11-29T04:36:47Z",
-    "format": "short"
+    "format": "short",
+    "views": 540,
+    "likes": 11,
+    "comments": 0,
+    "last_synced_at": "2026-11-29T06:09:11Z"
   },
   {
     "job_id": "20261129_041845_long_how-skyscraper-infinity-pools-do",
@@ -123,7 +143,11 @@
     "status": "qc_passed",
     "created_at": "2026-11-29T04:18:45Z",
     "updated_at": "2026-11-29T04:24:50Z",
-    "format": "long"
+    "format": "long",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "last_synced_at": ""
   },
   {
     "job_id": "20261129_034024_s2_how-one-dam-slowed-down-earths-rot",
@@ -144,6 +168,10 @@
     "status": "qc_passed",
     "created_at": "2026-11-29T03:40:25Z",
     "updated_at": "2026-11-29T03:43:26Z",
-    "format": "short"
+    "format": "short",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "last_synced_at": ""
   }
 ]

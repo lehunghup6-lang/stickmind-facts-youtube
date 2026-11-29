@@ -111,39 +111,39 @@ def generate_vertical_cover_1080x1920(
     d.text((px0 + 28, 181), badge, font=f_pill, fill=WHITE)
 
     # Giant High-Contrast Cover Headline (2 lines max)
-    f_cov = _font("bangers", 118)
+    f_cov = _font("bangers", 114)
     words = (script.get("cover_headline") or "WAIT... REALLY?!").upper().split()
     lines = [" ".join(words[:2]), " ".join(words[2:])] if len(words) > 2 else [" ".join(words)]
-    hy = 282
+    hy = 258
     for li, ln in enumerate([x for x in lines if x]):
         lb = d.textbbox((0, 0), ln, font=f_cov)
         lw = lb[2] - lb[0]
         col = YELLOW if li == 0 else (WHITE if dark else CORAL)
         d.text((495 - lw // 2 + 7, hy + 7), ln, font=f_cov, fill=INK_BLACK)
         d.text((495 - lw // 2, hy), ln, font=f_cov, fill=col, stroke_width=8, stroke_fill=INK_BLACK)
-        hy += 132
+        hy += 122
 
     # Right Hero Subject: Real Online Polaroid Photo (preferred!) OR Cartoon Prop
     sc1 = script["scenes"][0]
     if hero_photo and hero_photo.exists():
         pol = build_polaroid_photo(hero_photo, 440, 440, label=sc1.get("prop_text") or sc1.get("screen_label", ""), angle=4.5)
-        img.paste(pol, (490, 650), pol)
-        _draw_comic_arrow(d, (395, 790), (505, 760), CORAL)
+        img.paste(pol, (490, 675), pol)
+        _draw_comic_arrow(d, (395, 815), (505, 785), CORAL)
     else:
         draw_cartoon_prop(
-            d, sc1.get("prop", "lightbulb_idea"), 680, 875,
-            prop_text=sc1.get("prop_text", ""), t=0.45, theme=theme,
+            d, sc1.get("prop", "lightbulb_idea"), 680, 895,
+            prop_text=sc1.get("prop_text", ""), t=1.2, theme=theme,
             font_label=_font("comic_bold", 34), font_big=_font("bangers", 94),
         )
 
-    # Left Hero Stickman Pip reacting (clean shocked_jump so speech bubble never collides with bulb!)
+    # Left Hero Stickman Pip reacting (clean shocked_jump positioned cleanly below headline!)
     draw_stickman(
-        d, 265, 1215, scale=1.48,
+        d, 265, 1255, scale=1.38,
         pose="shocked_jump",
         expression="shocked", t=0.55, lip_open=0.58, theme=theme, boil_tick=1,
         is_hero=True, facing=1,
         speech_bubble=sc1.get("speech_bubble") or "WAIT?!",
-        font_bubble=_font("comic_bold", 38),
+        font_bubble=_font("comic_bold", 36),
     )
 
     # Bottom Signature Badge
@@ -222,7 +222,7 @@ def generate_landscape_thumbnail_1280x720(
     else:
         draw_cartoon_prop(
             d, sc1.get("prop", "lightbulb_idea"), 960, 370,
-            prop_text=sc1.get("prop_text", ""), t=0.45, theme=theme,
+            prop_text=sc1.get("prop_text", ""), t=1.2, theme=theme,
             font_label=_font("comic_bold", 34), font_big=_font("bangers", 94),
         )
         _draw_comic_arrow(d, (430, 475), (745, 385), CORAL)

@@ -29,6 +29,10 @@ REGISTRY_VIDEOS_JSON = STATE_DIR / "registry_videos.json"
 TOPIC_EVAL_JSON = STATE_DIR / "topic_evaluations.json"
 PLAYLIST_CACHE_JSON = STATE_DIR / "playlist_cache.json"
 GROWTH_INSIGHTS_PATH = STATE_DIR / "growth_insights.json"
+COMMUNITY_POLLS_JSON = STATE_DIR / "community_polls.json"
+REPLIED_COMMENTS_JSON = STATE_DIR / "replied_comments.json"
+RECENT_SCRIPTS_DIR = STATE_DIR / "recent_scripts"
+RECENT_SCRIPTS_DIR.mkdir(parents=True, exist_ok=True)
 KHOAHOC_CURATED_JSON = DATA_DIR / "khoahocfull_curated.json"
 
 # Channel Identity (English Tier-1 Global Shorts Channel)
@@ -141,6 +145,18 @@ FORMAT_SPECS = {
         "max_words": 310,
         "min_scenes": 9,
         "max_scenes": 13,
+    },
+    "compilation": {
+        "width": 1920,
+        "height": 1080,
+        "min_sec": 110.0,
+        "target_min_sec": 150.0,
+        "target_max_sec": 260.0,
+        "hard_max_sec": 330.0,  # Weekly Top 5 Compilation (2.5 - 5.5 min)
+        "min_words": 350,
+        "max_words": 950,
+        "min_scenes": 15,
+        "max_scenes": 48,
     },
 }
 

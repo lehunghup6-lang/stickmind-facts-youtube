@@ -192,7 +192,7 @@ def _extract_chapters(scenes_script: list[dict[str, Any]], scene_timings: list[d
         if not chapters:
             chapters.append({"time": "00:00", "seconds": 0.0, "title": ch})
             seen_ch.add(ch.lower())
-        elif ch.lower() not in seen_ch and tm["start"] >= 10.0:
+        elif ch.lower() not in seen_ch and tm["start"] >= 3.0:
             chapters.append({"time": _fmt_mmss(tm["start"]), "seconds": round(tm["start"], 1), "title": ch})
             seen_ch.add(ch.lower())
     return chapters
@@ -201,15 +201,16 @@ def _extract_chapters(scenes_script: list[dict[str, Any]], scene_timings: list[d
 async def _produce_async(job_dir: Path) -> dict[str, Any]:
     script = json.loads((job_dir / "script.json").read_text(encoding="utf-8"))
     fmt = script.get("format", "short")
+    is_wide = fmt in ("long", "compilation")
     spec = FORMAT_SPECS.get(fmt, FORMAT_SPECS["short"])
     audio_dir = job_dir / "audio"
     audio_dir.mkdir(parents=True, exist_ok=True)
 
     voice = script.get("voice_id", "en-US-AndrewNeural")
-    base_rate = script.get("voice_rate", "+8%" if fmt == "long" else "+12%")
+    base_rate = script.get("voice_rate", "+8%" if is_wide else "+12%")
     pitch = script.get("voice_pitch", "+0Hz")
-    lead_in_sec = 0.42 if fmt == "long" else 0.38
-    gap_sec = 0.14 if fmt == "long" else 0.12
+    lead_in_sec = 0.42 if is_wide else 0.38
+    gap_sec = 0.14 if is_wide else 0.12
 
     scene_timings, all_words, segments = [], [], []
     sfx_events: list[tuple[float, str]] = [(0.04, "pop")]
@@ -248,7 +249,9 @@ async def _produce_async(job_dir: Path) -> dict[str, Any]:
         scene_timings.append({"scene_id": sid, "start": round(st, 3), "end": round(et, 3), "duration": round(et - st, 3), "words": sc_words})
         cursor = et
 
-    total_dur = round(cursor + 0.25, 3)
+    # Seamless loop tightening: ultra-snappy 0.04s tail on Shorts so ending loops back into Scene 1 cleanly!
+    tail_pad = 0.30 if is_wide else 0.04
+    total_dur = round(cursor + tail_pad, 3)
     total_samples = int(total_dur * SR)
     voice_mix = np.zeros(total_samples, dtype=np.float32)
     for st_s, seg in segments:
@@ -273,7 +276,8 @@ async def _produce_async(job_dir: Path) -> dict[str, Any]:
     # STRICT DURATION GUARD:
     # - Shorts max <= 50.0s (target 30-50s)
     # - Long videos strictly <= 118.5s (HARD MAX 2 minutes!)
-    max_cap = 118.0 if fmt == "long" else 49.5
+    # - Weekly Top 5 Compilation <= 315.0s (~2.5-5 min watch-time engine)
+    max_cap = 315.0 if fmt == "compilation" else (118.0 if fmt == "long" else 49.5)
     tempo_factor = 1.0
     if total_dur > max_cap:
         tempo_factor = min(1.32, total_dur / (max_cap - 0.5))

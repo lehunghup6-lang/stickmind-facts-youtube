@@ -33,6 +33,7 @@ from config.settings import (
     PILLAR_BADGES,
     PILLAR_PLAYLISTS,
     PILLAR_THEME_MAP,
+    RECENT_SCRIPTS_DIR,
     load_gemini_keys,
 )
 from storage.store import (
@@ -58,7 +59,9 @@ ALLOWED_PROPS = [
     "magnifying_glass", "money_stack", "pyramid", "ocean_deep", "rocket_space",
     "skull_danger", "lightbulb_idea", "bar_chart", "question_marks", "newspaper_clip",
     "heart_beat", "microscope", "map_pin", "lightning_bolt", "trophy_crown",
-    "warning_sign", "vs_split",
+    "warning_sign", "vs_split", "dna_helix", "volcano_lava", "submarine_deep",
+    "coin_ridges", "iceberg_tip", "hourglass_sand", "magnet_field", "castle_tower",
+    "telescope_stars", "compass_map",
 ]
 ALLOWED_CAMERAS = ["steady", "zoom_in", "zoom_punch", "shake", "pan_right", "dutch_pop"]
 ALLOWED_SFX = ["pop", "whoosh", "boing", "boom", "ding", "scribble", "gasp", "cash", "tick", "none"]
@@ -122,9 +125,35 @@ def _call_gemini_json(prompt: str) -> dict[str, Any]:
 
 
 def _pick_hook_and_voice(recent_hooks: list[str], recent_voices: list[str], pillar: str) -> tuple[dict[str, Any], dict[str, Any]]:
+    """Data-driven hook & voice selector: 70% exploit top performers from growth_insights.json, 30% explore."""
+    from config.settings import GROWTH_INSIGHTS_PATH
+
     avail_h = [h for h in HOOK_FRAMEWORKS if h["id"] not in recent_hooks[:5]] or HOOK_FRAMEWORKS
-    hook = avail_h[datetime.now(timezone.utc).toordinal() % len(avail_h)]
     avail_v = [v for v in ENGLISH_VOICE_POOL if v["voice"] not in recent_voices[:2]] or ENGLISH_VOICE_POOL
+
+    top_hooks: list[str] = []
+    top_voices: list[str] = []
+    if GROWTH_INSIGHTS_PATH.exists():
+        try:
+            gi = json.loads(GROWTH_INSIGHTS_PATH.read_text(encoding="utf-8"))
+            top_hooks = [x["id"] for x in gi.get("top_hooks", [])[:3]]
+            top_voices = [x["id"] for x in gi.get("top_voices", [])[:2]]
+        except Exception:
+            pass
+
+    # 70% exploit winning hook if not recently used, else deterministic rotation
+    day_idx = datetime.now(timezone.utc).toordinal() + datetime.now(timezone.utc).hour
+    hook = None
+    if top_hooks and (day_idx % 10) < 7:
+        hook = next((h for h in avail_h if h["id"] in top_hooks), None)
+    if not hook:
+        hook = avail_h[day_idx % len(avail_h)]
+
+    if top_voices and (day_idx % 10) < 7:
+        v_win = next((v for v in avail_v if v["voice"] in top_voices), None)
+        if v_win:
+            return hook, v_win
+
     if pillar == "mysteries":
         pref = next((v for v in avail_v if v["voice"] == "en-US-ChristopherNeural"), None)
         if pref:
@@ -180,7 +209,8 @@ def run_storyboard(slot: int = 1, fmt: str = "short") -> dict[str, Any]:
         format_brief = (
             f"ONE ultra-viral vertical 9:16 YouTube Short — STRICTLY 32 to 48 seconds "
             f"(Strictly {spec['min_words']}-{spec['max_words']} total spoken words across 6-8 fast animated scenes).\n"
-            f"- Include `online_photo` with a crisp `visual_query` on 2-3 factual proof scenes."
+            f"- Include `online_photo` with a crisp `visual_query` on 2-3 factual proof scenes.\n"
+            f"- SEAMLESS INFINITE LOOP (Retention Multiplier!): Craft the final scene's last words so they flow smoothly back into Scene 1's opening clause when the Short loops (e.g. ending with '...and that's the wild reason' -> looping cleanly into Scene 1 'one giant dam slowed down Earth!'), while placing your comment-bait question in `comment_bait` and `pinned_comment`!"
         )
         scene_word_guide = "13-22 natural spoken words per scene (6-8 scenes total -> 100-140 words total, ~32-48s)"
         title_guide = "Punchy curiosity English Short title 32-64 chars (DO NOT include #Shorts; pipeline appends it)"
@@ -331,6 +361,10 @@ RETURN STRICT JSON ONLY:
     v_rate = "+8%" if fmt == "long" else voice["rate"]
     word_count = len(" ".join(s["narration"] for s in scenes).split())
 
+    # Ready-to-copy Cross-Platform Caption (TikTok / Facebook Reels / Instagram Reels — zero #Shorts!)
+    xp_tags = ["#fyp", "#funfacts", "#didyouknow", "#stickman", "#weirdfacts", "#learnontiktok", "#reels", "#StickMindFacts"]
+    cross_platform_caption = f"{raw_title} 🤯\n\n{comment_bait}\n\n{' '.join(xp_tags)}"
+
     script = {
         "job_id": job_id,
         "format": fmt,
@@ -357,6 +391,7 @@ RETURN STRICT JSON ONLY:
         "cover_headline": ch,
         "comment_bait": comment_bait,
         "pinned_comment": pinned_comment,
+        "cross_platform_caption": cross_platform_caption,
         "video_description": video_description,
         "hashtags": hashtags,
         "tags": tags[:15],
@@ -376,9 +411,21 @@ RETURN STRICT JSON ONLY:
         f"VOICE: {script['voice_id']} | HOOK: {script['hook_name']}\n"
         f"PEAK SLOT: #{slot_cfg['slot']} ({slot_cfg['time_utc']} UTC / {slot_cfg['label_est']} / {slot_cfg['label_vn']})\n\n"
         f"--- DESCRIPTION ---\n{script['video_description']}\n\n"
-        f"--- PINNED COMMENT ---\n{script['pinned_comment']}\n",
+        f"--- PINNED COMMENT ---\n{script['pinned_comment']}\n\n"
+        f"--- TIKTOK / FB REELS / IG REELS CAPTION ---\n{cross_platform_caption}\n",
         encoding="utf-8",
     )
+
+    # Archive compact Short script snapshot in state/recent_scripts/ (keeps latest 35 for Sunday Top 5 Compilation!)
+    if fmt == "short":
+        try:
+            RECENT_SCRIPTS_DIR.mkdir(parents=True, exist_ok=True)
+            (RECENT_SCRIPTS_DIR / f"{job_id}.json").write_text(json.dumps(script, ensure_ascii=False, indent=2), encoding="utf-8")
+            old_files = sorted(RECENT_SCRIPTS_DIR.glob("*.json"), reverse=True)[35:]
+            for of in old_files:
+                of.unlink(missing_ok=True)
+        except Exception:
+            pass
 
     mark_item_status(int(item["id"]), "scripted")
     upsert_video_record(

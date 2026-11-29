@@ -1,0 +1,194 @@
+{
+  "updated_at": "2026-11-29T06:09:11Z",
+  "channel_snapshot": {
+    "channel_id": "UC1lLqs297A1j1wnriP8rF9Q",
+    "synced_at": "2026-11-29T06:09:09Z",
+    "title": "StickMind Facts",
+    "subscribers": 59,
+    "total_views": 1055,
+    "video_count": 6
+  },
+  "videos_tracked": 5,
+  "videos_synced_live": 5,
+  "optimizer_mode": "warmup_collecting_data",
+  "top_hooks": [
+    {
+      "id": "secret_blueprint",
+      "videos": 1,
+      "total_views": 540,
+      "avg_views": 540.0,
+      "total_likes": 11,
+      "total_comments": 0,
+      "avg_qc": 100.0,
+      "composite_score": 865.0
+    },
+    {
+      "id": "time_capsule_moment",
+      "videos": 1,
+      "total_views": 1,
+      "avg_views": 1.0,
+      "total_likes": 0,
+      "total_comments": 0,
+      "avg_qc": 96.0,
+      "composite_score": 49.0
+    },
+    {
+      "id": "absurd_contradiction",
+      "videos": 1,
+      "total_views": 0,
+      "avg_views": 0.0,
+      "total_likes": 0,
+      "total_comments": 0,
+      "avg_qc": 95.0,
+      "composite_score": 47.5
+    }
+  ],
+  "top_voices": [
+    {
+      "id": "en-US-GuyNeural",
+      "videos": 1,
+      "total_views": 540,
+      "avg_views": 540.0,
+      "total_likes": 11,
+      "total_comments": 0,
+      "avg_qc": 100.0,
+      "composite_score": 865.0
+    },
+    {
+      "id": "en-US-BrianNeural",
+      "videos": 1,
+      "total_views": 1,
+      "avg_views": 1.0,
+      "total_likes": 0,
+      "total_comments": 0,
+      "avg_qc": 96.0,
+      "composite_score": 49.0
+    },
+    {
+      "id": "en-US-AndrewNeural",
+      "videos": 1,
+      "total_views": 0,
+      "avg_views": 0.0,
+      "total_likes": 0,
+      "total_comments": 0,
+      "avg_qc": 95.0,
+      "composite_score": 47.5
+    }
+  ],
+  "top_pillars": [
+    {
+      "id": "brain_body",
+      "videos": 1,
+      "total_views": 540,
+      "avg_views": 540.0,
+      "total_likes": 11,
+      "total_comments": 0,
+      "avg_qc": 100.0,
+      "composite_score": 865.0
+    },
+    {
+      "id": "science",
+      "videos": 2,
+      "total_views": 1,
+      "avg_views": 0.5,
+      "total_likes": 0,
+      "total_comments": 0,
+      "avg_qc": 95.5,
+      "composite_score": 48.25
+    }
+  ],
+  "format_breakdown": [
+    {
+      "id": "short",
+      "videos": 2,
+      "total_views": 541,
+      "avg_views": 270.5,
+      "total_likes": 11,
+      "total_comments": 0,
+      "avg_qc": 98.0,
+      "composite_score": 457.0
+    },
+    {
+      "id": "long",
+      "videos": 1,
+      "total_views": 0,
+      "avg_views": 0.0,
+      "total_likes": 0,
+      "total_comments": 0,
+      "avg_qc": 95.0,
+      "composite_score": 47.5
+    }
+  ],
+  "top_videos": [
+    {
+      "job_id": "20261129_043611_s1_why-you-cant-hum-while-pinching",
+      "youtube_video_id": "gAtRzHBXYLc",
+      "youtube_url": "https://youtube.com/shorts/gAtRzHBXYLc",
+      "format": "short",
+      "pillar": "brain_body",
+      "hook_id": "secret_blueprint",
+      "voice_id": "en-US-GuyNeural",
+      "title": "Why You Can't Hum While Pinching Your Nose #Shorts",
+      "views": 540,
+      "likes": 11,
+      "comments": 0,
+      "viral_qc_score": 100
+    },
+    {
+      "job_id": "20261129_045812_s2_how-one-dam-actually-slowed-down",
+      "youtube_video_id": "rEzcuZDrigg",
+      "youtube_url": "https://youtube.com/shorts/rEzcuZDrigg",
+      "format": "short",
+      "pillar": "science",
+      "hook_id": "time_capsule_moment",
+      "voice_id": "en-US-BrianNeural",
+      "title": "How One Dam Actually Slowed Down Earth's Rotation #Shorts",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "viral_qc_score": 96
+    },
+    {
+      "job_id": "20261129_050304_s4_why-silence-can-make-you-halluci",
+      "youtube_video_id": "q6FuOb8n97U",
+      "youtube_url": "https://youtube.com/shorts/q6FuOb8n97U",
+      "format": "short",
+      "pillar": "mysteries",
+      "hook_id": "",
+      "voice_id": "",
+      "title": "Why Silence Can Make You Hallucinate #Shorts",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "viral_qc_score": 97
+    },
+    {
+      "job_id": "20261129_050042_s3_the-time-australia-lost-a-war-to",
+      "youtube_video_id": "JGxUolB8uQ4",
+      "youtube_url": "https://youtube.com/shorts/JGxUolB8uQ4",
+      "format": "short",
+      "pillar": "history",
+      "hook_id": "nature_cheat_code",
+      "voice_id": "en-GB-RyanNeural",
+      "title": "The Time Australia Lost a War to Emus #Shorts",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "viral_qc_score": 97
+    },
+    {
+      "job_id": "20261129_043917_long_how-skyscraper-infinity-pools-su",
+      "youtube_video_id": "IulJ-qXug-A",
+      "youtube_url": "https://youtu.be/IulJ-qXug-A",
+      "format": "long",
+      "pillar": "science",
+      "hook_id": "absurd_contradiction",
+      "voice_id": "en-US-AndrewNeural",
+      "title": "How Skyscraper Infinity Pools Survive Earthquakes & Fires",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "viral_qc_score": 95
+    }
+  ]
+}

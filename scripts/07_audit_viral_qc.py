@@ -84,7 +84,7 @@ def run_audit(job_dir: Path) -> dict[str, Any]:
         raise FileNotFoundError(f"Missing MP4: {mp4_path}")
 
     fmt = script.get("format", "short")
-    is_long = (fmt == "long")
+    is_long = fmt in ("long", "compilation")
     spec = FORMAT_SPECS.get(fmt, FORMAT_SPECS["short"])
 
     probe = _probe(mp4_path)
@@ -95,9 +95,15 @@ def run_audit(job_dir: Path) -> dict[str, Any]:
     thumb_ok = thumb_path.exists() and thumb_path.stat().st_size < 2 * 1024 * 1024
 
     # Strict duration bounds:
-    #   Short: 26s..52s (target 30-50s)
-    #   Long : 60s..120.0s (HARD MAX 2 MINUTES!)
-    dur_ok = (60.0 <= probe["duration_sec"] <= 120.0) if is_long else (26.0 <= probe["duration_sec"] <= 52.5)
+    #   Short      : 26s..52.5s (target 30-50s)
+    #   Long       : 60s..120.0s (HARD MAX 2 MINUTES!)
+    #   Compilation: 90s..330.0s (Weekly Top 5 Compilation ~2.5-5 min)
+    if fmt == "compilation":
+        dur_ok = 90.0 <= probe["duration_sec"] <= 330.0
+    elif fmt == "long":
+        dur_ok = 60.0 <= probe["duration_sec"] <= 120.0
+    else:
+        dur_ok = 26.0 <= probe["duration_sec"] <= 52.5
     tech_checks = {
         "resolution_matches_format": probe["width"] == spec["width"] and probe["height"] == spec["height"],
         "fps_30_cfr": 29.5 <= probe["fps"] <= 30.5,
@@ -145,13 +151,18 @@ def run_audit(job_dir: Path) -> dict[str, Any]:
     s4 += 5 if any(s.get("speech_bubble") for s in scenes) else 3
 
     # 5. Retention & Engagement Loop (15 pts)
-    in_sweet_dur = (80.0 <= probe["duration_sec"] <= 119.5) if is_long else (29.0 <= probe["duration_sec"] <= 50.5)
+    if fmt == "compilation":
+        in_sweet_dur = 110.0 <= probe["duration_sec"] <= 300.0
+    elif fmt == "long":
+        in_sweet_dur = 80.0 <= probe["duration_sec"] <= 119.5
+    else:
+        in_sweet_dur = 29.0 <= probe["duration_sec"] <= 50.5
     s5 = (5 if in_sweet_dur else 3) + (4 if 135 <= wpm <= 245 else 2)
     s5 += 6 if ("?" in (script.get("comment_bait") or "") and len(script.get("pinned_comment") or "") >= 12) else 3
 
     # 6. Global English SEO & Privacy (10 pts)
     title = script.get("video_title", "")
-    title_ok = (24 <= len(title) <= 80) and (("#Shorts" in title) if not is_long else ("#Shorts" not in title))
+    title_ok = (24 <= len(title) <= 85) and (("#Shorts" in title) if not is_long else ("#Shorts" not in title))
     s6 = 4 if title_ok else 2
     s6 += 3 if (len(script.get("tags", [])) >= 8 and script.get("playlist") in PILLAR_PLAYLISTS.values()) else 1
     desc = script.get("video_description", "")

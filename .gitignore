@@ -11,6 +11,7 @@ __pycache__/
 # NEVER commit OAuth tokens, cookies, API keys, or secrets!
 *.b64
 state/client_secrets.json
-state/yt_oauth_token.json
+state/yt_oauth_token*.json
+state/_bak_*.db
 .env
 *.session
