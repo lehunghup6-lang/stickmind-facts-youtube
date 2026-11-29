@@ -4,15 +4,15 @@ on:
   workflow_dispatch:
     inputs:
       slot:
-        description: 'Target Peak Slot (1..5 = Short 30-50s | 6 = Long 16:9 <=2m | 0 = batch)'
+        description: 'Target Peak Slot (0 = daily_full 5 Shorts + 1 Long | 1..5 = Single Short | 6 = Single Long)'
         required: false
-        default: '1'
+        default: '0'
       format:
-        description: 'Video format (auto | short | long)'
+        description: 'Mode (daily_full | auto | short | long)'
         required: false
-        default: 'auto'
+        default: 'daily_full'
       count:
-        description: 'Number of Shorts if slot=0 (1..5)'
+        description: 'Number of Shorts if slot=0 and format!=daily_full (1..5)'
         required: false
         default: '5'
       backend:
@@ -34,7 +34,7 @@ concurrency:
 jobs:
   produce-stickman-video:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
 
     steps:
       - name: Checkout latest main branch & anti-dup state (post-concurrency lock)
@@ -60,6 +60,16 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r requirements.txt
 
+      - name: Weekly Sunday Trend Scrape & Viral Topic Refill (Auto-Included)
+        env:
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+        run: |
+          if [ "$(date -u +%u)" = "7" ]; then
+            echo "Sunday detected -> running weekly English trend scrape & viral scoring..."
+            python -m scripts.01_scrape_articles || true
+            python -m scripts.02_evaluate_topics --limit 25 || true
+          fi
+
       - name: Run 8-Stage Stickman Production Pipeline
         env:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
@@ -68,8 +78,8 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          SLOT="${{ github.event.inputs.slot || '1' }}"
-          FORMAT="${{ github.event.inputs.format || 'auto' }}"
+          SLOT="${{ github.event.inputs.slot || '0' }}"
+          FORMAT="${{ github.event.inputs.format || 'daily_full' }}"
           COUNT="${{ github.event.inputs.count || '5' }}"
           BACKEND="${{ github.event.inputs.backend || 'auto' }}"
           MODE="${{ github.event.inputs.mode || 'scheduled' }}"
@@ -80,13 +90,19 @@ jobs:
               BACKEND="dry-run"
             fi
           fi
-          python -m scripts.run_pipeline --slot "$SLOT" --format "$FORMAT" --count "$COUNT" --backend "$BACKEND" --mode "$MODE"
+          if [ "$FORMAT" = "daily_full" ] || [ "$SLOT" = "0" -a "$FORMAT" = "auto" ]; then
+            echo "Running DAILY FULL SLATE: 5 Shorts (30-50s) + 1 Long (<=2m) | backend=$BACKEND | mode=$MODE"
+            python -m scripts.run_pipeline --daily-full --backend "$BACKEND" --mode "$MODE"
+          else
+            echo "Running SINGLE SLOT: slot=$SLOT format=$FORMAT | backend=$BACKEND | mode=$MODE"
+            python -m scripts.run_pipeline --slot "$SLOT" --format "$FORMAT" --count "$COUNT" --backend "$BACKEND" --mode "$MODE"
+          fi
 
-      - name: Upload Rendered Video, Thumbnail, Cover & Viral QC Sheet (7 days)
+      - name: Upload Rendered Videos, Thumbnails, Covers & Viral QC Sheets (7 days)
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: stickmind-slot${{ github.event.inputs.slot || '1' }}-${{ github.run_id }}
+          name: stickmind-run-${{ github.run_id }}
           path: |
             jobs/*/*.mp4
             jobs/*/cover_1080x1920.png
@@ -105,7 +121,7 @@ jobs:
           git config user.email "bot@stickmindfacts.local"
           git add state/content_hub.db state/topic_evaluations.json state/registry_items.json state/registry_videos.json state/playlist_cache.json
           if ! git diff --staged --quiet; then
-            git commit -m "chore(state): sync registry after slot ${{ github.event.inputs.slot || '1' }} [skip ci]"
+            git commit -m "chore(state): sync registry after daily run [skip ci]"
             for i in 1 2 3; do
               git pull --rebase origin main && git push && break
               sleep 3
