@@ -1,5 +1,26 @@
 [
   {
+    "job_id": "20261129_050042_s3_the-time-australia-lost-a-war-to",
+    "item_id": 18,
+    "slot": 3,
+    "pillar": "history",
+    "hook_id": "nature_cheat_code",
+    "voice_id": "en-GB-RyanNeural",
+    "video_title": "The Time Australia Lost a War to Emus #Shorts",
+    "youtube_video_id": "JGxUolB8uQ4",
+    "youtube_url": "https://youtube.com/shorts/JGxUolB8uQ4",
+    "publish_mode": "private",
+    "scheduled_for": "",
+    "topic_score": 93,
+    "viral_qc_score": 97,
+    "viral_tier": "S-TIER (HIGH VIRAL BREAKOUT)",
+    "duration_sec": 45.81,
+    "status": "uploaded",
+    "created_at": "2026-11-29T05:00:43Z",
+    "updated_at": "2026-11-29T05:01:51Z",
+    "format": "short"
+  },
+  {
     "job_id": "20261129_045812_s2_how-one-dam-actually-slowed-down",
     "item_id": 9,
     "slot": 2,
