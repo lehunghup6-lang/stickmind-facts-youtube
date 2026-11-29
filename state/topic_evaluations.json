@@ -21,6 +21,27 @@
     }
   },
   {
+    "id": 435,
+    "pillar": "brain_body",
+    "title": "A woman gulped ice-cold drinks and ended up with torn arteries",
+    "source": "livescience",
+    "viral_topic_score": 98,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 98,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 25,
+        "visualizability": 19,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Gulping ice-cold water too fast tore a woman's arteries apart.",
+      "reason": "Massive everyday shock factor that makes everyone rethink a daily habit immediately."
+    }
+  },
+  {
     "id": 9,
     "pillar": "science",
     "title": "How One Giant Concrete Dam Actually Slowed Down Earth's Rotation",
@@ -126,6 +147,27 @@
     }
   },
   {
+    "id": 386,
+    "pillar": "history",
+    "title": "Sanford Katz was cited for contempt of court for being too sarcastic?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 94,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 94,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "The lawyer who was officially fined for being too sarcastic in court.",
+      "reason": "Funny legal absurdity that appeals universally and sparks funny commentary."
+    }
+  },
+  {
     "id": 394,
     "pillar": "mysteries",
     "title": "A black hole the size of an atom could destroy an entire star",
@@ -144,6 +186,27 @@
       },
       "english_angle": "An atom-sized black hole can eat an entire star from inside.",
       "reason": "High shock value and dramatic visual potential of a star collapsing."
+    }
+  },
+  {
+    "id": 455,
+    "pillar": "science",
+    "title": "Why does holding a magnet near a candle make the flame move?",
+    "source": "livescience",
+    "viral_topic_score": 94,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 94,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 20,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why holding a simple magnet near candle fire bends the flame.",
+      "reason": "Simple home physics experiment topic with huge re-watchability and visual clarity."
     }
   },
   {
@@ -249,6 +312,48 @@
       },
       "english_angle": "Why wombats are the only animals that poop perfect cubes.",
       "reason": "The bizarre nature of the fact guarantees comments and shares for its sheer 'weirdness' factor."
+    }
+  },
+  {
+    "id": 385,
+    "pillar": "history",
+    "title": "Vent Vert Jack is one of the youngest documented debuting professional wrestlers of all-time aged 7, as well as one of the youngest to ever hold a championship?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 92,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 92,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 19,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "The seven-year-old kid who became a professional pro wrestling champion.",
+      "reason": "Hilarious visual opportunity showing a tiny stickman beating adult wrestlers."
+    }
+  },
+  {
+    "id": 425,
+    "pillar": "mysteries",
+    "title": "'Alpha-gal follows none of the rules': Why a red-meat allergy triggered by tick bites is perplexing scientists",
+    "source": "livescience",
+    "viral_topic_score": 92,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 92,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "A single tick bite can make you allergic to red meat forever.",
+      "reason": "Every meat eater's worst nightmare creates high instant curiosity and comment engagement."
     }
   },
   {
@@ -1050,6 +1155,27 @@
     }
   },
   {
+    "id": 404,
+    "pillar": "brain_body",
+    "title": "Scientists identify two ages when children may be most vulnerable to screen time",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 86,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 86,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 17,
+        "visualizability": 16,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 20,
+        "safety": 15
+      },
+      "english_angle": "The exact two ages screen time damages your child's brain.",
+      "reason": "Parenting and screen time topics drive massive debate and sharing among adults."
+    }
+  },
+  {
     "id": 22,
     "pillar": "history",
     "title": "Why Astronauts Stopped Using Pencils After One Terrifying Spark Risk",
@@ -1239,6 +1365,27 @@
     }
   },
   {
+    "id": 454,
+    "pillar": "science",
+    "title": "New images reveal stadium-size crater on asteroid flattened by NASA's DART mission",
+    "source": "livescience",
+    "viral_topic_score": 83,
+    "verdict": "approve",
+    "details": {
+      "total_score": 83,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 18,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "New images show the massive crater NASA left on an asteroid.",
+      "reason": "Great visual contrast comparing NASA's spacecraft crash to stadium-sized results."
+    }
+  },
+  {
     "id": 21,
     "pillar": "history",
     "title": "Why Oxford University Is Older Than the Aztec Empire",
@@ -1407,6 +1554,27 @@
     }
   },
   {
+    "id": 384,
+    "pillar": "history",
+    "title": "AI critics attacked an art show , falsely claiming it featured no human artists or art?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 76,
+    "verdict": "approve",
+    "details": {
+      "total_score": 76,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 14,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "AI haters protested an art gallery only to get embarrassed.",
+      "reason": "Modern internet drama topic that triggers strong opinions in comment section."
+    }
+  },
+  {
     "id": 109,
     "pillar": "science",
     "title": "Dòng nước lũ đen sì khét lẹt xuất hiện ở Mỹ và cảnh báo đáng sợ từ giới khoa học",
@@ -1425,6 +1593,69 @@
       },
       "english_angle": "Scientists reveal why this pitch-black, foul-smelling flood water appeared in America.",
       "reason": "Intriguing news topic but lacks the universal physics appeal of top-tier evergreen facts."
+    }
+  },
+  {
+    "id": 431,
+    "pillar": "animals",
+    "title": "Ancient 'supermountains' under Antarctica supercharged complex life on Earth, study claims ‪—‬ but not everyone agrees",
+    "source": "livescience",
+    "viral_topic_score": 74,
+    "verdict": "approve",
+    "details": {
+      "total_score": 74,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 16,
+        "visualizability": 16,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "Buried Antarctic supervolcanoes may have created all complex life on Earth.",
+      "reason": "Fascinating macro-prehistory concept that animates well with dramatic stickman scenes."
+    }
+  },
+  {
+    "id": 434,
+    "pillar": "science",
+    "title": "Scientists may have discovered new branch on the human family tree, 100,000-year-old tooth in China suggests",
+    "source": "livescience",
+    "viral_topic_score": 70,
+    "verdict": "reject",
+    "details": {
+      "total_score": 70,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 14,
+        "global_tier1_appeal": 14,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "One ancient tooth in China just rewrote human evolution history.",
+      "reason": "Solid origin mystery concept but human evolution topics appear frequently."
+    }
+  },
+  {
+    "id": 429,
+    "pillar": "brain_body",
+    "title": "Your risk of heart attack and stroke could be forecasted 30 years in advance, study suggests",
+    "source": "livescience",
+    "viral_topic_score": 67,
+    "verdict": "reject",
+    "details": {
+      "total_score": 67,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 14,
+        "visualizability": 11,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 11,
+        "safety": 15
+      },
+      "english_angle": "Your risk of heart failure can be predicted decades in advance.",
+      "reason": "Relatable health advice but feels too dry and educational for high-energy stickman shorts."
     }
   },
   {
@@ -1449,6 +1680,90 @@
     }
   },
   {
+    "id": 383,
+    "pillar": "animals",
+    "title": "On-anong Piyanatavajirabaddha , a royal concubine of King Vajiralongkorn of Thailand, also holds the military rank of lieutenant general?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 66,
+    "verdict": "reject",
+    "details": {
+      "total_score": 66,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 13,
+        "global_tier1_appeal": 11,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "The royal concubine who somehow became a two-star army general.",
+      "reason": "Bizarre title advancement story, though politically obscure outside regional interest."
+    }
+  },
+  {
+    "id": 430,
+    "pillar": "history",
+    "title": "Earliest monster black hole found at the universe's edge — pushing theories to their limits",
+    "source": "livescience",
+    "viral_topic_score": 65,
+    "verdict": "reject",
+    "details": {
+      "total_score": 65,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 13,
+        "visualizability": 14,
+        "global_tier1_appeal": 14,
+        "comment_share_trigger": 9,
+        "safety": 15
+      },
+      "english_angle": "Scientists found an ancient black hole growing slower than physics allowed.",
+      "reason": "Interesting space trivia but lacks immediate emotional shock or simple stickman visual gag."
+    }
+  },
+  {
+    "id": 379,
+    "pillar": "history",
+    "title": "Jules Maincave 's commitment to good food may have led to his death?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 64,
+    "verdict": "reject",
+    "details": {
+      "total_score": 64,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 14,
+        "visualizability": 13,
+        "global_tier1_appeal": 12,
+        "comment_share_trigger": 10,
+        "safety": 15
+      },
+      "english_angle": "The French chef whose obsession with tasty food got him killed.",
+      "reason": "Intriguing premise but lacks detailed context in the historical reference."
+    }
+  },
+  {
+    "id": 428,
+    "pillar": "mysteries",
+    "title": "'You had one job': Astrophysicist and Star Trek science advisor Erin MacDonald on the secret to her success and the science flubs that haunt her",
+    "source": "livescience",
+    "viral_topic_score": 59,
+    "verdict": "reject",
+    "details": {
+      "total_score": 59,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 11,
+        "visualizability": 12,
+        "global_tier1_appeal": 12,
+        "comment_share_trigger": 9,
+        "safety": 15
+      },
+      "english_angle": "Movie science mistakes that make real astrophysicists lose their minds.",
+      "reason": "Niche behind-the-scenes topic that lacks broad mainstream curiosity."
+    }
+  },
+  {
     "id": 446,
     "pillar": "brain_body",
     "title": "Wasserspeier (‘Water Spitter’) in Bern, Switzerland",
@@ -1467,6 +1782,48 @@
       },
       "english_angle": "The dragon that spits water on the streets of Switzerland.",
       "reason": "Mildly interesting but lacks the 'shock' or 'mystery' needed to trigger shares."
+    }
+  },
+  {
+    "id": 436,
+    "pillar": "science",
+    "title": "This winter's El Niño is a crystal ball for the future. We must use it as a test.",
+    "source": "livescience",
+    "viral_topic_score": 58,
+    "verdict": "reject",
+    "details": {
+      "total_score": 58,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 11,
+        "visualizability": 10,
+        "global_tier1_appeal": 13,
+        "comment_share_trigger": 9,
+        "safety": 15
+      },
+      "english_angle": "This year's El Niño gives us a terrifying preview of 2030.",
+      "reason": "Abstract climate prediction that lacks a clear narrative character for stickman animation."
+    }
+  },
+  {
+    "id": 432,
+    "pillar": "history",
+    "title": "'Like designing a new key to open a defective lock': AI-designed protein tricks defective insulin receptors into working",
+    "source": "livescience",
+    "viral_topic_score": 55,
+    "verdict": "reject",
+    "details": {
+      "total_score": 55,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 10,
+        "visualizability": 10,
+        "global_tier1_appeal": 12,
+        "comment_share_trigger": 8,
+        "safety": 15
+      },
+      "english_angle": "AI designed a fake key protein to fix broken insulin receptors.",
+      "reason": "Overly technical lab research that is difficult to turn into a punchy cartoon."
     }
   },
   {
@@ -1491,6 +1848,27 @@
     }
   },
   {
+    "id": 433,
+    "pillar": "history",
+    "title": "California braces for triple flooding threat as 'king tides' overlap with 'super' El Niño",
+    "source": "livescience",
+    "viral_topic_score": 54,
+    "verdict": "reject",
+    "details": {
+      "total_score": 54,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 10,
+        "visualizability": 12,
+        "global_tier1_appeal": 9,
+        "comment_share_trigger": 8,
+        "safety": 15
+      },
+      "english_angle": "California is bracing for a rare triple flooding disaster this week.",
+      "reason": "Local news event with regional focus rather than timeless global intrigue."
+    }
+  },
+  {
     "id": 444,
     "pillar": "animals",
     "title": "Macdonald Book Shop in Estes Park, Colorado",
@@ -1509,6 +1887,27 @@
       },
       "english_angle": "How a hardware store became a legendary Colorado bookstore.",
       "reason": "The story is too local and lacks the high-stakes or weirdness required for viral growth."
+    }
+  },
+  {
+    "id": 405,
+    "pillar": "brain_body",
+    "title": "This dietary supplement may have an unexpected benefit for the brain",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 53,
+    "verdict": "reject",
+    "details": {
+      "total_score": 53,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 10,
+        "visualizability": 9,
+        "global_tier1_appeal": 11,
+        "comment_share_trigger": 8,
+        "safety": 15
+      },
+      "english_angle": "This natural supplement pumps emergency oxygen straight to your brain.",
+      "reason": "Reads like a supplement advertisement rather than an intriguing science mystery."
     }
   },
   {
@@ -1656,6 +2055,132 @@
       },
       "english_angle": "The lonely cemetery in France that overlooks the ocean.",
       "reason": "Lacks a punchy hook or conflict; too atmospheric for a fast-paced stickman channel."
+    }
+  },
+  {
+    "id": 426,
+    "pillar": "animals",
+    "title": "'I would love to discover Attila's grave': Live Science readers weigh in on which archaeological discoveries they would want to find",
+    "source": "livescience",
+    "viral_topic_score": 42,
+    "verdict": "reject",
+    "details": {
+      "total_score": 42,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 6,
+        "visualizability": 8,
+        "global_tier1_appeal": 8,
+        "comment_share_trigger": 5,
+        "safety": 15
+      },
+      "english_angle": "What ancient mystery would you want archaeologists to discover next?",
+      "reason": "Generic reader survey question lacks a strong viral hook for animated shorts."
+    }
+  },
+  {
+    "id": 382,
+    "pillar": "history",
+    "title": "Agriculture rapidly expanded into Europe during the 7th millennium BC ?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 40,
+    "verdict": "reject",
+    "details": {
+      "total_score": 40,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 5,
+        "visualizability": 8,
+        "global_tier1_appeal": 8,
+        "comment_share_trigger": 4,
+        "safety": 15
+      },
+      "english_angle": "How farming exploded across ancient Europe thousands of years ago.",
+      "reason": "Standard textbook history fact that lacks a surprising viral twist."
+    }
+  },
+  {
+    "id": 380,
+    "pillar": "history",
+    "title": "The Luther Draffen Bridge was the first bridge where prefabricated tied-arches were slid horizontally into place during construction?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 38,
+    "verdict": "reject",
+    "details": {
+      "total_score": 38,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 4,
+        "visualizability": 10,
+        "global_tier1_appeal": 6,
+        "comment_share_trigger": 3,
+        "safety": 15
+      },
+      "english_angle": "How engineers slid an entire bridge into place horizontally during construction.",
+      "reason": "Dry civil engineering fact with minimal mainstream viewer appeal."
+    }
+  },
+  {
+    "id": 381,
+    "pillar": "history",
+    "title": "A Spanish poem by Mercedes Roffé included complex wordplay that she asked her translators to reproduce in their respective languages?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 35,
+    "verdict": "reject",
+    "details": {
+      "total_score": 35,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 5,
+        "visualizability": 6,
+        "global_tier1_appeal": 5,
+        "comment_share_trigger": 4,
+        "safety": 15
+      },
+      "english_angle": "The Spanish poet who challenged translators with impossible wordplay games.",
+      "reason": "Linguistic topic that relies heavily on text rather than engaging visuals."
+    }
+  },
+  {
+    "id": 427,
+    "pillar": "brain_body",
+    "title": "Stars in your eyes? These are the best Black Friday telescope, smart telescope, binoculars and star projector deals we've found to raise your skywatching game",
+    "source": "livescience",
+    "viral_topic_score": 29,
+    "verdict": "reject",
+    "details": {
+      "total_score": 29,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 2,
+        "visualizability": 5,
+        "global_tier1_appeal": 5,
+        "comment_share_trigger": 2,
+        "safety": 15
+      },
+      "english_angle": "The best Black Friday telescope deals for stargazing this year.",
+      "reason": "This is a commercial shopping guide with zero entertainment or viral potential."
+    }
+  },
+  {
+    "id": 403,
+    "pillar": "animals",
+    "title": "A single psychedelic dose may relieve depression in just 48 hours",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 12,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 14,
+        "safety": 0
+      },
+      "english_angle": "One single psychedelic dose wiped out depression in 48 hours.",
+      "reason": "Promotes controlled psychoactive substances, triggering YouTube advertiser safety flags."
     }
   },
   {
