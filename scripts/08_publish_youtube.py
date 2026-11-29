@@ -234,16 +234,28 @@ def run_publish(job_dir: Path, backend: str = "dry-run", mode: str = "scheduled"
         raise RuntimeError(f"Job {script['job_id']} FAILED Script 07 Viral QC Gate. Upload blocked.")
 
     mp4_path = job_dir / f"{script['job_id']}.mp4"
+    fallback_sched_str = ""
+    if mode == "scheduled":
+        dt_fb, _ = compute_schedule_utc(int(script.get("slot", 1)), fmt=fmt)
+        fallback_sched_str = dt_fb.strftime("%Y-%m-%d %H:%M UTC")
     err = ""
     if backend == "api":
         try:
             res = publish_via_youtube_api(mp4_path, script, mode=mode)
         except Exception as exc:
             err = str(exc)
-            res = {"ok": False, "backend": "api_fallback", "format": fmt, "error": err, "youtube_video_id": "", "youtube_url": "", "publish_mode": mode}
+            res = {
+                "ok": False,
+                "backend": "api_fallback",
+                "format": fmt,
+                "error": err,
+                "youtube_video_id": "",
+                "youtube_url": "",
+                "scheduled_for": fallback_sched_str,
+                "publish_mode": mode,
+            }
     else:
-        dt_utc, _ = compute_schedule_utc(int(script.get("slot", 1)), fmt=fmt)
-        res = {"ok": True, "backend": "dry-run", "format": fmt, "youtube_video_id": "", "youtube_url": "", "scheduled_for": dt_utc.strftime("%Y-%m-%d %H:%M UTC"), "publish_mode": mode}
+        res = {"ok": True, "backend": "dry-run", "format": fmt, "youtube_video_id": "", "youtube_url": "", "scheduled_for": fallback_sched_str, "publish_mode": mode}
 
     uploaded_ok = bool(res.get("ok")) and backend != "dry-run"
     upsert_video_record(
