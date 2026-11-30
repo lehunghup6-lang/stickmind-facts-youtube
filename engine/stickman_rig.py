@@ -185,33 +185,33 @@ def draw_stickman_closeup(
     d.polygon([(hx, by), (hx + 58, by - 26), (hx + 58, by + 26)], fill=COBALT, outline=ink)
     d.ellipse([hx - 15, by - 15, hx + 15, by + 15], fill=AMBER, outline=ink, width=4)
 
-    # Giant expressive head
-    head_fill = (30, 41, 59) if dark else WHITE
-    d.ellipse([hx - hr * 1.05, hy - hr * 0.96, hx + hr * 1.05, hy + hr * 0.96], fill=head_fill, outline=ink, width=sw)
+    # Giant expressive head (luminous white studio style on dark themes!)
+    head_fill = (248, 250, 252)
+    feat_ink = (15, 23, 42)
+    d.ellipse([hx - hr * 1.05, hy - hr * 0.96, hx + hr * 1.05, hy + hr * 0.96], fill=head_fill, outline=feat_ink, width=sw)
 
     # Giant cartoon shocked / mindblown eyes
     ey = hy - hr * 0.14
     edx = hr * 0.36
     for ex, er in [(hx - edx, hr * 0.27), (hx + edx, hr * 0.24)]:
-        d.ellipse([ex - er, ey - er, ex + er, ey + er], fill=WHITE, outline=ink, width=9)
+        d.ellipse([ex - er, ey - er, ex + er, ey + er], fill=WHITE, outline=feat_ink, width=9)
         pr = hr * (0.075 if expression in ("shocked", "mindblown", "scared") else 0.11)
-        d.ellipse([ex - pr, ey - pr, ex + pr, ey + pr], fill=INK_BLACK)
+        d.ellipse([ex - pr, ey - pr, ex + pr, ey + pr], fill=feat_ink)
         d.ellipse([ex + pr * 0.5, ey - pr * 0.8, ex + pr * 1.1, ey - pr * 0.2], fill=WHITE)
 
     # High dramatic eyebrows
-    d.arc([hx - hr * 0.65, ey - hr * 0.58, hx - hr * 0.08, ey - hr * 0.22], 200, 340, fill=ink, width=10)
-    d.arc([hx + hr * 0.08, ey - hr * 0.58, hx + hr * 0.65, ey - hr * 0.22], 200, 340, fill=ink, width=10)
+    d.arc([hx - hr * 0.65, ey - hr * 0.58, hx - hr * 0.08, ey - hr * 0.22], 200, 340, fill=feat_ink, width=10)
+    d.arc([hx + hr * 0.08, ey - hr * 0.58, hx + hr * 0.65, ey - hr * 0.22], 200, 340, fill=feat_ink, width=10)
 
     # Rosy blush
-    if not dark:
-        d.ellipse([hx - hr * 0.72, hy + hr * 0.12, hx - hr * 0.42, hy + hr * 0.28], fill=PEACH_BLUSH)
-        d.ellipse([hx + hr * 0.42, hy + hr * 0.12, hx + hr * 0.72, hy + hr * 0.28], fill=PEACH_BLUSH)
+    d.ellipse([hx - hr * 0.72, hy + hr * 0.12, hx - hr * 0.42, hy + hr * 0.28], fill=PEACH_BLUSH)
+    d.ellipse([hx + hr * 0.42, hy + hr * 0.12, hx + hr * 0.72, hy + hr * 0.28], fill=PEACH_BLUSH)
 
     # Giant lip-synced shocked/talking mouth
     my = hy + hr * 0.38
     mh = max(hr * 0.18, hr * (0.16 + lip_open * 0.30))
     mw = hr * 0.24
-    d.ellipse([hx - mw, my - mh * 0.55, hx + mw, my + mh * 0.65], fill=CORAL, outline=ink, width=9)
+    d.ellipse([hx - mw, my - mh * 0.55, hx + mw, my + mh * 0.65], fill=CORAL, outline=feat_ink, width=9)
 
     # Exploding stars / sweat drops
     for bi in range(6):
@@ -251,9 +251,13 @@ def draw_stickman(
     font_bubble: ImageFont.FreeTypeFont | None = None,
 ) -> None:
     dark = bool(theme and theme.get("dark_mode"))
-    ink = (248, 250, 252) if dark else INK_BLACK
-    head_fill = (30, 41, 59) if dark else WHITE
-    stroke_outline = (248, 250, 252) if dark else INK_BLACK
+    # Pro Studio v4: crisp luminous pure-white character with dark inner features on dark cinematic studios!
+    ink = WHITE if dark else INK_BLACK
+    head_fill = (248, 250, 252) if dark else WHITE
+    head_shade = (224, 232, 245) if dark else (241, 245, 249)
+    feat_ink = (15, 23, 42)
+    head_outline = (15, 23, 42) if dark else INK_BLACK
+    stroke_outline = (15, 23, 42) if dark else INK_BLACK
     s = scale
     sw = max(5, int(11 * s))
 
@@ -276,9 +280,14 @@ def draw_stickman(
     elif pose == "mind_blown":
         jump_y = -abs(math.sin(t * 6.0)) * 18 * s
 
-    sh_rx = int((56 - abs(jump_y) * 0.25) * s)
-    sh_col = (15, 19, 28) if dark else (218, 209, 189)
-    d.ellipse([cx - sh_rx, ground_y - int(10 * s), cx + sh_rx, ground_y + int(12 * s)], fill=sh_col)
+    # Soft layered ground contact shadow (studio depth!)
+    sh_rx = int((62 - abs(jump_y) * 0.28) * s)
+    sh_ry = max(6, int(13 * s))
+    if dark:
+        d.ellipse([cx - sh_rx * 1.18, ground_y - sh_ry * 1.1, cx + sh_rx * 1.18, ground_y + sh_ry * 1.1], fill=(5, 8, 18, 120))
+        d.ellipse([cx - sh_rx * 0.85, ground_y - sh_ry * 0.75, cx + sh_rx * 0.85, ground_y + sh_ry * 0.75], fill=(3, 5, 12, 185))
+    else:
+        d.ellipse([cx - sh_rx, ground_y - int(10 * s), cx + sh_rx, ground_y + int(12 * s)], fill=(218, 209, 189))
 
     foot_y = ground_y + jump_y
     hip_y = foot_y - 122 * s + bob
@@ -363,52 +372,59 @@ def draw_stickman(
     _draw_thick_limb(d, r_arm, ink, sw)
     for hx_p, hy_p in (l_arm[-1], r_arm[-1]):
         hr = 10 * s
-        d.ellipse([hx_p - hr, hy_p - hr, hx_p + hr, hy_p + hr], fill=head_fill, outline=ink, width=max(3, int(4 * s)))
+        d.ellipse([hx_p - hr, hy_p - hr, hx_p + hr, hy_p + hr], fill=head_fill, outline=head_outline, width=max(3, int(3.5 * s)))
 
-    # HEAD
-    hrx = head_r * 1.04 + _wobble(3, boil_tick, 1.3)
-    hry = head_r * 0.96 + _wobble(4, boil_tick, 1.3)
-    d.ellipse([head_x - hrx, head_y - hry, head_x + hrx, head_y + hry], fill=head_fill, outline=ink, width=sw)
+    # HEAD (soft 2-tone studio shading + crisp anti-aliased edge)
+    hrx = head_r * 1.04 + _wobble(3, boil_tick, 1.0)
+    hry = head_r * 0.96 + _wobble(4, boil_tick, 1.0)
+    if dark:
+        # Subtle outer glow/shadow ring so Pip pops off dark studio backdrops
+        d.ellipse([head_x - hrx - 3 * s, head_y - hry - 3 * s, head_x + hrx + 3 * s, head_y + hry + 3 * s], fill=(8, 12, 26, 170))
+    d.ellipse([head_x - hrx, head_y - hry, head_x + hrx, head_y + hry], fill=head_shade, outline=head_outline, width=max(4, int(5.5 * s)))
+    # Inner bright highlight oval shifted slightly up-left for smooth 3D cartoon volume
+    d.ellipse(
+        [head_x - hrx * 0.90, head_y - hry * 0.92, head_x + hrx * 0.78, head_y + hry * 0.74],
+        fill=head_fill,
+    )
 
-    # EYES + NATURAL BLINK
+    # EYES + NATURAL BLINK (drawn in crisp deep navy ink on bright studio head!)
     is_blinking = 2.70 <= (t % 2.85) <= 2.82
     ey, eye_dx, look_x = head_y - 8 * s, 21 * s, 4 * s * f
     if is_blinking:
         for ex in (head_x - eye_dx, head_x + eye_dx):
-            d.line([(ex - 12 * s, ey), (ex + 12 * s, ey)], fill=ink, width=max(3, int(5 * s)))
+            d.line([(ex - 12 * s, ey), (ex + 12 * s, ey)], fill=feat_ink, width=max(3, int(5 * s)))
     elif expression in ("shocked", "mindblown", "scared"):
         for ex, er in [(head_x - eye_dx, 17 * s), (head_x + eye_dx, 15 * s)]:
-            d.ellipse([ex - er, ey - er, ex + er, ey + er], fill=WHITE, outline=ink, width=max(3, int(4 * s)))
+            d.ellipse([ex - er, ey - er, ex + er, ey + er], fill=WHITE, outline=feat_ink, width=max(3, int(4 * s)))
             pr = 4.5 * s
-            d.ellipse([ex - pr + look_x * 0.5, ey - pr, ex + pr + look_x * 0.5, ey + pr], fill=INK_BLACK)
+            d.ellipse([ex - pr + look_x * 0.5, ey - pr, ex + pr + look_x * 0.5, ey + pr], fill=feat_ink)
     elif expression == "happy":
         for ex in (head_x - eye_dx, head_x + eye_dx):
-            d.arc([ex - 13 * s, ey - 10 * s, ex + 13 * s, ey + 14 * s], 195, 345, fill=ink, width=max(3, int(5 * s)))
+            d.arc([ex - 13 * s, ey - 10 * s, ex + 13 * s, ey + 14 * s], 195, 345, fill=feat_ink, width=max(3, int(5 * s)))
     else:
         for ex, er, pr in [(head_x - eye_dx, 15 * s, 6.5 * s), (head_x + eye_dx, 12.5 * s, 5.5 * s)]:
-            d.ellipse([ex - er, ey - er, ex + er, ey + er], fill=WHITE, outline=ink, width=max(3, int(4 * s)))
-            d.ellipse([ex - pr + look_x, ey - pr - 1 * s, ex + pr + look_x, ey + pr - 1 * s], fill=INK_BLACK)
-            sp = max(2, int(2.2 * s))
+            d.ellipse([ex - er, ey - er, ex + er, ey + er], fill=WHITE, outline=feat_ink, width=max(3, int(4 * s)))
+            d.ellipse([ex - pr + look_x, ey - pr - 1 * s, ex + pr + look_x, ey + pr - 1 * s], fill=feat_ink)
+            sp = max(2, int(2.4 * s))
             d.ellipse([ex + look_x + 2 * s - sp, ey - 4 * s - sp, ex + look_x + 2 * s + sp, ey - 4 * s + sp], fill=WHITE)
 
     # EYEBROWS
     bw = max(3, int(5 * s))
     if expression == "angry":
-        d.line([(head_x - 36 * s, ey - 24 * s), (head_x - 8 * s, ey - 12 * s)], fill=ink, width=bw)
-        d.line([(head_x + 36 * s, ey - 24 * s), (head_x + 8 * s, ey - 12 * s)], fill=ink, width=bw)
+        d.line([(head_x - 36 * s, ey - 24 * s), (head_x - 8 * s, ey - 12 * s)], fill=feat_ink, width=bw)
+        d.line([(head_x + 36 * s, ey - 24 * s), (head_x + 8 * s, ey - 12 * s)], fill=feat_ink, width=bw)
     elif expression in ("shocked", "mindblown", "scared"):
-        d.arc([head_x - 38 * s, ey - 42 * s, head_x - 4 * s, ey - 16 * s], 200, 340, fill=ink, width=bw)
-        d.arc([head_x + 4 * s, ey - 42 * s, head_x + 38 * s, ey - 16 * s], 200, 340, fill=ink, width=bw)
+        d.arc([head_x - 38 * s, ey - 42 * s, head_x - 4 * s, ey - 16 * s], 200, 340, fill=feat_ink, width=bw)
+        d.arc([head_x + 4 * s, ey - 42 * s, head_x + 38 * s, ey - 16 * s], 200, 340, fill=feat_ink, width=bw)
     elif expression == "deadpan":
-        d.line([(head_x - 36 * s, ey - 17 * s), (head_x - 6 * s, ey - 17 * s)], fill=ink, width=bw)
-        d.line([(head_x + 6 * s, ey - 17 * s), (head_x + 36 * s, ey - 17 * s)], fill=ink, width=bw)
+        d.line([(head_x - 36 * s, ey - 17 * s), (head_x - 6 * s, ey - 17 * s)], fill=feat_ink, width=bw)
+        d.line([(head_x + 6 * s, ey - 17 * s), (head_x + 36 * s, ey - 17 * s)], fill=feat_ink, width=bw)
     else:
-        d.arc([head_x - 38 * s, ey - 36 * s, head_x - 4 * s, ey - 12 * s], 200, 340, fill=ink, width=bw)
-        d.line([(head_x + 6 * s, ey - 20 * s), (head_x + 36 * s, ey - 26 * s)], fill=ink, width=bw)
+        d.arc([head_x - 38 * s, ey - 36 * s, head_x - 4 * s, ey - 12 * s], 200, 340, fill=feat_ink, width=bw)
+        d.line([(head_x + 6 * s, ey - 20 * s), (head_x + 36 * s, ey - 26 * s)], fill=feat_ink, width=bw)
 
-    if not dark:
-        d.ellipse([head_x - 44 * s, head_y + 8 * s, head_x - 27 * s, head_y + 18 * s], fill=PEACH_BLUSH)
-        d.ellipse([head_x + 27 * s, head_y + 8 * s, head_x + 44 * s, head_y + 18 * s], fill=PEACH_BLUSH)
+    d.ellipse([head_x - 44 * s, head_y + 8 * s, head_x - 27 * s, head_y + 18 * s], fill=PEACH_BLUSH)
+    d.ellipse([head_x + 27 * s, head_y + 8 * s, head_x + 44 * s, head_y + 18 * s], fill=PEACH_BLUSH)
 
     # LIP-SYNCED MOUTH
     my = head_y + 24 * s
@@ -416,20 +432,20 @@ def draw_stickman(
     mouth_w = (16.0 + lip_open * 7.0) * s
     if expression in ("shocked", "mindblown", "scared"):
         oh, ow = max(12 * s, mouth_h * 1.15), 13 * s
-        d.ellipse([head_x - ow, my - oh * 0.45, head_x + ow, my + oh * 0.75], fill=CORAL, outline=ink, width=max(3, int(4 * s)))
+        d.ellipse([head_x - ow, my - oh * 0.45, head_x + ow, my + oh * 0.75], fill=CORAL, outline=feat_ink, width=max(3, int(4 * s)))
     elif expression == "deadpan" and lip_open < 0.15:
-        d.line([(head_x - 16 * s, my + 4 * s), (head_x + 16 * s, my + 4 * s)], fill=ink, width=max(3, int(5 * s)))
+        d.line([(head_x - 16 * s, my + 4 * s), (head_x + 16 * s, my + 4 * s)], fill=feat_ink, width=max(3, int(5 * s)))
     elif lip_open > 0.14:
-        d.chord([head_x - mouth_w, my - mouth_h * 0.55, head_x + mouth_w, my + mouth_h * 0.75], 0, 180, fill=CORAL, outline=ink, width=max(3, int(4 * s)))
-        d.line([(head_x - mouth_w, my + mouth_h * 0.10), (head_x + mouth_w, my + mouth_h * 0.10)], fill=ink, width=max(2, int(3.5 * s)))
+        d.chord([head_x - mouth_w, my - mouth_h * 0.55, head_x + mouth_w, my + mouth_h * 0.75], 0, 180, fill=CORAL, outline=feat_ink, width=max(3, int(4 * s)))
+        d.line([(head_x - mouth_w, my + mouth_h * 0.10), (head_x + mouth_w, my + mouth_h * 0.10)], fill=feat_ink, width=max(2, int(3.5 * s)))
     else:
-        d.arc([head_x - 19 * s, my - 10 * s, head_x + 19 * s, my + 16 * s], 15, 165, fill=ink, width=max(3, int(4.5 * s)))
+        d.arc([head_x - 19 * s, my - 10 * s, head_x + 19 * s, my + 16 * s], 15, 165, fill=feat_ink, width=max(3, int(4.5 * s)))
 
     # POSE VFX
     if pose == "eureka_bulb":
         bx, by = head_x + 8 * s, head_y - head_r - 58 * s + math.sin(t * 6) * 4 * s
-        d.ellipse([bx - 30 * s, by - 30 * s, bx + 30 * s, by + 30 * s], fill=YELLOW, outline=ink, width=max(3, int(4 * s)))
-        d.rectangle([bx - 11 * s, by + 25 * s, bx + 11 * s, by + 38 * s], fill=SLATE, outline=ink, width=2)
+        d.ellipse([bx - 30 * s, by - 30 * s, bx + 30 * s, by + 30 * s], fill=YELLOW, outline=feat_ink, width=max(3, int(4 * s)))
+        d.rectangle([bx - 11 * s, by + 25 * s, bx + 11 * s, by + 38 * s], fill=SLATE, outline=feat_ink, width=2)
         for deg in (-150, -110, -70, -30, 15, 165):
             rad = math.radians(deg)
             d.line([(bx + math.cos(rad) * 36 * s, by + math.sin(rad) * 36 * s), (bx + math.cos(rad) * 52 * s, by + math.sin(rad) * 52 * s)], fill=AMBER, width=max(3, int(5 * s)))
@@ -439,28 +455,28 @@ def draw_stickman(
             dist = (76 + ((t * 110 + bi * 19) % 45)) * s
             px, py = head_x + math.cos(ang) * dist, head_y - 25 * s + math.sin(ang) * dist
             r_p = (9 + (bi % 3) * 3) * s
-            d.ellipse([px - r_p, py - r_p, px + r_p, py + r_p], fill=[AMBER, CORAL, SKY, YELLOW, MINT][bi % 5], outline=ink, width=2)
+            d.ellipse([px - r_p, py - r_p, px + r_p, py + r_p], fill=[AMBER, CORAL, SKY, YELLOW, MINT][bi % 5], outline=feat_ink, width=2)
     elif pose in ("shocked_jump", "running_panic"):
         sx, sy = head_x - 74 * s * f, head_y - 26 * s + math.sin(t * 10) * 6 * s
-        d.polygon([(sx, sy - 16 * s), (sx - 10 * s, sy + 6 * s), (sx + 10 * s, sy + 6 * s)], fill=SKY, outline=ink)
-        d.ellipse([sx - 10 * s, sy - 2 * s, sx + 10 * s, sy + 14 * s], fill=SKY, outline=ink, width=2)
+        d.polygon([(sx, sy - 16 * s), (sx - 10 * s, sy + 6 * s), (sx + 10 * s, sy + 6 * s)], fill=SKY, outline=feat_ink)
+        d.ellipse([sx - 10 * s, sy - 2 * s, sx + 10 * s, sy + 14 * s], fill=SKY, outline=feat_ink, width=2)
 
-    # SPEECH BUBBLE (auto-centered cleanly inside stage canvas width!)
+    # SLEEK MODERN SPEECH BUBBLE (crisp white bubble + soft shadow, zero harsh cartoon clutter!)
     if speech_bubble and font_bubble:
-        pop_scale = min(1.0, max(0.01, (t - 0.15) * 4.5))
-        if pop_scale > 0.1:
+        pop_scale = min(1.0, max(0.01, (t - 0.12) * 5.0))
+        if pop_scale > 0.15:
             bb = d.textbbox((0, 0), speech_bubble, font=font_bubble)
             tw, th = bb[2] - bb[0], bb[3] - bb[1]
-            bw_box, bh_box = int((tw + 44) * pop_scale), int((th + 30) * pop_scale)
-            canvas_w = getattr(getattr(d, "_image", None), "width", 900)
-            bx0 = max(36, min(canvas_w - 36 - bw_box, int(head_x - bw_box // 2 + 25 * f)))
-            by0 = max(18, int(head_y - head_r - bh_box - (108 if pose == "eureka_bulb" else 30) * s))
-            d.rounded_rectangle([bx0 + 5, by0 + 5, bx0 + bw_box + 5, by0 + bh_box + 5], radius=24, fill=INK_BLACK)
-            d.rounded_rectangle([bx0, by0, bx0 + bw_box, by0 + bh_box], radius=24, fill=YELLOW, outline=INK_BLACK, width=5)
-            tip_x = max(bx0 + 24, min(bx0 + bw_box - 24, int(head_x)))
-            d.polygon([(tip_x - 12, by0 + bh_box - 2), (tip_x + 12, by0 + bh_box - 2), (tip_x, by0 + bh_box + 18)], fill=YELLOW, outline=INK_BLACK)
+            bw_box, bh_box = int((tw + 46) * pop_scale), int((th + 28) * pop_scale)
+            canvas_w = getattr(getattr(d, "_image", None), "width", 1080)
+            bx0 = max(36, min(canvas_w - 36 - bw_box, int(head_x - bw_box // 2 + 18 * f)))
+            by0 = max(24, int(head_y - head_r - bh_box - (108 if pose == "eureka_bulb" else 34) * s))
+            d.rounded_rectangle([bx0 + 6, by0 + 8, bx0 + bw_box + 6, by0 + bh_box + 8], radius=24, fill=(6, 10, 22, 165))
+            tip_x = max(bx0 + 26, min(bx0 + bw_box - 26, int(head_x)))
+            d.polygon([(tip_x - 11, by0 + bh_box - 4), (tip_x + 11, by0 + bh_box - 4), (tip_x, by0 + bh_box + 15)], fill=WHITE)
+            d.rounded_rectangle([bx0, by0, bx0 + bw_box, by0 + bh_box], radius=24, fill=WHITE)
             if pop_scale > 0.7:
-                d.text((bx0 + (bw_box - tw) // 2, by0 + (bh_box - th) // 2 - 4), speech_bubble, font=font_bubble, fill=INK_BLACK)
+                d.text((bx0 + (bw_box - tw) // 2, by0 + (bh_box - th) // 2 - 4), speech_bubble, font=font_bubble, fill=feat_ink)
 
 
 def draw_secondary_character(d: ImageDraw.ImageDraw, kind: str, x: float, ground_y: float, t: float, theme: dict[str, Any], boil_tick: int) -> None:
@@ -496,19 +512,33 @@ def draw_cartoon_prop(
     theme: dict[str, Any],
     font_label: ImageFont.FreeTypeFont,
     font_big: ImageFont.FreeTypeFont,
+    scale: float = 1.0,
 ) -> None:
     """Draw one of 32 crisp animated flat-cartoon explainer props + animated rolling counter ribbon."""
     u = min(1.0, max(0.05, t / 0.32))
-    s = max(0.15, min(1.08, 1.0 + 2.4 * ((u - 1.0) ** 3) + 1.4 * ((u - 1.0) ** 2)))
-    y = cy + math.sin(t * 3.8) * 7.0
+    s = max(0.15, min(1.08, 1.0 + 2.4 * ((u - 1.0) ** 3) + 1.4 * ((u - 1.0) ** 2))) * scale
+    y = cy + math.sin(t * 3.8) * 7.0 * scale
     dark = bool(theme.get("dark_mode"))
-    ink = (248, 250, 252) if dark else INK_BLACK
-    sw = max(4, int(7 * s))
+    ink = (15, 23, 42) if dark else INK_BLACK
+    accent = theme.get("accent", YELLOW)
+    sw = max(3, int(6 * s))
 
-    rad = int(155 * s)
-    spot_bg = (45, 55, 78) if dark else WHITE
-    d.ellipse([cx - rad + 8, y - rad + 10, cx + rad + 8, y + rad + 10], fill=(15, 20, 30) if dark else (225, 216, 196))
-    d.ellipse([cx - rad, y - rad, cx + rad, y + rad], fill=spot_bg, outline=ink, width=sw)
+    rad = int(164 * s)
+    if dark:
+        # Layered glowing dark-glass studio orb (no clunky MS-Paint white circle!)
+        spot_bg = theme.get("card_bg", (24, 34, 60))
+        is_rgba = getattr(d, "mode", "RGB") == "RGBA"
+        if is_rgba:
+            d.ellipse([cx - rad - int(18 * scale), y - rad - int(18 * scale), cx + rad + int(18 * scale), y + rad + int(18 * scale)], fill=(accent[0], accent[1], accent[2], 34))
+            d.ellipse([cx - rad - int(8 * scale), y - rad - int(8 * scale), cx + rad + int(8 * scale), y + rad + int(8 * scale)], fill=(accent[0], accent[1], accent[2], 52))
+            d.ellipse([cx - rad + int(8 * scale), y - rad + int(16 * scale), cx + rad + int(8 * scale), y + rad + int(16 * scale)], fill=(4, 7, 16, 175))
+        d.ellipse([cx - rad, y - rad, cx + rad, y + rad], fill=spot_bg, outline=accent, width=max(4, int(5 * s)))
+        if is_rgba:
+            d.ellipse([cx - rad + int(10 * scale), y - rad + int(10 * scale), cx + rad - int(10 * scale), y + rad - int(10 * scale)], outline=(255, 255, 255, 40), width=max(2, int(2 * scale)))
+    else:
+        spot_bg = WHITE
+        d.ellipse([cx - rad + 8, y - rad + 10, cx + rad + 8, y + rad + 10], fill=(225, 216, 196))
+        d.ellipse([cx - rad, y - rad, cx + rad, y + rad], fill=spot_bg, outline=ink, width=sw)
 
     if prop == "earth_globe":
         r = int(102 * s)
@@ -689,13 +719,110 @@ def draw_cartoon_prop(
         for qi, (dx, dy, col) in enumerate([(-48, -16, COBALT), (0, -32, CORAL), (48, -10, AMBER)]):
             d.text((cx + dx * s - 22 * s, y + dy * s - 32 * s + math.sin(t * 6.0 + qi * 1.4) * 12 * s), "?", font=font_big, fill=col, stroke_width=5, stroke_fill=INK_BLACK)
 
-    # Animated Rolling Counter Callout Ribbon beneath prop!
+    # Animated Rolling Counter Studio Stat Badge beneath prop!
     if prop_text:
         disp_txt = animate_counter_text(prop_text, t, ramp_sec=0.78)
         bb = d.textbbox((0, 0), disp_txt, font=font_label)
         tw, th = bb[2] - bb[0], bb[3] - bb[1]
-        pw, ph = tw + 40, th + 22
-        px0, py0 = int(cx - pw // 2), int(y + rad - 18 * s)
-        d.rounded_rectangle([px0 + 4, py0 + 5, px0 + pw + 4, py0 + ph + 5], radius=18, fill=INK_BLACK)
-        d.rounded_rectangle([px0, py0, px0 + pw, py0 + ph], radius=18, fill=AMBER if not dark else YELLOW, outline=INK_BLACK, width=4)
-        d.text((px0 + 20, py0 + 8), disp_txt, font=font_label, fill=INK_BLACK)
+        pw, ph = tw + int(44 * scale), th + int(24 * scale)
+        px0, py0 = int(cx - pw // 2), int(y + rad - 14 * s)
+        r_pill = max(12, int(18 * scale))
+        if dark:
+            d.rounded_rectangle([px0 + int(3 * scale), py0 + int(6 * scale), px0 + pw + int(3 * scale), py0 + ph + int(6 * scale)], radius=r_pill, fill=(3, 6, 14, 175))
+            d.rounded_rectangle([px0, py0, px0 + pw, py0 + ph], radius=r_pill, fill=(13, 19, 36, 240), outline=(accent[0], accent[1], accent[2], 195), width=max(2, int(2.5 * scale)))
+            d.text((px0 + int(22 * scale), py0 + int(10 * scale)), disp_txt, font=font_label, fill=WHITE)
+        else:
+            d.rounded_rectangle([px0 + 4, py0 + 5, px0 + pw + 4, py0 + ph + 5], radius=18, fill=INK_BLACK)
+            d.rounded_rectangle([px0, py0, px0 + pw, py0 + ph], radius=18, fill=AMBER, outline=INK_BLACK, width=4)
+            d.text((px0 + 22, py0 + 9), disp_txt, font=font_label, fill=INK_BLACK)
+
+
+_FONT_CACHE: dict[tuple[str, int], ImageFont.FreeTypeFont] = {}
+
+
+def _cached_font(path: str, size: int) -> ImageFont.FreeTypeFont:
+    key = (path, size)
+    if key not in _FONT_CACHE:
+        _FONT_CACHE[key] = ImageFont.truetype(path, size)
+    return _FONT_CACHE[key]
+
+
+def render_stickman_sprite_aa(
+    *,
+    scale: float = 1.0,
+    ss: int = 2,
+    font_bubble_path: str | None = None,
+    font_bubble_size: int = 34,
+    **kwargs: Any,
+) -> tuple[Image.Image, int, int]:
+    """Build a tight 2x supersampled RGBA sprite of Pip; returns (sprite, anchor_x, anchor_ground_y)."""
+    s_box = max(0.85, scale)
+    box_w = int(380 * s_box)
+    box_h = int(560 * s_box)
+    local_cx = box_w // 2
+    local_gy = int(box_h - 42 * s_box)
+    hi = Image.new("RGBA", (box_w * ss, box_h * ss), (0, 0, 0, 0))
+    hd = ImageDraw.Draw(hi)
+    kwargs.pop("font_bubble", None)
+    fb = _cached_font(font_bubble_path, int(font_bubble_size * ss)) if font_bubble_path else None
+    draw_stickman(hd, local_cx * ss, local_gy * ss, scale=scale * ss, font_bubble=fb, **kwargs)
+    lo = hi.resize((box_w, box_h), Image.Resampling.BILINEAR)
+    return lo, local_cx, local_gy
+
+
+def draw_stickman_aa(
+    canvas: Image.Image,
+    cx: float,
+    ground_y: float,
+    **kwargs: Any,
+) -> None:
+    """Render Pip on a tight 2x supersampled RGBA sprite for silky anti-aliased vector quality."""
+    lo, local_cx, local_gy = render_stickman_sprite_aa(**kwargs)
+    canvas.paste(lo, (int(cx - local_cx), int(ground_y - local_gy)), lo)
+
+
+def render_prop_sprite_aa(
+    prop: str,
+    *,
+    scale: float = 1.0,
+    ss: int = 2,
+    font_label_path: str,
+    font_big_path: str,
+    label_size: int = 32,
+    big_size: int = 92,
+    **kwargs: Any,
+) -> tuple[Image.Image, int, int]:
+    """Build a tight 2x supersampled RGBA sprite of a glowing glassmorphic studio prop."""
+    s_box = max(0.85, scale)
+    box_w = int(430 * s_box)
+    box_h = int(470 * s_box)
+    anchor_x = box_w // 2
+    anchor_y = box_h // 2 - int(22 * s_box)
+    hi = Image.new("RGBA", (box_w * ss, box_h * ss), (0, 0, 0, 0))
+    hd = ImageDraw.Draw(hi)
+    fl = _cached_font(font_label_path, int(label_size * scale * ss))
+    fb = _cached_font(font_big_path, int(big_size * scale * ss))
+    draw_cartoon_prop(
+        hd,
+        prop,
+        anchor_x * ss,
+        anchor_y * ss,
+        font_label=fl,
+        font_big=fb,
+        scale=scale * ss,
+        **kwargs,
+    )
+    lo = hi.resize((box_w, box_h), Image.Resampling.BILINEAR)
+    return lo, anchor_x, anchor_y
+
+
+def draw_cartoon_prop_aa(
+    canvas: Image.Image,
+    prop: str,
+    cx: float,
+    cy: float,
+    **kwargs: Any,
+) -> None:
+    """Render glowing glassmorphic studio prop at 2x supersampling for crisp vector edges."""
+    lo, anchor_x, anchor_y = render_prop_sprite_aa(prop, **kwargs)
+    canvas.paste(lo, (int(cx - anchor_x), int(cy - anchor_y)), lo)

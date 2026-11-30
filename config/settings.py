@@ -236,59 +236,82 @@ LOCAL_GEMINI_KEYS_DIR = str(Path.home() / ".gemini" / "config" / "skills" / "gem
 # Use separate keys from other projects to avoid quota contention
 LOCAL_GEMINI_KEY_IDS = ["key_09", "key_10", "key_03", "key_04", "key_02"]
 
-# 4 Visual Mood Palettes (Hand-Drawn Indie Animation Aesthetic — Zero "AI Slop" Neon Gradients!)
+# 5 Cinematic Dark-Studio Palettes (Full-Bleed Kurzgesagt x Zack D. Studio Aesthetic — Ultra High OLED Contrast!)
 VISUAL_THEMES = {
     "sketchbook": {
-        "name": "Warm Sketchbook Paper",
-        "bg_top": (255, 250, 238),
-        "bg_bot": (248, 239, 218),
-        "grid": (233, 223, 200),
-        "ink": (24, 24, 27),
-        "accent": (245, 158, 11),      # Amber
-        "accent2": (37, 99, 235),      # Cobalt
-        "highlight": (253, 224, 71),   # Marker yellow
-        "danger": (239, 68, 68),       # Coral red
-        "card_bg": (255, 255, 255),
-        "dark_mode": False,
+        "name": "Neural Indigo Studio",
+        "bg_top": (14, 18, 36),
+        "bg_bot": (9, 11, 24),
+        "glow": (52, 46, 128),         # Rich indigo-violet center spotlight
+        "grid": (34, 42, 74),
+        "floor": (18, 24, 46),
+        "ink": (248, 250, 252),
+        "accent": (250, 204, 21),      # Electric gold
+        "accent2": (56, 189, 248),     # Vivid sky cyan
+        "highlight": (253, 224, 71),   # Bright active-word yellow
+        "danger": (251, 113, 133),     # Neon coral rose
+        "card_bg": (22, 29, 54),
+        "dark_mode": True,
     },
     "mystery_board": {
-        "name": "Midnight Cork & Chalk",
-        "bg_top": (28, 33, 46),
-        "bg_bot": (19, 23, 33),
-        "grid": (43, 51, 69),
+        "name": "Midnight Noir Studio",
+        "bg_top": (12, 13, 22),
+        "bg_bot": (7, 8, 15),
+        "glow": (74, 34, 88),          # Deep mystery plum spotlight
+        "grid": (35, 38, 60),
+        "floor": (17, 19, 32),
         "ink": (248, 250, 252),
-        "accent": (251, 191, 36),      # Gold chalk
-        "accent2": (56, 189, 248),     # Cyan chalk
-        "highlight": (250, 204, 21),
-        "danger": (248, 113, 113),
-        "card_bg": (37, 44, 62),
+        "accent": (251, 191, 36),      # Warm gold
+        "accent2": (244, 63, 94),      # Crimson accent
+        "highlight": (253, 224, 71),
+        "danger": (244, 63, 94),
+        "card_bg": (24, 26, 42),
         "dark_mode": True,
     },
     "vintage_parchment": {
-        "name": "History Parchment",
-        "bg_top": (250, 242, 225),
-        "bg_bot": (238, 225, 198),
-        "grid": (222, 207, 178),
-        "ink": (38, 28, 21),
-        "accent": (194, 65, 12),       # Rust terracotta
-        "accent2": (15, 118, 110),     # Teal ink
-        "highlight": (253, 224, 71),
-        "danger": (220, 38, 38),
-        "card_bg": (255, 252, 245),
-        "dark_mode": False,
-    },
-    "science_blueprint": {
-        "name": "Comic Lab Notebook",
-        "bg_top": (240, 247, 255),
-        "bg_bot": (224, 238, 255),
-        "grid": (201, 220, 245),
-        "ink": (15, 23, 42),
-        "accent": (37, 99, 235),       # Lab blue
-        "accent2": (16, 185, 129),     # Mint green
+        "name": "Warm Museum Noir",
+        "bg_top": (26, 20, 16),
+        "bg_bot": (15, 11, 9),
+        "glow": (88, 56, 30),          # Warm bronze spotlight
+        "grid": (54, 42, 33),
+        "floor": (34, 26, 20),
+        "ink": (254, 249, 239),
+        "accent": (245, 158, 11),      # Burnished gold
+        "accent2": (251, 146, 60),     # Terracotta glow
         "highlight": (253, 224, 71),
         "danger": (239, 68, 68),
-        "card_bg": (255, 255, 255),
-        "dark_mode": False,
+        "card_bg": (38, 30, 24),
+        "dark_mode": True,
+    },
+    "science_blueprint": {
+        "name": "Aerospace Lab Studio",
+        "bg_top": (10, 20, 38),
+        "bg_bot": (6, 12, 24),
+        "glow": (18, 72, 116),         # Deep cyan-blue spotlight
+        "grid": (26, 48, 82),
+        "floor": (13, 27, 50),
+        "ink": (248, 250, 252),
+        "accent": (56, 189, 248),      # Electric cyan
+        "accent2": (52, 211, 153),     # Emerald mint
+        "highlight": (253, 224, 71),
+        "danger": (251, 113, 133),
+        "card_bg": (16, 32, 58),
+        "dark_mode": True,
+    },
+    "wild_emerald": {
+        "name": "Wild Twilight Studio",
+        "bg_top": (9, 25, 21),
+        "bg_bot": (6, 15, 13),
+        "glow": (22, 84, 64),          # Deep forest emerald spotlight
+        "grid": (24, 54, 45),
+        "floor": (12, 33, 28),
+        "ink": (248, 250, 252),
+        "accent": (163, 230, 53),      # Vibrant lime
+        "accent2": (251, 191, 36),     # Sunlit amber
+        "highlight": (253, 224, 71),
+        "danger": (251, 113, 133),
+        "card_bg": (15, 38, 32),
+        "dark_mode": True,
     },
 }
 
@@ -297,19 +320,20 @@ PILLAR_THEME_MAP = {
     "science": "science_blueprint",
     "history": "vintage_parchment",
     "brain_body": "sketchbook",
-    "animals": "sketchbook",
+    "animals": "wild_emerald",
 }
 
 
 def resolve_font(role: str = "comic_bold") -> str:
-    """Resolve bundled cartoon/editorial TTF consistently across Windows & Ubuntu GitHub Actions."""
+    """Resolve bundled modern editorial geometric TTFs consistently across Windows & Ubuntu GitHub Actions."""
     bundled = {
-        "comic_bold": FONTS_DIR / "Fredoka-Bold.ttf",
-        "comic_semi": FONTS_DIR / "Fredoka-SemiBold.ttf",
-        "bangers": FONTS_DIR / "Bangers-Regular.ttf",
-        "hand": FONTS_DIR / "PatrickHand-Regular.ttf",
-        "body": FONTS_DIR / "Nunito-ExtraBold.ttf",
-        "caption": FONTS_DIR / "Fredoka-Bold.ttf",
+        "display": FONTS_DIR / "BeVietnamPro-ExtraBold.ttf",
+        "bangers": FONTS_DIR / "BeVietnamPro-ExtraBold.ttf",
+        "comic_bold": FONTS_DIR / "BeVietnamPro-Bold.ttf",
+        "comic_semi": FONTS_DIR / "BeVietnamPro-SemiBold.ttf",
+        "caption": FONTS_DIR / "BeVietnamPro-ExtraBold.ttf",
+        "body": FONTS_DIR / "BeVietnamPro-SemiBold.ttf",
+        "hand": FONTS_DIR / "Nunito-ExtraBold.ttf",
         "mono": FONTS_DIR / "JetBrainsMono-Bold.ttf",
     }
     p = bundled.get(role, bundled["comic_bold"])

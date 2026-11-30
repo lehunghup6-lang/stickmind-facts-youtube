@@ -14,6 +14,7 @@ import argparse
 import asyncio
 import json
 import math
+import re
 import subprocess
 import sys
 import wave
@@ -228,6 +229,39 @@ def _extract_chapters(scenes_script: list[dict[str, Any]], scene_timings: list[d
     return chapters
 
 
+def _restore_punctuation(raw_words: list[dict[str, Any]], original_text: str) -> list[dict[str, Any]]:
+    """Re-attach real punctuation (., ?, !, ,, —) stripped by Edge-TTS WordBoundary onto word timings."""
+    if not raw_words or not original_text:
+        return raw_words
+    # Split em-dashes surrounded by words into clean displayable tokens while keeping punctuation attached
+    norm_text = re.sub(r"(\w)[—–](\w)", r"\1— \2", original_text.strip())
+    orig_toks = [t for t in norm_text.split() if t]
+    if not orig_toks:
+        return raw_words
+
+    def _stem(s: str) -> str:
+        return re.sub(r"[^a-z0-9]", "", s.lower())
+
+    out: list[dict[str, Any]] = []
+    oi = 0
+    for rw in raw_words:
+        w = rw["word"].strip()
+        ws = _stem(w)
+        matched = None
+        # Look ahead up to 3 tokens in original text to preserve exact casing & punctuation
+        for k in range(oi, min(len(orig_toks), oi + 4)):
+            os_k = _stem(orig_toks[k])
+            if ws and os_k and (ws == os_k or os_k.startswith(ws) or ws.startswith(os_k)):
+                matched = orig_toks[k]
+                oi = k + 1
+                break
+        item = dict(rw)
+        if matched:
+            item["word"] = matched
+        out.append(item)
+    return out
+
+
 async def _produce_async(job_dir: Path) -> dict[str, Any]:
     script = json.loads((job_dir / "script.json").read_text(encoding="utf-8"))
     fmt = script.get("format", "short")
@@ -265,6 +299,7 @@ async def _produce_async(job_dir: Path) -> dict[str, Any]:
 
         sc_words = []
         if raw_words:
+            raw_words = _restore_punctuation(raw_words, sc["narration"])
             for rw in raw_words:
                 ws = max(st, st + (rw["start"] - lead_trim))
                 we = min(et - 0.02, max(ws + 0.06, st + (rw["end"] - lead_trim)))
