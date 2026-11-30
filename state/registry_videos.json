@@ -1,5 +1,55 @@
 [
   {
+    "job_id": "20261130_120342_s1_your-brain-is-hiding-your-nose-f",
+    "item_id": 25,
+    "slot": 1,
+    "pillar": "brain_body",
+    "hook_id": "shocking_number",
+    "voice_id": "en-US-BrianNeural",
+    "video_title": "Your Brain Is Hiding Your Nose From You Right Now #Shorts",
+    "youtube_video_id": "",
+    "youtube_url": "",
+    "publish_mode": "scheduled",
+    "scheduled_for": "",
+    "topic_score": 94,
+    "viral_qc_score": 95,
+    "viral_tier": "S-TIER (HIGH VIRAL BREAKOUT)",
+    "duration_sec": 24.74,
+    "status": "qc_failed",
+    "created_at": "2026-11-30T12:03:42Z",
+    "updated_at": "2026-11-30T12:04:26Z",
+    "format": "short",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "last_synced_at": ""
+  },
+  {
+    "job_id": "20261130_120207_s1_why-chugging-ice-water-can-liter",
+    "item_id": 435,
+    "slot": 1,
+    "pillar": "brain_body",
+    "hook_id": "forbidden_or_illegal_feel",
+    "voice_id": "en-US-GuyNeural",
+    "video_title": "Why Chugging Ice Water Can Literally Shred Your Heart #Shorts",
+    "youtube_video_id": "",
+    "youtube_url": "",
+    "publish_mode": "scheduled",
+    "scheduled_for": "",
+    "topic_score": 98,
+    "viral_qc_score": 95,
+    "viral_tier": "S-TIER (HIGH VIRAL BREAKOUT)",
+    "duration_sec": 22.48,
+    "status": "qc_failed",
+    "created_at": "2026-11-30T12:02:07Z",
+    "updated_at": "2026-11-30T12:02:44Z",
+    "format": "short",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "last_synced_at": ""
+  },
+  {
     "job_id": "20261129_091121_s5_why-wombats-are-natures-only-bri",
     "item_id": 36,
     "slot": 5,
@@ -19,10 +69,10 @@
     "created_at": "2026-11-29T09:11:21Z",
     "updated_at": "2026-11-29T09:12:22Z",
     "format": "short",
-    "views": 0,
-    "likes": 0,
+    "views": 256,
+    "likes": 4,
     "comments": 0,
-    "last_synced_at": ""
+    "last_synced_at": "2026-11-30T12:01:07Z"
   },
   {
     "job_id": "20261129_090940_s4_why-are-there-two-graves-directl",
@@ -44,10 +94,10 @@
     "created_at": "2026-11-29T09:09:40Z",
     "updated_at": "2026-11-29T09:10:24Z",
     "format": "short",
-    "views": 0,
-    "likes": 0,
+    "views": 229,
+    "likes": 2,
     "comments": 0,
-    "last_synced_at": ""
+    "last_synced_at": "2026-11-30T12:01:07Z"
   },
   {
     "job_id": "20261129_090638_s3_the-secret-reason-men-ignore-you",
@@ -69,10 +119,10 @@
     "created_at": "2026-11-29T09:06:38Z",
     "updated_at": "2026-11-29T09:07:36Z",
     "format": "short",
-    "views": 0,
-    "likes": 0,
+    "views": 43,
+    "likes": 1,
     "comments": 0,
-    "last_synced_at": ""
+    "last_synced_at": "2026-11-30T12:01:07Z"
   },
   {
     "job_id": "20261129_090501_s2_the-dam-that-literally-slowed-do",
@@ -94,10 +144,10 @@
     "created_at": "2026-11-29T09:05:01Z",
     "updated_at": "2026-11-29T09:05:58Z",
     "format": "short",
-    "views": 0,
+    "views": 4,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": ""
+    "last_synced_at": "2026-11-30T12:01:07Z"
   },
   {
     "job_id": "20261129_090328_s1_why-you-jerk-awake-while-sleepin",
@@ -119,10 +169,10 @@
     "created_at": "2026-11-29T09:03:28Z",
     "updated_at": "2026-11-29T09:04:23Z",
     "format": "short",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "last_synced_at": ""
+    "views": 289,
+    "likes": 11,
+    "comments": 1,
+    "last_synced_at": "2026-11-30T12:01:07Z"
   },
   {
     "job_id": "20261129_050304_s4_why-silence-can-make-you-halluci",
@@ -144,10 +194,10 @@
     "created_at": "2026-11-29T05:09:01Z",
     "updated_at": "2026-11-29T05:09:01Z",
     "format": "short",
-    "views": 0,
-    "likes": 0,
+    "views": 76,
+    "likes": 4,
     "comments": 0,
-    "last_synced_at": "2026-11-29T09:01:04Z"
+    "last_synced_at": "2026-11-30T12:01:07Z"
   },
   {
     "job_id": "20261129_050042_s3_the-time-australia-lost-a-war-to",
@@ -169,10 +219,10 @@
     "created_at": "2026-11-29T05:00:43Z",
     "updated_at": "2026-11-29T05:01:51Z",
     "format": "short",
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-11-29T09:01:04Z"
+    "last_synced_at": "2026-11-30T12:01:07Z"
   },
   {
     "job_id": "20261129_045812_s2_how-one-dam-actually-slowed-down",
@@ -194,10 +244,10 @@
     "created_at": "2026-11-29T04:58:12Z",
     "updated_at": "2026-11-29T04:58:56Z",
     "format": "short",
-    "views": 3,
+    "views": 1,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-11-29T09:01:04Z"
+    "last_synced_at": "2026-11-30T12:01:07Z"
   },
   {
     "job_id": "20261129_043917_long_how-skyscraper-infinity-pools-su",
@@ -222,7 +272,7 @@
     "views": 0,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-11-29T09:01:04Z"
+    "last_synced_at": "2026-11-30T12:01:07Z"
   },
   {
     "job_id": "20261129_043611_s1_why-you-cant-hum-while-pinching",
@@ -244,10 +294,10 @@
     "created_at": "2026-11-29T04:36:11Z",
     "updated_at": "2026-11-29T04:36:47Z",
     "format": "short",
-    "views": 840,
+    "views": 1235,
     "likes": 17,
     "comments": 1,
-    "last_synced_at": "2026-11-29T09:01:04Z"
+    "last_synced_at": "2026-11-30T12:01:07Z"
   },
   {
     "job_id": "20261129_041845_long_how-skyscraper-infinity-pools-do",
