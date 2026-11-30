@@ -21,7 +21,7 @@ from pathlib import Path
 from typing import Any
 
 from config.settings import DAILY_LONG_SLOT, DAILY_SLOTS_5
-from storage.store import count_ready_by_pillar, init_db
+from storage.store import count_ready_by_pillar, init_db, list_uploaded_videos
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
@@ -134,6 +134,37 @@ def main() -> None:
             resolved_fmt = "compilation"
         else:
             resolved_fmt = ("long" if args.slot == 6 else "short") if args.fmt == "auto" else args.fmt
+        # Daily YouTube quota-day guard (resets at 08:00 UTC = 15:00 VN = 00:00 PST):
+        # Prevents busting the 10,000-unit daily YouTube API cap when a manual makeup video was run earlier in the same cycle!
+        if args.backend != "dry-run" and args.fmt != "compilation":
+            now_utc = datetime.now(timezone.utc)
+            reset_utc = now_utc.replace(hour=8, minute=0, second=0, microsecond=0)
+            if now_utc < reset_utc:
+                from datetime import timedelta
+                reset_utc -= timedelta(days=1)
+            used_units = 20  # small buffer for daily analytics/checks
+            for v in list_uploaded_videos(limit=25):
+                if v.get("status") == "uploaded" and v.get("created_at"):
+                    try:
+                        v_dt = datetime.fromisoformat(v["created_at"].replace("Z", "+00:00"))
+                        if v_dt >= reset_utc:
+                            used_units += 1700 if v.get("format") in ("long", "compilation") else 1650
+                    except Exception:
+                        pass
+            next_min_cost = 1650 if resolved_fmt in ("long", "compilation") else 1600
+            if used_units + next_min_cost > 10000:
+                print(
+                    f"[orchestrator] Slot {args.slot} skipped cleanly: current YouTube quota cycle already at ~{used_units}/10000 units (need {next_min_cost}).",
+                    flush=True,
+                )
+                print(
+                    json.dumps(
+                        {"tasks": [], "succeeded": 1, "failed": 0, "skipped_reason": "youtube_daily_quota_cap", "used_units_est": used_units},
+                        indent=2,
+                    ),
+                    flush=True,
+                )
+                return
         tasks = [(args.slot, resolved_fmt)]
     else:
         resolved_fmt = "short" if args.fmt == "auto" else args.fmt
