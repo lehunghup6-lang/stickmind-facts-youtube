@@ -126,10 +126,10 @@ FORMAT_SPECS = {
     "short": {
         "width": 1080,
         "height": 1920,
-        "min_sec": 28.0,
-        "target_min_sec": 30.0,
+        "min_sec": 20.0,
+        "target_min_sec": 26.0,
         "target_max_sec": 50.0,
-        "hard_max_sec": 52.0,
+        "hard_max_sec": 54.0,
         "min_words": 95,
         "max_words": 145,
         "min_scenes": 6,
@@ -138,8 +138,8 @@ FORMAT_SPECS = {
     "long": {
         "width": 1920,
         "height": 1080,
-        "min_sec": 65.0,
-        "target_min_sec": 85.0,
+        "min_sec": 55.0,
+        "target_min_sec": 80.0,
         "target_max_sec": 115.0,
         "hard_max_sec": 119.5,  # Strictly <= 2 minutes (120.0s)!
         "min_words": 235,

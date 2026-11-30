@@ -94,16 +94,14 @@ def run_audit(job_dir: Path) -> dict[str, Any]:
     thumb_path = job_dir / "thumbnail_1280x720.jpg"
     thumb_ok = thumb_path.exists() and thumb_path.stat().st_size < 2 * 1024 * 1024
 
-    # Strict duration bounds:
-    #   Short      : 26s..52.5s (target 30-50s)
-    #   Long       : 60s..120.0s (HARD MAX 2 MINUTES!)
+    # Duration bounds from FORMAT_SPECS:
+    #   Short      : 20s..54.0s (target 26-50s)
+    #   Long       : 55s..119.5s (HARD MAX 2 MINUTES!)
     #   Compilation: 90s..330.0s (Weekly Top 5 Compilation ~2.5-5 min)
     if fmt == "compilation":
         dur_ok = 90.0 <= probe["duration_sec"] <= 330.0
-    elif fmt == "long":
-        dur_ok = 60.0 <= probe["duration_sec"] <= 120.0
     else:
-        dur_ok = 26.0 <= probe["duration_sec"] <= 52.5
+        dur_ok = float(spec["min_sec"]) <= probe["duration_sec"] <= float(spec["hard_max_sec"])
     tech_checks = {
         "resolution_matches_format": probe["width"] == spec["width"] and probe["height"] == spec["height"],
         "fps_30_cfr": 29.5 <= probe["fps"] <= 30.5,

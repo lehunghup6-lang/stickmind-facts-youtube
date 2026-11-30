@@ -291,39 +291,63 @@ RETURN STRICT JSON ONLY:
 }}
 """
 
+    def _parse_scenes(payload: dict[str, Any]) -> list[dict[str, Any]]:
+        out: list[dict[str, Any]] = []
+        for idx, sc in enumerate((payload.get("scenes") or [])[: spec["max_scenes"]], start=1):
+            narr = _clean_narr(sc.get("narration", ""))
+            if not narr:
+                continue
+            pose = sc.get("stickman_pose") if sc.get("stickman_pose") in ALLOWED_POSES else ALLOWED_POSES[idx % len(ALLOWED_POSES)]
+            expr = sc.get("expression") if sc.get("expression") in ALLOWED_EXPRESSIONS else "curious"
+            prop = sc.get("prop") if sc.get("prop") in ALLOWED_PROPS else "lightbulb_idea"
+            cam = sc.get("camera") if sc.get("camera") in ALLOWED_CAMERAS else ("zoom_in" if idx in (1, 4) else "steady")
+            sfx = sc.get("sfx") if sc.get("sfx") in ALLOWED_SFX else "pop"
+            sec = sc.get("secondary_character") if sc.get("secondary_character") in ("none", "crowd", "skeptic", "scientist", "tiny_animal") else "none"
+            vmode = "online_photo" if sc.get("visual_mode") == "online_photo" and sc.get("visual_query") else "cartoon_prop"
+            out.append(
+                {
+                    "scene_id": idx,
+                    "chapter": (sc.get("chapter") or ("Intro" if idx == 1 else "The Story")).strip()[:36],
+                    "role": sc.get("role", "story"),
+                    "narration": narr,
+                    "screen_label": (sc.get("screen_label") or "").upper()[:30],
+                    "fact_note": (sc.get("fact_note") or "").strip()[:48],
+                    "visual_mode": vmode,
+                    "visual_query": (sc.get("visual_query") or "").strip()[:60],
+                    "stickman_pose": pose,
+                    "expression": expr,
+                    "secondary_character": sec,
+                    "prop": prop,
+                    "prop_text": (sc.get("prop_text") or "").upper()[:20],
+                    "camera": cam,
+                    "sfx": sfx,
+                    "speech_bubble": (sc.get("speech_bubble") or "").upper()[:16],
+                }
+            )
+        return out
+
     raw = _call_gemini_json(prompt)
-    scenes: list[dict[str, Any]] = []
-    for idx, sc in enumerate((raw.get("scenes") or [])[: spec["max_scenes"]], start=1):
-        narr = _clean_narr(sc.get("narration", ""))
-        if not narr:
-            continue
-        pose = sc.get("stickman_pose") if sc.get("stickman_pose") in ALLOWED_POSES else ALLOWED_POSES[idx % len(ALLOWED_POSES)]
-        expr = sc.get("expression") if sc.get("expression") in ALLOWED_EXPRESSIONS else "curious"
-        prop = sc.get("prop") if sc.get("prop") in ALLOWED_PROPS else "lightbulb_idea"
-        cam = sc.get("camera") if sc.get("camera") in ALLOWED_CAMERAS else ("zoom_in" if idx in (1, 4) else "steady")
-        sfx = sc.get("sfx") if sc.get("sfx") in ALLOWED_SFX else "pop"
-        sec = sc.get("secondary_character") if sc.get("secondary_character") in ("none", "crowd", "skeptic", "scientist", "tiny_animal") else "none"
-        vmode = "online_photo" if sc.get("visual_mode") == "online_photo" and sc.get("visual_query") else "cartoon_prop"
-        scenes.append(
-            {
-                "scene_id": idx,
-                "chapter": (sc.get("chapter") or ("Intro" if idx == 1 else "The Story")).strip()[:36],
-                "role": sc.get("role", "story"),
-                "narration": narr,
-                "screen_label": (sc.get("screen_label") or "").upper()[:30],
-                "fact_note": (sc.get("fact_note") or "").strip()[:48],
-                "visual_mode": vmode,
-                "visual_query": (sc.get("visual_query") or "").strip()[:60],
-                "stickman_pose": pose,
-                "expression": expr,
-                "secondary_character": sec,
-                "prop": prop,
-                "prop_text": (sc.get("prop_text") or "").upper()[:20],
-                "camera": cam,
-                "sfx": sfx,
-                "speech_bubble": (sc.get("speech_bubble") or "").upper()[:16],
-            }
+    scenes = _parse_scenes(raw)
+    wc = sum(len(s["narration"].split()) for s in scenes)
+    if len(scenes) < spec["min_scenes"] or wc < spec["min_words"]:
+        print(
+            f"[03_script] Draft too short ({wc} words / {len(scenes)} scenes < {spec['min_words']}w / {spec['min_scenes']}s) -> expanding once...",
+            flush=True,
         )
+        expand_prompt = (
+            prompt
+            + f"\n\nIMPORTANT LENGTH CORRECTION: Your previous draft was too short ({wc} words across {len(scenes)} scenes). "
+            f"You MUST output AT LEAST {spec['min_scenes']} scenes and {spec['min_words'] + 12} to {spec['max_words'] - 5} total spoken words across all scenes! Add concrete real-world examples/numbers and punchy stickman reactions."
+        )
+        try:
+            raw2 = _call_gemini_json(expand_prompt)
+            scenes2 = _parse_scenes(raw2)
+            wc2 = sum(len(s["narration"].split()) for s in scenes2)
+            if wc2 > wc or len(scenes2) > len(scenes):
+                raw, scenes, wc = raw2, scenes2, wc2
+        except Exception as exc:
+            print(f"[03_script] Expand retry warn (keeping initial draft): {exc}", flush=True)
+
     if len(scenes) < spec["min_scenes"] - 1:
         raise ValueError(f"Storyboard produced only {len(scenes)} valid scenes for {fmt} (need >= {spec['min_scenes'] - 1}).")
 
