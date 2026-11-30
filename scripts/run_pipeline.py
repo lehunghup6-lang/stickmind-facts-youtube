@@ -130,7 +130,10 @@ def main() -> None:
     elif args.fmt == "compilation":
         tasks = [(6, "compilation")]
     elif args.slot > 0:
-        resolved_fmt = ("long" if args.slot == 6 else "short") if args.fmt == "auto" else args.fmt
+        if args.slot == 6 and args.sunday_top5 and datetime.now(timezone.utc).weekday() == 6 and args.fmt in ("auto", "long"):
+            resolved_fmt = "compilation"
+        else:
+            resolved_fmt = ("long" if args.slot == 6 else "short") if args.fmt == "auto" else args.fmt
         tasks = [(args.slot, resolved_fmt)]
     else:
         resolved_fmt = "short" if args.fmt == "auto" else args.fmt
