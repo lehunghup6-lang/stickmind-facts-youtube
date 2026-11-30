@@ -239,23 +239,26 @@ async def _produce_async(job_dir: Path) -> dict[str, Any]:
     voice = script.get("voice_id", "en-US-AndrewNeural")
     base_rate = script.get("voice_rate", "+8%" if is_wide else "+12%")
     pitch = script.get("voice_pitch", "+0Hz")
-    lead_in_sec = 0.42 if is_wide else 0.38
-    gap_sec = 0.14 if is_wide else 0.12
+    # Zero-dead-air 5s retention: 0.10s (3 frames) cover flash on Shorts -> narrator slams in IMMEDIATELY!
+    lead_in_sec = 0.18 if is_wide else 0.10
+    gap_sec = 0.13 if is_wide else 0.10
 
     scene_timings, all_words, segments = [], [], []
-    sfx_events: list[tuple[float, str]] = [(0.04, "pop")]
+    # Immediate tactile audio hook at 0.02s so viewers hear impact in the first 20 milliseconds!
+    sfx_events: list[tuple[float, str]] = [(0.02, "whoosh"), (0.09, "pop")]
     cursor = lead_in_sec
 
     for sc in script["scenes"]:
         sid = sc["scene_id"]
         role = sc.get("role", "story")
-        delta = 3 if role == "hook" else (-2 if role == "twist" else (2 if role == "payoff" else 0))
+        delta = 4 if role == "hook" else (2 if role == "hook_escalate" else (-2 if role == "twist" else (2 if role == "payoff" else 0)))
+        sc_gap = 0.06 if role in ("hook", "hook_escalate") else gap_sec
         mp3_path = audio_dir / f"scene_{sid:02d}.mp3"
         raw_words = await _synth_scene_tts(sc["narration"], voice, _rate_delta(base_rate, delta), pitch, mp3_path)
         wav = _decode_audio_to_float(mp3_path)
         wav_t, lead_trim = _trim_silence(wav)
         dur = len(wav_t) / SR
-        st, et = cursor, cursor + dur + gap_sec
+        st, et = cursor, cursor + dur + sc_gap
         segments.append((st, wav_t))
         if sc.get("sfx") and sc["sfx"] != "none":
             sfx_events.append((max(0.0, st - 0.04), sc["sfx"]))

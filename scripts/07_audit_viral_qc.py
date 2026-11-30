@@ -119,14 +119,32 @@ def run_audit(job_dir: Path) -> dict[str, Any]:
     wpm = round((len(full_narr.split()) / max(1.0, probe["duration_sec"])) * 60.0, 1)
     notes: list[str] = []
 
-    # 1. Hook Scroll-Stop (20 pts)
-    s1 = 8 if (timings and timings[0]["duration"] <= (8.5 if is_long else 5.5)) else 4
+    # 1. Hook Scroll-Stop & 5-Second Double-Beat Retention (20 pts)
+    lead_in = float(audio_m.get("lead_in_sec", 0.38))
+    s1_dur = timings[0]["duration"] if timings else 9.0
+    s1_words = len((scenes[0].get("narration", "") if scenes else "").split())
+    two_beats_in_5s = len(timings) >= 2 and float(timings[1]["start"]) <= (6.2 if is_long else 4.2)
+    s1 = 0
+    # Fast opening cut + zero dead air (8 pts)
+    if s1_dur <= (6.0 if is_long else 3.8) and lead_in <= (0.25 if is_long else 0.16):
+        s1 += 6
+    elif s1_dur <= (8.5 if is_long else 5.5):
+        s1 += 4
+    else:
+        s1 += 2
+        notes.append(f"Slow Scene 1 hook ({s1_dur:.1f}s)")
+    if two_beats_in_5s:
+        s1 += 2
+    # Punchy non-generic opener (7 pts)
     first_l = (scenes[0].get("narration", "") if scenes else "").lower()
-    if not any(b in first_l for b in ("did you know", "ever wondered", "hey guys", "hello")):
+    weak_openers = ("did you know", "ever wondered", "have you ever", "hey guys", "hello", "here's how", "for decades", "in this video", "today we")
+    if not any(first_l.startswith(b) or (b in ("did you know", "ever wondered", "hey guys") and b in first_l) for b in weak_openers):
         s1 += 7
     else:
-        notes.append("Generic opening phrase detected")
+        s1 += 3
+        notes.append("Passive/generic opening phrase detected")
     s1 += 5 if script.get("topic_score", 80) >= 82 else 3
+    s1 = min(20, s1)
 
     # 2. Animation & Visual Richness (20 pts)
     u_poses = len({s.get("stickman_pose") for s in scenes})

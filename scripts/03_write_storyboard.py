@@ -208,23 +208,27 @@ def run_storyboard(slot: int = 1, fmt: str = "short") -> dict[str, Any]:
 
     if fmt == "long":
         format_brief = (
-            f"ONE punchy 16:9 Widescreen Mini-Explainer YouTube Video — STRICTLY 90 to 112 seconds "
+            f"ONE punchy 16:9 Widescreen Mini-Explainer YouTube Video — STRICTLY 85 to 112 seconds "
             f"(NEVER exceed 2 minutes! Strictly {spec['min_words']}-{spec['max_words']} total spoken words across 10-12 fast animated scenes, "
             f"grouped into 3 clear Chapters: 'The Mystery', 'The Real Reason', 'The Wild Payoff').\n"
+            f"- 5-SECOND DOUBLE-BEAT HOOK: Scene 1 (`role='hook'`) MUST be a razor-sharp 8-12 word curiosity bomb (<= 3.2s) and Scene 2 (`role='hook_escalate'`) MUST cut in immediately with a 12-16 word twist/stakes escalation so the first 5-6 seconds deliver TWO rapid visual beats!\n"
             f"- Include `online_photo` with a crisp `visual_query` on 4-5 key proof scenes so real public-domain photos appear beside our stickman.\n"
             f"- Include a punchy `fact_note` (short 3-6 word sticky-note takeaway) for each scene to display on our widescreen comic chalkboard!"
         )
-        scene_word_guide = "20-30 natural spoken words per scene (10-12 scenes total -> 240-305 words total, ~95-112s)"
+        scene_word_guide = "Scene 1: 8-12 words ONLY; Scene 2: 12-16 words; Scenes 3+: 20-28 natural spoken words per scene (10-12 scenes total -> 240-305 words)"
         title_guide = "Curiosity-driven 16:9 YouTube title 36-68 chars (DO NOT include #Shorts)"
         hashtags_default = ["#FunFacts", "#WeirdScience", "#StickmanAnimation", "#Explained", "#StickMindFacts"]
     else:
         format_brief = (
-            f"ONE ultra-viral vertical 9:16 YouTube Short — STRICTLY 32 to 48 seconds "
-            f"(Strictly {spec['min_words']}-{spec['max_words']} total spoken words across 6-8 fast animated scenes).\n"
-            f"- Include `online_photo` with a crisp `visual_query` on 2-3 factual proof scenes.\n"
-            f"- SEAMLESS INFINITE LOOP (Retention Multiplier!): Craft the final scene's last words so they flow smoothly back into Scene 1's opening clause when the Short loops (e.g. ending with '...and that's the wild reason' -> looping cleanly into Scene 1 'one giant dam slowed down Earth!'), while placing your comment-bait question in `comment_bait` and `pinned_comment`!"
+            f"ONE ultra-viral vertical 9:16 YouTube Short — STRICTLY 30 to 46 seconds "
+            f"(Strictly {spec['min_words']}-{spec['max_words']} total spoken words across 7-8 fast animated scenes).\n"
+            f"- 5-SECOND DOUBLE-BEAT RETENTION HOOK (CRITICAL!): Split the opening 5 seconds into TWO ultra-fast scenes:\n"
+            f"    * Scene 1 (`role='hook'`): STRICTLY 7 to 11 words (2.0-2.8 seconds MAX!). Instant scroll-stopper using 'You/Your', an impossible contradiction, a 2-second physical test, or a jaw-dropping number in the FIRST 5 WORDS! NEVER start with 'Here's how', 'Scientists discovered', 'For decades', 'Today', 'In this video', or 'Did you know'.\n"
+            f"    * Scene 2 (`role='hook_escalate'`): STRICTLY 10 to 14 words (2.4-3.0 seconds) — immediately widens the curiosity gap ('Wait—it gets weirder...', 'And no, it is NOT what you think...') with a totally different pose & visual/photo!\n"
+            f"- Include `online_photo` with a crisp `visual_query` on 2-3 factual proof scenes (ideally putting one right on Scene 2 or 3 for instant visual proof inside 5 seconds!).\n"
+            f"- SEAMLESS INFINITE LOOP (Retention Multiplier!): Craft the final scene's last words so they flow smoothly back into Scene 1's opening clause when the Short loops (e.g. ending with '...and that is why' -> looping cleanly into Scene 1!), while placing your comment-bait question in `comment_bait` and `pinned_comment`!"
         )
-        scene_word_guide = "13-22 natural spoken words per scene (6-8 scenes total -> 100-140 words total, ~32-48s)"
+        scene_word_guide = "Scene 1: 7-11 words MAX; Scene 2: 10-14 words; Scenes 3-8: 15-21 natural spoken words per scene (7-8 scenes total -> 105-140 words)"
         title_guide = "Punchy curiosity English Short title 32-64 chars (DO NOT include #Shorts; pipeline appends it)"
         hashtags_default = ["#Shorts", "#FunFacts", "#DidYouKnow", "#StickmanAnimation", "#StickMindFacts"]
 
@@ -242,12 +246,12 @@ TOPIC INPUT:
 
 HOOK FRAMEWORK: {hook['name']} — {hook['instruction']}
 {avoid_block}
-STRICT ANTI-AI & RETENTION RULES:
+STRICT ANTI-AI & 5-SECOND RETENTION RULES:
 1. Natural, witty spoken American English with contractions ("didn't", "here's", "turns out"), punchy short reactions ("Yep.", "Wait—seriously?", "Sounds fake, right?").
-2. BANNED AI PHRASES: NEVER use "delve", "tapestry", "unravel", "testament", "embark", "realm", "buckle up", "picture this", "did you know", "ever wondered", "let's dive in", "fascinating world", "in conclusion".
-3. Scene 1 (Hook) MUST be <= 18 words (under 5 seconds) and hit an immediate scroll-stopping curiosity bomb.
+2. BANNED OPENING & AI PHRASES: NEVER use "delve", "tapestry", "unravel", "testament", "embark", "realm", "buckle up", "picture this", "did you know", "ever wondered", "have you ever", "let's dive in", "fascinating world", "in conclusion". NEVER start Scene 1 with passive openers like "Here's how", "For decades", "Scientists discovered", "Today", or "In this video".
+3. 5-SECOND DOUBLE-BEAT HOOK: Scene 1 (`role="hook"`) MUST be <= 11 words (<= 2.8 seconds) hitting an immediate curiosity bomb in the first 5 words, with `camera="zoom_punch"` and `sfx="boom"` or `"gasp"`. Scene 2 (`role="hook_escalate"`) MUST cut in at ~2.5s (10-14 words) with a new pose/prop/photo to lock in 5-second retention!
 4. Keep every single scene moving visually with distinct poses, expressions, props, and real-world numbers/comparisons.
-5. Final scene ends on a memorable payoff + playful 1-line comment-bait question.
+5. Final scene ends on a memorable payoff (and seamless loop back into Scene 1 on Shorts).
 6. 100% YouTube Advertiser-Safe.
 
 ENUMS (exact values only):
@@ -272,7 +276,7 @@ RETURN STRICT JSON ONLY:
   "scenes": [
     {{
       "chapter": "Short chapter title e.g. 'The Mystery' (group scenes into 3 chapters for long format)",
-      "role": "hook | setup | context | twist | proof | visual_gag | deeper_fact | payoff | loop_cta",
+      "role": "hook | hook_escalate | setup | context | twist | proof | visual_gag | deeper_fact | payoff | loop_cta",
       "narration": "{scene_word_guide}",
       "screen_label": "2-4 WORD COMIC HEADER",
       "fact_note": "Short 3-6 word sticky-note fact callout (used on 16:9 widescreen chalkboard)",
@@ -304,11 +308,18 @@ RETURN STRICT JSON ONLY:
             sfx = sc.get("sfx") if sc.get("sfx") in ALLOWED_SFX else "pop"
             sec = sc.get("secondary_character") if sc.get("secondary_character") in ("none", "crowd", "skeptic", "scientist", "tiny_animal") else "none"
             vmode = "online_photo" if sc.get("visual_mode") == "online_photo" and sc.get("visual_query") else "cartoon_prop"
+            role_raw = (sc.get("role") or "story").strip().lower()
+            if idx == 1:
+                role_val = "hook"
+            elif idx == 2 and role_raw in ("", "story", "setup", "intro"):
+                role_val = "hook_escalate"
+            else:
+                role_val = role_raw
             out.append(
                 {
                     "scene_id": idx,
                     "chapter": (sc.get("chapter") or ("Intro" if idx == 1 else "The Story")).strip()[:36],
-                    "role": sc.get("role", "story"),
+                    "role": role_val,
                     "narration": narr,
                     "screen_label": (sc.get("screen_label") or "").upper()[:30],
                     "fact_note": (sc.get("fact_note") or "").strip()[:48],

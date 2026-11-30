@@ -68,20 +68,20 @@ def _build_backdrop(W: int, H: int, theme: dict[str, Any]) -> Image.Image:
 
 
 def _build_phrase_chunks(words: list[dict[str, Any]], max_words: int = 9, max_chars: int = 54) -> list[dict[str, Any]]:
-    """Group narration into full natural phrases shown all at once (no word-by-word jumping!)."""
+    """Group narration into full natural phrases shown all at once (steady layout + per-word active highlight!)."""
     chunks, cur, cur_len = [], [], 0
     for w in words:
         wt = w["word"]
         if cur and (len(cur) >= max_words or cur_len + len(wt) + 1 > max_chars or cur[-1]["scene_id"] != w["scene_id"]):
-            chunks.append({"start": cur[0]["start"], "end": cur[-1]["end"], "text": " ".join(x["word"] for x in cur)})
+            chunks.append({"start": cur[0]["start"], "end": cur[-1]["end"], "text": " ".join(x["word"] for x in cur), "words": list(cur)})
             cur, cur_len = [], 0
         cur.append(w)
         cur_len += len(wt) + 1
         if wt.endswith((".", "!", "?", ";", "—")) or (wt.endswith(",") and cur_len >= int(max_chars * 0.55)):
-            chunks.append({"start": cur[0]["start"], "end": cur[-1]["end"], "text": " ".join(x["word"] for x in cur)})
+            chunks.append({"start": cur[0]["start"], "end": cur[-1]["end"], "text": " ".join(x["word"] for x in cur), "words": list(cur)})
             cur, cur_len = [], 0
     if cur:
-        chunks.append({"start": cur[0]["start"], "end": cur[-1]["end"], "text": " ".join(x["word"] for x in cur)})
+        chunks.append({"start": cur[0]["start"], "end": cur[-1]["end"], "text": " ".join(x["word"] for x in cur), "words": list(cur)})
     # Bridge tiny micro-gaps cleanly so subtitle strip stays steady
     for i in range(len(chunks) - 1):
         if chunks[i + 1]["start"] - chunks[i]["end"] <= 0.30:
@@ -93,7 +93,12 @@ def _apply_camera(stage_img: Image.Image, camera: str, scene_t: float, scene_dur
     w, h = stage_img.size
     zoom, dx, dy, rot = 1.0, 0.0, 0.0, 0.0
     prog = min(1.0, max(0.0, scene_t / max(0.1, scene_dur)))
-    if camera == "zoom_in":
+    if camera == "hook_slam":
+        # Aggressive 0.26s opening camera slam (1.20 -> 1.02) + micro-drift for instant 0-2s scroll-stop!
+        u = min(1.0, scene_t / 0.26)
+        ease = 1.0 - (1.0 - u) ** 3
+        zoom = 1.20 - 0.17 * ease + 0.03 * prog
+    elif camera == "zoom_in":
         zoom = 1.0 + 0.08 * prog
     elif camera == "zoom_punch":
         zoom = 1.12 - 0.06 * min(1.0, scene_t / 0.35)
@@ -111,6 +116,67 @@ def _apply_camera(stage_img: Image.Image, camera: str, scene_t: float, scene_dur
     x0 = max(0, min(w - cw, int(w / 2.0 + dx - cw / 2.0)))
     y0 = max(0, min(h - ch, int(h / 2.0 + dy - ch / 2.0)))
     return out.crop((x0, y0, x0 + cw, y0 + ch)).resize((w, h), Image.Resampling.BILINEAR)
+
+
+def _draw_hook_speedlines(
+    sd: ImageDraw.ImageDraw,
+    stage_w: int,
+    stage_h: int,
+    sc_t: float,
+    theme: dict[str, Any],
+) -> None:
+    """High-energy 0-1.15s kinetic radial speedlines behind stage actors on Scene 1 hook."""
+    if sc_t < 1.15:
+        cx, cy = stage_w // 2, stage_h // 2 - 40
+        ray_col = (44, 54, 78) if theme["dark_mode"] else (254, 243, 199)
+        for ri in range(18):
+            ang = math.radians(ri * 20.0 + sc_t * 28.0)
+            r_in = max(stage_w, stage_h) * 0.34
+            r_out = max(stage_w, stage_h) * 0.82
+            sd.line(
+                [
+                    (cx + math.cos(ang) * r_in, cy + math.sin(ang) * r_in),
+                    (cx + math.cos(ang) * r_out, cy + math.sin(ang) * r_out),
+                ],
+                fill=ray_col,
+                width=5,
+            )
+
+
+def _draw_hook_stamp(
+    sd: ImageDraw.ImageDraw,
+    stage_w: int,
+    headline: str,
+    sc_t: float,
+    base_font_size: int = 44,
+) -> None:
+    """Crisp silent-viewer hook curiosity stamp drawn after camera crop so it never clips."""
+    hl = (headline or "").strip().upper()[:32]
+    if not hl or sc_t >= 1.95:
+        return
+    if sc_t < 0.16:
+        slide = 1.0 - (1.0 - sc_t / 0.16) ** 3
+    elif sc_t > 1.75:
+        slide = max(0.0, (1.95 - sc_t) / 0.20)
+    else:
+        slide = 1.0
+    max_tw = stage_w - 110
+    chosen_f = _font("comic_bold", base_font_size)
+    for sz in range(base_font_size, 25, -2):
+        cand = _font("comic_bold", sz)
+        bb = sd.textbbox((0, 0), hl, font=cand)
+        if (bb[2] - bb[0]) <= max_tw:
+            chosen_f = cand
+            break
+    bb = sd.textbbox((0, 0), hl, font=chosen_f)
+    tw, th = bb[2] - bb[0], bb[3] - bb[1]
+    bw = min(stage_w - 64, tw + 56)
+    bh = th + 24
+    bx0 = (stage_w - bw) // 2
+    by0 = int(-bh + (bh + 20) * slide)
+    sd.rounded_rectangle([bx0 + 6, by0 + 7, bx0 + bw + 6, by0 + bh + 7], radius=20, fill=INK_BLACK)
+    sd.rounded_rectangle([bx0, by0, bx0 + bw, by0 + bh], radius=20, fill=CORAL, outline=INK_BLACK, width=5)
+    sd.text((bx0 + (bw - tw) // 2, by0 + 10), hl, font=chosen_f, fill=YELLOW, stroke_width=2, stroke_fill=INK_BLACK)
 
 
 def _draw_sticky_note(d: ImageDraw.ImageDraw, x: int, y: int, text: str, font: ImageFont.FreeTypeFont, sc_t: float) -> None:
@@ -166,7 +232,8 @@ def _draw_phrase_subtitles(
 
     # Auto-fit onto 1 clean single line first (shrinking font gently down to min_font_size)
     chosen_font = _font("comic_bold", base_font_size)
-    lines = [txt]
+    chunk_words: list[dict[str, Any]] = active.get("words") or [{"word": w, "start": active["start"], "end": active["end"]} for w in txt.split()]
+    line_word_groups: list[list[dict[str, Any]]] = [chunk_words]
     fit_ok = False
     for sz in range(base_font_size, min_font_size - 1, -2):
         f = _font("comic_bold", sz)
@@ -178,23 +245,22 @@ def _draw_phrase_subtitles(
 
     if not fit_ok:
         chosen_font = _font("comic_bold", min_font_size)
-        if not force_single_line:
-            words = txt.split()
-            if len(words) >= 4:
-                mid = len(words) // 2
-                lines = [" ".join(words[:mid]), " ".join(words[mid:])]
+        if not force_single_line and len(chunk_words) >= 4:
+            mid = len(chunk_words) // 2
+            line_word_groups = [chunk_words[:mid], chunk_words[mid:]]
 
     line_metrics = []
     max_lw = 0
     total_th = 0
-    for ln in lines:
+    for grp in line_word_groups:
+        ln = " ".join(w["word"] for w in grp)
         bb = d.textbbox((0, 0), ln, font=chosen_font)
         lw, lh = bb[2] - bb[0], bb[3] - bb[1]
-        line_metrics.append((ln, lw, lh))
+        line_metrics.append((grp, ln, lw, lh))
         max_lw = max(max_lw, lw)
         total_th += lh
     line_gap = 10
-    total_h = total_th + line_gap * max(0, len(lines) - 1)
+    total_h = total_th + line_gap * max(0, len(line_metrics) - 1)
     pad_x, pad_y = 32, 18
     bx0 = center_x - max_lw // 2 - pad_x
     bx1 = center_x + max_lw // 2 + pad_x
@@ -205,9 +271,28 @@ def _draw_phrase_subtitles(
     d.rounded_rectangle([bx0 + 5, by0 + 6, bx1 + 5, by1 + 6], radius=24, fill=(10, 12, 18))
     d.rounded_rectangle([bx0, by0, bx1, by1], radius=24, fill=(24, 24, 27), outline=YELLOW, width=4)
 
+    # Highlight strictly ONE active word at a time for crisp karaoke glide (zero dual-word flicker)
+    active_idx = -1
+    for gi, wobj in enumerate(chunk_words):
+        if t >= (wobj["start"] - 0.02):
+            active_idx = gi
+    if active_idx == -1 and chunk_words:
+        active_idx = 0
+
+    sp_w = d.textbbox((0, 0), " ", font=chosen_font)[2]
     y_cur = by0 + pad_y - 4
-    for ln, lw, lh in line_metrics:
-        d.text((center_x - lw // 2, y_cur), ln, font=chosen_font, fill=WHITE)
+    global_wi = 0
+    for grp, _ln, lw, lh in line_metrics:
+        x_cur = center_x - lw // 2
+        for wi, wobj in enumerate(grp):
+            wt = wobj["word"]
+            is_spoken = (global_wi == active_idx)
+            is_num = any(c.isdigit() for c in wt)
+            col = YELLOW if is_spoken else ((253, 230, 138) if is_num else WHITE)
+            d.text((x_cur, y_cur), wt, font=chosen_font, fill=col)
+            w_adv = d.textbbox((0, 0), wt, font=chosen_font)[2]
+            x_cur += w_adv + (sp_w if wi < len(grp) - 1 else 0)
+            global_wi += 1
         y_cur += lh + line_gap
 
 
@@ -377,7 +462,7 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                     d.text((hx + 3, 193), s_lbl, font=fonts["header"], fill=INK_BLACK if not theme["dark_mode"] else (10, 12, 18))
                     d.text((hx, 189), s_lbl, font=fonts["header"], fill=theme["accent"] if theme["dark_mode"] else theme["ink"])
 
-            # 2) Animated Stage Panel (with Ambient Environment VFX + Dramatic Close-Up Cut-Ins!)
+            # 2) Animated Stage Panel (with Ambient Environment VFX + Opening Hook Kinetic Burst + Close-Up Cut-Ins!)
             st = stage_bg.copy()
             sd = ImageDraw.Draw(st)
             draw_ambient_environment(
@@ -386,6 +471,9 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                 prop=sc.get("prop", "lightbulb_idea"),
                 t=t, theme=theme,
             )
+            is_opening_hook = (sc["scene_id"] == 1 and sc.get("role") == "hook")
+            if is_opening_hook:
+                _draw_hook_speedlines(sd, STAGE_W, STAGE_H, sc_t=sc_t, theme=theme)
 
             # Dramatic Close-Up Cut-In for 1.15s on key twist/mind_blown shock beats (huge visual retention spike!)
             use_closeup = (
@@ -502,7 +590,15 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                     font_bubble=fonts["bubble"],
                 )
 
-            st = _apply_camera(st, sc.get("camera", "steady"), sc_t, sc_dur)
+            cam_mode = "hook_slam" if is_opening_hook else sc.get("camera", "steady")
+            st = _apply_camera(st, cam_mode, sc_t, sc_dur)
+            if is_opening_hook:
+                _draw_hook_stamp(
+                    ImageDraw.Draw(st), STAGE_W,
+                    headline=script.get("cover_headline", ""),
+                    sc_t=sc_t,
+                    base_font_size=44 if is_long else 46,
+                )
 
             if sc_t < 0.14:
                 s_pop = 0.95 + 0.05 * (1.0 - (1.0 - sc_t / 0.14) ** 3)
@@ -516,7 +612,8 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                 frame.paste(st, (STAGE_X0, STAGE_Y0))
                 d.rounded_rectangle([STAGE_X0, STAGE_Y0, STAGE_X1, STAGE_Y1], radius=28, outline=theme["ink"], width=8)
 
-            # 3) Clean Whole-Phrase Subtitles (Single-Line First — Strictly 1 Line on 16:9 Long!)
+            # 3) Clean Whole-Phrase Subtitles (Single-Line First + Active-Word Yellow Highlight!)
+            prog_visual = min(1.0, (t / max(0.1, total_dur)) ** 0.82)
             if is_long:
                 _draw_phrase_subtitles(
                     d, chunks, t,
@@ -525,7 +622,7 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                 )
                 bar_y = 1028
                 d.rounded_rectangle([STAGE_X0, bar_y, STAGE_X1, bar_y + 10], radius=5, fill=theme["grid"], outline=theme["ink"], width=2)
-                fill_w = max(14, int(STAGE_W * min(1.0, t / max(0.1, total_dur))))
+                fill_w = max(14, int(STAGE_W * prog_visual))
                 d.rounded_rectangle([STAGE_X0, bar_y, STAGE_X0 + fill_w, bar_y + 10], radius=5, fill=theme["accent"])
                 d.text((STAGE_X0, bar_y + 15), CHANNEL_HANDLE, font=fonts["small"], fill=theme["ink"])
             else:
@@ -536,7 +633,7 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                 )
                 bar_y = 1524
                 d.rounded_rectangle([STAGE_X0, bar_y, STAGE_X1, bar_y + 12], radius=6, fill=theme["grid"], outline=theme["ink"], width=2)
-                fill_w = max(14, int(STAGE_W * min(1.0, t / max(0.1, total_dur))))
+                fill_w = max(14, int(STAGE_W * prog_visual))
                 d.rounded_rectangle([STAGE_X0, bar_y, STAGE_X0 + fill_w, bar_y + 12], radius=6, fill=theme["accent"])
                 d.text((STAGE_X0, bar_y + 22), CHANNEL_HANDLE, font=fonts["small"], fill=theme["ink"])
 
