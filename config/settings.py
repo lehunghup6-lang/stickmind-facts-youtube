@@ -225,12 +225,12 @@ ENGLISH_VOICE_POOL = [
     {"voice": "en-GB-RyanNeural", "rate": "+10%", "pitch": "+0Hz", "style": "witty_british"},
 ]
 
-# Gemini Free Tier Models (verified stable on user's Free Tier pool)
+# Gemini Free Tier Models (ordered fastest/highest-availability first based on live health probe)
 GEMINI_MODELS = [
-    "gemini-3.5-flash",
-    "gemini-3.1-flash-lite",
     "gemini-3.5-flash-lite",
     "gemini-3-flash-preview",
+    "gemini-3.5-flash",
+    "gemini-3.1-flash-lite",
 ]
 LOCAL_GEMINI_KEYS_DIR = str(Path.home() / ".gemini" / "config" / "skills" / "gemini-api-keys" / "scripts")
 # Use separate keys from other projects to avoid quota contention

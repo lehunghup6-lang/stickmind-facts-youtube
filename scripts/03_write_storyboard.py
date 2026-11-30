@@ -111,7 +111,7 @@ def _call_gemini_json(prompt: str) -> dict[str, Any]:
                         "contents": [{"parts": [{"text": prompt}]}],
                         "generationConfig": {"temperature": 0.82, "topP": 0.92, "responseMimeType": "application/json"},
                     },
-                    timeout=55,
+                    timeout=30,
                 )
                 if r.status_code == 200:
                     txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]

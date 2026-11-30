@@ -21,7 +21,7 @@ from pathlib import Path
 from typing import Any
 
 from config.settings import DAILY_LONG_SLOT, DAILY_SLOTS_5
-from storage.store import count_ready_by_pillar, init_db, list_uploaded_videos
+from storage.store import count_ready_by_pillar, init_db, list_uploaded_videos, mark_item_status
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
@@ -79,6 +79,8 @@ def produce_slot(slot: int, fmt: str, backend: str, mode: str, notify: bool, all
             if not r7.get("overall_passed"):
                 last_err = f"Viral QC fail (score={r7.get('viral_assessment', {}).get('total_score')}, tech={r7.get('tech_checks')})"
                 print(f"[orchestrator] Attempt {attempt} blocked: {last_err}", flush=True)
+                if r3.get("item_id"):
+                    mark_item_status(int(r3["item_id"]), "approved")
                 continue
             r8 = s08.run_publish(job_dir, backend=backend, mode=mode, notify=notify)
             r13 = _safe_crosspost(job_dir, backend, scheduled_for=r8.get("scheduled_for", ""))
