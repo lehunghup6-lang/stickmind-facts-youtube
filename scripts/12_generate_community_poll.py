@@ -25,6 +25,7 @@ import json
 import os
 import re
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -408,7 +409,7 @@ DO NOT repeat any of these past poll questions or topics:
 {json.dumps(past_questions, ensure_ascii=False)}
 
 COMMUNITY QUIZ BEST PRACTICES:
-1. `question`: Short, high-curiosity trivia question in natural English (10-24 words, max 145 chars). Optional fun opener like "90% guess wrong!" or "No Googling!".
+1. `question`: Short, high-curiosity trivia question in natural English (10-24 words, max 145 chars). VARY the opening style naturally every day (e.g., direct intriguing question, 'Quick check:', 'Weird real-world fact:', 'Be honest:', 'Pop quiz:', or jumping straight into the mystery). DO NOT repeat generic clickbait openers like "90% guess wrong!" or "Only 1% get this right!" across posts!
 2. `options`: EXACTLY 4 crisp options (each <= 52 chars — fits YouTube's 65-char limit and looks clean on Quiz Cards!). Make all 4 options plausible so viewers debate in comments!
 3. `correct_index`: 0, 1, 2, or 3 (index of the 100% factually true answer).
 4. `answer_reveal_comment`: Short, punchy 1-2 sentence reveal + curiosity hook (max 240 chars).
@@ -466,9 +467,35 @@ RETURN STRICT JSON ONLY:
     history.append(poll_entry)
     _save_poll_history(history)
 
+    # Check how many days remain on YouTube Community scheduled queue -> auto-remind if <= 2 days left!
+    yt_queue_alert = ""
+    try:
+        now_utc = datetime.now(timezone.utc)
+        future_dates = []
+        for h in history:
+            sf = h.get("scheduled_for")
+            if sf:
+                dt = datetime.fromisoformat(str(sf).replace("Z", "+00:00"))
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=timezone.utc)
+                if dt > now_utc:
+                    future_dates.append(dt)
+        if not future_dates:
+            yt_queue_alert = "\n⚠️ YOUTUBE COMMUNITY QUEUE EMPTY! Hãy mở Antigravity hẹn tiếp 10–14 bài YouTube Community mới!"
+        else:
+            days_left = (max(future_dates) - now_utc).total_seconds() / 86400.0
+            if days_left <= 2.2:
+                yt_queue_alert = (
+                    f"\n⚠️ YOUTUBE COMMUNITY SẮP HẾT LỊCH (còn {days_left:.1f} ngày — bài cuối {max(future_dates).strftime('%Y-%m-%d')})! "
+                    f"Hãy kích hoạt Antigravity để hẹn tiếp 10–14 ngày mới!"
+                )
+    except Exception:
+        pass
+
     formatted = (
         f"🗳️ {CHANNEL_NAME} — Daily Community Quiz ({poll_entry['id']})\n"
-        f"{'📘 Facebook Page: PUBLISHED ✅ ' + poll_entry.get('fb_post_url', '') if poll_entry.get('fb_posted') else '📘 Facebook Page: draft'}\n\n"
+        f"{'📘 Facebook Page: PUBLISHED ✅ ' + poll_entry.get('fb_post_url', '') if poll_entry.get('fb_posted') else '📘 Facebook Page: draft'}\n"
+        f"{yt_queue_alert}\n\n"
         f"QUESTION:\n{question}\n\n"
         f"OPTIONS:\n"
         f"A) {options[0]}\n"
