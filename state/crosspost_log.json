@@ -297,5 +297,18 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7714366721855195142"
     }
+  },
+  "20261201_182512_long_how-a-single-paint-fleck-hits-li": {
+    "updated_at": "2026-12-01T18:31:27Z",
+    "video_title": "How a Single Paint Fleck Hits Like a Grenade",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "video",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1685454576513237",
+      "url": "https://www.facebook.com/116752784845309/videos/1685454576513237"
+    }
   }
 }
