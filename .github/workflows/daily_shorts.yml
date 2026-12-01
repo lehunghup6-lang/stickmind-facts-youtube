@@ -1,4 +1,4 @@
-name: StickMind Facts — Auto Produce & Publish (5 Shorts 30-50s + 1 Long <=2m/Day)
+name: StickMind Facts — Auto Produce & Publish (5 Shorts 30-50s + 1 Long 3-5m/Day)
 
 on:
   workflow_dispatch:

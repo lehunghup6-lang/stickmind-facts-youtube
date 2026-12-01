@@ -342,10 +342,10 @@ async def _produce_async(job_dir: Path) -> dict[str, Any]:
     _write_wav(raw_wav, mix, SR)
 
     # STRICT DURATION GUARD:
-    # - Shorts max <= 50.0s (target 30-50s)
-    # - Long videos strictly <= 118.5s (HARD MAX 2 minutes!)
+    # - Shorts max <= 49.5s (target 26-50s)
+    # - Long videos max <= 305.0s (target 3-5 minutes!)
     # - Weekly Top 5 Compilation <= 315.0s (~2.5-5 min watch-time engine)
-    max_cap = 315.0 if fmt == "compilation" else (118.0 if fmt == "long" else 49.5)
+    max_cap = 315.0 if fmt == "compilation" else (305.0 if fmt == "long" else 49.5)
     tempo_factor = 1.0
     if total_dur > max_cap:
         tempo_factor = min(1.32, total_dur / (max_cap - 0.5))

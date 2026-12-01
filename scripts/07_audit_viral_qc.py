@@ -149,10 +149,10 @@ def run_audit(job_dir: Path) -> dict[str, Any]:
     # 2. Animation & Visual Richness (20 pts)
     u_poses = len({s.get("stickman_pose") for s in scenes})
     u_props = len({s.get("prop") for s in scenes})
-    min_sc = 8 if is_long else 5
-    min_div = 5 if is_long else 4
+    min_sc = 14 if fmt == "long" else (8 if is_long else 5)
+    min_div = 6 if fmt == "long" else (5 if is_long else 4)
     s2 = 12 if (len(scenes) >= min_sc and u_poses >= min_div and u_props >= min_div) else 7
-    s2 += 8 if vis_m.get("online_photos_used", 0) >= (2 if is_long else 1) else 5
+    s2 += 8 if vis_m.get("online_photos_used", 0) >= (3 if fmt == "long" else (2 if is_long else 1)) else 5
 
     # 3. Thumbnail & Cover CTR Readiness (15 pts)
     ch_words = len((script.get("cover_headline") or "").split())
@@ -168,9 +168,9 @@ def run_audit(job_dir: Path) -> dict[str, Any]:
 
     # 5. Retention & Engagement Loop (15 pts)
     if fmt == "compilation":
-        in_sweet_dur = 110.0 <= probe["duration_sec"] <= 300.0
+        in_sweet_dur = 110.0 <= probe["duration_sec"] <= 320.0
     elif fmt == "long":
-        in_sweet_dur = 80.0 <= probe["duration_sec"] <= 119.5
+        in_sweet_dur = 175.0 <= probe["duration_sec"] <= 305.0
     else:
         in_sweet_dur = 29.0 <= probe["duration_sec"] <= 50.5
     s5 = (5 if in_sweet_dur else 3) + (4 if 135 <= wpm <= 245 else 2)

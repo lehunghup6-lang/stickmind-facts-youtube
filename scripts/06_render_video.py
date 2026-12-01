@@ -513,7 +513,7 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
             "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
             "-i", "-",
             "-i", audio_m["master_audio"],
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20" if is_long else "19",
             "-pix_fmt", "yuv420p", "-r", str(FPS), "-vsync", "cfr",
             "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
             "-movflags", "+faststart", "-shortest",
@@ -523,9 +523,10 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
     )
     assert proc.stdin is not None
 
-    # On-twos (15fps) 2x AA sprite cache -> classic smooth 2D animation cadence + 4x faster CPU render!
+    # Sprite cadence cache: 15fps on Shorts, 10fps on 3-5m Longs (camera, subtitles & progress stay silky 30fps!)
     pip_cache: dict[str, Any] = {"key": None, "sprite": None}
     prop_cache: dict[str, Any] = {"key": None, "sprite": None}
+    pol_cache: dict[str, Any] = {"key": None, "img": None}
 
     def _paste_pip_cached(target: Image.Image, cx: float, gy: float, *, key_tag: tuple[Any, ...], **kw: Any) -> None:
         if pip_cache["key"] != key_tag:
@@ -541,9 +542,19 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
         lo, ax, ay = prop_cache["sprite"]
         target.paste(lo, (int(cx - ax), int(cy - ay)), lo)
 
+    def _get_pol_cached(sid: int, step: int, pol_src: Image.Image, scale_p: float) -> Image.Image:
+        k = (sid, step)
+        if pol_cache["key"] != k:
+            pw_s, ph_s = int(pol_src.width * scale_p), int(pol_src.height * scale_p)
+            pol_cache["img"] = pol_src.resize((pw_s, ph_s), Image.Resampling.BILINEAR)
+            pol_cache["key"] = k
+        return pol_cache["img"]
+
+    bumper_ray_col = _blend_rgb(theme.get("bg_top", (14, 18, 36)), WHITE, 0.08)
+
     for fi in range(total_frames):
         t = fi / FPS
-        anim_step = fi // 2  # 15fps character/prop animation cadence while camera, subtitles & progress run 30fps!
+        anim_step = (fi // 3) if is_long else (fi // 2)
         boil_tick = int(t * 8.0)
         lip = lip_env[fi] if fi < len(lip_env) else 0.0
 
@@ -589,7 +600,7 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                             (cx_b + math.cos(a0) * 1600, cy_b + math.sin(a0) * 1600),
                             (cx_b + math.cos(a1) * 1600, cy_b + math.sin(a1) * 1600),
                         ],
-                        fill=(255, 255, 255, 16),
+                        fill=bumper_ray_col,
                     )
                 pop_u = min(1.0, sc_t / 0.28)
                 rank_sz = int(190 + 60 * (1.0 - (1.0 - pop_u) ** 3))
@@ -597,7 +608,7 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                 rk_txt = (sc.get("prop_text") or "#5").upper()
                 rb = sd.textbbox((0, 0), rk_txt, font=f_rank)
                 rw, rh = rb[2] - rb[0], rb[3] - rb[1]
-                sd.text((cx_b - rw // 2, cy_b - rh // 2 - 32 + 10), rk_txt, font=f_rank, fill=(4, 7, 16, 220))
+                sd.text((cx_b - rw // 2, cy_b - rh // 2 - 32 + 10), rk_txt, font=f_rank, fill=(5, 8, 18))
                 sd.text((cx_b - rw // 2, cy_b - rh // 2 - 32), rk_txt, font=f_rank, fill=YELLOW, stroke_width=10, stroke_fill=(8, 12, 24))
 
                 ft_txt = (sc.get("fact_note") or sc.get("screen_label") or "").upper()[:44]
@@ -653,10 +664,9 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                         u = min(1.0, max(0.10, sc_t / 0.28))
                         ease = 1.0 - (1.0 - u) ** 3
                         scale_p = 0.88 + 0.12 * ease + 0.03 * (sc_t / sc_dur)
-                        pw_s, ph_s = int(pol.width * scale_p), int(pol.height * scale_p)
-                        pol_s = pol.resize((pw_s, ph_s), Image.Resampling.BILINEAR)
+                        pol_s = _get_pol_cached(sc["scene_id"], anim_step, pol, scale_p)
                         fy = int(math.sin(sc_t * 2.6) * 5.0)
-                        stage.paste(pol_s, (int(prop_x - pw_s // 2), int(prop_y - ph_s // 2 + fy)), pol_s)
+                        stage.paste(pol_s, (int(prop_x - pol_s.width // 2), int(prop_y - pol_s.height // 2 + fy)), pol_s)
                     else:
                         _paste_prop_cached(
                             stage, sc.get("prop", "lightbulb_idea"), prop_x, prop_y,

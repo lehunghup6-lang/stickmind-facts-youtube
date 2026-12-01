@@ -110,7 +110,7 @@ DAILY_SLOTS_5 = [
     },
 ]
 
-# Daily 16:9 Long-Form Animated Mini-Explainer Slot (<= 2 minutes max, target 85-115s!)
+# Daily 16:9 Long-Form Animated Deep-Dive Explainer Slot (3-5 minutes, target 180-295s!)
 # Placed at 18:00 UTC (13:00 EST / 18:00 UK / 01:00 VN) — prime US midday + UK/EU evening couch watching!
 DAILY_LONG_SLOT = {
     "slot": 6,
@@ -138,14 +138,14 @@ FORMAT_SPECS = {
     "long": {
         "width": 1920,
         "height": 1080,
-        "min_sec": 55.0,
-        "target_min_sec": 80.0,
-        "target_max_sec": 115.0,
-        "hard_max_sec": 119.5,  # Strictly <= 2 minutes (120.0s)!
-        "min_words": 235,
-        "max_words": 310,
-        "min_scenes": 9,
-        "max_scenes": 13,
+        "min_sec": 155.0,          # Hard QC floor (2m35s)
+        "target_min_sec": 180.0,   # Target 3-5 minutes (180-295s) for max YouTube Watch Time & RPM!
+        "target_max_sec": 295.0,
+        "hard_max_sec": 325.0,     # Hard cap 5m25s
+        "min_words": 560,
+        "max_words": 880,
+        "min_scenes": 18,
+        "max_scenes": 26,
     },
     "compilation": {
         "width": 1920,

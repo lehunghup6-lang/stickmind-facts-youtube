@@ -236,7 +236,7 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
     # 2) Prepare per-scene visuals (sleek Cinema Photo Card OR 2x Studio Cartoon Prop)
     fmt = script.get("format", "short")
     is_wide = fmt in ("long", "compilation")
-    max_online = 10 if fmt == "compilation" else (5 if fmt == "long" else 3)
+    max_online = 10 if fmt == "compilation" else (9 if fmt == "long" else 3)
     card_w, card_h = (660, 440) if is_wide else (820, 410)
     scene_visuals: dict[str, Any] = {}
     online_count = 0

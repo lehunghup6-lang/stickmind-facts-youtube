@@ -275,7 +275,7 @@ def run_publish(job_dir: Path, backend: str = "dry-run", mode: str = "scheduled"
 
     if notify:
         va = qc.get("viral_assessment", {})
-        badge = "16:9 TOP 5 COMPILATION" if fmt == "compilation" else ("16:9 LONG (<=2m)" if fmt == "long" else "9:16 SHORT (30-50s)")
+        badge = "16:9 TOP 5 COMPILATION" if fmt == "compilation" else ("16:9 LONG (3-5m)" if fmt == "long" else "9:16 SHORT (30-50s)")
         icon = "✅ AUTO-PUBLISHED" if uploaded_ok else ("⚠️ MANUAL FALLBACK" if err else "🧪 DRY-RUN READY")
         xp_cap = script.get("cross_platform_caption", "").strip()
         msg = (

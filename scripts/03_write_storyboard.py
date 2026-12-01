@@ -109,9 +109,14 @@ def _call_gemini_json(prompt: str) -> dict[str, Any]:
                     url,
                     json={
                         "contents": [{"parts": [{"text": prompt}]}],
-                        "generationConfig": {"temperature": 0.82, "topP": 0.92, "responseMimeType": "application/json"},
+                        "generationConfig": {
+                            "temperature": 0.82,
+                            "topP": 0.92,
+                            "maxOutputTokens": 8192,
+                            "responseMimeType": "application/json",
+                        },
                     },
-                    timeout=30,
+                    timeout=60,
                 )
                 if r.status_code == 200:
                     txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
@@ -208,14 +213,15 @@ def run_storyboard(slot: int = 1, fmt: str = "short") -> dict[str, Any]:
 
     if fmt == "long":
         format_brief = (
-            f"ONE punchy 16:9 Widescreen Mini-Explainer YouTube Video — STRICTLY 85 to 112 seconds "
-            f"(NEVER exceed 2 minutes! Strictly {spec['min_words']}-{spec['max_words']} total spoken words across 10-12 fast animated scenes, "
-            f"grouped into 3 clear Chapters: 'The Mystery', 'The Real Reason', 'The Wild Payoff').\n"
-            f"- 5-SECOND DOUBLE-BEAT HOOK: Scene 1 (`role='hook'`) MUST be a razor-sharp 8-12 word curiosity bomb (<= 3.2s) and Scene 2 (`role='hook_escalate'`) MUST cut in immediately with a 12-16 word twist/stakes escalation so the first 5-6 seconds deliver TWO rapid visual beats!\n"
-            f"- Include `online_photo` with a crisp `visual_query` on 4-5 key proof scenes so real public-domain photos appear beside our stickman.\n"
-            f"- Include a punchy `fact_note` (short 3-6 word sticky-note takeaway) for each scene to display on our widescreen comic chalkboard!"
+            f"ONE gripping, deep-dive 16:9 Widescreen Animated Explainer YouTube Video — STRICTLY 3 to 5 minutes "
+            f"(180 to 295 seconds! Strictly {spec['min_words']}-{spec['max_words']} total spoken words across 20-25 fast, richly paced animated scenes, "
+            f"grouped into 5 clear YouTube Chapters: 'The Hook', 'The Mystery', 'How It Actually Works', 'The Wild Twist', 'The Big Takeaway').\n"
+            f"- 5-SECOND DOUBLE-BEAT HOOK: Scene 1 (`role='hook'`) MUST be a razor-sharp 8-12 word curiosity bomb (<= 3.0s) and Scene 2 (`role='hook_escalate'`) MUST cut in immediately with a 12-16 word stakes/twist escalation so the opening 5-6 seconds hook viewers instantly!\n"
+            f"- HIGH-RETENTION 3-5 MIN STORY ARC: Do NOT pad with fluff! Give real concrete mechanisms, vivid analogies, surprising numbers, historical/scientific case studies, and mini chapter cliffhangers ('Wait—that's only half of it...') every ~40 seconds to keep viewers watching all the way to minute 4!\n"
+            f"- Include `online_photo` with a crisp, clean English `visual_query` on 6-9 key factual proof scenes (avoid medical scans/diagrams; prefer iconic landmarks, animals, astronauts, nature, objects, historical scenes) so real Cinema Photo Cards appear beside our stickman.\n"
+            f"- Include a punchy `fact_note` (short 3-6 word editorial takeaway) for each scene to display on our widescreen studio glass card!"
         )
-        scene_word_guide = "Scene 1: 8-12 words ONLY; Scene 2: 12-16 words; Scenes 3+: 20-28 natural spoken words per scene (10-12 scenes total -> 240-305 words)"
+        scene_word_guide = "Scene 1: 8-12 words ONLY; Scene 2: 12-16 words; Scenes 3-25: 28-38 rich, punchy spoken words per scene (20-25 scenes total -> 620-820 words -> 3.5-4.5 minutes!)"
         title_guide = "Curiosity-driven 16:9 YouTube title 36-68 chars (DO NOT include #Shorts)"
         hashtags_default = ["#FunFacts", "#WeirdScience", "#StickmanAnimation", "#Explained", "#StickMindFacts"]
     else:
@@ -340,15 +346,21 @@ RETURN STRICT JSON ONLY:
     raw = _call_gemini_json(prompt)
     scenes = _parse_scenes(raw)
     wc = sum(len(s["narration"].split()) for s in scenes)
-    if len(scenes) < spec["min_scenes"] or wc < spec["min_words"]:
+    max_expand_tries = 2 if fmt == "long" else 1
+    for attempt in range(max_expand_tries):
+        if len(scenes) >= spec["min_scenes"] and wc >= spec["min_words"]:
+            break
+        target_lo = spec["min_words"] + (60 if fmt == "long" else 12)
+        target_hi = spec["max_words"] - (40 if fmt == "long" else 5)
         print(
-            f"[03_script] Draft too short ({wc} words / {len(scenes)} scenes < {spec['min_words']}w / {spec['min_scenes']}s) -> expanding once...",
+            f"[03_script] Draft too short ({wc} words / {len(scenes)} scenes < {spec['min_words']}w / {spec['min_scenes']}s) -> expanding (pass {attempt + 1})...",
             flush=True,
         )
         expand_prompt = (
             prompt
-            + f"\n\nIMPORTANT LENGTH CORRECTION: Your previous draft was too short ({wc} words across {len(scenes)} scenes). "
-            f"You MUST output AT LEAST {spec['min_scenes']} scenes and {spec['min_words'] + 12} to {spec['max_words'] - 5} total spoken words across all scenes! Add concrete real-world examples/numbers and punchy stickman reactions."
+            + f"\n\nCRITICAL LENGTH CORRECTION (PASS {attempt + 1}): Your previous draft was TOO SHORT ({wc} words across {len(scenes)} scenes). "
+            f"You MUST output AT LEAST {spec['min_scenes'] + (2 if fmt == 'long' else 0)} scenes (up to {spec['max_scenes']}) and STRICTLY {target_lo} to {target_hi} total spoken words across all scenes! "
+            f"Deepen the explanation with step-by-step science/history mechanisms, real numbers, concrete everyday comparisons, surprising edge cases, and witty stickman reactions — keeping Scene 1 strictly <= 12 words."
         )
         try:
             raw2 = _call_gemini_json(expand_prompt)
@@ -357,7 +369,8 @@ RETURN STRICT JSON ONLY:
             if wc2 > wc or len(scenes2) > len(scenes):
                 raw, scenes, wc = raw2, scenes2, wc2
         except Exception as exc:
-            print(f"[03_script] Expand retry warn (keeping initial draft): {exc}", flush=True)
+            print(f"[03_script] Expand retry warn (keeping previous draft): {exc}", flush=True)
+            break
 
     if len(scenes) < spec["min_scenes"] - 1:
         raise ValueError(f"Storyboard produced only {len(scenes)} valid scenes for {fmt} (need >= {spec['min_scenes'] - 1}).")
