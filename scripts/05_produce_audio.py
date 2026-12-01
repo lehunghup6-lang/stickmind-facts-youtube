@@ -273,8 +273,8 @@ async def _produce_async(job_dir: Path) -> dict[str, Any]:
     voice = script.get("voice_id", "en-US-AndrewNeural")
     base_rate = script.get("voice_rate", "+8%" if is_wide else "+12%")
     pitch = script.get("voice_pitch", "+0Hz")
-    # Zero-dead-air 5s retention: 0.10s (3 frames) cover flash on Shorts -> narrator slams in IMMEDIATELY!
-    lead_in_sec = 0.18 if is_wide else 0.10
+    # 0.14s (4 frames) crisp uncropped Shock Thumbnail at 0:00 for easy phone thumbnail selection + zero dead air!
+    lead_in_sec = 0.18 if is_wide else 0.14
     gap_sec = 0.13 if is_wide else 0.10
 
     scene_timings, all_words, segments = [], [], []

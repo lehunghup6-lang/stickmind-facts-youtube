@@ -76,6 +76,11 @@ BAD_URL_TOKENS = (
     "book_cover",
     "stamp_",
     "seal_of_",
+    "infrared",
+    "reflectance",
+    "spectroscop",
+    "mineralogy",
+    "comparison",
 )
 
 

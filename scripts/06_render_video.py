@@ -254,11 +254,12 @@ def _draw_editorial_header(
             h_lines = [" ".join(hl_words[:mid]), " ".join(hl_words[mid:])]
         else:
             h_lines = [" ".join(hl_words)]
-        hy = 192 + y_off
+        hy = 186 + y_off
         last_bot = hy + 60
         for li, ln in enumerate(h_lines):
-            f_hk = _font("display", 78 if len(h_lines) == 1 else 68)
-            for sz in range(78 if len(h_lines) == 1 else 68, 44, -4):
+            start_sz = 68 if len(h_lines) == 1 else 58
+            f_hk = _font("display", start_sz)
+            for sz in range(start_sz, 38, -4):
                 cand = _font("display", sz)
                 if d.textbbox((0, 0), ln, font=cand)[2] <= 900:
                     f_hk = cand
@@ -268,8 +269,8 @@ def _draw_editorial_header(
             col = WHITE if li == 0 else YELLOW
             draw_soft_shadow_text(d, (w // 2 - lw // 2, hy), ln, f_hk, col, shadow_offset=6)
             last_bot = hy + bb[3]
-            hy += 78 if len(h_lines) == 2 else 88
-        d.rounded_rectangle([w // 2 - 42, last_bot + 16, w // 2 + 42, last_bot + 21], radius=3, fill=accent)
+            hy += (bb[3] - bb[1]) + 16
+        d.rounded_rectangle([w // 2 - 42, last_bot + 14, w // 2 + 42, last_bot + 19], radius=3, fill=accent)
     else:
         lbl = (screen_label or "").upper().strip()
         if lbl:
@@ -559,10 +560,14 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
         lip = lip_env[fi] if fi < len(lip_env) else 0.0
 
         if t < lead_in and lead_img is not None:
-            zf = 1.0 + 0.04 * (t / max(0.01, lead_in))
-            cw, ch = int(W / zf), int(H / zf)
-            x0, y0 = (W - cw) // 2, (H - ch) // 2
-            frame = lead_img.crop((x0, y0, x0 + cw, y0 + ch)).resize((W, H), Image.Resampling.BILINEAR)
+            # Hold frames 0..1 at exact 1.0x uncropped so phone thumbnail scrubber at 0:00 grabs the crisp Shock Cover!
+            if fi < 2:
+                frame = lead_img.copy()
+            else:
+                zf = 1.0 + 0.04 * (t / max(0.01, lead_in))
+                cw, ch = int(W / zf), int(H / zf)
+                x0, y0 = (W - cw) // 2, (H - ch) // 2
+                frame = lead_img.crop((x0, y0, x0 + cw, y0 + ch)).resize((W, H), Image.Resampling.BILINEAR)
         else:
             active_tm = next((tm for tm in timings if tm["start"] <= t <= tm["end"] + 0.02), timings[-1])
             sc = scene_map[active_tm["scene_id"]]
