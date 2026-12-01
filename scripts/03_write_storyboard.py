@@ -96,13 +96,18 @@ def _fetch_article_context(url: str) -> str:
         return ""
 
 
-def _call_gemini_json(prompt: str) -> dict[str, Any]:
+def _call_gemini_json(prompt: str, prefer_full: bool = False) -> dict[str, Any]:
     keys = load_gemini_keys()
     if not keys:
         raise RuntimeError("No Gemini API keys configured.")
+    # For 3-5 min Long explainers (20-25 scenes), try full Flash models BEFORE Lite models so output never truncates short!
+    if prefer_full:
+        models_order = sorted(GEMINI_MODELS, key=lambda m: (1 if "lite" in m.lower() else 0))
+    else:
+        models_order = list(GEMINI_MODELS)
     last_err = ""
     for kid, api_key in keys:
-        for model in GEMINI_MODELS:
+        for model in models_order:
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
             try:
                 r = requests.post(
@@ -116,7 +121,7 @@ def _call_gemini_json(prompt: str) -> dict[str, Any]:
                             "responseMimeType": "application/json",
                         },
                     },
-                    timeout=60,
+                    timeout=90 if prefer_full else 60,
                 )
                 if r.status_code == 200:
                     txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
@@ -343,34 +348,73 @@ RETURN STRICT JSON ONLY:
             )
         return out
 
-    raw = _call_gemini_json(prompt)
+    is_long = (fmt == "long")
+    raw = _call_gemini_json(prompt, prefer_full=is_long)
     scenes = _parse_scenes(raw)
     wc = sum(len(s["narration"].split()) for s in scenes)
-    max_expand_tries = 2 if fmt == "long" else 1
-    for attempt in range(max_expand_tries):
-        if len(scenes) >= spec["min_scenes"] and wc >= spec["min_words"]:
-            break
-        target_lo = spec["min_words"] + (60 if fmt == "long" else 12)
-        target_hi = spec["max_words"] - (40 if fmt == "long" else 5)
+
+    if is_long and (len(scenes) < spec["min_scenes"] or wc < spec["min_words"]):
+        # Smart Part-2 Continuation Append: instead of throwing away a good 13-15 scene draft on Lite models,
+        # keep Scenes 1..(N-1) and ask Gemini to write ONLY the remaining deep-dive scenes (Chapters 4-5) to hit 3-5m!
+        for cont_pass in range(2):
+            if len(scenes) >= spec["min_scenes"] and wc >= spec["min_words"]:
+                break
+            words_needed = max(160, (spec["min_words"] + 90) - wc)
+            scenes_needed = max(6, min(spec["max_scenes"] - len(scenes) + 1, 10))
+            kept = scenes[:-1] if len(scenes) >= 6 else scenes
+            kept_summary = "\n".join(f"- Scene {s['scene_id']} ({s['chapter']}): {s['narration']}" for s in kept[-6:])
+            print(
+                f"[03_script] Long draft at {wc}w / {len(scenes)} scenes (< {spec['min_words']}w / {spec['min_scenes']}s) -> appending Part 2 continuation (pass {cont_pass + 1})...",
+                flush=True,
+            )
+            cont_prompt = (
+                f"You are continuing an American English stickman-cartoon deep-dive YouTube video for \"{CHANNEL_NAME}\" on: {item['title']}.\n"
+                f"Here are the most recent scenes already written:\n{kept_summary}\n\n"
+                f"TASK: Write the NEXT {scenes_needed} scenes (~{words_needed} to {words_needed + 110} NEW spoken words total, ~30-38 words per scene) "
+                f"to seamlessly continue from the last scene above into Chapters 'The Wild Twist' and 'The Big Takeaway', ending on a strong standalone closing punchline (NEVER repeat Scene 1, NEVER trail off with '...').\n"
+                f"Use exact ENUMS:\n"
+                f"- stickman_pose: {json.dumps(ALLOWED_POSES)}\n"
+                f"- expression: {json.dumps(ALLOWED_EXPRESSIONS)}\n"
+                f"- secondary_character: [\"none\", \"crowd\", \"skeptic\", \"scientist\", \"tiny_animal\"]\n"
+                f"- prop: {json.dumps(ALLOWED_PROPS)}\n"
+                f"- camera: {json.dumps(ALLOWED_CAMERAS)}\n"
+                f"- sfx: {json.dumps(ALLOWED_SFX)}\n\n"
+                f"RETURN STRICT JSON ONLY:\n{{\"scenes\": [{{ \"chapter\": \"The Wild Twist\", \"role\": \"twist | proof | deeper_fact | payoff\", \"narration\": \"30-38 natural spoken words\", \"screen_label\": \"2-4 WORD HEADER\", \"fact_note\": \"3-6 word takeaway\", \"visual_mode\": \"cartoon_prop | online_photo\", \"visual_query\": \"optional 2-4 word clean photo query\", \"stickman_pose\": \"...\", \"expression\": \"...\", \"secondary_character\": \"none\", \"prop\": \"...\", \"prop_text\": \"1-3 words\", \"camera\": \"...\", \"sfx\": \"...\", \"speech_bubble\": \"\" }}]}}"
+            )
+            try:
+                raw_c = _call_gemini_json(cont_prompt, prefer_full=True)
+                extra = _parse_scenes(raw_c)
+                if extra:
+                    # Drop forced 'hook' role on appended scenes & renumber cleanly
+                    merged = kept + extra
+                    for new_idx, sc in enumerate(merged[: spec["max_scenes"]], start=1):
+                        sc["scene_id"] = new_idx
+                        if new_idx > 2 and sc.get("role") in ("hook", "hook_escalate"):
+                            sc["role"] = "deeper_fact" if new_idx < len(merged) else "payoff"
+                    scenes = merged[: spec["max_scenes"]]
+                    wc = sum(len(s["narration"].split()) for s in scenes)
+                    print(f"[03_script] Appended {len(extra)} scenes -> now {wc} words / {len(scenes)} scenes!", flush=True)
+            except Exception as exc:
+                print(f"[03_script] Continuation warn: {exc}", flush=True)
+                break
+    elif (not is_long) and (len(scenes) < spec["min_scenes"] or wc < spec["min_words"]):
         print(
-            f"[03_script] Draft too short ({wc} words / {len(scenes)} scenes < {spec['min_words']}w / {spec['min_scenes']}s) -> expanding (pass {attempt + 1})...",
+            f"[03_script] Draft too short ({wc} words / {len(scenes)} scenes < {spec['min_words']}w / {spec['min_scenes']}s) -> expanding once...",
             flush=True,
         )
         expand_prompt = (
             prompt
-            + f"\n\nCRITICAL LENGTH CORRECTION (PASS {attempt + 1}): Your previous draft was TOO SHORT ({wc} words across {len(scenes)} scenes). "
-            f"You MUST output AT LEAST {spec['min_scenes'] + (2 if fmt == 'long' else 0)} scenes (up to {spec['max_scenes']}) and STRICTLY {target_lo} to {target_hi} total spoken words across all scenes! "
-            f"Deepen the explanation with step-by-step science/history mechanisms, real numbers, concrete everyday comparisons, surprising edge cases, and witty stickman reactions — keeping Scene 1 strictly <= 12 words."
+            + f"\n\nCRITICAL LENGTH CORRECTION: Your previous draft was TOO SHORT ({wc} words across {len(scenes)} scenes). "
+            f"You MUST output AT LEAST {spec['min_scenes']} scenes and STRICTLY {spec['min_words'] + 12} to {spec['max_words'] - 5} total spoken words across all scenes!"
         )
         try:
-            raw2 = _call_gemini_json(expand_prompt)
+            raw2 = _call_gemini_json(expand_prompt, prefer_full=False)
             scenes2 = _parse_scenes(raw2)
             wc2 = sum(len(s["narration"].split()) for s in scenes2)
             if wc2 > wc or len(scenes2) > len(scenes):
                 raw, scenes, wc = raw2, scenes2, wc2
         except Exception as exc:
             print(f"[03_script] Expand retry warn (keeping previous draft): {exc}", flush=True)
-            break
 
     def _ending_repeat_reason(sc_list: list[dict[str, Any]]) -> str:
         if len(sc_list) < 2:
@@ -402,10 +446,11 @@ RETURN STRICT JSON ONLY:
             f"Make the final scene a brand-new, complete, witty closing sentence ending cleanly with '.' or '!'."
         )
         try:
-            raw_fix = _call_gemini_json(fix_prompt)
+            raw_fix = _call_gemini_json(fix_prompt, prefer_full=is_long)
             scenes_fix = _parse_scenes(raw_fix)
-            if len(scenes_fix) >= spec["min_scenes"] - 1 and not _ending_repeat_reason(scenes_fix):
-                raw, scenes = raw_fix, scenes_fix
+            wc_fix = sum(len(s["narration"].split()) for s in scenes_fix)
+            if len(scenes_fix) >= spec["min_scenes"] - 1 and wc_fix >= max(spec["min_words"] - 80, wc - 120) and not _ending_repeat_reason(scenes_fix):
+                raw, scenes, wc = raw_fix, scenes_fix, wc_fix
         except Exception as exc:
             print(f"[03_script] Ending fix retry warn: {exc}", flush=True)
 

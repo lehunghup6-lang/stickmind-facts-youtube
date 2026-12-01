@@ -144,7 +144,7 @@ FORMAT_SPECS = {
         "hard_max_sec": 325.0,     # Hard cap 5m25s
         "min_words": 560,
         "max_words": 880,
-        "min_scenes": 18,
+        "min_scenes": 15,
         "max_scenes": 26,
     },
     "compilation": {
