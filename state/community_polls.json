@@ -161,5 +161,28 @@
     "fb_posted": false,
     "quiz_card_path": "state/quiz_cards/poll_0008.png",
     "scheduled_for": "2026-12-07T20:00:00+07:00"
+  },
+  {
+    "id": "poll_0009",
+    "created_at": "2026-12-01T12:03:00Z",
+    "pillar": "brain_body",
+    "source_title": "Drinking Ice Water Too Fast Can Tear Your Arteries #Shorts",
+    "related_url": "https://youtube.com/shorts/fnb5ybtwJTo",
+    "question": "Chugging freezing ice water on a scorching hot day can actually cause what unexpected injury inside your body?",
+    "options": [
+      "It temporarily ruptures your stomach lining",
+      "It can spasm and tear your esophagus",
+      "It freezes the saliva glands shut",
+      "It causes micro-tears in major arteries"
+    ],
+    "correct_index": 1,
+    "correct_option": "It can spasm and tear your esophagus",
+    "answer_reveal_comment": "Ice-cold liquid can shock the esophagus, causing it to go into a violent spasm and potentially tear! Check out our Short for the full breakdown.\n🎬 Watch the animated story: https://youtube.com/shorts/fnb5ybtwJTo",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0009.png",
+    "fb_post_id": "116752784845309_962755840249328",
+    "fb_post_url": "https://www.facebook.com/116752784845309_962755840249328",
+    "fb_posted_at": "2026-12-01T12:03:05Z"
   }
 ]

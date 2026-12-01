@@ -1,118 +1,118 @@
 {
-  "updated_at": "2026-11-30T12:15:49Z",
+  "updated_at": "2026-12-01T12:01:25Z",
   "channel_snapshot": {
     "channel_id": "UC1lLqs297A1j1wnriP8rF9Q",
-    "synced_at": "2026-11-30T12:15:49Z",
+    "synced_at": "2026-12-01T12:01:25Z",
     "title": "StickMind Facts",
     "subscribers": 61,
-    "total_views": 1549,
-    "video_count": 9
+    "total_views": 2481,
+    "video_count": 15
   },
-  "videos_tracked": 10,
-  "videos_synced_live": 10,
+  "videos_tracked": 16,
+  "videos_synced_live": 16,
   "optimizer_mode": "exploit_70_explore_30",
   "top_hooks": [
     {
       "id": "secret_blueprint",
-      "videos": 2,
-      "total_views": 1278,
-      "avg_views": 639.0,
-      "total_likes": 18,
+      "videos": 3,
+      "total_views": 2306,
+      "avg_views": 768.7,
+      "total_likes": 33,
       "total_comments": 1,
       "avg_qc": 100.0,
-      "composite_score": 944.0
+      "composite_score": 1113.67
     },
     {
       "id": "shocking_number",
-      "videos": 1,
-      "total_views": 289,
-      "avg_views": 289.0,
-      "total_likes": 11,
+      "videos": 2,
+      "total_views": 1394,
+      "avg_views": 697.0,
+      "total_likes": 19,
       "total_comments": 1,
-      "avg_qc": 100.0,
-      "composite_score": 674.0
+      "avg_qc": 98.5,
+      "composite_score": 1013.75
     },
     {
       "id": "what_if_disaster",
-      "videos": 1,
-      "total_views": 229,
-      "avg_views": 229.0,
-      "total_likes": 2,
+      "videos": 2,
+      "total_views": 507,
+      "avg_views": 253.5,
+      "total_likes": 5,
       "total_comments": 0,
-      "avg_qc": 97.0,
-      "composite_score": 327.5
+      "avg_qc": 97.5,
+      "composite_score": 364.75
     },
     {
       "id": "time_capsule_moment",
       "videos": 2,
-      "total_views": 257,
-      "avg_views": 128.5,
+      "total_views": 288,
+      "avg_views": 144.0,
       "total_likes": 4,
       "total_comments": 0,
       "avg_qc": 96.0,
-      "composite_score": 226.5
+      "composite_score": 242.0
     },
     {
       "id": "you_were_lied_to",
-      "videos": 1,
-      "total_views": 4,
-      "avg_views": 4.0,
-      "total_likes": 0,
+      "videos": 2,
+      "total_views": 207,
+      "avg_views": 103.5,
+      "total_likes": 5,
       "total_comments": 0,
-      "avg_qc": 96.0,
-      "composite_score": 52.0
+      "avg_qc": 98.0,
+      "composite_score": 215.0
     },
     {
-      "id": "nature_cheat_code",
+      "id": "weekly_countdown_top5",
       "videos": 1,
-      "total_views": 0,
-      "avg_views": 0.0,
+      "total_views": 2,
+      "avg_views": 2.0,
       "total_likes": 0,
       "total_comments": 0,
-      "avg_qc": 97.0,
-      "composite_score": 48.5
+      "avg_qc": 100.0,
+      "composite_score": 52.0
     }
   ],
   "top_voices": [
     {
       "id": "en-US-GuyNeural",
-      "videos": 1,
-      "total_views": 1235,
-      "avg_views": 1235.0,
-      "total_likes": 17,
+      "videos": 3,
+      "total_views": 2539,
+      "avg_views": 846.3,
+      "total_likes": 28,
       "total_comments": 1,
-      "avg_qc": 100.0,
-      "composite_score": 1770.0
+      "avg_qc": 98.3,
+      "composite_score": 1148.83
     },
     {
       "id": "en-US-AndrewNeural",
-      "videos": 3,
-      "total_views": 545,
-      "avg_views": 181.7,
-      "total_likes": 15,
+      "videos": 6,
+      "total_views": 1833,
+      "avg_views": 305.5,
+      "total_likes": 35,
       "total_comments": 1,
-      "avg_qc": 97.0,
-      "composite_score": 375.17
+      "avg_qc": 98.5,
+      "composite_score": 510.58
     },
     {
       "id": "en-US-ChristopherNeural",
-      "videos": 1,
-      "total_views": 229,
-      "avg_views": 229.0,
+      "videos": 2,
+      "total_views": 278,
+      "avg_views": 139.0,
       "total_likes": 2,
       "total_comments": 0,
-      "avg_qc": 97.0,
-      "composite_score": 327.5
+      "avg_qc": 96.0,
+      "composite_score": 212.0
     },
     {
       "id": "en-GB-RyanNeural",
       "videos": 2,
-      "total_views": 43,
-      "avg_views": 21.5,
+      "total_views": 50,
+      "avg_views": 25.0,
       "total_likes": 1,
       "total_comments": 0,
       "avg_qc": 98.5,
-      "composite_score": 83.25
+      "composite_score": 86.75
     },
     {
       "id": "en-US-BrianNeural",
@@ -128,75 +128,85 @@
   "top_pillars": [
     {
       "id": "brain_body",
-      "videos": 2,
-      "total_views": 1524,
-      "avg_views": 762.0,
-      "total_likes": 28,
+      "videos": 3,
+      "total_views": 1762,
+      "avg_views": 587.3,
+      "total_likes": 33,
       "total_comments": 2,
       "avg_qc": 100.0,
-      "composite_score": 1222.0
+      "composite_score": 952.33
+    },
+    {
+      "id": "history",
+      "videos": 3,
+      "total_views": 1069,
+      "avg_views": 356.3,
+      "total_likes": 16,
+      "total_comments": 0,
+      "avg_qc": 99.0,
+      "composite_score": 539.17
     },
     {
       "id": "animals",
       "videos": 1,
-      "total_views": 256,
-      "avg_views": 256.0,
+      "total_views": 287,
+      "avg_views": 287.0,
       "total_likes": 4,
       "total_comments": 0,
       "avg_qc": 96.0,
-      "composite_score": 404.0
+      "composite_score": 435.0
     },
     {
       "id": "mysteries",
-      "videos": 2,
-      "total_views": 305,
-      "avg_views": 152.5,
-      "total_likes": 6,
+      "videos": 5,
+      "total_views": 1427,
+      "avg_views": 285.4,
+      "total_likes": 14,
       "total_comments": 0,
-      "avg_qc": 97.0,
-      "composite_score": 276.0
-    },
-    {
-      "id": "history",
-      "videos": 2,
-      "total_views": 43,
-      "avg_views": 21.5,
-      "total_likes": 1,
-      "total_comments": 0,
-      "avg_qc": 98.5,
-      "composite_score": 83.25
+      "avg_qc": 97.2,
+      "composite_score": 404.0
     },
     {
       "id": "science",
-      "videos": 3,
-      "total_views": 5,
-      "avg_views": 1.7,
-      "total_likes": 0,
+      "videos": 4,
+      "total_views": 235,
+      "avg_views": 58.8,
+      "total_likes": 3,
       "total_comments": 0,
-      "avg_qc": 95.7,
-      "composite_score": 49.5
+      "avg_qc": 96.2,
+      "composite_score": 125.62
     }
   ],
   "format_breakdown": [
     {
       "id": "short",
-      "videos": 9,
-      "total_views": 2133,
-      "avg_views": 237.0,
-      "total_likes": 39,
+      "videos": 13,
+      "total_views": 4777,
+      "avg_views": 367.5,
+      "total_likes": 70,
       "total_comments": 2,
-      "avg_qc": 97.7,
-      "composite_score": 407.5
+      "avg_qc": 98.0,
+      "composite_score": 560.31
+    },
+    {
+      "id": "compilation",
+      "videos": 1,
+      "total_views": 2,
+      "avg_views": 2.0,
+      "total_likes": 0,
+      "total_comments": 0,
+      "avg_qc": 100.0,
+      "composite_score": 52.0
     },
     {
       "id": "long",
-      "videos": 1,
-      "total_views": 0,
-      "avg_views": 0.0,
+      "videos": 2,
+      "total_views": 1,
+      "avg_views": 0.5,
       "total_likes": 0,
       "total_comments": 0,
       "avg_qc": 95.0,
-      "composite_score": 47.5
+      "composite_score": 48.0
     }
   ],
   "top_videos": [
@@ -209,10 +219,38 @@
       "hook_id": "secret_blueprint",
       "voice_id": "en-US-GuyNeural",
       "title": "Why You Can't Hum While Pinching Your Nose #Shorts",
-      "views": 1235,
+      "views": 1237,
       "likes": 17,
       "comments": 1,
       "viral_qc_score": 100
+    },
+    {
+      "job_id": "20261130_200105_s3_the-lawyer-who-was-fined-for-pur",
+      "youtube_video_id": "rR_LGyidBJ0",
+      "youtube_url": "https://youtube.com/shorts/rR_LGyidBJ0",
+      "format": "short",
+      "pillar": "history",
+      "hook_id": "secret_blueprint",
+      "voice_id": "en-US-AndrewNeural",
+      "title": "The Lawyer Who Was Fined For Pure Sarcasm #Shorts",
+      "views": 1019,
+      "likes": 15,
+      "comments": 0,
+      "viral_qc_score": 100
+    },
+    {
+      "job_id": "20261130_230132_s4_why-this-us-airport-has-two-grav",
+      "youtube_video_id": "LXGdu8VjA0s",
+      "youtube_url": "https://youtube.com/shorts/LXGdu8VjA0s",
+      "format": "short",
+      "pillar": "mysteries",
+      "hook_id": "shocking_number",
+      "voice_id": "en-US-GuyNeural",
+      "title": "Why This US Airport Has Two Graves in the Runway #Shorts",
+      "views": 1072,
+      "likes": 8,
+      "comments": 0,
+      "viral_qc_score": 97
     },
     {
       "job_id": "20261129_090328_s1_why-you-jerk-awake-while-sleepin",
@@ -223,7 +261,7 @@
       "hook_id": "shocking_number",
       "voice_id": "en-US-AndrewNeural",
       "title": "Why You Jerk Awake While Sleeping #Shorts",
-      "views": 289,
+      "views": 322,
       "likes": 11,
       "comments": 1,
       "viral_qc_score": 100
@@ -237,10 +275,24 @@
       "hook_id": "time_capsule_moment",
       "voice_id": "en-US-AndrewNeural",
       "title": "Why Wombats Are Nature's Only Bricklayers #Shorts",
-      "views": 256,
+      "views": 287,
       "likes": 4,
       "comments": 0,
       "viral_qc_score": 96
+    },
+    {
+      "job_id": "20261130_121808_s1_why-you-forget-everything-when-y",
+      "youtube_video_id": "sEFbJuQOmpQ",
+      "youtube_url": "https://youtube.com/shorts/sEFbJuQOmpQ",
+      "format": "short",
+      "pillar": "brain_body",
+      "hook_id": "you_were_lied_to",
+      "voice_id": "en-US-AndrewNeural",
+      "title": "Why You Forget Everything When You Walk Through A Door #Shorts",
+      "views": 203,
+      "likes": 5,
+      "comments": 0,
+      "viral_qc_score": 100
     },
     {
       "job_id": "20261129_090940_s4_why-are-there-two-graves-directl",
@@ -251,10 +303,24 @@
       "hook_id": "what_if_disaster",
       "voice_id": "en-US-ChristopherNeural",
       "title": "Why Are There Two Graves Directly Inside This Busy Airport Runway? #Shorts",
-      "views": 229,
+      "views": 277,
       "likes": 2,
       "comments": 0,
       "viral_qc_score": 97
+    },
+    {
+      "job_id": "20261130_160128_s2_why-this-pitch-black-flood-water",
+      "youtube_video_id": "qcyLo0qeMLY",
+      "youtube_url": "https://youtube.com/shorts/qcyLo0qeMLY",
+      "format": "short",
+      "pillar": "science",
+      "hook_id": "what_if_disaster",
+      "voice_id": "en-US-GuyNeural",
+      "title": "Why This Pitch-Black Flood Water is Terrifying #Shorts",
+      "views": 230,
+      "likes": 3,
+      "comments": 0,
+      "viral_qc_score": 98
     },
     {
       "job_id": "20261129_050304_s4_why-silence-can-make-you-halluci",
@@ -265,7 +331,7 @@
       "hook_id": "",
       "voice_id": "",
       "title": "Why Silence Can Make You Hallucinate #Shorts",
-      "views": 76,
+      "views": 75,
       "likes": 4,
       "comments": 0,
       "viral_qc_score": 97
@@ -279,66 +345,10 @@
       "hook_id": "secret_blueprint",
       "voice_id": "en-GB-RyanNeural",
       "title": "The Secret Reason Men Ignore You While Multitasking #Shorts",
-      "views": 43,
+      "views": 50,
       "likes": 1,
       "comments": 0,
       "viral_qc_score": 100
-    },
-    {
-      "job_id": "20261129_090501_s2_the-dam-that-literally-slowed-do",
-      "youtube_video_id": "_Ob6Yj40FZU",
-      "youtube_url": "https://youtube.com/shorts/_Ob6Yj40FZU",
-      "format": "short",
-      "pillar": "science",
-      "hook_id": "you_were_lied_to",
-      "voice_id": "en-US-BrianNeural",
-      "title": "The Dam That Literally Slowed Down Earth's Rotation #Shorts",
-      "views": 4,
-      "likes": 0,
-      "comments": 0,
-      "viral_qc_score": 96
-    },
-    {
-      "job_id": "20261129_045812_s2_how-one-dam-actually-slowed-down",
-      "youtube_video_id": "rEzcuZDrigg",
-      "youtube_url": "https://youtube.com/shorts/rEzcuZDrigg",
-      "format": "short",
-      "pillar": "science",
-      "hook_id": "time_capsule_moment",
-      "voice_id": "en-US-BrianNeural",
-      "title": "How One Dam Actually Slowed Down Earth's Rotation #Shorts",
-      "views": 1,
-      "likes": 0,
-      "comments": 0,
-      "viral_qc_score": 96
-    },
-    {
-      "job_id": "20261129_050042_s3_the-time-australia-lost-a-war-to",
-      "youtube_video_id": "JGxUolB8uQ4",
-      "youtube_url": "https://youtube.com/shorts/JGxUolB8uQ4",
-      "format": "short",
-      "pillar": "history",
-      "hook_id": "nature_cheat_code",
-      "voice_id": "en-GB-RyanNeural",
-      "title": "The Time Australia Lost a War to Emus #Shorts",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "viral_qc_score": 97
-    },
-    {
-      "job_id": "20261129_043917_long_how-skyscraper-infinity-pools-su",
-      "youtube_video_id": "IulJ-qXug-A",
-      "youtube_url": "https://youtu.be/IulJ-qXug-A",
-      "format": "long",
-      "pillar": "science",
-      "hook_id": "absurd_contradiction",
-      "voice_id": "en-US-AndrewNeural",
-      "title": "How Skyscraper Infinity Pools Survive Earthquakes & Fires",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "viral_qc_score": 95
     }
   ]
 }

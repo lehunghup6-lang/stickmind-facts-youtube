@@ -257,5 +257,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7714103793813751860"
     }
+  },
+  "20261201_120131_s1_drinking-ice-water-too-fast-can": {
+    "updated_at": "2026-12-01T12:02:59Z",
+    "video_title": "Drinking Ice Water Too Fast Can Tear Your Arteries #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1107009115705850",
+      "post_id": "962755723582673",
+      "url": "https://www.facebook.com/reel/1107009115705850"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7714304834530478100"
+    }
   }
 }
