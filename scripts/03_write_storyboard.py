@@ -232,7 +232,7 @@ def run_storyboard(slot: int = 1, fmt: str = "short") -> dict[str, Any]:
             f"    * Scene 1 (`role='hook'`): STRICTLY 7 to 11 words (2.0-2.8 seconds MAX!). Instant scroll-stopper using 'You/Your', an impossible contradiction, a 2-second physical test, or a jaw-dropping number in the FIRST 5 WORDS! NEVER start with 'Here's how', 'Scientists discovered', 'For decades', 'Today', 'In this video', or 'Did you know'.\n"
             f"    * Scene 2 (`role='hook_escalate'`): STRICTLY 10 to 14 words (2.4-3.0 seconds) — immediately widens the curiosity gap ('Wait—it gets weirder...', 'And no, it is NOT what you think...') with a totally different pose & visual/photo!\n"
             f"- Include `online_photo` with a crisp `visual_query` on 2-3 factual proof scenes (ideally putting one right on Scene 2 or 3 for instant visual proof inside 5 seconds!).\n"
-            f"- SEAMLESS INFINITE LOOP (Retention Multiplier!): Craft the final scene's last words so they flow smoothly back into Scene 1's opening clause when the Short loops (e.g. ending with '...and that is why' -> looping cleanly into Scene 1!), while placing your comment-bait question in `comment_bait` and `pinned_comment`!"
+            f"- CLEAN PUNCHY ENDING (NO REPEATS / NO FAKE LOOPS!): End the final scene (`role='payoff'`) with ONE complete, memorable punchline, twist takeaway, or witty mic-drop sentence ending in `.` or `!`. NEVER repeat or copy Scene 1's opening sentence at the end, NEVER write a 'loop' scene or put 'LOOP' / 'ENDLESS LOOP' / 'AGAIN!' on screen, and NEVER leave the last sentence cut off mid-thought (no trailing '...', 'which is why', 'because', or 'remember that...'). Place your engagement question in `comment_bait` and `pinned_comment`!"
         )
         scene_word_guide = "Scene 1: 7-11 words MAX; Scene 2: 10-14 words; Scenes 3-8: 15-21 natural spoken words per scene (7-8 scenes total -> 105-140 words)"
         title_guide = "Punchy curiosity English Short title 32-64 chars (DO NOT include #Shorts; pipeline appends it)"
@@ -257,7 +257,7 @@ STRICT ANTI-AI & 5-SECOND RETENTION RULES:
 2. BANNED OPENING & AI PHRASES: NEVER use "delve", "tapestry", "unravel", "testament", "embark", "realm", "buckle up", "picture this", "did you know", "ever wondered", "have you ever", "let's dive in", "fascinating world", "in conclusion". NEVER start Scene 1 with passive openers like "Here's how", "For decades", "Scientists discovered", "Today", or "In this video".
 3. 5-SECOND DOUBLE-BEAT HOOK: Scene 1 (`role="hook"`) MUST be <= 11 words (<= 2.8 seconds) hitting an immediate curiosity bomb in the first 5 words, with `camera="zoom_punch"` and `sfx="boom"` or `"gasp"`. Scene 2 (`role="hook_escalate"`) MUST cut in at ~2.5s (10-14 words) with a new pose/prop/photo to lock in 5-second retention!
 4. Keep every single scene moving visually with distinct poses, expressions, props, and real-world numbers/comparisons.
-5. Final scene ends on a memorable payoff (and seamless loop back into Scene 1 on Shorts).
+5. Final scene MUST end on a fresh, complete, memorable punchline sentence (NEVER repeat Scene 1's line, NEVER add a loop scene, NEVER trail off unfinished with '...').
 6. 100% YouTube Advertiser-Safe.
 
 ENUMS (exact values only):
@@ -281,8 +281,8 @@ RETURN STRICT JSON ONLY:
   "tags": ["10-14 lowercase English YouTube search tags"],
   "scenes": [
     {{
-      "chapter": "Short chapter title e.g. 'The Mystery' (group scenes into 3 chapters for long format)",
-      "role": "hook | hook_escalate | setup | context | twist | proof | visual_gag | deeper_fact | payoff | loop_cta",
+      "chapter": "Short chapter title e.g. 'The Mystery' (group scenes into 5 chapters for long format)",
+      "role": "hook | hook_escalate | setup | context | twist | proof | visual_gag | deeper_fact | payoff",
       "narration": "{scene_word_guide}",
       "screen_label": "2-4 WORD COMIC HEADER",
       "fact_note": "Short 3-6 word sticky-note fact callout (used on 16:9 widescreen chalkboard)",
@@ -371,6 +371,53 @@ RETURN STRICT JSON ONLY:
         except Exception as exc:
             print(f"[03_script] Expand retry warn (keeping previous draft): {exc}", flush=True)
             break
+
+    def _ending_repeat_reason(sc_list: list[dict[str, Any]]) -> str:
+        if len(sc_list) < 2:
+            return ""
+        first_w = set(re.findall(r"[a-z0-9]{3,}", sc_list[0]["narration"].lower()))
+        last_sc = sc_list[-1]
+        last_n = last_sc["narration"].strip()
+        last_w = set(re.findall(r"[a-z0-9]{3,}", last_n.lower()))
+        if first_w and last_w:
+            overlap = len(first_w & last_w) / max(1, min(len(first_w), len(last_w)))
+            if overlap >= 0.55:
+                return f"final scene repeats Scene 1 ({overlap:.0%} overlap)"
+        if "LOOP" in (last_sc.get("screen_label", "") + " " + last_sc.get("prop_text", "")).upper():
+            return "fake LOOP screen label detected"
+        if re.search(r"(\.\.\.|…|\b(?:which is why|that is why|that's why|because|can|remember that)\W*)$", last_n, re.I):
+            return f"unfinished cliffhanger ending: '{last_n[-32:]}'"
+        # Also catch penultimate scene trailing off into a repeated final scene
+        if len(sc_list) >= 3 and re.search(r"(\.\.\.|…)$", sc_list[-2]["narration"].strip()):
+            return "penultimate scene trails off with '...'"
+        return ""
+
+    bad_end = _ending_repeat_reason(scenes)
+    if bad_end:
+        print(f"[03_script] Ending guard triggered ({bad_end}) -> regenerating clean standalone ending...", flush=True)
+        fix_prompt = (
+            prompt
+            + f"\n\nCRITICAL ENDING FIX: Your previous draft failed validation because: {bad_end}. "
+            f"Do NOT repeat Scene 1 at the end, do NOT write 'LOOP' or 'ENDLESS LOOP', and do NOT leave ANY sentence unfinished with '...' or 'which is why'! "
+            f"Make the final scene a brand-new, complete, witty closing sentence ending cleanly with '.' or '!'."
+        )
+        try:
+            raw_fix = _call_gemini_json(fix_prompt)
+            scenes_fix = _parse_scenes(raw_fix)
+            if len(scenes_fix) >= spec["min_scenes"] - 1 and not _ending_repeat_reason(scenes_fix):
+                raw, scenes = raw_fix, scenes_fix
+        except Exception as exc:
+            print(f"[03_script] Ending fix retry warn: {exc}", flush=True)
+
+    # Hard deterministic fallback: if final scene STILL duplicates Scene 1, drop it & renumber cleanly
+    if len(scenes) > spec["min_scenes"]:
+        first_w = set(re.findall(r"[a-z0-9]{3,}", scenes[0]["narration"].lower()))
+        last_w = set(re.findall(r"[a-z0-9]{3,}", scenes[-1]["narration"].lower()))
+        if first_w and last_w and (len(first_w & last_w) / max(1, min(len(first_w), len(last_w)))) >= 0.60:
+            print("[03_script] Stripping duplicate Scene-1 echo from final scene!", flush=True)
+            scenes = scenes[:-1]
+            scenes[-1]["role"] = "payoff"
+            scenes[-1]["narration"] = re.sub(r"(\.\.\.|…)+$", ".", scenes[-1]["narration"].strip())
 
     if len(scenes) < spec["min_scenes"] - 1:
         raise ValueError(f"Storyboard produced only {len(scenes)} valid scenes for {fmt} (need >= {spec['min_scenes'] - 1}).")

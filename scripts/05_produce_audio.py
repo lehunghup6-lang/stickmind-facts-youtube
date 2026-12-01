@@ -317,8 +317,8 @@ async def _produce_async(job_dir: Path) -> dict[str, Any]:
         scene_timings.append({"scene_id": sid, "start": round(st, 3), "end": round(et, 3), "duration": round(et - st, 3), "words": sc_words})
         cursor = et
 
-    # Seamless loop tightening: ultra-snappy 0.04s tail on Shorts so ending loops back into Scene 1 cleanly!
-    tail_pad = 0.30 if is_wide else 0.04
+    # Natural crisp ending decay (no artificial clipped loop cutoff!)
+    tail_pad = 0.30 if is_wide else 0.22
     total_dur = round(cursor + tail_pad, 3)
     total_samples = int(total_dur * SR)
     voice_mix = np.zeros(total_samples, dtype=np.float32)

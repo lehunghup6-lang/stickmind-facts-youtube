@@ -102,6 +102,13 @@ def run_audit(job_dir: Path) -> dict[str, Any]:
         dur_ok = 90.0 <= probe["duration_sec"] <= 330.0
     else:
         dur_ok = float(spec["min_sec"]) <= probe["duration_sec"] <= float(spec["hard_max_sec"])
+    scenes = script.get("scenes", [])
+    no_ending_repeat = True
+    if len(scenes) >= 2:
+        fw = set(re.findall(r"[a-z0-9]{3,}", (scenes[0].get("narration") or "").lower()))
+        lw = set(re.findall(r"[a-z0-9]{3,}", (scenes[-1].get("narration") or "").lower()))
+        if fw and lw and (len(fw & lw) / max(1, min(len(fw), len(lw)))) >= 0.65:
+            no_ending_repeat = False
     tech_checks = {
         "resolution_matches_format": probe["width"] == spec["width"] and probe["height"] == spec["height"],
         "fps_30_cfr": 29.5 <= probe["fps"] <= 30.5,
@@ -109,10 +116,10 @@ def run_audit(job_dir: Path) -> dict[str, Any]:
         "duration_within_spec": dur_ok,
         "audio_loudness_ok": -18.5 <= lufs <= -10.5,
         "thumbnail_and_cover_ok": thumb_ok if is_long else (cover_ok and thumb_ok),
+        "no_ending_repeat": no_ending_repeat,
     }
     tech_passed = all(tech_checks.values())
 
-    scenes = script.get("scenes", [])
     timings = audio_m.get("scenes", [])
     full_narr = " ".join(s.get("narration", "") for s in scenes)
     low_narr = full_narr.lower()
