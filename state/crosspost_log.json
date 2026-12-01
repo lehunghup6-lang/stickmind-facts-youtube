@@ -330,5 +330,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7714431251880364052"
     }
+  },
+  "20261201_230137_s4_why-a-single-tick-bite-can-ruin": {
+    "updated_at": "2026-12-01T23:03:43Z",
+    "video_title": "Why A Single Tick Bite Can Ruin Red Meat For You #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "2239731459919716",
+      "post_id": "963295880195324",
+      "url": "https://www.facebook.com/reel/2239731459919716"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7714474965508245511"
+    }
   }
 }
