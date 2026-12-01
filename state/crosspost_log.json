@@ -277,5 +277,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7714304834530478100"
     }
+  },
+  "20261201_160128_s2_why-magnets-can-literally-bully": {
+    "updated_at": "2026-12-01T16:03:09Z",
+    "video_title": "Why Magnets Can Literally Bully Fire #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1006796501975956",
+      "post_id": "962978236893755",
+      "url": "https://www.facebook.com/reel/1006796501975956"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7714366721855195142"
+    }
   }
 }
