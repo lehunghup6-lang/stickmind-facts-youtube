@@ -16,3 +16,6 @@ state/yt_oauth_token*.json
 state/_bak_*.db
 .env
 *.session
+
+state/quiz_cards/
+

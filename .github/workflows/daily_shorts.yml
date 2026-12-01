@@ -160,19 +160,21 @@ jobs:
             python -m scripts.run_pipeline --slot 0 --format "$FORMAT" --count "$COUNT" --backend "$BACKEND" --mode "$MODE"
           fi
 
-      - name: Generate Daily Community Poll (Slot 0/1) & Auto-Engage Viewer Comments (Slot 0/5)
+      - name: Generate & Auto-Publish Daily Community Quiz Card (Slot 0/1) & Engage Comments (Slot 0/5)
         if: always()
         env:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           YT_OAUTH_TOKEN_B64: ${{ secrets.YT_OAUTH_TOKEN_B64 }}
           YT_OAUTH_TOKEN_B64_LONG: ${{ secrets.YT_OAUTH_TOKEN_B64_LONG }}
           YT_OAUTH_TOKEN_B64_ENGAGE: ${{ secrets.YT_OAUTH_TOKEN_B64_ENGAGE }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           SLOT="${{ steps.resolve.outputs.slot }}"
           if [ "$SLOT" = "0" ] || [ "$SLOT" = "1" ]; then
-            python -m scripts.12_generate_community_poll --notify || true
+            python -m scripts.12_generate_community_poll --post-fb --notify || true
           fi
           if [ -n "$YT_OAUTH_TOKEN_B64" ] && { [ "$SLOT" = "0" ] || [ "$SLOT" = "5" ]; }; then
             python -m scripts.10_engage_comments --reply-new --max-replies 2 || true

@@ -34,7 +34,8 @@
     "correct_index": 0,
     "correct_option": "Square-shaped cubes",
     "answer_reveal_comment": "Answer: Square-shaped cubes! 🧱 Their intestines have varying elasticity to shape their poop so it doesn't roll away. Watch the full animated story on our channel: https://youtube.com/shorts/BL7vULVz-vA",
-    "posted": false
+    "posted": true,
+    "scheduled_for": "2026-12-05T20:00:00+07:00"
   },
   {
     "id": "poll_0003",
@@ -52,7 +53,8 @@
     "correct_index": 0,
     "correct_option": "The family refused to let the graves be moved",
     "answer_reveal_comment": "Answer: The family refused to let the graves be moved! When Savannah's airport expanded onto ancestral farmland, the Dotson family insisted the graves stay, so engineers paved around them. ✈️ Watch the full story here: https://youtube.com/shorts/Qd0W_OOml7E",
-    "posted": false
+    "posted": true,
+    "scheduled_for": "2026-12-06T20:00:00+07:00"
   },
   {
     "id": "poll_0004",
@@ -70,6 +72,94 @@
     "correct_index": 0,
     "correct_option": "Your brain archives thoughts at an 'event boundary'",
     "answer_reveal_comment": "Answer: Option A! 🧠 It’s called the 'Doorway Effect'—your brain treats passing through doorways as 'event boundaries,' archiving your previous thoughts to process the new room! Watch our animated breakdown here 👇 https://youtube.com/shorts/sEFbJuQOmpQ",
-    "posted": false
+    "posted": true,
+    "scheduled_for": "2026-12-02T20:00:00+07:00"
+  },
+  {
+    "id": "poll_0005",
+    "created_at": "2026-12-01T01:35:47Z",
+    "pillar": "history",
+    "source_title": "The Lawyer Who Was Fined For Pure Sarcasm #Shorts",
+    "related_url": "https://youtube.com/shorts/rR_LGyidBJ0",
+    "question": "Only 5% get this! What extreme punishment did a US lawyer face for replying to a judge using pure sarcasm?",
+    "options": [
+      "Fined $500 for contempt",
+      "Suspended for six months",
+      "Mandatory public apology",
+      "Banned from court forever"
+    ],
+    "correct_index": 0,
+    "correct_option": "Fined $500 for contempt",
+    "answer_reveal_comment": "He was fined $500 for writing a sarcastically snarky legal brief! Check out our Short to see the exact witty comeback that started it all.\n🎬 Watch the animated story: https://youtube.com/shorts/rR_LGyidBJ0",
+    "posted": true,
+    "fb_posted": false,
+    "quiz_card_path": "state/quiz_cards/poll_0005.png",
+    "scheduled_for": "2026-12-03T20:00:00+07:00"
+  },
+  {
+    "id": "poll_0006",
+    "created_at": "2026-12-01T01:35:50Z",
+    "pillar": "mysteries",
+    "source_title": "An Atom-Sized Black Hole Can Eat An Entire Star",
+    "related_url": "https://youtu.be/FJtI6VAVBmQ",
+    "question": "Only 1% get this right! 🌌 If a black hole the size of a single atom materialized in space, could it actually swallow a star?",
+    "options": [
+      "Yes, its density makes it instantly consume stars",
+      "No, it would evaporate via Hawking radiation",
+      "Yes, but only if the star is made of pure iron",
+      "No, it lacks enough gravity to pull in gas"
+    ],
+    "correct_index": 0,
+    "correct_option": "Yes, its density makes it instantly consume stars",
+    "answer_reveal_comment": "Mind-blowing right? Even an atom-sized black hole packs enough mass to devour an entire star from the inside out! Watch the video for the wild physics behind this.\n🎬 Watch the animated story: https://youtu.be/FJtI6VAVBmQ",
+    "posted": true,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0006.png",
+    "fb_post_id": "116752784845309_962278936963685",
+    "fb_post_url": "https://www.facebook.com/116752784845309_962278936963685",
+    "fb_posted_at": "2026-12-01T01:37:41Z",
+    "post_url": "https://www.youtube.com/post/UgkxAfe5jxx9u--Y-RqRABnX7qjGg739UHke"
+  },
+  {
+    "id": "poll_0007",
+    "created_at": "2026-12-01T01:35:52Z",
+    "pillar": "science",
+    "source_title": "Why This Pitch-Black Flood Water is Terrifying #Shorts",
+    "related_url": "https://youtube.com/shorts/qcyLo0qeMLY",
+    "question": "90% guess wrong! 🌊 Why is some extreme flood water pitch-black and heavier than normal water?",
+    "options": [
+      "It is mixed with dense volcanic ash",
+      "It is heavy crude oil runoff",
+      "It carries massive sediment and debris",
+      "It reflects zero sunlight due to depth"
+    ],
+    "correct_index": 2,
+    "correct_option": "It carries massive sediment and debris",
+    "answer_reveal_comment": "It's a wall of dense sediment and debris! Flash floods scour the land, turning water into a heavy, suffocating sludge that can crush vehicles like toys.\n🎬 Watch the animated story: https://youtube.com/shorts/qcyLo0qeMLY",
+    "posted": true,
+    "fb_posted": false,
+    "quiz_card_path": "state/quiz_cards/poll_0007.png",
+    "scheduled_for": "2026-12-04T20:00:00+07:00"
+  },
+  {
+    "id": "poll_0008",
+    "created_at": "2026-12-01T01:35:54Z",
+    "pillar": "history",
+    "source_title": "The Secret Reason Men Ignore You While Multitasking #Shorts",
+    "related_url": "https://youtube.com/shorts/fL7uA-vxCuw",
+    "question": "90% guess wrong! 🧠 In early psychology studies, why did men actually struggle significantly more than women with rapid multitasking?",
+    "options": [
+      "Slower overall reaction speed",
+      "Narrower peripheral vision focus",
+      "Tunnel vision from historic hunting",
+      "Strict focus on single-task goals"
+    ],
+    "correct_index": 3,
+    "correct_option": "Strict focus on single-task goals",
+    "answer_reveal_comment": "Evolutionary psychology shows male brains historically locked onto a single primary target, making task-switching much harder! Drop your score below 👇\n🎬 Watch the animated story: https://youtube.com/shorts/fL7uA-vxCuw",
+    "posted": true,
+    "fb_posted": false,
+    "quiz_card_path": "state/quiz_cards/poll_0008.png",
+    "scheduled_for": "2026-12-07T20:00:00+07:00"
   }
 ]
