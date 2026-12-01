@@ -513,8 +513,9 @@ def draw_cartoon_prop(
     font_label: ImageFont.FreeTypeFont,
     font_big: ImageFont.FreeTypeFont,
     scale: float = 1.0,
+    frameless: bool = False,
 ) -> None:
-    """Draw one of 32 crisp animated flat-cartoon explainer props + animated rolling counter ribbon."""
+    """Draw one of 32 crisp animated flat-cartoon explainer props (with optional frameless open-air thumbnail mode)."""
     u = min(1.0, max(0.05, t / 0.32))
     s = max(0.15, min(1.08, 1.0 + 2.4 * ((u - 1.0) ** 3) + 1.4 * ((u - 1.0) ** 2))) * scale
     y = cy + math.sin(t * 3.8) * 7.0 * scale
@@ -524,21 +525,20 @@ def draw_cartoon_prop(
     sw = max(3, int(6 * s))
 
     rad = int(164 * s)
-    if dark:
-        # Layered glowing dark-glass studio orb (no clunky MS-Paint white circle!)
-        spot_bg = theme.get("card_bg", (24, 34, 60))
-        is_rgba = getattr(d, "mode", "RGB") == "RGBA"
-        if is_rgba:
-            d.ellipse([cx - rad - int(18 * scale), y - rad - int(18 * scale), cx + rad + int(18 * scale), y + rad + int(18 * scale)], fill=(accent[0], accent[1], accent[2], 34))
-            d.ellipse([cx - rad - int(8 * scale), y - rad - int(8 * scale), cx + rad + int(8 * scale), y + rad + int(8 * scale)], fill=(accent[0], accent[1], accent[2], 52))
-            d.ellipse([cx - rad + int(8 * scale), y - rad + int(16 * scale), cx + rad + int(8 * scale), y + rad + int(16 * scale)], fill=(4, 7, 16, 175))
-        d.ellipse([cx - rad, y - rad, cx + rad, y + rad], fill=spot_bg, outline=accent, width=max(4, int(5 * s)))
-        if is_rgba:
-            d.ellipse([cx - rad + int(10 * scale), y - rad + int(10 * scale), cx + rad - int(10 * scale), y + rad - int(10 * scale)], outline=(255, 255, 255, 40), width=max(2, int(2 * scale)))
-    else:
-        spot_bg = WHITE
-        d.ellipse([cx - rad + 8, y - rad + 10, cx + rad + 8, y + rad + 10], fill=(225, 216, 196))
-        d.ellipse([cx - rad, y - rad, cx + rad, y + rad], fill=spot_bg, outline=ink, width=sw)
+    spot_bg = theme.get("card_bg", (24, 34, 60)) if dark else WHITE
+    if not frameless:
+        if dark:
+            is_rgba = getattr(d, "mode", "RGB") == "RGBA"
+            if is_rgba:
+                d.ellipse([cx - rad - int(18 * scale), y - rad - int(18 * scale), cx + rad + int(18 * scale), y + rad + int(18 * scale)], fill=(accent[0], accent[1], accent[2], 34))
+                d.ellipse([cx - rad - int(8 * scale), y - rad - int(8 * scale), cx + rad + int(8 * scale), y + rad + int(8 * scale)], fill=(accent[0], accent[1], accent[2], 52))
+                d.ellipse([cx - rad + int(8 * scale), y - rad + int(16 * scale), cx + rad + int(8 * scale), y + rad + int(16 * scale)], fill=(4, 7, 16, 175))
+            d.ellipse([cx - rad, y - rad, cx + rad, y + rad], fill=spot_bg, outline=accent, width=max(4, int(5 * s)))
+            if is_rgba:
+                d.ellipse([cx - rad + int(10 * scale), y - rad + int(10 * scale), cx + rad - int(10 * scale), y + rad - int(10 * scale)], outline=(255, 255, 255, 40), width=max(2, int(2 * scale)))
+        else:
+            d.ellipse([cx - rad + 8, y - rad + 10, cx + rad + 8, y + rad + 10], fill=(225, 216, 196))
+            d.ellipse([cx - rad, y - rad, cx + rad, y + rad], fill=spot_bg, outline=ink, width=sw)
 
     if prop == "earth_globe":
         r = int(102 * s)
@@ -719,8 +719,8 @@ def draw_cartoon_prop(
         for qi, (dx, dy, col) in enumerate([(-48, -16, COBALT), (0, -32, CORAL), (48, -10, AMBER)]):
             d.text((cx + dx * s - 22 * s, y + dy * s - 32 * s + math.sin(t * 6.0 + qi * 1.4) * 12 * s), "?", font=font_big, fill=col, stroke_width=5, stroke_fill=INK_BLACK)
 
-    # Animated Rolling Counter Studio Stat Badge beneath prop!
-    if prop_text:
+    # Animated Rolling Counter Studio Stat Badge beneath prop (skipped in frameless thumbnail mode!)
+    if prop_text and not frameless:
         disp_txt = animate_counter_text(prop_text, t, ramp_sec=0.78)
         bb = d.textbbox((0, 0), disp_txt, font=font_label)
         tw, th = bb[2] - bb[0], bb[3] - bb[1]

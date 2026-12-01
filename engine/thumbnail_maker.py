@@ -238,8 +238,8 @@ def _draw_glow_arrow(
 
 
 def _split_shock_lines(headline: str) -> list[str]:
-    """Split a 3-6 word clickbait headline into 2 or 3 punchy, visually balanced thumbnail lines."""
-    words = (headline or "WAIT... IS THIS REAL?!").upper().strip().split()[:6]
+    """Split a 4-7 word core-content clickbait headline into 2 or 3 massive, balanced frameless lines."""
+    words = (headline or "WAIT... IS THIS ACTUALLY REAL?!").upper().strip().split()[:7]
     n = len(words)
     if n <= 2:
         return [" ".join(words)]
@@ -249,24 +249,97 @@ def _split_shock_lines(headline: str) -> list[str]:
         return [" ".join(words[:2]), " ".join(words[2:])]
     if n == 5:
         return [" ".join(words[:2]), " ".join(words[2:4]), words[4]]
-    return [" ".join(words[:2]), " ".join(words[2:4]), " ".join(words[4:])]
+    if n == 6:
+        return [" ".join(words[:2]), " ".join(words[2:4]), " ".join(words[4:])]
+    return [" ".join(words[:2]), " ".join(words[2:5]), " ".join(words[5:])]
 
 
-def _draw_shock_stamp(img: Image.Image, text: str, center_xy: tuple[int, int], angle: float = 8.0) -> None:
-    """Draw a high-CTR tilted crimson/yellow curiosity stamp sticker (e.g. '100% REAL?!')."""
-    txt = (text or "100% REAL?!").upper().strip()[:14]
-    f_st = _font("display", 34)
-    tmp = Image.new("RGBA", (420, 120), (0, 0, 0, 0))
-    td = ImageDraw.Draw(tmp)
-    bb = td.textbbox((0, 0), txt, font=f_st)
-    tw, th = bb[2] - bb[0], bb[3] - bb[1]
-    bw, bh = tw + 46, th + 30
-    x0, y0 = (420 - bw) // 2, (120 - bh) // 2
-    td.rounded_rectangle([x0 + 6, y0 + 8, x0 + bw + 6, y0 + bh + 8], radius=18, fill=(4, 7, 16, 215))
-    td.rounded_rectangle([x0, y0, x0 + bw, y0 + bh], radius=18, fill=(220, 38, 38, 255), outline=(253, 224, 71, 255), width=5)
-    td.text((x0 + 23, y0 + 15 - bb[1]), txt, font=f_st, fill=YELLOW)
-    rot = tmp.rotate(angle, resample=Image.Resampling.BICUBIC, expand=True)
-    img.paste(rot, (center_xy[0] - rot.width // 2, center_xy[1] - rot.height // 2), rot)
+def _build_fullbleed_photo_backdrop(
+    w: int,
+    h: int,
+    photo_path: Path,
+    *,
+    vertical: bool = True,
+) -> Image.Image:
+    """Create a 100% FRAMELESS high-contrast full-bleed photographic canvas with deep pitch-black contrast scrims."""
+    raw = Image.open(photo_path).convert("RGB")
+    raw = ImageEnhance.Contrast(raw).enhance(1.26)
+    raw = ImageEnhance.Color(raw).enhance(1.24)
+    raw = ImageEnhance.Sharpness(raw).enhance(1.18)
+    fitted = ImageOps.fit(raw, (w, h), method=Image.Resampling.LANCZOS)
+    arr = np.asarray(fitted, dtype=np.float32)
+
+    yy = np.linspace(0.0, 1.0, h, dtype=np.float32)[:, None]
+    xx = np.linspace(0.0, 1.0, w, dtype=np.float32)[None, :]
+
+    if vertical:
+        # Pitch-dark top scrim (y=0..42% -> ultra-high contrast behind massive text!)
+        # Bright vivid photo window in middle (y=40%..74%), dark cinematic bottom scrim (y=72%..100%)!
+        top_dark = np.clip((0.46 - yy) / 0.34, 0.0, 1.0) ** 1.35 * 0.92
+        bot_dark = np.clip((yy - 0.66) / 0.28, 0.0, 1.0) ** 1.30 * 0.90
+        side_vig = np.clip(np.abs(xx - 0.50) * 2.0 - 0.55, 0.0, 1.0) * 0.35
+        dark_mask = np.clip(np.maximum(top_dark, bot_dark) + side_vig * 0.4, 0.0, 0.95)[:, :, None]
+    else:
+        # 16:9 landscape: deep pitch-black left half (x=0..56% -> massive text pops 21:1!), vivid photo right half!
+        left_dark = np.clip((0.60 - xx) / 0.38, 0.0, 1.0) ** 1.35 * 0.95
+        bot_dark = np.clip((yy - 0.78) / 0.22, 0.0, 1.0) * 0.65
+        dark_mask = np.clip(np.maximum(left_dark, bot_dark), 0.0, 0.96)[:, :, None]
+
+    # Blend smoothly into pure jet black (#03050A) for extreme mobile OLED contrast
+    jet = np.array([3.0, 5.0, 10.0], dtype=np.float32)[None, None, :]
+    out = arr * (1.0 - dark_mask) + jet * dark_mask
+    return Image.fromarray(np.clip(out, 0, 255).astype(np.uint8), mode="RGB")
+
+
+def _build_high_contrast_jet_backdrop(w: int, h: int, cx_ratio: float = 0.58, cy_ratio: float = 0.58) -> Image.Image:
+    """Pure jet-black (#03050A) backdrop with blazing high-contrast radial spotlight (ZERO dull muddy brown!)."""
+    yy = np.linspace(0.0, 1.0, h, dtype=np.float32)[:, None]
+    xx = np.linspace(0.0, 1.0, w, dtype=np.float32)[None, :]
+    dx = (xx - cx_ratio) * (1.15 if w <= h else 1.35)
+    dy = (yy - cy_ratio) * (1.25 if w <= h else 1.05)
+    spot = np.exp(-(dx * dx + dy * dy) * 5.2)[:, :, None]
+    base = np.array([3.0, 5.0, 10.0], dtype=np.float32)[None, None, :]
+    glow = np.array([28.0, 54.0, 118.0], dtype=np.float32)[None, None, :]
+    img = base + (glow - base) * spot
+    return Image.fromarray(np.clip(img, 0, 255).astype(np.uint8), mode="RGB")
+
+
+def _draw_giant_frameless_text(
+    d: ImageDraw.ImageDraw,
+    lines: list[str],
+    *,
+    center_x: int | None,
+    left_x: int | None,
+    start_y: int,
+    max_width: int,
+    max_font: int,
+    min_font: int = 64,
+) -> int:
+    """Draw MASSIVE frameless 21:1 ultra-high-contrast text (WHITE / NEON YELLOW / ELECTRIC RED — ZERO boxes!)."""
+    n = len(lines)
+    # Pure maximum-contrast color hierarchy: White -> Blazing Yellow -> Electric Red-Orange (or Yellow on 2-line)
+    palette = (
+        [(255, 232, 0)]
+        if n == 1
+        else ([(255, 255, 255), (255, 230, 0)] if n == 2 else [(255, 255, 255), (255, 230, 0), (255, 59, 59)])
+    )
+    hy = start_y
+    for li, ln in enumerate(lines):
+        f_cov = _font("display", max_font)
+        for sz in range(max_font, min_font - 1, -4):
+            cand = _font("display", sz)
+            if (d.textbbox((0, 0), ln, font=cand)[2]) <= max_width:
+                f_cov = cand
+                break
+        lb = d.textbbox((0, 0), ln, font=f_cov)
+        lw, lh = lb[2] - lb[0], lb[3] - lb[1]
+        tx = (center_x - lw // 2) if center_x is not None else int(left_x or 48)
+        col = palette[li % len(palette)]
+        # Deep crisp black drop shadow + razor-clean black edge for 21:1 legibility directly over full-bleed photos!
+        d.text((tx, hy + 13), ln, font=f_cov, fill=(0, 0, 0, 245), stroke_width=8, stroke_fill=(0, 0, 0, 245))
+        d.text((tx, hy), ln, font=f_cov, fill=col, stroke_width=6, stroke_fill=(0, 0, 0))
+        hy += lh + 26
+    return hy
 
 
 def generate_vertical_cover_1080x1920(
@@ -274,121 +347,69 @@ def generate_vertical_cover_1080x1920(
     out_path: Path,
     hero_photo: Path | None = None,
 ) -> Path:
-    """Generate a STOP-THE-SCROLL 9:16 Shock Thumbnail Cover (locked at Frame 0 / 0:00 for manual mobile Shorts selection!)."""
+    """Generate a 100% FRAMELESS, ULTRA-HIGH-CONTRAST 9:16 Shorts Shock Thumbnail (locked at Frame 0 / 0:00!)."""
     W, H = 1080, 1920
-    base_theme = VISUAL_THEMES.get(script.get("theme_id", "sketchbook"), VISUAL_THEMES["sketchbook"])
-    # High-voltage crimson-gold tension studio backdrop so the thumbnail explodes off tiny 160px mobile grids!
-    shock_theme = dict(base_theme)
-    shock_theme["bg_top"] = (16, 12, 32)
-    shock_theme["bg_bot"] = (8, 8, 18)
-    shock_theme["glow"] = (138, 26, 54)
-    shock_theme["accent"] = YELLOW
-    img = build_studio_backdrop(W, H, shock_theme, floor_y=1580, spotlight_cy_ratio=0.48)
+    has_photo = bool(hero_photo and hero_photo.exists())
+    if has_photo:
+        img = _build_fullbleed_photo_backdrop(W, H, hero_photo, vertical=True)
+    else:
+        img = _build_high_contrast_jet_backdrop(W, H, cx_ratio=0.66, cy_ratio=0.62)
+
     d = ImageDraw.Draw(img, "RGBA")
+    # Crisp subtle high-contrast radial light streaks ONLY on dark non-photo background
+    if not has_photo:
+        cx, cy = 720, 1140
+        for ri in range(16):
+            a0 = math.radians(ri * 22.5)
+            a1 = a0 + math.radians(6.5)
+            d.polygon(
+                [(cx, cy), (cx + math.cos(a0) * 1400, cy + math.sin(a0) * 1400), (cx + math.cos(a1) * 1400, cy + math.sin(a1) * 1400)],
+                fill=(255, 230, 0, 16) if ri % 2 == 0 else (255, 255, 255, 10),
+            )
 
-    # High-energy comic/cinema shock burst rays radiating behind hero subject
-    cx, cy = W // 2, 960
-    for ri in range(18):
-        a0 = math.radians(ri * 20.0)
-        a1 = a0 + math.radians(8.5)
-        ray_fill = (250, 204, 21, 24) if ri % 2 == 0 else (255, 255, 255, 14)
-        d.polygon(
-            [(cx, cy), (cx + math.cos(a0) * 1350, cy + math.sin(a0) * 1350), (cx + math.cos(a1) * 1350, cy + math.sin(a1) * 1350)],
-            fill=ray_fill,
-        )
-
-    # 1) MASSIVE EDGE-TO-EDGE 2-3 LINE SHOCK HEADLINE (readable even at 160px mobile grid size!)
+    # 1) MASSIVE FRAMELESS HEADLINE (140-170px, ZERO boxes, ZERO borders, conveys FULL core video topic + bait!)
     lines = _split_shock_lines(script.get("cover_headline") or "WAIT... IS THIS REAL?!")
     n_lines = len(lines)
-    has_photo = bool(hero_photo and hero_photo.exists())
-    max_sz = 136 if n_lines <= 2 else 118
-    hy = (128 if has_photo else 185) if n_lines == 3 else ((165 if has_photo else 235) if n_lines == 2 else 260)
+    max_sz = 168 if n_lines <= 2 else 142
+    start_y = 140 if n_lines == 3 else (175 if n_lines == 2 else 260)
+    _draw_giant_frameless_text(
+        d,
+        lines,
+        center_x=W // 2,
+        left_x=None,
+        start_y=start_y,
+        max_width=980,
+        max_font=max_sz,
+        min_font=76,
+    )
 
-    for li, ln in enumerate(lines):
-        is_punch = (li == n_lines - 1) and n_lines >= 2
-        avail_w = 900 if is_punch else 965
-        f_cov = _font("display", max_sz)
-        for sz in range(max_sz, 58, -4):
-            cand = _font("display", sz)
-            if (d.textbbox((0, 0), ln, font=cand)[2]) <= avail_w:
-                f_cov = cand
-                break
-        lb = d.textbbox((0, 0), ln, font=f_cov)
-        lw, lh = lb[2] - lb[0], lb[3] - lb[1]
-        tx = (W - lw) // 2
-
-        if is_punch:
-            # Blazing crimson-red shock slab behind the final punchline -> #1 highest mobile CTR contrast!
-            pad_x, pad_y = 38, 18
-            bx0, bx1 = tx - pad_x, tx + lw + pad_x
-            by0, by1 = hy + lb[1] - pad_y, hy + lb[3] + pad_y
-            d.rounded_rectangle([bx0 + 8, by0 + 12, bx1 + 8, by1 + 12], radius=24, fill=(4, 6, 14, 235))
-            d.rounded_rectangle([bx0, by0, bx1, by1], radius=24, fill=(220, 38, 38, 255), outline=(253, 224, 71, 255), width=6)
-            d.text((tx, hy + 5), ln, font=f_cov, fill=(4, 6, 14, 210))
-            d.text((tx, hy), ln, font=f_cov, fill=WHITE, stroke_width=3, stroke_fill=(10, 12, 22))
-            hy = by1 + 26
-        else:
-            col = YELLOW if (li == 1 and n_lines == 3) or (n_lines == 1) else WHITE
-            d.text((tx, hy + 11), ln, font=f_cov, fill=(3, 5, 14, 235), stroke_width=6, stroke_fill=(3, 5, 14, 235))
-            d.text((tx, hy), ln, font=f_cov, fill=col, stroke_width=5, stroke_fill=(8, 10, 20))
-            hy += lh + (30 if n_lines == 2 else 22)
-
-    # 2) MASSIVE CENTER-STAGE SUBJECT + GIANT SHOCKED PIP + RED SHOCK ARROW (bottom 290px kept clean for Shorts UI!)
+    # 2) FRAMELESS HERO ACTION (Giant Shocked Pip + Open-Air Frameless Prop or Full-Bleed Photo + Bold Red Arrow!)
     sc1 = script["scenes"][0]
-    card_top_y = max(575, min(650, hy + 18))
-    if hero_photo and hero_photo.exists():
-        card_h = 440
-        card = build_polaroid_photo(
-            hero_photo, 880, card_h,
-            label="",
-            angle=0.0, accent=YELLOW,
-        )
-        cy_card = card_top_y
-        img.paste(card, ((W - card.width) // 2, cy_card), card)
-        # Eye-catching tilted red/yellow shock sticker on top-right corner of the photo!
-        stamp_txt = (sc1.get("speech_bubble") or "100% REAL?!").strip()
-        if len(stamp_txt) < 4:
-            stamp_txt = "100% REAL?!"
-        _draw_shock_stamp(img, stamp_txt, (W - 185, cy_card + 36), angle=8.5)
-
-        # Giant Shocked Pip standing bottom-left looking & pointing up at the shocking photo!
+    jet_theme = {"dark_mode": True, "accent": (255, 230, 0), "card_bg": (12, 18, 34)}
+    if has_photo:
+        # Photo ALREADY fills full-bleed canvas cleanly with zero frame! Place Giant Shocked Pip bottom-left + Red Arrow pointing directly at the subject!
         draw_stickman_aa(
-            img, 305, 1578, scale=1.32,
-            pose="shocked_jump", expression="mindblown", t=0.45, lip_open=0.65,
-            theme=shock_theme, boil_tick=1, is_hero=True, facing=1,
-            speech_bubble="", font_bubble_path=resolve_font("comic_bold"),
+            img, 265, 1615, scale=1.48,
+            pose="shocked_jump", expression="mindblown", t=0.45, lip_open=0.68,
+            theme=jet_theme, boil_tick=1, is_hero=True, facing=1,
+            speech_bubble="", font_bubble_path=None,
         )
-        # Dramatic giant red arrow sweeping from Pip right onto the hero photo!
-        _draw_glow_arrow(img, (485, 1305), (755, cy_card + card_h - 10), (239, 68, 68))
-
-        # Big bold yellow secondary punch cue bottom-right beside Pip (balances composition!)
-        cue_txt = (sc1.get("prop_text") or "WAIT WHAT?!").upper()[:14]
-        f_cue = _font("display", 56)
-        d_post = ImageDraw.Draw(img, "RGBA")
-        cb = d_post.textbbox((0, 0), cue_txt, font=f_cue)
-        cw_t = cb[2] - cb[0]
-        cx_cue = max(545, min(W - 60 - cw_t, 760 - cw_t // 2))
-        d_post.text((cx_cue, 1366), cue_txt, font=f_cue, fill=(4, 6, 14, 225), stroke_width=5, stroke_fill=(4, 6, 14, 225))
-        d_post.text((cx_cue, 1358), cue_txt, font=f_cue, fill=YELLOW, stroke_width=4, stroke_fill=(8, 10, 20))
+        _draw_glow_arrow(img, (455, 1320), (705, 1045), (255, 42, 42))
     else:
-        # No photo fallback: Tight explosive Giant Studio Prop Orb + Giant Shocked Pip + Bold Red Arrow!
+        # Open-air HUGE frameless icon (NO dark circle frame, NO pill badge!) + Giant Shocked Pip + Red Arrow!
         draw_cartoon_prop_aa(
-            img, sc1.get("prop", "lightbulb_idea"), 745, 1030,
-            scale=1.42, prop_text=sc1.get("prop_text", ""), t=1.2, theme=shock_theme,
+            img, sc1.get("prop", "lightbulb_idea"), 755, 1150,
+            scale=1.78, prop_text="", t=1.2, theme=jet_theme,
             font_label_path=resolve_font("comic_bold"), font_big_path=resolve_font("bangers"),
+            frameless=True,
         )
         draw_stickman_aa(
-            img, 295, 1578, scale=1.50,
-            pose="shocked_jump", expression="mindblown", t=0.45, lip_open=0.65,
-            theme=shock_theme, boil_tick=1, is_hero=True, facing=1,
-            speech_bubble=sc1.get("speech_bubble") or "WAIT?!",
-            font_bubble_path=resolve_font("comic_bold"), font_bubble_size=38,
+            img, 285, 1615, scale=1.55,
+            pose="shocked_jump", expression="mindblown", t=0.45, lip_open=0.68,
+            theme=jet_theme, boil_tick=1, is_hero=True, facing=1,
+            speech_bubble="", font_bubble_path=None,
         )
-        _draw_glow_arrow(img, (430, 1110), (555, 1045), (239, 68, 68))
-
-    # Subtle bottom signature (stays neatly out of Shorts bottom-left title area)
-    d_end = ImageDraw.Draw(img, "RGBA")
-    draw_tracked_text(d_end, W // 2, 1790, CHANNEL_HANDLE.upper(), _font("comic_semi", 21), (203, 213, 225, 155), tracking=5)
+        _draw_glow_arrow(img, (425, 1215), (565, 1155), (255, 42, 42))
 
     img.save(out_path, "PNG", optimize=True)
     return out_path
@@ -399,86 +420,58 @@ def generate_landscape_thumbnail_1280x720(
     out_path: Path,
     hero_photo: Path | None = None,
 ) -> Path:
-    """Generate crisp 1280x720 Full-Bleed Dark Studio YouTube Thumbnail (< 2MB JPG)."""
+    """Generate a 100% FRAMELESS, ULTRA-HIGH-CONTRAST 1280x720 YouTube Thumbnail (< 2MB JPG)."""
     W, H = 1280, 720
-    theme = VISUAL_THEMES.get(script.get("theme_id", "sketchbook"), VISUAL_THEMES["sketchbook"])
-    accent = theme.get("accent", YELLOW)
-    img = build_studio_backdrop(W, H, theme, floor_y=640, spotlight_cy_ratio=0.48)
+    has_photo = bool(hero_photo and hero_photo.exists())
+    if has_photo:
+        img = _build_fullbleed_photo_backdrop(W, H, hero_photo, vertical=False)
+    else:
+        img = _build_high_contrast_jet_backdrop(W, H, cx_ratio=0.76, cy_ratio=0.52)
+
     d = ImageDraw.Draw(img, "RGBA")
+    if not has_photo:
+        cx, cy = 965, 370
+        for ri in range(14):
+            a0 = math.radians(ri * (360 / 14))
+            a1 = a0 + math.radians(9.0)
+            d.polygon(
+                [(cx, cy), (cx + math.cos(a0) * 950, cy + math.sin(a0) * 950), (cx + math.cos(a1) * 950, cy + math.sin(a1) * 950)],
+                fill=(255, 230, 0, 16) if ri % 2 == 0 else (255, 255, 255, 10),
+            )
 
-    # Subtle radial burst behind right subject
-    cx, cy = 910, 365
-    for ri in range(14):
-        a0 = math.radians(ri * (360 / 14))
-        a1 = a0 + math.radians(10)
-        d.polygon(
-            [(cx, cy), (cx + math.cos(a0) * 900, cy + math.sin(a0) * 900), (cx + math.cos(a1) * 900, cy + math.sin(a1) * 900)],
-            fill=(255, 255, 255, 11),
-        )
-
-    # Left Eyebrow + Huge Razor-Sharp 2-3 Line Shock Headline (supports 3-6 clickbait words!)
-    badge = script.get("pillar_badge", "FUN FACT").upper()
-    f_eye = _font("comic_semi", 20)
-    ex = 56
-    for ch in badge:
-        d.text((ex, 38), ch, font=f_eye, fill=(accent[0], accent[1], accent[2], 235))
-        ex += d.textbbox((0, 0), ch, font=f_eye)[2] + 5
-
+    # Massive frameless left-aligned headline (ZERO boxes, ZERO eyebrow!)
     lines = _split_shock_lines(script.get("cover_headline") or "WAIT... IS THIS REAL?!")
     n_l = len(lines)
-    max_sz = 84 if n_l <= 2 else 66
-    hy = 68
-    for li, ln in enumerate(lines):
-        is_punch = (li == n_l - 1) and n_l >= 2
-        f_big = _font("display", max_sz)
-        for sz in range(max_sz, 42, -4):
-            cand = _font("display", sz)
-            if (d.textbbox((0, 0), ln, font=cand)[2]) <= (540 if is_punch else 585):
-                f_big = cand
-                break
-        lb = d.textbbox((0, 0), ln, font=f_big)
-        lw, lh = lb[2] - lb[0], lb[3] - lb[1]
-        if is_punch:
-            bx0, bx1 = 44, 54 + lw + 26
-            by0, by1 = hy + lb[1] - 8, hy + lb[3] + 8
-            d.rounded_rectangle([bx0 + 6, by0 + 8, bx1 + 6, by1 + 8], radius=16, fill=(4, 6, 14, 225))
-            d.rounded_rectangle([bx0, by0, bx1, by1], radius=16, fill=(220, 38, 38, 255), outline=(253, 224, 71, 255), width=4)
-            d.text((56, hy), ln, font=f_big, fill=WHITE)
-            hy = by1 + 12
-        else:
-            col = YELLOW if (li == 1 and n_l == 3) else WHITE
-            draw_soft_shadow_text(d, (54, hy), ln, f_big, col, shadow_offset=7)
-            hy += lh + 14
-
-    # Left-center Hero Stickman Pip cleanly below headline (2x AA, zero overlap even on 3-line headlines!)
-    sc1 = script["scenes"][0]
-    draw_stickman_aa(
-        img, 275, 642, scale=0.80,
-        pose="pointing_board", expression="shocked", t=0.45, lip_open=0.55,
-        theme=theme, boil_tick=2, is_hero=True, facing=1, speech_bubble="",
-        font_bubble_path=resolve_font("comic_bold"),
+    _draw_giant_frameless_text(
+        d,
+        lines,
+        center_x=None,
+        left_x=52,
+        start_y=46 if n_l == 3 else 70,
+        max_width=640,
+        max_font=106 if n_l <= 2 else 88,
+        min_font=56,
     )
 
-    # Right-side Cinema Photo Card OR 2x Glowing Studio Prop + Modern Arrow!
-    if hero_photo and hero_photo.exists():
-        card = build_polaroid_photo(
-            hero_photo, 540, 440,
-            label=sc1.get("prop_text") or sc1.get("screen_label", ""),
-            angle=0.0, accent=accent,
-        )
-        img.paste(card, (660, 118), card)
-        _draw_glow_arrow(img, (445, 455), (658, 375), CORAL)
+    sc1 = script["scenes"][0]
+    jet_theme = {"dark_mode": True, "accent": (255, 230, 0), "card_bg": (12, 18, 34)}
+    draw_stickman_aa(
+        img, 245, 695, scale=0.88,
+        pose="pointing_board", expression="mindblown", t=0.45, lip_open=0.62,
+        theme=jet_theme, boil_tick=2, is_hero=True, facing=1,
+        speech_bubble="", font_bubble_path=None,
+    )
+
+    if has_photo:
+        _draw_glow_arrow(img, (415, 495), (725, 385), (255, 42, 42))
     else:
         draw_cartoon_prop_aa(
-            img, sc1.get("prop", "lightbulb_idea"), 945, 355,
-            scale=1.18, prop_text=sc1.get("prop_text", ""), t=1.2, theme=theme,
+            img, sc1.get("prop", "lightbulb_idea"), 965, 365,
+            scale=1.65, prop_text="", t=1.2, theme=jet_theme,
             font_label_path=resolve_font("comic_bold"), font_big_path=resolve_font("bangers"),
+            frameless=True,
         )
-        _draw_glow_arrow(img, (445, 455), (725, 375), CORAL)
-
-    # Bottom-left subtle channel handle
-    f_sm = _font("comic_semi", 24)
-    d.text((56, 668), CHANNEL_HANDLE, font=f_sm, fill=(203, 213, 225, 195))
+        _draw_glow_arrow(img, (425, 495), (710, 385), (255, 42, 42))
 
     img.save(out_path, "JPEG", quality=92, optimize=True)
     return out_path

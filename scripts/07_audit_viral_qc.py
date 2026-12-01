@@ -163,7 +163,7 @@ def run_audit(job_dir: Path) -> dict[str, Any]:
 
     # 3. Thumbnail & Cover CTR Readiness (15 pts)
     ch_words = len((script.get("cover_headline") or "").split())
-    s3 = (6 if (thumb_ok if is_long else cover_ok) else 0) + (5 if thumb_ok else 0) + (4 if 2 <= ch_words <= 7 else 2)
+    s3 = (6 if (thumb_ok if is_long else cover_ok) else 0) + (5 if thumb_ok else 0) + (4 if 2 <= ch_words <= 8 else 2)
 
     # 4. Anti-AI Authenticity (20 pts)
     slop = [m for m in AI_SLOP_MARKERS if m in low_narr]

@@ -272,7 +272,7 @@ RETURN STRICT JSON ONLY:
 {{
   "video_title": "{title_guide}",
   "title_ab_alt": "Alternative A/B title 32-66 chars",
-  "cover_headline": "3-6 ULTRA-BAITY, INSTANTLY CLEAR UPPERCASE ENGLISH WORDS for a shocking mobile thumbnail (everyday words understood in 0.5s! e.g. 'DON'T DRINK ICE WATER FAST!', 'YOUR BRAIN HIDES YOUR NOSE!', '1 ATOM CAN EAT A STAR?!', 'WHY ARE GRAVES ON A RUNWAY?!'). NO vague science jargon!",
+  "cover_headline": "4-7 MASSIVE CLICKBAIT UPPERCASE WORDS clearly stating the CORE SHOCKING FACT of this video so viewers instantly understand & tap (simple everyday English, NO vague phrases! e.g. 'ICE WATER CAN RIP YOUR ARTERIES?!', 'YOUR BRAIN DELETES YOUR NOSE?!', '1 ATOM CAN EAT A STAR?!', '2 REAL GRAVES ON A RUNWAY?!', 'WHY YOU FORGET AT EVERY DOOR?!')",
   "hero_photo_query": "2-4 clean English Wikipedia keywords for main real-world photo",
   "description_hook": "1 engaging summary sentence",
   "comment_bait": "Fun polarizing question to trigger comments",
@@ -427,7 +427,7 @@ RETURN STRICT JSON ONLY:
         raw_title = raw_title[:65].rsplit(" ", 1)[0].strip()
     video_title = f"{raw_title} #Shorts" if fmt == "short" else raw_title
 
-    ch = " ".join((raw.get("cover_headline") or "WAIT... IS THIS REAL?!").upper().split()[:6])
+    ch = " ".join((raw.get("cover_headline") or "WAIT... IS THIS REAL?!").upper().split()[:7])
     hashtags = [h if h.startswith("#") else f"#{h}" for h in (raw.get("hashtags") or hashtags_default)[:6]]
     if fmt == "short" and "#Shorts" not in hashtags:
         hashtags.insert(0, "#Shorts")
