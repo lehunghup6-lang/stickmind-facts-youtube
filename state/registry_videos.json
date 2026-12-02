@@ -1,5 +1,30 @@
 [
   {
+    "job_id": "20261202_120113_s1_why-you-literally-cannot-tickle",
+    "item_id": 462,
+    "slot": 1,
+    "pillar": "brain_body",
+    "hook_id": "time_capsule_moment",
+    "voice_id": "en-US-BrianNeural",
+    "video_title": "Why You Literally Cannot Tickle Yourself #Shorts",
+    "youtube_video_id": "ihbgAhwjQ14",
+    "youtube_url": "https://youtube.com/shorts/ihbgAhwjQ14",
+    "publish_mode": "public",
+    "scheduled_for": "",
+    "topic_score": 98,
+    "viral_qc_score": 95,
+    "viral_tier": "S-TIER (HIGH VIRAL BREAKOUT)",
+    "duration_sec": 24.77,
+    "status": "uploaded",
+    "created_at": "2026-12-02T12:01:13Z",
+    "updated_at": "2026-12-02T12:02:17Z",
+    "format": "short",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "last_synced_at": ""
+  },
+  {
     "job_id": "20261202_020110_s5_crows-teach-their-kids-to-hate-y",
     "item_id": 38,
     "slot": 5,
@@ -19,10 +44,10 @@
     "created_at": "2026-12-02T02:01:10Z",
     "updated_at": "2026-12-02T02:02:17Z",
     "format": "short",
-    "views": 0,
-    "likes": 0,
+    "views": 624,
+    "likes": 11,
     "comments": 0,
-    "last_synced_at": ""
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261201_230137_s4_why-a-single-tick-bite-can-ruin",
@@ -44,10 +69,10 @@
     "created_at": "2026-12-01T23:01:37Z",
     "updated_at": "2026-12-01T23:03:33Z",
     "format": "short",
-    "views": 0,
-    "likes": 0,
+    "views": 1048,
+    "likes": 23,
     "comments": 0,
-    "last_synced_at": ""
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261201_201257_s3_the-7-year-old-kid-who-became-a",
@@ -69,10 +94,10 @@
     "created_at": "2026-12-01T20:12:57Z",
     "updated_at": "2026-12-01T20:13:57Z",
     "format": "short",
-    "views": 0,
-    "likes": 0,
+    "views": 611,
+    "likes": 5,
     "comments": 0,
-    "last_synced_at": ""
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261201_182512_long_how-a-single-paint-fleck-hits-li",
@@ -94,10 +119,10 @@
     "created_at": "2026-12-01T18:25:12Z",
     "updated_at": "2026-12-01T18:31:20Z",
     "format": "long",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": ""
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261201_160128_s2_why-magnets-can-literally-bully",
@@ -119,10 +144,10 @@
     "created_at": "2026-12-01T16:01:28Z",
     "updated_at": "2026-12-01T16:02:58Z",
     "format": "short",
-    "views": 0,
-    "likes": 0,
+    "views": 356,
+    "likes": 2,
     "comments": 0,
-    "last_synced_at": ""
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261201_120131_s1_drinking-ice-water-too-fast-can",
@@ -144,10 +169,10 @@
     "created_at": "2026-12-01T12:01:31Z",
     "updated_at": "2026-12-01T12:02:47Z",
     "format": "short",
-    "views": 0,
+    "views": 5,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": ""
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261130_230132_s4_why-this-us-airport-has-two-grav",
@@ -169,10 +194,10 @@
     "created_at": "2026-11-30T23:01:32Z",
     "updated_at": "2026-11-30T23:02:42Z",
     "format": "short",
-    "views": 1072,
+    "views": 1208,
     "likes": 8,
     "comments": 0,
-    "last_synced_at": "2026-12-01T12:01:25Z"
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261130_200105_s3_the-lawyer-who-was-fined-for-pur",
@@ -194,10 +219,10 @@
     "created_at": "2026-11-30T20:01:05Z",
     "updated_at": "2026-11-30T20:02:22Z",
     "format": "short",
-    "views": 1019,
+    "views": 1224,
     "likes": 15,
     "comments": 0,
-    "last_synced_at": "2026-12-01T12:01:25Z"
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261130_180302_long_an-atom-sized-black-hole-can-eat",
@@ -222,7 +247,7 @@
     "views": 1,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-01T12:01:25Z"
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261130_160128_s2_why-this-pitch-black-flood-water",
@@ -244,10 +269,10 @@
     "created_at": "2026-11-30T16:01:28Z",
     "updated_at": "2026-11-30T16:02:08Z",
     "format": "short",
-    "views": 230,
-    "likes": 3,
+    "views": 658,
+    "likes": 6,
     "comments": 0,
-    "last_synced_at": "2026-12-01T12:01:25Z"
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261130_145359_top5_why-you-jerk-awake-while",
@@ -272,7 +297,7 @@
     "views": 2,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-01T12:01:25Z"
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261130_121808_s1_why-you-forget-everything-when-y",
@@ -294,10 +319,10 @@
     "created_at": "2026-11-30T12:18:08Z",
     "updated_at": "2026-11-30T12:19:34Z",
     "format": "short",
-    "views": 203,
-    "likes": 5,
+    "views": 590,
+    "likes": 8,
     "comments": 0,
-    "last_synced_at": "2026-12-01T12:01:25Z"
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261130_120342_s1_your-brain-is-hiding-your-nose-f",
@@ -369,10 +394,10 @@
     "created_at": "2026-11-29T09:11:21Z",
     "updated_at": "2026-11-29T09:12:22Z",
     "format": "short",
-    "views": 287,
-    "likes": 4,
+    "views": 711,
+    "likes": 6,
     "comments": 0,
-    "last_synced_at": "2026-12-01T12:01:25Z"
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261129_090940_s4_why-are-there-two-graves-directl",
@@ -394,10 +419,10 @@
     "created_at": "2026-11-29T09:09:40Z",
     "updated_at": "2026-11-29T09:10:24Z",
     "format": "short",
-    "views": 277,
-    "likes": 2,
+    "views": 452,
+    "likes": 3,
     "comments": 0,
-    "last_synced_at": "2026-12-01T12:01:25Z"
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261129_090638_s3_the-secret-reason-men-ignore-you",
@@ -419,10 +444,10 @@
     "created_at": "2026-11-29T09:06:38Z",
     "updated_at": "2026-11-29T09:07:36Z",
     "format": "short",
-    "views": 50,
-    "likes": 1,
+    "views": 602,
+    "likes": 2,
     "comments": 0,
-    "last_synced_at": "2026-12-01T12:01:25Z"
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261129_090501_s2_the-dam-that-literally-slowed-do",
@@ -447,7 +472,7 @@
     "views": 4,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-01T12:01:25Z"
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261129_090328_s1_why-you-jerk-awake-while-sleepin",
@@ -469,10 +494,10 @@
     "created_at": "2026-11-29T09:03:28Z",
     "updated_at": "2026-11-29T09:04:23Z",
     "format": "short",
-    "views": 322,
+    "views": 328,
     "likes": 11,
     "comments": 1,
-    "last_synced_at": "2026-12-01T12:01:25Z"
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261129_050304_s4_why-silence-can-make-you-halluci",
@@ -497,7 +522,7 @@
     "views": 75,
     "likes": 4,
     "comments": 0,
-    "last_synced_at": "2026-12-01T12:01:25Z"
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261129_050042_s3_the-time-australia-lost-a-war-to",
@@ -522,7 +547,7 @@
     "views": 0,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-01T12:01:25Z"
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261129_045812_s2_how-one-dam-actually-slowed-down",
@@ -547,7 +572,7 @@
     "views": 1,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-01T12:01:25Z"
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261129_043917_long_how-skyscraper-infinity-pools-su",
@@ -572,7 +597,7 @@
     "views": 0,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-01T12:01:25Z"
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261129_043611_s1_why-you-cant-hum-while-pinching",
@@ -597,7 +622,7 @@
     "views": 1237,
     "likes": 17,
     "comments": 1,
-    "last_synced_at": "2026-12-01T12:01:25Z"
+    "last_synced_at": "2026-12-02T12:01:06Z"
   },
   {
     "job_id": "20261129_041845_long_how-skyscraper-infinity-pools-do",

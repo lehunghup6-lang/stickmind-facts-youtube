@@ -184,5 +184,28 @@
     "fb_post_id": "116752784845309_962755840249328",
     "fb_post_url": "https://www.facebook.com/116752784845309_962755840249328",
     "fb_posted_at": "2026-12-01T12:03:05Z"
+  },
+  {
+    "id": "poll_0010",
+    "created_at": "2026-12-02T12:02:28Z",
+    "pillar": "brain_body",
+    "source_title": "Why You Literally Cannot Tickle Yourself #Shorts",
+    "related_url": "https://youtube.com/shorts/ihbgAhwjQ14",
+    "question": "Quick check: Why is it physically impossible for your brain to let you tickle yourself?",
+    "options": [
+      "Skin nerves shut down",
+      "Your brain predicts the touch",
+      "Muscles block the sensation",
+      "Laughter releases too fast"
+    ],
+    "correct_index": 1,
+    "correct_option": "Your brain predicts the touch",
+    "answer_reveal_comment": "Your cerebellum predicts your own movements and cancels out the tickle sensation before it reaches your conscious brain! Check our Short to see how it works.\n🎬 Watch the animated story: https://youtube.com/shorts/ihbgAhwjQ14",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0010.png",
+    "fb_post_id": "116752784845309_963826446808934",
+    "fb_post_url": "https://www.facebook.com/116752784845309_963826446808934",
+    "fb_posted_at": "2026-12-02T12:02:33Z"
   }
 ]
