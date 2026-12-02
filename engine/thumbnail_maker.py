@@ -305,16 +305,16 @@ def _build_fullbleed_photo_backdrop(
     xx = np.linspace(0.0, 1.0, w, dtype=np.float32)[None, :]
 
     if vertical:
-        # Pitch-dark top scrim (y=0..42% -> ultra-high contrast behind massive text!)
-        # Bright vivid photo window in middle (y=40%..74%), dark cinematic bottom scrim (y=72%..100%)!
-        top_dark = np.clip((0.46 - yy) / 0.34, 0.0, 1.0) ** 1.35 * 0.92
-        bot_dark = np.clip((yy - 0.66) / 0.28, 0.0, 1.0) ** 1.30 * 0.90
-        side_vig = np.clip(np.abs(xx - 0.50) * 2.0 - 0.55, 0.0, 1.0) * 0.35
-        dark_mask = np.clip(np.maximum(top_dark, bot_dark) + side_vig * 0.4, 0.0, 0.95)[:, :, None]
+        # Deep velvety dark scrim behind lowered upper-middle text band (y=0..56%) so 3D glowing text pops 21:1!
+        # Bright vivid photo window below text (y=52%..80%), clean bottom scrim (y=78%..100%)!
+        top_dark = np.clip((0.56 - yy) / 0.36, 0.0, 1.0) ** 1.30 * 0.90
+        bot_dark = np.clip((yy - 0.72) / 0.24, 0.0, 1.0) ** 1.30 * 0.88
+        side_vig = np.clip(np.abs(xx - 0.50) * 2.0 - 0.52, 0.0, 1.0) * 0.36
+        dark_mask = np.clip(np.maximum(top_dark, bot_dark) + side_vig * 0.38, 0.0, 0.94)[:, :, None]
     else:
-        # 16:9 landscape: deep pitch-black left half (x=0..56% -> massive text pops 21:1!), vivid photo right half!
-        left_dark = np.clip((0.60 - xx) / 0.38, 0.0, 1.0) ** 1.35 * 0.95
-        bot_dark = np.clip((yy - 0.78) / 0.22, 0.0, 1.0) * 0.65
+        # 16:9 landscape: deep pitch-black left half (x=0..58% -> massive text pops 21:1!), vivid photo right half!
+        left_dark = np.clip((0.62 - xx) / 0.38, 0.0, 1.0) ** 1.32 * 0.95
+        bot_dark = np.clip((yy - 0.80) / 0.20, 0.0, 1.0) * 0.62
         dark_mask = np.clip(np.maximum(left_dark, bot_dark), 0.0, 0.96)[:, :, None]
 
     # Blend smoothly into pure jet black (#03050A) for extreme mobile OLED contrast
@@ -337,7 +337,7 @@ def _build_high_contrast_jet_backdrop(w: int, h: int, cx_ratio: float = 0.58, cy
 
 
 def _draw_giant_frameless_text(
-    d: ImageDraw.ImageDraw,
+    img: Image.Image,
     lines: list[str],
     *,
     center_x: int | None,
@@ -346,40 +346,53 @@ def _draw_giant_frameless_text(
     max_width: int,
     max_font: int,
     min_font: int = 44,
-    line_gap: int = 24,
+    line_gap: int = 18,
+    stroke_main: int = 8,
 ) -> int:
-    """Draw MASSIVE frameless 21:1 ultra-high-contrast text strictly clamped inside left/right safe zones.
+    """Draw ULTRA-POPPING 3D frameless 21:1 high-contrast text strictly clamped inside left/right safe zones.
 
-    Measures exact stroked bounding boxes (`stroke_width=8`) and ALWAYS shrinks until every line + black outline
-    fits 100% inside `max_width` (never falls back to `max_font` and never clips left/right edges!).
+    Layers (ZERO boxes / ZERO frames!):
+      1. Diffused pitch-black ambient halo (GaussianBlur) separating glyphs cleanly from any busy photo
+      2. Soft electric colored neon bloom matching each line's hue (White / Blazing Yellow / Electric Red)
+      3. Chunky 3D solid black extrusion + thick razor-crisp outline (`stroke_main` + 2px outer shadow)
+      4. Ultra-bright vivid foreground fill strictly locked inside `[safe_min, safe_max]`
     """
     n = len(lines)
     if n == 0:
         return start_y
     palette = (
-        [(255, 232, 0)]
+        [(255, 244, 0)]
         if n == 1
-        else ([(255, 255, 255), (255, 230, 0)] if n == 2 else [(255, 255, 255), (255, 230, 0), (255, 59, 59)])
+        else ([(255, 255, 255), (255, 242, 0)] if n == 2 else [(255, 255, 255), (255, 242, 0), (255, 84, 56)])
     )
-    stroke_shadow = 8
-    stroke_main = 6
+    glow_palette = (
+        [(255, 230, 0, 165)]
+        if n == 1
+        else (
+            [(235, 245, 255, 130), (255, 225, 0, 170)]
+            if n == 2
+            else [(235, 245, 255, 130), (255, 225, 0, 170), (255, 72, 40, 175)]
+        )
+    )
+    stroke_shadow = stroke_main + 3
     hard_floor = min(min_font, 24)
+    tmp_draw = ImageDraw.Draw(img, "RGBA")
 
-    # Pass 1: find the largest font per line that fits 100% inside max_width INCLUDING stroke_shadow!
+    # Pass 1: find largest font per line that fits 100% inside max_width INCLUDING stroke_shadow!
     chosen_sizes: list[int] = []
     for ln in lines:
         best_sz = hard_floor
         for sz in range(max_font, hard_floor - 1, -2):
             cand = _font("display", sz)
-            lb = d.textbbox((0, 0), ln, font=cand, stroke_width=stroke_shadow)
+            lb = tmp_draw.textbbox((0, 0), ln, font=cand, stroke_width=stroke_shadow)
             if (lb[2] - lb[0]) <= max_width:
                 best_sz = sz
                 break
         chosen_sizes.append(best_sz)
 
-    # Pass 2: harmonize visual scale across lines so a short 1-word line never dwarfs an adjacent line (>1.42x)
+    # Pass 2: harmonize scale across lines while still letting punchy lines stay bold & dominant (up to 1.52x)
     min_chosen = min(chosen_sizes)
-    cap_sz = max(min_font, int(min_chosen * 1.42))
+    cap_sz = max(min_font, int(min_chosen * 1.52))
     chosen_sizes = [min(sz, cap_sz) for sz in chosen_sizes]
 
     if center_x is not None:
@@ -389,26 +402,54 @@ def _draw_giant_frameless_text(
         safe_min = int(left_x or 72)
         safe_max = safe_min + max_width
 
+    # Pre-compute exact clamped layout per line
+    W, H = img.size
+    placed: list[tuple[str, ImageFont.FreeTypeFont, int, int, tuple[int, int, int], tuple[int, int, int, int]]] = []
     hy = start_y
     for li, (ln, sz) in enumerate(zip(lines, chosen_sizes)):
         f_cov = _font("display", sz)
-        lb = d.textbbox((0, 0), ln, font=f_cov, stroke_width=stroke_shadow)
+        lb = tmp_draw.textbbox((0, 0), ln, font=f_cov, stroke_width=stroke_shadow)
         lh = lb[3] - lb[1]
         if center_x is not None:
             tx = center_x - (lb[0] + lb[2]) // 2
         else:
             tx = safe_min - lb[0]
-        # Hard mathematical clamp: visual left (tx + lb[0]) >= safe_min and visual right (tx + lb[2]) <= safe_max
         if tx + lb[0] < safe_min:
             tx = safe_min - lb[0]
         if tx + lb[2] > safe_max:
             tx = safe_max - lb[2]
         ty = hy - lb[1]
         col = palette[li % len(palette)]
-        # Deep crisp black drop shadow + razor-clean black edge for 21:1 legibility directly over full-bleed photos!
-        d.text((tx, ty + 12), ln, font=f_cov, fill=(0, 0, 0, 245), stroke_width=stroke_shadow, stroke_fill=(0, 0, 0, 245))
-        d.text((tx, ty), ln, font=f_cov, fill=col, stroke_width=stroke_main, stroke_fill=(0, 0, 0))
+        gcol = glow_palette[li % len(glow_palette)]
+        placed.append((ln, f_cov, tx, ty, col, gcol))
         hy += lh + line_gap
+
+    # Layer 1: Wide diffused pitch-black ambient halo directly behind letters (ZERO box, pure contrast lift!)
+    halo_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    hd = ImageDraw.Draw(halo_layer)
+    for ln, f_cov, tx, ty, _, _ in placed:
+        hd.text((tx, ty + 12), ln, font=f_cov, fill=(0, 0, 0, 245), stroke_width=stroke_shadow + 14, stroke_fill=(0, 0, 0, 245))
+    halo_layer = halo_layer.filter(ImageFilter.GaussianBlur(radius=22))
+
+    # Layer 2: Strong electric colored bloom halo so WHITE / YELLOW / RED truly POP off mobile OLED screens!
+    glow_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(glow_layer)
+    for ln, f_cov, tx, ty, _, gcol in placed:
+        gd.text((tx, ty), ln, font=f_cov, fill=gcol, stroke_width=stroke_main + 6, stroke_fill=gcol)
+    glow_layer = glow_layer.filter(ImageFilter.GaussianBlur(radius=15))
+
+    # Composite ambient halo + neon bloom cleanly onto img in-place
+    base_rgba = Image.alpha_composite(img.convert("RGBA"), halo_layer)
+    base_rgba = Image.alpha_composite(base_rgba, glow_layer)
+    img.paste(base_rgba.convert("RGB"))
+
+    # Layer 3 + 4: Solid chunky 3D black extrusion + razor-crisp outline + ultra-vivid foreground fill!
+    d = ImageDraw.Draw(img, "RGBA")
+    ext_steps = (14, 9, 5) if stroke_main >= 8 else (10, 6, 3)
+    for ln, f_cov, tx, ty, col, _ in placed:
+        for dy_e in ext_steps:
+            d.text((tx, ty + dy_e), ln, font=f_cov, fill=(0, 0, 0, 255), stroke_width=stroke_shadow, stroke_fill=(0, 0, 0, 255))
+        d.text((tx, ty), ln, font=f_cov, fill=col, stroke_width=stroke_main, stroke_fill=(0, 0, 0, 255))
     return hy
 
 
@@ -423,27 +464,28 @@ def generate_vertical_cover_1080x1920(
     if has_photo:
         img = _build_fullbleed_photo_backdrop(W, H, hero_photo, vertical=True)
     else:
-        img = _build_high_contrast_jet_backdrop(W, H, cx_ratio=0.66, cy_ratio=0.62)
+        img = _build_high_contrast_jet_backdrop(W, H, cx_ratio=0.66, cy_ratio=0.64)
 
     d = ImageDraw.Draw(img, "RGBA")
     # Crisp subtle high-contrast radial light streaks ONLY on dark non-photo background
     if not has_photo:
-        cx, cy = 720, 1140
+        cx, cy = 720, 1180
         for ri in range(16):
             a0 = math.radians(ri * 22.5)
             a1 = a0 + math.radians(6.5)
             d.polygon(
                 [(cx, cy), (cx + math.cos(a0) * 1400, cy + math.sin(a0) * 1400), (cx + math.cos(a1) * 1400, cy + math.sin(a1) * 1400)],
-                fill=(255, 230, 0, 16) if ri % 2 == 0 else (255, 255, 255, 10),
+                fill=(255, 230, 0, 18) if ri % 2 == 0 else (255, 255, 255, 11),
             )
 
-    # 1) MASSIVE FRAMELESS HEADLINE strictly inside 9:16 Thumbnail Safe Zone (90px left/right -> x in [90, 990]!)
+    # 1) MASSIVE 3D GLOWING FRAMELESS HEADLINE in lower-safe upper-middle band (y=350..780, x in [90, 990]!)
+    # Lowered into eye-level golden zone so text NEVER sits too high or gets clipped in 2:3 / 3:4 / 4:5 Shorts crops!
     lines = _split_shock_lines(script.get("cover_headline") or "WAIT... IS THIS REAL?!", max_line_chars=13)
     n_lines = len(lines)
-    max_sz = 152 if n_lines <= 2 else 132
-    start_y = 165 if n_lines == 3 else (200 if n_lines == 2 else 280)
+    max_sz = 160 if n_lines <= 2 else 142
+    start_y = 350 if n_lines == 3 else (395 if n_lines == 2 else 460)
     _draw_giant_frameless_text(
-        d,
+        img,
         lines,
         center_x=W // 2,
         left_x=None,
@@ -451,7 +493,8 @@ def generate_vertical_cover_1080x1920(
         max_width=900,
         max_font=max_sz,
         min_font=54,
-        line_gap=26,
+        line_gap=18,
+        stroke_main=9,
     )
 
     # 2) FRAMELESS HERO ACTION (Giant Shocked Pip + Open-Air Frameless Prop or Full-Bleed Photo + Bold Red Arrow!)
@@ -510,19 +553,20 @@ def generate_landscape_thumbnail_1280x720(
                 fill=(255, 230, 0, 16) if ri % 2 == 0 else (255, 255, 255, 10),
             )
 
-    # Massive frameless left-aligned headline strictly inside 16:9 safe zone (left=72px, max_width=600px -> x in [72, 672]!)
+    # Massive 3D glowing frameless left-aligned headline lowered into golden-ratio band (x in [72, 672], y=95..390!)
     lines = _split_shock_lines(script.get("cover_headline") or "WAIT... IS THIS REAL?!", max_line_chars=13)
     n_l = len(lines)
     _draw_giant_frameless_text(
-        d,
+        img,
         lines,
         center_x=None,
         left_x=72,
-        start_y=56 if n_l == 3 else 82,
+        start_y=92 if n_l == 3 else 124,
         max_width=600,
-        max_font=102 if n_l <= 2 else 86,
+        max_font=106 if n_l <= 2 else 88,
         min_font=44,
-        line_gap=18,
+        line_gap=14,
+        stroke_main=7,
     )
 
     sc1 = script["scenes"][0]

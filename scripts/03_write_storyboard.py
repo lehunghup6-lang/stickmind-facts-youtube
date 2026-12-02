@@ -277,7 +277,7 @@ RETURN STRICT JSON ONLY:
 {{
   "video_title": "{title_guide}",
   "title_ab_alt": "Alternative A/B title 32-66 chars",
-  "cover_headline": "4-7 MASSIVE CLICKBAIT UPPERCASE WORDS clearly stating the CORE SHOCKING FACT of this video so viewers instantly understand & tap (simple everyday English, NO vague phrases! e.g. 'ICE WATER CAN RIP YOUR ARTERIES?!', 'YOUR BRAIN DELETES YOUR NOSE?!', '1 ATOM CAN EAT A STAR?!', '2 REAL GRAVES ON A RUNWAY?!', 'WHY YOU FORGET AT EVERY DOOR?!')",
+  "cover_headline": "3-6 SHORT, PUNCHY CLICKBAIT UPPERCASE WORDS (MAX 34 CHARS TOTAL, NO long 11+ letter academic words!) clearly stating the CORE SHOCKING FACT so viewers tap in 0.5s (e.g. 'CROWS NEVER FORGET YOU?!', 'ONE TICK RUINS MEAT?!', 'ICE WATER RIPS ARTERIES?!', '1 ATOM EATS A STAR?!', '2 GRAVES ON A RUNWAY?!')",
   "hero_photo_query": "2-4 clean English Wikipedia keywords for main real-world photo",
   "description_hook": "1 engaging summary sentence",
   "comment_bait": "Fun polarizing question to trigger comments",
