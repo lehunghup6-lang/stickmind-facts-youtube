@@ -350,5 +350,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7714474965508245511"
     }
+  },
+  "20261202_020110_s5_crows-teach-their-kids-to-hate-y": {
+    "updated_at": "2026-12-02T02:02:28Z",
+    "video_title": "Crows Teach Their Kids To Hate You Forever #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "3310518506006175",
+      "post_id": "963417453516500",
+      "url": "https://www.facebook.com/reel/3310518506006175"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7714521152110069768"
+    }
   }
 }
