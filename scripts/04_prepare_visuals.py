@@ -81,7 +81,67 @@ BAD_URL_TOKENS = (
     "spectroscop",
     "mineralogy",
     "comparison",
+    # Brand-safety & anti-caricature / anti-vintage-illustration tokens (YouTube Advertiser-Safe!)
+    "jim_crow",
+    "jim-crow",
+    "jim crow",
+    "blackface",
+    "minstrel",
+    "caricature",
+    "lithograph",
+    "sheet_music",
+    "sheet music",
+    "racist",
+    "slavery",
+    "lynch",
+    "nazi",
+    "swastika",
+    "hitler",
+    "ku_klux",
+    "kkk",
+    "propaganda",
+    "cartoon",
+    "comic_",
+    "mugshot",
+    "corpse",
+    "autopsy",
+    "cadaver",
+    "nude",
+    "nsfw",
+    "erotic",
+    "genital",
+    "poster",
 )
+
+CAMERA_FLUFF_WORDS = {
+    "close", "up", "closeup", "macro", "photo", "photograph", "picture", "image",
+    "dramatic", "cinematic", "scary", "creepy", "shocking", "hd", "4k", "real",
+    "background", "wallpaper", "view", "shot", "detail", "detailed",
+}
+
+
+def _clean_wiki_query(query: str) -> str:
+    """Strip photography fluff ('close up', 'dramatic', etc.) so Wikipedia hits exact subject articles."""
+    raw_words = [w for w in (query or "").strip().split() if w]
+    cleaned = [w for w in raw_words if w.lower().strip(",.?!-") not in CAMERA_FLUFF_WORDS]
+    # Keep concise 2-4 core subject words for crisp Wikipedia article matching
+    if len(cleaned) >= 2:
+        return " ".join(cleaned[:4])
+    return " ".join(raw_words[:4])
+
+
+def _is_safe_and_relevant_title(page_title: str, query: str) -> bool:
+    """Block unsafe/caricature/off-topic Wikipedia articles (e.g. 'Jim Crow' when searching 'American crow')."""
+    low_t = (page_title or "").lower()
+    if any(tok in low_t for tok in BAD_URL_TOKENS):
+        return False
+    # Require meaningful lexical overlap between core query words and the Wikipedia page title
+    q_words = [w.lower() for w in _clean_wiki_query(query).split() if len(w) >= 3]
+    if q_words:
+        hits = sum(1 for w in q_words if w in low_t or (w.endswith("s") and w[:-1] in low_t))
+        if hits == 0:
+            return False
+    return True
 
 
 def _is_aesthetic_photo(im: Image.Image, url: str) -> bool:
@@ -148,45 +208,56 @@ def _fetch_wikimedia_photo(query: str, out_raw: Path) -> dict[str, Any] | None:
     if not query or len(query.strip()) < 3:
         return None
 
-    # Pass 1: English Wikipedia article lead photos
-    try:
-        sr = requests.get(
-            "https://en.wikipedia.org/w/api.php",
-            params={
-                "action": "query",
-                "generator": "search",
-                "gsrsearch": query,
-                "gsrlimit": 6,
-                "prop": "pageimages|info",
-                "piprop": "thumbnail",
-                "pithumbsize": 1000,
-                "format": "json",
-            },
-            headers=HEADERS,
-            timeout=12,
-        )
-        if sr.status_code == 200:
-            pages = list((sr.json().get("query", {}).get("pages") or {}).values())
-            pages.sort(key=lambda p: p.get("index", 99))
-            for pg in pages:
-                thumb = pg.get("thumbnail", {})
-                img_url = thumb.get("source") or ""
-                if int(thumb.get("width", 0)) < 420 or int(thumb.get("height", 0)) < 300:
-                    continue
-                dims = _try_download_candidate(img_url, out_raw)
-                if dims:
-                    return {
-                        "source": "wikipedia_verified",
-                        "query": query,
-                        "page_title": pg.get("title", ""),
-                        "url": img_url,
-                        "width": dims[0],
-                        "height": dims[1],
-                    }
-    except Exception as exc:
-        print(f"[04_visuals] wikipedia lookup skip ({query}): {exc}", flush=True)
+    clean_q = _clean_wiki_query(query)
+    # Also try a shorter 2-word subject query if clean_q has 3+ words (e.g. 'American crow face' -> 'American crow')
+    wiki_queries = [clean_q]
+    cw = clean_q.split()
+    if len(cw) >= 3:
+        wiki_queries.append(" ".join(cw[:2]))
 
-    # Pass 2: Wikimedia Commons real bitmap photography search
+    # Pass 1: English Wikipedia article lead photos (strictly title-verified + brand-safe!)
+    for wq in wiki_queries:
+        try:
+            sr = requests.get(
+                "https://en.wikipedia.org/w/api.php",
+                params={
+                    "action": "query",
+                    "generator": "search",
+                    "gsrsearch": wq,
+                    "gsrlimit": 6,
+                    "prop": "pageimages|info",
+                    "piprop": "thumbnail",
+                    "pithumbsize": 1000,
+                    "format": "json",
+                },
+                headers=HEADERS,
+                timeout=12,
+            )
+            if sr.status_code == 200:
+                pages = list((sr.json().get("query", {}).get("pages") or {}).values())
+                pages.sort(key=lambda p: p.get("index", 99))
+                for pg in pages:
+                    pg_title = pg.get("title", "")
+                    if not _is_safe_and_relevant_title(pg_title, wq):
+                        continue
+                    thumb = pg.get("thumbnail", {})
+                    img_url = thumb.get("source") or ""
+                    if int(thumb.get("width", 0)) < 420 or int(thumb.get("height", 0)) < 300:
+                        continue
+                    dims = _try_download_candidate(img_url, out_raw)
+                    if dims:
+                        return {
+                            "source": "wikipedia_verified",
+                            "query": wq,
+                            "page_title": pg_title,
+                            "url": img_url,
+                            "width": dims[0],
+                            "height": dims[1],
+                        }
+        except Exception as exc:
+            print(f"[04_visuals] wikipedia lookup skip ({wq}): {exc}", flush=True)
+
+    # Pass 2: Wikimedia Commons real bitmap photography search (brand-safe!)
     try:
         cr = requests.get(
             "https://commons.wikimedia.org/w/api.php",
@@ -194,8 +265,8 @@ def _fetch_wikimedia_photo(query: str, out_raw: Path) -> dict[str, Any] | None:
                 "action": "query",
                 "generator": "search",
                 "gsrnamespace": 6,
-                "gsrsearch": f"{query} filetype:bitmap",
-                "gsrlimit": 6,
+                "gsrsearch": f"{clean_q} filetype:bitmap",
+                "gsrlimit": 8,
                 "prop": "imageinfo",
                 "iiprop": "url|size|mime",
                 "iiurlwidth": 1000,
@@ -208,6 +279,9 @@ def _fetch_wikimedia_photo(query: str, out_raw: Path) -> dict[str, Any] | None:
             pages = list((cr.json().get("query", {}).get("pages") or {}).values())
             pages.sort(key=lambda p: p.get("index", 99))
             for pg in pages:
+                pg_title = pg.get("title", "")
+                if any(tok in pg_title.lower() for tok in BAD_URL_TOKENS):
+                    continue
                 ii = (pg.get("imageinfo") or [{}])[0]
                 if not str(ii.get("mime", "")).startswith("image/jpeg"):
                     continue
@@ -216,14 +290,14 @@ def _fetch_wikimedia_photo(query: str, out_raw: Path) -> dict[str, Any] | None:
                 if dims:
                     return {
                         "source": "commons_verified",
-                        "query": query,
-                        "page_title": pg.get("title", ""),
+                        "query": clean_q,
+                        "page_title": pg_title,
                         "url": img_url,
                         "width": dims[0],
                         "height": dims[1],
                     }
     except Exception as exc:
-        print(f"[04_visuals] commons lookup skip ({query}): {exc}", flush=True)
+        print(f"[04_visuals] commons lookup skip ({clean_q}): {exc}", flush=True)
 
     return None
 
