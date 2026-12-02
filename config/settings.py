@@ -32,6 +32,8 @@ GROWTH_INSIGHTS_PATH = STATE_DIR / "growth_insights.json"
 COMMUNITY_POLLS_JSON = STATE_DIR / "community_polls.json"
 REPLIED_COMMENTS_JSON = STATE_DIR / "replied_comments.json"
 CROSSPOST_LOG_JSON = STATE_DIR / "crosspost_log.json"
+OUTLIER_WATCHLIST_JSON = ROOT_DIR / "config" / "outlier_watchlist.json"
+WEEKLY_OUTLIERS_REPORT_JSON = STATE_DIR / "weekly_outliers_report.json"
 RECENT_SCRIPTS_DIR = STATE_DIR / "recent_scripts"
 RECENT_SCRIPTS_DIR.mkdir(parents=True, exist_ok=True)
 KHOAHOC_CURATED_JSON = DATA_DIR / "khoahocfull_curated.json"

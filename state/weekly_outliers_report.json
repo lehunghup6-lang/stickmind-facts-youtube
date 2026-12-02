@@ -1,0 +1,347 @@
+{
+  "updated_at": "2026-12-02T07:58:51Z",
+  "channels_scanned": 32,
+  "outliers_detected": 109,
+  "top_live_outliers": [
+    {
+      "video_id": "JwL7d30JmKA",
+      "title": "The Most Beautiful Machine Ever Built 🚂",
+      "views": 39707264,
+      "published": "2026-11-10T16:52:23+00:00",
+      "age_days": 21.6,
+      "channel_id": "UCu2gsGUuKkyyF6Y1D-kLVvg",
+      "channel_name": "FactLayer",
+      "pillar_hint": "mysteries",
+      "format_focus": "shorts",
+      "channel_median_views": 403866,
+      "outlier_ratio": 98.32,
+      "breakout_score": 607.91
+    },
+    {
+      "video_id": "5SMz83lJtgI",
+      "title": "The Unusual Design of Soviet Keys",
+      "views": 18198285,
+      "published": "2026-11-26T21:00:16+00:00",
+      "age_days": 5.5,
+      "channel_id": "UCJoZwwAVNXzw77ny18iMadw",
+      "channel_name": "Daily Curiously",
+      "pillar_hint": "science",
+      "format_focus": "shorts",
+      "channel_median_views": 77884,
+      "outlier_ratio": 233.66,
+      "breakout_score": 580.8
+    },
+    {
+      "video_id": "jy95mci9egU",
+      "title": "The Real Reason Why the Soviets Abandoned Earth’s Deepest Hole",
+      "views": 3117608,
+      "published": "2026-11-05T16:00:36+00:00",
+      "age_days": 26.7,
+      "channel_id": "UCSTAsRH85wPdUHYeBNDaf7A",
+      "channel_name": "Zoufry",
+      "pillar_hint": "mysteries",
+      "format_focus": "long",
+      "channel_median_views": 9813,
+      "outlier_ratio": 317.7,
+      "breakout_score": 519.51
+    },
+    {
+      "video_id": "A5P6Z_UX8Ww",
+      "title": "What Every Flyby Speed Looks Like at Street Level",
+      "views": 4435772,
+      "published": "2026-11-01T19:06:46+00:00",
+      "age_days": 30.5,
+      "channel_id": "UC4d5_z3g3ThYt_IVdeLF_PQ",
+      "channel_name": "Airplane Mode 101",
+      "pillar_hint": "science",
+      "format_focus": "shorts",
+      "channel_median_views": 58447,
+      "outlier_ratio": 75.89,
+      "breakout_score": 504.44
+    },
+    {
+      "video_id": "y4fw5E9Mn4E",
+      "title": "What does the “O” in O’clock mean? #facts #history #didyouknow",
+      "views": 647328,
+      "published": "2026-11-09T14:00:22+00:00",
+      "age_days": 22.7,
+      "channel_id": "UCXbwF95WVsqu4W1g5Mgd52Q",
+      "channel_name": "Austin Knows 🤯",
+      "pillar_hint": "history",
+      "format_focus": "shorts",
+      "channel_median_views": 6569,
+      "outlier_ratio": 98.54,
+      "breakout_score": 464.89
+    },
+    {
+      "video_id": "EKEnbtnbzpE",
+      "title": "Astronauts Don't Float, They Fall",
+      "views": 3822595,
+      "published": "2026-10-26T18:40:44+00:00",
+      "age_days": 36.6,
+      "channel_id": "UC4d5_z3g3ThYt_IVdeLF_PQ",
+      "channel_name": "Airplane Mode 101",
+      "pillar_hint": "science",
+      "format_focus": "shorts",
+      "channel_median_views": 58447,
+      "outlier_ratio": 65.4,
+      "breakout_score": 430.49
+    },
+    {
+      "video_id": "iWqHutJxFA8",
+      "title": "The Flying King and Queen 👑✈️",
+      "views": 22713094,
+      "published": "2026-10-30T16:35:21+00:00",
+      "age_days": 32.6,
+      "channel_id": "UCu2gsGUuKkyyF6Y1D-kLVvg",
+      "channel_name": "FactLayer",
+      "pillar_hint": "mysteries",
+      "format_focus": "shorts",
+      "channel_median_views": 403866,
+      "outlier_ratio": 56.24,
+      "breakout_score": 413.72
+    },
+    {
+      "video_id": "wbdZ7mxxwlk",
+      "title": "Why saw teeth are bent",
+      "views": 4487495,
+      "published": "2026-11-04T19:06:52+00:00",
+      "age_days": 27.5,
+      "channel_id": "UCK0qJ9LKfKLqeGE34wi3w3Q",
+      "channel_name": "Under Six Minutes Studio",
+      "pillar_hint": "science",
+      "format_focus": "shorts",
+      "channel_median_views": 104606,
+      "outlier_ratio": 42.9,
+      "breakout_score": 285.37
+    },
+    {
+      "video_id": "Bi1pc_FWbh8",
+      "title": "Your Phone Won't Save You in the Amazon",
+      "views": 12846883,
+      "published": "2026-10-19T19:41:13+00:00",
+      "age_days": 43.5,
+      "channel_id": "UCu2gsGUuKkyyF6Y1D-kLVvg",
+      "channel_name": "FactLayer",
+      "pillar_hint": "mysteries",
+      "format_focus": "shorts",
+      "channel_median_views": 403866,
+      "outlier_ratio": 31.81,
+      "breakout_score": 226.13
+    },
+    {
+      "video_id": "OlDC5XKtAOY",
+      "title": "How The Largest Plane in the Sky is Built (Airbus A380)",
+      "views": 1683108,
+      "published": "2026-10-30T16:00:29+00:00",
+      "age_days": 32.7,
+      "channel_id": "UC4d5_z3g3ThYt_IVdeLF_PQ",
+      "channel_name": "Airplane Mode 101",
+      "pillar_hint": "science",
+      "format_focus": "shorts",
+      "channel_median_views": 58447,
+      "outlier_ratio": 28.8,
+      "breakout_score": 179.31
+    },
+    {
+      "video_id": "BAYQ2W_v08s",
+      "title": "What If You Kept Getting Luckier and Couldn't Stop?",
+      "views": 722160,
+      "published": "2026-11-06T10:55:36+00:00",
+      "age_days": 25.9,
+      "channel_id": "UCrGDUlj_hjaNz97jdXCOReA",
+      "channel_name": "All Answers",
+      "pillar_hint": "brain_body",
+      "format_focus": "long",
+      "channel_median_views": 25524,
+      "outlier_ratio": 28.29,
+      "breakout_score": 165.74
+    },
+    {
+      "video_id": "_t8anb4e8gs",
+      "title": "What If You Dug a 60-Foot Pool in Your Backyard?",
+      "views": 11001131,
+      "published": "2026-11-27T03:24:18+00:00",
+      "age_days": 5.2,
+      "channel_id": "UCddVZwTYz8dZrrwcf8JgMmA",
+      "channel_name": "Mildly Elsewhere",
+      "pillar_hint": "science",
+      "format_focus": "shorts",
+      "channel_median_views": 545423,
+      "outlier_ratio": 20.17,
+      "breakout_score": 142.03
+    },
+    {
+      "video_id": "Oq_Wm9jnN1c",
+      "title": "Why Does Pineapple Eat Your Tongue?",
+      "views": 3642360,
+      "published": "2026-11-22T20:19:46+00:00",
+      "age_days": 9.5,
+      "channel_id": "UC3irRpRKGqQxDZggyQkosFA",
+      "channel_name": "In Plain Motion",
+      "pillar_hint": "brain_body",
+      "format_focus": "shorts",
+      "channel_median_views": 175190,
+      "outlier_ratio": 20.79,
+      "breakout_score": 136.41
+    },
+    {
+      "video_id": "iEm-VpCAufI",
+      "title": "400 Hours Inside a Trash Can: Where Do Gnats Actually Come From?",
+      "views": 1438088,
+      "published": "2026-11-14T09:00:00+00:00",
+      "age_days": 18.0,
+      "channel_id": "UC41l_Utsx2TEx3LbWFhtO0w",
+      "channel_name": "Fishy Science",
+      "pillar_hint": "animals",
+      "format_focus": "long",
+      "channel_median_views": 75977,
+      "outlier_ratio": 18.93,
+      "breakout_score": 116.57
+    },
+    {
+      "video_id": "Xk756B8HmXA",
+      "title": "How Tesla Draws Itself: New Reality View in FSD v15 (2026)",
+      "views": 56650,
+      "published": "2026-11-22T16:49:24+00:00",
+      "age_days": 9.6,
+      "channel_id": "UC6BqYkmp-7DaJIVYJNnolRQ",
+      "channel_name": "Inside Decoded",
+      "pillar_hint": "mysteries",
+      "format_focus": "shorts",
+      "channel_median_views": 2908,
+      "outlier_ratio": 19.48,
+      "breakout_score": 92.59
+    }
+  ],
+  "curated_inserted": 28,
+  "ai_synthesized_inserted": 10,
+  "skipped_duplicates": 0,
+  "new_topics": [
+    {
+      "id": 484,
+      "pillar": "science",
+      "title": "Why Manhole Covers Are Always Perfectly Round",
+      "inspired_by": "The Unusual Design of Soviet Keys"
+    },
+    {
+      "id": 485,
+      "pillar": "mysteries",
+      "title": "The Real Reason Why Lighthouse Glass Is So Thick",
+      "inspired_by": "The Real Reason Why the Soviets Abandoned Earth’s Deepest Hole"
+    },
+    {
+      "id": 486,
+      "pillar": "history",
+      "title": "Why Medieval Castles Built Spiral Stairs Clockwise",
+      "inspired_by": "Why The Dutch Slept In Closets"
+    },
+    {
+      "id": 487,
+      "pillar": "brain_body",
+      "title": "What Happens If You Hold Your Breath Until You Faint",
+      "inspired_by": "What If You Kept Getting Luckier and Couldn't Stop?"
+    },
+    {
+      "id": 488,
+      "pillar": "animals",
+      "title": "How Sea Sponges Build Glass Skeletons Without Heat",
+      "inspired_by": "Why Moose Brainworm is a Biological Nightmare"
+    },
+    {
+      "id": 489,
+      "pillar": "science",
+      "title": "Why Microwave Oven Doors Have Metal Mesh Screens",
+      "inspired_by": "Why saw teeth are bent"
+    },
+    {
+      "id": 490,
+      "pillar": "mysteries",
+      "title": "The Hidden Meaning Behind Barber Shop Pole Stripes",
+      "inspired_by": "The Flying King and Queen"
+    },
+    {
+      "id": 491,
+      "pillar": "history",
+      "title": "Why Ancient Romans Paved Roads with Massive Stones",
+      "inspired_by": "What does the “O” in O’clock mean?"
+    },
+    {
+      "id": 492,
+      "pillar": "brain_body",
+      "title": "Why Your Fingertips Wrinkle After Long Baths",
+      "inspired_by": "Why Does Pineapple Eat Your Tongue?"
+    },
+    {
+      "id": 493,
+      "pillar": "animals",
+      "title": "Why Giraffes Never Get Dizzy When They Drink Water",
+      "inspired_by": "400 Hours Inside a Trash Can: Where Do Gnats Actually Come From?"
+    }
+  ],
+  "eval_summary": {
+    "stage": "02_evaluate_topics",
+    "evaluated": 43,
+    "viral_gold": 38,
+    "approved": 43,
+    "rejected": 0,
+    "top_topics": [
+      {
+        "id": 462,
+        "pillar": "brain_body",
+        "score": 98,
+        "verdict": "viral_gold",
+        "title": "Why You Literally Cannot Tickle Yourself"
+      },
+      {
+        "id": 481,
+        "pillar": "animals",
+        "score": 97,
+        "verdict": "viral_gold",
+        "title": "Why Wombats Are the Only Animals That Make Cube-Shaped Poop"
+      },
+      {
+        "id": 456,
+        "pillar": "science",
+        "score": 96,
+        "verdict": "viral_gold",
+        "title": "Why Every Pen Cap Has a Tiny Hole at the Top"
+      },
+      {
+        "id": 465,
+        "pillar": "brain_body",
+        "score": 96,
+        "verdict": "viral_gold",
+        "title": "Why Time Feels Faster Every Single Year You Get Older"
+      },
+      {
+        "id": 479,
+        "pillar": "animals",
+        "score": 96,
+        "verdict": "viral_gold",
+        "title": "The Tiny Shrimp That Snaps Louder Than a Jet Engine"
+      },
+      {
+        "id": 458,
+        "pillar": "science",
+        "score": 95,
+        "verdict": "viral_gold",
+        "title": "Why Airplane Windows Are Rounded Instead of Square"
+      },
+      {
+        "id": 487,
+        "pillar": "brain_body",
+        "score": 95,
+        "verdict": "viral_gold",
+        "title": "What Happens If You Hold Your Breath Until You Faint"
+      },
+      {
+        "id": 492,
+        "pillar": "brain_body",
+        "score": 95,
+        "verdict": "viral_gold",
+        "title": "Why Your Fingertips Wrinkle After Long Baths"
+      }
+    ]
+  }
+}

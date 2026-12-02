@@ -227,7 +227,13 @@ def run_storyboard(slot: int = 1, fmt: str = "short") -> dict[str, Any]:
             f"- Include a punchy `fact_note` (short 3-6 word editorial takeaway) for each scene to display on our widescreen studio glass card!"
         )
         scene_word_guide = "Scene 1: 8-12 words ONLY; Scene 2: 12-16 words; Scenes 3-25: 28-38 rich, punchy spoken words per scene (20-25 scenes total -> 620-820 words -> 3.5-4.5 minutes!)"
-        title_guide = "Curiosity-driven 16:9 YouTube title 36-68 chars (DO NOT include #Shorts)"
+        title_guide = (
+            "Curiosity-driven 16:9 YouTube title 36-68 chars (DO NOT include #Shorts). "
+            "Follow proven 1M-5M Long-form outlier formulas: "
+            "'The Real Reason Why [Mystery] Happened' | 'What [Place/Body] Actually Looks Like Without [X]' | "
+            "'Why [Everyday/Nature Trait] Is Almost Impossible' | 'Everything We Know About [Mystery]' | "
+            "'What If [Wild Experiment] Happened to You?'"
+        )
         hashtags_default = ["#FunFacts", "#WeirdScience", "#StickmanAnimation", "#Explained", "#StickMindFacts"]
     else:
         format_brief = (
@@ -240,7 +246,13 @@ def run_storyboard(slot: int = 1, fmt: str = "short") -> dict[str, Any]:
             f"- CLEAN PUNCHY ENDING (NO REPEATS / NO FAKE LOOPS!): End the final scene (`role='payoff'`) with ONE complete, memorable punchline, twist takeaway, or witty mic-drop sentence ending in `.` or `!`. NEVER repeat or copy Scene 1's opening sentence at the end, NEVER write a 'loop' scene or put 'LOOP' / 'ENDLESS LOOP' / 'AGAIN!' on screen, and NEVER leave the last sentence cut off mid-thought (no trailing '...', 'which is why', 'because', or 'remember that...'). Place your engagement question in `comment_bait` and `pinned_comment`!"
         )
         scene_word_guide = "Scene 1: 7-11 words MAX; Scene 2: 10-14 words; Scenes 3-8: 15-21 natural spoken words per scene (7-8 scenes total -> 105-140 words)"
-        title_guide = "Punchy curiosity English Short title 32-64 chars (DO NOT include #Shorts; pipeline appends it)"
+        title_guide = (
+            "Punchy curiosity English Short title 32-64 chars (DO NOT include #Shorts; pipeline appends it). "
+            "MUST match one of YouTube Studio's top 3 proven Shorts outlier formulas (237M+ views): "
+            "(1) Counter-intuitive 'Why' question ('Why Your Fingers Never Actually Touch'), "
+            "(2) Direct punchy fact/action ('The Unusual Design of Soviet Keys'), or "
+            "(3) Personal warning / 'What If' using YOU/YOUR ('Your Phone Won't Save You in the Amazon')."
+        )
         hashtags_default = ["#Shorts", "#FunFacts", "#DidYouKnow", "#StickmanAnimation", "#StickMindFacts"]
 
     prompt = f"""You are the Head Writer & Animation Director for "{CHANNEL_NAME}", an American English stickman-cartoon YouTube channel (Casually Explained + Sam O'Nella + MinuteEarth + Zack D. Films style).

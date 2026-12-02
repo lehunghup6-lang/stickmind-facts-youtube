@@ -104,15 +104,18 @@ jobs:
             python -m scripts.09_analytics_optimizer --notify || true
           fi
 
-      - name: Weekly Sunday Trend Scrape & Viral Topic Refill (Auto-Included — once weekly on Slot 0/1)
+      - name: Weekly Sunday Trend Scrape, Outlier Radar & Viral Topic Refill (Auto-Included — once weekly on Slot 0/1)
         env:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           SLOT="${{ steps.resolve.outputs.slot }}"
           if [ "$(date -u +%u)" = "7" ] && { [ "$SLOT" = "0" ] || [ "$SLOT" = "1" ]; }; then
-            echo "Sunday detected -> running weekly English trend scrape & viral scoring..."
+            echo "Sunday detected -> running weekly English trend scrape + 32-channel Outlier Radar (0 API units) & viral scoring..."
             python -m scripts.01_scrape_articles || true
-            python -m scripts.02_evaluate_topics --limit 25 || true
+            python -m scripts.14_harvest_weekly_outliers --count 18 --notify || true
+            python -m scripts.02_evaluate_topics --limit 30 || true
           fi
 
       - name: Run 8-Stage Stickman Production Pipeline (+ Official FB / IG / TikTok Cross-Post)
@@ -196,6 +199,7 @@ jobs:
             jobs/*/captions_en.srt
             state/latest_community_poll.txt
             state/growth_insights.json
+            state/weekly_outliers_report.json
           retention-days: 7
 
       - name: Commit updated Anti-Duplication & Growth State back to GitHub
@@ -204,7 +208,7 @@ jobs:
           git config user.name "StickMindFacts Bot"
           git config user.email "bot@stickmindfacts.local"
           git add state/content_hub.db state/topic_evaluations.json state/registry_items.json state/registry_videos.json state/playlist_cache.json
-          git add -f state/growth_insights.json state/community_polls.json state/latest_community_poll.txt state/replied_comments.json state/crosspost_log.json state/recent_scripts/ 2>/dev/null || true
+          git add -f state/growth_insights.json state/weekly_outliers_report.json state/community_polls.json state/latest_community_poll.txt state/replied_comments.json state/crosspost_log.json state/recent_scripts/ 2>/dev/null || true
           if ! git diff --staged --quiet; then
             git commit -m "chore(state): sync registry & growth boosters after daily run [skip ci]"
             for i in 1 2 3; do

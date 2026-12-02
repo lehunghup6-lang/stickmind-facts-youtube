@@ -1,0 +1,244 @@
+{
+  "updated_at": "2026-12-02",
+  "source": "YouTube Studio Research — CHANNEL_RELEVANT_OUTLIERS (Shorts + Long-form)",
+  "title_patterns": {
+    "shorts": [
+      "Counter-intuitive 'Why' Curiosity Question (e.g., 'Why Childhood Feels Like It Was Filmed in 4K', 'Why Saw Teeth Are Bent')",
+      "Direct Punchy Shock/Fact Statement (e.g., 'The Unusual Design of Soviet Keys', 'Swans Learned To Ring Their Own Dinner Bell')",
+      "Personal Warning or 'What If / What Happens' Using YOU/YOUR (e.g., 'Your Phone Won't Save You in the Amazon', 'What If You Dug a 60-Foot Pool?')"
+    ],
+    "long": [
+      "The Real Reason Why [Mystery/History] Happened (e.g., 'The Real Reason Why the Soviets Abandoned Earth's Deepest Hole')",
+      "Everything We Know About [Universal Human Mystery] (e.g., 'Everything We Know About Dreams')",
+      "What [Hidden Place/Body] Actually Looks Like Without [X] (e.g., 'What Antarctica Looks Like Without Ice')",
+      "Objects/Places So [Guarded/Rare/Sealed] Almost Nobody Has Seen Them",
+      "Why [Everyday/Nature Trait] Is So Hard / Almost Impossible (e.g., 'Why Purple Is So Hard for Animals to Make')"
+    ]
+  },
+  "channels": [
+    {
+      "channel_id": "UCJoZwwAVNXzw77ny18iMadw",
+      "name": "Daily Curiously",
+      "pillar_hint": "science",
+      "format_focus": "shorts",
+      "seed_outlier_title": "The Unusual Design of Soviet Keys"
+    },
+    {
+      "channel_id": "UCu2gsGUuKkyyF6Y1D-kLVvg",
+      "name": "FactLayer",
+      "pillar_hint": "mysteries",
+      "format_focus": "shorts",
+      "seed_outlier_title": "Your Phone Won't Save You in the Amazon"
+    },
+    {
+      "channel_id": "UCddVZwTYz8dZrrwcf8JgMmA",
+      "name": "Mildly Elsewhere",
+      "pillar_hint": "science",
+      "format_focus": "shorts",
+      "seed_outlier_title": "What If You Dug a 60-Foot Pool in Your Backyard?"
+    },
+    {
+      "channel_id": "UCRjAkxgaKK_XUNGBLqCF3tQ",
+      "name": "Pastifact",
+      "pillar_hint": "history",
+      "format_focus": "shorts",
+      "seed_outlier_title": "This Chinese Exam Took 9 Days in a Tiny Box 😨"
+    },
+    {
+      "channel_id": "UCM9sb2EHsPe0-zLLfVC3vgw",
+      "name": "MossBox",
+      "pillar_hint": "brain_body",
+      "format_focus": "shorts",
+      "seed_outlier_title": "Who took your baby teeth?"
+    },
+    {
+      "channel_id": "UCmAcO9K0JwyJoIkVdtj1GJA",
+      "name": "Think Bigger",
+      "pillar_hint": "animals",
+      "format_focus": "shorts",
+      "seed_outlier_title": "Why Do Animals Fear Something as Weak as Us?"
+    },
+    {
+      "channel_id": "UCK0qJ9LKfKLqeGE34wi3w3Q",
+      "name": "Under Six Minutes Studio",
+      "pillar_hint": "science",
+      "format_focus": "shorts",
+      "seed_outlier_title": "Why saw teeth are bent"
+    },
+    {
+      "channel_id": "UCu4MldRSkH4FRwAsMKlksIw",
+      "name": "Segment Zero",
+      "pillar_hint": "history",
+      "format_focus": "shorts",
+      "seed_outlier_title": "Russia Guarded an Empty Lawn for 60 Years"
+    },
+    {
+      "channel_id": "UCttOM-F6u45rRMM8WkAExFQ",
+      "name": "Blue Saturn",
+      "pillar_hint": "science",
+      "format_focus": "shorts",
+      "seed_outlier_title": "NASA Turned Capillary Action Into A Coffee Cup For Space."
+    },
+    {
+      "channel_id": "UC3irRpRKGqQxDZggyQkosFA",
+      "name": "In Plain Motion",
+      "pillar_hint": "brain_body",
+      "format_focus": "shorts",
+      "seed_outlier_title": "Can You Eat Moldy Bread?"
+    },
+    {
+      "channel_id": "UChkERgQuq0tDILxm-91msxA",
+      "name": "TTM-III",
+      "pillar_hint": "science",
+      "format_focus": "shorts",
+      "seed_outlier_title": "How Do You Ship Something That Turns to Stone When It Cools?"
+    },
+    {
+      "channel_id": "UCp8ngFEDoQqwUMKLY21LseA",
+      "name": "BritMapped",
+      "pillar_hint": "history",
+      "format_focus": "shorts",
+      "seed_outlier_title": "The symbol that protected you! #history"
+    },
+    {
+      "channel_id": "UC4d5_z3g3ThYt_IVdeLF_PQ",
+      "name": "Airplane Mode 101",
+      "pillar_hint": "science",
+      "format_focus": "shorts",
+      "seed_outlier_title": "Astronauts Don't Float, They Fall"
+    },
+    {
+      "channel_id": "UCOG1DuW9BI_pm8-J_uT0C1w",
+      "name": "TheEssencea",
+      "pillar_hint": "animals",
+      "format_focus": "shorts",
+      "seed_outlier_title": "Swans Learned To Ring Their Own Dinner Bell."
+    },
+    {
+      "channel_id": "UCvTMhxvINRGer7ZcUmR7vSg",
+      "name": "History Explained",
+      "pillar_hint": "history",
+      "format_focus": "shorts",
+      "seed_outlier_title": "THE MIRROR KNEW"
+    },
+    {
+      "channel_id": "UCvgB83am2RqgHRvvGcTmmOg",
+      "name": "ZooMind",
+      "pillar_hint": "animals",
+      "format_focus": "shorts",
+      "seed_outlier_title": "THE SOFT WEAPON"
+    },
+    {
+      "channel_id": "UCwUW5FqzfXYRZYrTZH8P-gg",
+      "name": "TimeQuest Facts",
+      "pillar_hint": "animals",
+      "format_focus": "shorts",
+      "seed_outlier_title": "The Unwritten Rule of the Wild #shorts"
+    },
+    {
+      "channel_id": "UCiic54VFQDoP5BUDyVccyCw",
+      "name": "Lyrix 3D",
+      "pillar_hint": "science",
+      "format_focus": "shorts",
+      "seed_outlier_title": "Why Is There a TINY HOLE in Every Soda Can Tab 🥤🤯"
+    },
+    {
+      "channel_id": "UCXbwF95WVsqu4W1g5Mgd52Q",
+      "name": "Austin Knows 🤯",
+      "pillar_hint": "history",
+      "format_focus": "shorts",
+      "seed_outlier_title": "What does the “O” in O’clock mean? #facts #history #didyouknow"
+    },
+    {
+      "channel_id": "UC6BqYkmp-7DaJIVYJNnolRQ",
+      "name": "Inside Decoded",
+      "pillar_hint": "mysteries",
+      "format_focus": "shorts",
+      "seed_outlier_title": "Oxford’s Bell Rang for 170+ Years. How Did Its Battery Last?"
+    },
+    {
+      "channel_id": "UCiQtkTO-jrzkNx6G6E7AMfw",
+      "name": "Duncan Clarke",
+      "pillar_hint": "brain_body",
+      "format_focus": "long",
+      "seed_outlier_title": "Everything We Know About Dreams"
+    },
+    {
+      "channel_id": "UCSTAsRH85wPdUHYeBNDaf7A",
+      "name": "Zoufry",
+      "pillar_hint": "mysteries",
+      "format_focus": "long",
+      "seed_outlier_title": "The Real Reason Why the Soviets Abandoned Earth’s Deepest Hole"
+    },
+    {
+      "channel_id": "UCmIQKT-RzmE1qFTpMK9a_rA",
+      "name": "A Curious Birb",
+      "pillar_hint": "animals",
+      "format_focus": "long",
+      "seed_outlier_title": "Bees Have Discovered... Fun?"
+    },
+    {
+      "channel_id": "UC725RW3Vr69Z9VpCqFT1Ujw",
+      "name": "If Humans",
+      "pillar_hint": "brain_body",
+      "format_focus": "long",
+      "seed_outlier_title": "If Humans Were Not Bipedal..."
+    },
+    {
+      "channel_id": "UCPa-p9gggz3XlQGSJH_NIxQ",
+      "name": "Pack Vibes",
+      "pillar_hint": "animals",
+      "format_focus": "long",
+      "seed_outlier_title": "Why Purple is So Hard for Animals to Make"
+    },
+    {
+      "channel_id": "UCCaqZuf3oz-xd7Ut4LWY8dA",
+      "name": "Oddly Told",
+      "pillar_hint": "mysteries",
+      "format_focus": "long",
+      "seed_outlier_title": "What Antarctica Looks Like Without Ice"
+    },
+    {
+      "channel_id": "UCthWFGKW0KiaSxPLeQt0gtQ",
+      "name": "The Modern Mystery Man",
+      "pillar_hint": "mysteries",
+      "format_focus": "long",
+      "seed_outlier_title": "Objects So Guarded Almost Nobody Alive Has Seen Them"
+    },
+    {
+      "channel_id": "UCIHVYxXnwAzTvNU0PE_ZLsg",
+      "name": "Jeremy Bearimy",
+      "pillar_hint": "science",
+      "format_focus": "long",
+      "seed_outlier_title": "What IF You Had Creative Mode in Real Life?"
+    },
+    {
+      "channel_id": "UCrGDUlj_hjaNz97jdXCOReA",
+      "name": "All Answers",
+      "pillar_hint": "brain_body",
+      "format_focus": "long",
+      "seed_outlier_title": "What If You Kept Getting Luckier and Couldn't Stop?"
+    },
+    {
+      "channel_id": "UCHpe0VGgt2dm63CxJVCPrYw",
+      "name": "Spinosnack",
+      "pillar_hint": "mysteries",
+      "format_focus": "long",
+      "seed_outlier_title": "We Finally Know What’s Hidden Under The Mediterranean Sea"
+    },
+    {
+      "channel_id": "UC41l_Utsx2TEx3LbWFhtO0w",
+      "name": "Fishy Science",
+      "pillar_hint": "animals",
+      "format_focus": "long",
+      "seed_outlier_title": "Do Dragonflies Get Dizzy Like We Do? I Tested the Viral Finger Trick"
+    },
+    {
+      "channel_id": "UC4xDcLGTEslWvwBD7HAogqQ",
+      "name": "Good Enough",
+      "pillar_hint": "science",
+      "format_focus": "long",
+      "seed_outlier_title": "The Rarest Things in the Universe"
+    }
+  ]
+}

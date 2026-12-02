@@ -43,8 +43,11 @@ def _call_gemini_eval_batch(items: list[dict[str, Any]]) -> list[dict[str, Any]]
     ]
     prompt = f"""You are the Chief Viral Content Strategist for "StickMind Facts", an English-language stickman cartoon YouTube Shorts channel targeting US/UK/CA/AU audiences.
 
-Evaluate EACH candidate topic below for YouTube Shorts viral potential (0-100 total):
-- curiosity_gap (0-25): Instant "WAIT... WHAT?!" shock or mystery in first 2 seconds?
+Evaluate EACH candidate topic below for YouTube Shorts & 3-5m Long-form viral potential (0-100 total):
+- curiosity_gap (0-25): Instant "WAIT... WHAT?!" shock or mystery in first 2 seconds? Give top scores (22-25) to our 3 proven >10M-view outlier archetypes:
+  (a) Hidden Engineering in Everyday Objects ('Why Is There a Hole in...', 'Why Saw Teeth Are Bent', 'Unusual Design of...')
+  (b) YOU / Body Paradox & What-If Survival ('Why Your...', 'What If You...', 'Can You Survive...')
+  (c) Absurd / Shocking Real Micro-History & Smart Wild Nature Rules
 - visualizability (0-20): Can a stickman + funny cartoon props/real photo act this out clearly?
 - global_tier1_appeal (0-20): Will US/UK/CA/AU viewers care (NOT overly local/obscure)?
 - comment_share_trigger (0-20): Will viewers argue, try it themselves, or share it?

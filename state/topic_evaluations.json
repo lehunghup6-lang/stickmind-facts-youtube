@@ -42,6 +42,111 @@
     }
   },
   {
+    "id": 462,
+    "pillar": "brain_body",
+    "title": "Why You Literally Cannot Tickle Yourself",
+    "source": "studio_research_seed",
+    "viral_topic_score": 98,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 98,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 25,
+        "visualizability": 19,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Why you literally cannot tickle yourself.",
+      "reason": "Instant viewer participation hook where everyone tries it on themselves."
+    }
+  },
+  {
+    "id": 481,
+    "pillar": "animals",
+    "title": "Why Wombats Are the Only Animals That Make Cube-Shaped Poop",
+    "source": "studio_research_seed",
+    "viral_topic_score": 97,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 97,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 24,
+        "visualizability": 19,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Why wombats are the only animals that make cube-shaped poop.",
+      "reason": "Bizarre biological anomaly with huge comedic and viral potential."
+    }
+  },
+  {
+    "id": 456,
+    "pillar": "science",
+    "title": "Why Every Pen Cap Has a Tiny Hole at the Top",
+    "source": "studio_research_seed",
+    "viral_topic_score": 96,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 96,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 24,
+        "visualizability": 19,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why every pen cap has a tiny life-saving hole on top.",
+      "reason": "Classic hidden engineering curiosity gap with universal everyday object appeal."
+    }
+  },
+  {
+    "id": 465,
+    "pillar": "brain_body",
+    "title": "Why Time Feels Faster Every Single Year You Get Older",
+    "source": "studio_research_seed",
+    "viral_topic_score": 96,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 96,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 24,
+        "visualizability": 18,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Why time feels faster every single year you get older.",
+      "reason": "Deeply relatable psychological phenomenon that drives massive comment sharing."
+    }
+  },
+  {
+    "id": 479,
+    "pillar": "animals",
+    "title": "The Tiny Shrimp That Snaps Louder Than a Jet Engine",
+    "source": "studio_research_seed",
+    "viral_topic_score": 96,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 96,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 24,
+        "visualizability": 19,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "The tiny shrimp that snaps louder than a jet engine.",
+      "reason": "Extreme biological superpower with high action-animation potential."
+    }
+  },
+  {
     "id": 9,
     "pillar": "science",
     "title": "How One Giant Concrete Dam Actually Slowed Down Earth's Rotation",
@@ -81,6 +186,69 @@
       },
       "english_angle": "Why your brain thinks you're dying right before falling asleep.",
       "reason": "Massively relatable phenomenon with hilarious dramatic stickman animation potential."
+    }
+  },
+  {
+    "id": 458,
+    "pillar": "science",
+    "title": "Why Airplane Windows Are Rounded Instead of Square",
+    "source": "studio_research_seed",
+    "viral_topic_score": 95,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 95,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 24,
+        "visualizability": 18,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why airplane windows are rounded instead of square.",
+      "reason": "High-stakes historical disaster engineering with a crystal-clear visual explanation."
+    }
+  },
+  {
+    "id": 487,
+    "pillar": "brain_body",
+    "title": "What Happens If You Hold Your Breath Until You Faint",
+    "source": "weekly_outlier_radar",
+    "viral_topic_score": 95,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 95,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 24,
+        "visualizability": 18,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "What happens if you hold your breath until you faint.",
+      "reason": "High-tension body survival fact with strong viewer engagement."
+    }
+  },
+  {
+    "id": 492,
+    "pillar": "brain_body",
+    "title": "Why Your Fingertips Wrinkle After Long Baths",
+    "source": "weekly_outlier_radar",
+    "viral_topic_score": 95,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 95,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 19,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why your fingertips wrinkle after long baths.",
+      "reason": "Relatable body mystery with an evolutionary grip-enhancement twist."
     }
   },
   {
@@ -210,6 +378,90 @@
     }
   },
   {
+    "id": 480,
+    "pillar": "animals",
+    "title": "Why Sea Otters Hold Hands Every Time They Fall Asleep",
+    "source": "studio_research_seed",
+    "viral_topic_score": 94,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 94,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 19,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why sea otters hold hands every time they fall asleep.",
+      "reason": "Wholesome, highly shareable animal fact with emotional pull."
+    }
+  },
+  {
+    "id": 484,
+    "pillar": "science",
+    "title": "Why Manhole Covers Are Always Perfectly Round",
+    "source": "weekly_outlier_radar",
+    "viral_topic_score": 94,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 94,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 19,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Why manhole covers are always perfectly round.",
+      "reason": "Classic engineering trivia question with an intuitive geometric answer."
+    }
+  },
+  {
+    "id": 486,
+    "pillar": "history",
+    "title": "Why Medieval Castles Built Spiral Stairs Clockwise",
+    "source": "weekly_outlier_radar",
+    "viral_topic_score": 94,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 94,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why medieval castles built spiral stairs clockwise.",
+      "reason": "Clever combat design trick that makes complete tactical sense."
+    }
+  },
+  {
+    "id": 489,
+    "pillar": "science",
+    "title": "Why Microwave Oven Doors Have Metal Mesh Screens",
+    "source": "weekly_outlier_radar",
+    "viral_topic_score": 94,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 94,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 19,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Why microwave oven doors have metal mesh screens.",
+      "reason": "Everyday appliance physics mystery with a clear protective function."
+    }
+  },
+  {
     "id": 1,
     "pillar": "mysteries",
     "title": "Why There Are Two Real Graves Buried Inside an Active US Airport Runway",
@@ -294,6 +546,111 @@
     }
   },
   {
+    "id": 457,
+    "pillar": "science",
+    "title": "Why Train Wheels Are Cone-Shaped Instead of Flat",
+    "source": "studio_research_seed",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Why train wheels are cone-shaped instead of flat.",
+      "reason": "Fascinating hidden mechanical design that makes viewers instantly test the logic."
+    }
+  },
+  {
+    "id": 461,
+    "pillar": "science",
+    "title": "Why Golf Balls Have Hundreds of Dimples Instead of Smooth Shells",
+    "source": "studio_research_seed",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Why golf balls have hundreds of dimples.",
+      "reason": "Strong physics paradox easily demonstrated with stickman animation."
+    }
+  },
+  {
+    "id": 467,
+    "pillar": "brain_body",
+    "title": "Why Yawning Is So Contagious Even Across Different Species",
+    "source": "studio_research_seed",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why yawning is so contagious even across different species.",
+      "reason": "Guaranteed physiological trigger that causes viewers to yawn mid-video."
+    }
+  },
+  {
+    "id": 476,
+    "pillar": "history",
+    "title": "Why Suit Jackets Still Have Useless Buttons Sewn on the Sleeves",
+    "source": "studio_research_seed",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why suit jackets still have useless buttons on the sleeves.",
+      "reason": "Everyday fashion mystery with a funny historical origin story."
+    }
+  },
+  {
+    "id": 493,
+    "pillar": "animals",
+    "title": "Why Giraffes Never Get Dizzy When They Drink Water",
+    "source": "weekly_outlier_radar",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Why giraffes never get dizzy when they drink water.",
+      "reason": "Absurd physiological design challenge solved by brilliant biology."
+    }
+  },
+  {
     "id": 36,
     "pillar": "animals",
     "title": "Why Wombats Are the Only Animals on Earth That Poop Perfect Cubes",
@@ -336,6 +693,27 @@
     }
   },
   {
+    "id": 408,
+    "pillar": "brain_body",
+    "title": "Stanford scientists discover 3 hidden brain types behind ADHD and anxiety",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 92,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 92,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 17,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Stanford scientists discover 3 hidden brain types behind ADHD and anxiety.",
+      "reason": "Compelling psychological categorization hook with strong personal relevance."
+    }
+  },
+  {
     "id": 425,
     "pillar": "mysteries",
     "title": "'Alpha-gal follows none of the rules': Why a red-meat allergy triggered by tick bites is perplexing scientists",
@@ -354,6 +732,90 @@
       },
       "english_angle": "A single tick bite can make you allergic to red meat forever.",
       "reason": "Every meat eater's worst nightmare creates high instant curiosity and comment engagement."
+    }
+  },
+  {
+    "id": 460,
+    "pillar": "science",
+    "title": "Why Padlocks Have a Secret Tiny Hole at the Bottom",
+    "source": "studio_research_seed",
+    "viral_topic_score": 92,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 92,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Why padlocks have a secret tiny hole at the bottom.",
+      "reason": "Everyday object mystery that makes viewers check their own locks."
+    }
+  },
+  {
+    "id": 466,
+    "pillar": "brain_body",
+    "title": "Why Your Brain Cuts Your Vision Blind Every Time Your Eyes Move",
+    "source": "studio_research_seed",
+    "viral_topic_score": 92,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 92,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Why your brain cuts your vision blind every time your eyes move.",
+      "reason": "Mind-bending body glitch that makes viewers test their own eyes."
+    }
+  },
+  {
+    "id": 475,
+    "pillar": "history",
+    "title": "The Real Reason Old Sailors Wore Gold Hoop Earrings",
+    "source": "studio_research_seed",
+    "viral_topic_score": 92,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 92,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "The real reason old sailors wore gold hoop earrings.",
+      "reason": "Classic historical fun fact with an unexpected practical purpose."
+    }
+  },
+  {
+    "id": 482,
+    "pillar": "animals",
+    "title": "How Octopuses Edit Their Own Genetic Code Like Real-Life Hackers",
+    "source": "studio_research_seed",
+    "viral_topic_score": 92,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 92,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "How octopuses edit their own genetic code like real hackers.",
+      "reason": "Sci-fi style real-world animal adaptation that blows minds."
     }
   },
   {
@@ -525,6 +987,48 @@
     }
   },
   {
+    "id": 474,
+    "pillar": "history",
+    "title": "How Ancient Persians Made Ice in the Middle of a Scorching Desert",
+    "source": "studio_research_seed",
+    "viral_topic_score": 91,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 91,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 18,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "How ancient Persians made ice in the middle of a desert.",
+      "reason": "Mind-blowing ancient engineering hack that defies intuition."
+    }
+  },
+  {
+    "id": 477,
+    "pillar": "history",
+    "title": "Why Old Sailing Ships Treated Cats as Official Crew Members",
+    "source": "studio_research_seed",
+    "viral_topic_score": 91,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 91,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Why old sailing ships treated cats as official crew members.",
+      "reason": "Engaging historical animal topic with broad audience appeal."
+    }
+  },
+  {
     "id": 5,
     "pillar": "mysteries",
     "title": "The Town in Australia Where Almost Everyone Lives Underground",
@@ -672,6 +1176,111 @@
     }
   },
   {
+    "id": 407,
+    "pillar": "brain_body",
+    "title": "One type of physical activity is linked to a 20% higher dementia risk",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 90,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 90,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 16,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why leisure exercise lowers dementia risk, but physical labor doesn't.",
+      "reason": "Health study insight that sparks discussion among working adults."
+    }
+  },
+  {
+    "id": 478,
+    "pillar": "animals",
+    "title": "How Honeybees Hold Real Democratic Votes to Pick a New Home",
+    "source": "studio_research_seed",
+    "viral_topic_score": 90,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 90,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "How honeybees hold real democratic votes to pick a new home.",
+      "reason": "Fascinating animal behavior that parallels human systems."
+    }
+  },
+  {
+    "id": 483,
+    "pillar": "animals",
+    "title": "How Albatrosses Sleep While Gliding Across Entire Oceans",
+    "source": "studio_research_seed",
+    "viral_topic_score": 90,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 90,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "How albatrosses sleep while gliding across entire oceans.",
+      "reason": "Incredible endurance feat with clean visual demonstration."
+    }
+  },
+  {
+    "id": 488,
+    "pillar": "animals",
+    "title": "How Sea Sponges Build Glass Skeletons Without Heat",
+    "source": "weekly_outlier_radar",
+    "viral_topic_score": 90,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 90,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "How sea sponges build glass skeletons without heat.",
+      "reason": "Fascinating deep-sea material science oddity."
+    }
+  },
+  {
+    "id": 490,
+    "pillar": "mysteries",
+    "title": "The Hidden Meaning Behind Barber Shop Pole Stripes",
+    "source": "weekly_outlier_radar",
+    "viral_topic_score": 90,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 90,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 17,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "The hidden meaning behind barber shop pole stripes.",
+      "reason": "Surprising historical origin story tied to an everyday sight."
+    }
+  },
+  {
     "id": 10,
     "pillar": "science",
     "title": "Why Every Airplane Window Has a Tiny Pin-Sized Hole at the Bottom",
@@ -795,6 +1404,90 @@
       },
       "english_angle": "The James Webb telescope found a glowing red baby black hole.",
       "reason": "Deep space discovery hook with striking visual imagery."
+    }
+  },
+  {
+    "id": 459,
+    "pillar": "science",
+    "title": "Why Brass Doorknobs Disinfect Themselves Automatically",
+    "source": "studio_research_seed",
+    "viral_topic_score": 89,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 89,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 17,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "Why brass doorknobs disinfect themselves automatically.",
+      "reason": "Clever everyday material science fact that triggers immediate surprise."
+    }
+  },
+  {
+    "id": 463,
+    "pillar": "brain_body",
+    "title": "Why Cold Water Tastes Completely Different From Warm Water",
+    "source": "studio_research_seed",
+    "viral_topic_score": 89,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 89,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 17,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "Why cold water tastes completely different from warm water.",
+      "reason": "Relatable sensory paradox that drives strong engagement."
+    }
+  },
+  {
+    "id": 470,
+    "pillar": "mysteries",
+    "title": "The Arctic Doomsday Vault Protecting Humanity's Backup Seeds",
+    "source": "studio_research_seed",
+    "viral_topic_score": 89,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 89,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 17,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "Inside the Arctic Doomsday Vault protecting humanity's backup seeds.",
+      "reason": "Fascinating apocalyptic backup facility that sparks curiosity."
+    }
+  },
+  {
+    "id": 472,
+    "pillar": "mysteries",
+    "title": "The Giant Underground Salt Cathedral Carved 600 Feet Below Colombia",
+    "source": "studio_research_seed",
+    "viral_topic_score": 89,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 89,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "The giant underground salt cathedral carved 600 feet below Colombia.",
+      "reason": "Visually striking architectural wonder with strong exploratory appeal."
     }
   },
   {
@@ -945,6 +1638,27 @@
     }
   },
   {
+    "id": 410,
+    "pillar": "brain_body",
+    "title": "Scientists discover a new type of depression that common antidepressants struggle to treat",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 88,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 88,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 16,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Scientists discover a new type of depression resistant to standard meds.",
+      "reason": "Important medical finding with broad public curiosity and discussion."
+    }
+  },
+  {
     "id": 421,
     "pillar": "brain_body",
     "title": "Why are we the last humans standing? What interbreeding with Neanderthals reveals about the differences between us.",
@@ -984,6 +1698,27 @@
       },
       "english_angle": "Scientists used atomic bomb testing fallout to find the oldest male orca.",
       "reason": "Wild historical cross-over fact that creates an instant curiosity gap."
+    }
+  },
+  {
+    "id": 469,
+    "pillar": "mysteries",
+    "title": "What Actually Lies Two Miles Beneath Antarctica's Ice Sheet",
+    "source": "studio_research_seed",
+    "viral_topic_score": 88,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 88,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 17,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "What actually lies two miles beneath Antarctica's ice sheet.",
+      "reason": "Epic hidden geography mystery with dramatic visual potential."
     }
   },
   {
@@ -1176,6 +1911,69 @@
     }
   },
   {
+    "id": 406,
+    "pillar": "brain_body",
+    "title": "For decades, scientists may have misunderstood how brain cells work",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 86,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 86,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 16,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "Scientists just discovered brain cells work totally differently than we thought.",
+      "reason": "Broad neuroscience update with moderate general curiosity appeal."
+    }
+  },
+  {
+    "id": 485,
+    "pillar": "mysteries",
+    "title": "The Real Reason Why Lighthouse Glass Is So Thick",
+    "source": "weekly_outlier_radar",
+    "viral_topic_score": 86,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 86,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 17,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "The real reason why lighthouse glass is so thick.",
+      "reason": "Clever optical engineering history that satisfies curiosity."
+    }
+  },
+  {
+    "id": 491,
+    "pillar": "history",
+    "title": "Why Ancient Romans Paved Roads with Massive Stones",
+    "source": "weekly_outlier_radar",
+    "viral_topic_score": 86,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 86,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 17,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "Why ancient Romans paved roads with massive stones.",
+      "reason": "Solid ancient engineering fact with reliable educational value."
+    }
+  },
+  {
     "id": 22,
     "pillar": "history",
     "title": "Why Astronauts Stopped Using Pencils After One Terrifying Spark Risk",
@@ -1215,6 +2013,90 @@
       },
       "english_angle": "Einstein just broke a fundamental rule of chemistry textbook science.",
       "reason": "Challenging established rules creates an instant curiosity gap."
+    }
+  },
+  {
+    "id": 409,
+    "pillar": "brain_body",
+    "title": "What is a thought made of? Why human consciousness may be beyond AI’s reach",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 85,
+    "verdict": "approve",
+    "details": {
+      "total_score": 85,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 15,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "What is a thought actually made of?",
+      "reason": "Deep philosophical and neurological question with slightly abstract visuals."
+    }
+  },
+  {
+    "id": 464,
+    "pillar": "brain_body",
+    "title": "What Actually Happens If You Drink Ultra-Pure Distilled Water",
+    "source": "studio_research_seed",
+    "viral_topic_score": 85,
+    "verdict": "approve",
+    "details": {
+      "total_score": 85,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 16,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "What actually happens if you drink ultra-pure distilled water.",
+      "reason": "Intriguing health science myth-buster with good retention value."
+    }
+  },
+  {
+    "id": 471,
+    "pillar": "mysteries",
+    "title": "Why Planes Are Strictly Forbidden From Flying Over the Taj Mahal",
+    "source": "studio_research_seed",
+    "viral_topic_score": 85,
+    "verdict": "approve",
+    "details": {
+      "total_score": 85,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 16,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "Why planes are strictly forbidden from flying over the Taj Mahal.",
+      "reason": "Surprising restriction law that hooks travel and history fans."
+    }
+  },
+  {
+    "id": 473,
+    "pillar": "mysteries",
+    "title": "The 1,000-Year-Old Forest Perfectly Preserved Underwater in Kazakhstan",
+    "source": "studio_research_seed",
+    "viral_topic_score": 85,
+    "verdict": "approve",
+    "details": {
+      "total_score": 85,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 17,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "The 1,000-year-old forest perfectly preserved underwater in Kazakhstan.",
+      "reason": "Eerie submerged nature mystery with high visual contrast."
     }
   },
   {
@@ -1320,6 +2202,27 @@
       },
       "english_angle": "This 3-million-year-old child completely rewrote our human family tree.",
       "reason": "Human origins mystery that appeals to curiosity-driven viewers."
+    }
+  },
+  {
+    "id": 468,
+    "pillar": "mysteries",
+    "title": "The Tiny Island That Switches Countries Every Six Months",
+    "source": "studio_research_seed",
+    "viral_topic_score": 84,
+    "verdict": "approve",
+    "details": {
+      "total_score": 84,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 16,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "The tiny island that switches countries every six months.",
+      "reason": "Bizarre geopolitical trivia with strong novelty value."
     }
   },
   {
