@@ -437,5 +437,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7714799436572117000"
     }
+  },
+  "20261202_230106_s4_the-billionaire-who-borrowed-mon": {
+    "updated_at": "2026-12-02T23:03:06Z",
+    "video_title": "The Billionaire Who Borrowed Money And Never Spent It #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "2175895466468210",
+      "post_id": "964334780091434",
+      "url": "https://www.facebook.com/reel/2175895466468210"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7714846061102041089"
+    }
   }
 }
