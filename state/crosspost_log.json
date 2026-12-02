@@ -417,5 +417,25 @@
       "video_id": "4429091677352619",
       "url": "https://www.facebook.com/116752784845309/videos/4429091677352619"
     }
+  },
+  "20261202_200139_s3_why-medieval-castle-stairs-were": {
+    "updated_at": "2026-12-02T20:02:42Z",
+    "video_title": "Why Medieval Castle Stairs Were Built Clockwise #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1153320943975549",
+      "post_id": "964229350101977",
+      "url": "https://www.facebook.com/reel/1153320943975549"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7714799436572117000"
+    }
   }
 }
