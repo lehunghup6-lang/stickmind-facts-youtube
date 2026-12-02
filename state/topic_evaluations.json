@@ -84,6 +84,27 @@
     }
   },
   {
+    "id": 497,
+    "pillar": "science",
+    "title": "Why Bridges Have Rubber Teeth Built Into the Road",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 97,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 97,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 24,
+        "visualizability": 20,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why highways have giant metal teeth hidden under your tires.",
+      "reason": "Everyday engineering curiosity gap that makes millions look twice during their commute."
+    }
+  },
+  {
     "id": 456,
     "pillar": "science",
     "title": "Why Every Pen Cap Has a Tiny Hole at the Top",
@@ -144,6 +165,27 @@
       },
       "english_angle": "The tiny shrimp that snaps louder than a jet engine.",
       "reason": "Extreme biological superpower with high action-animation potential."
+    }
+  },
+  {
+    "id": 500,
+    "pillar": "brain_body",
+    "title": "Why Your Brain Remembers Embarrassing Moments at Night",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 96,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 96,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 18,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 20,
+        "safety": 15
+      },
+      "english_angle": "Why your brain replays embarrassing moments right before you sleep.",
+      "reason": "Relatable body paradox that hits every single viewer emotionally and drives massive shares."
     }
   },
   {
@@ -249,6 +291,27 @@
       },
       "english_angle": "Why your fingertips wrinkle after long baths.",
       "reason": "Relatable body mystery with an evolutionary grip-enhancement twist."
+    }
+  },
+  {
+    "id": 501,
+    "pillar": "brain_body",
+    "title": "What Happens If You Only Drink Soda Instead of Water",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 95,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 95,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 19,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "What happens to your body if you stop drinking water completely.",
+      "reason": "High-fear survival health topic with clear stickman visual props and high shareability."
     }
   },
   {
@@ -462,6 +525,27 @@
     }
   },
   {
+    "id": 503,
+    "pillar": "mysteries",
+    "title": "What Happens If You Fall Into an Abandoned Salt Mine",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 94,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 94,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "What happens if you fall into an invisible pocket of salt mine gas.",
+      "reason": "Danger survival curiosity gap that grips the viewer within the first two seconds."
+    }
+  },
+  {
     "id": 1,
     "pillar": "mysteries",
     "title": "Why There Are Two Real Graves Buried Inside an Active US Airport Runway",
@@ -543,6 +627,27 @@
       },
       "english_angle": "Why are there two real graves embedded inside a busy runway?",
       "reason": "Fascinating airport mystery with visual potential for stickman plane landing."
+    }
+  },
+  {
+    "id": 112,
+    "pillar": "science",
+    "title": "Lần đầu tiên trong lịch sử, đập thủy điện TQ mở toàn bộ cửa xả, khiến cá bay đầy trời",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 20,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "What happens when a mega dam opens every single floodgate at once.",
+      "reason": "Massive scale engineering disaster curiosity with phenomenal stickman visual action."
     }
   },
   {
@@ -648,6 +753,27 @@
       },
       "english_angle": "Why giraffes never get dizzy when they drink water.",
       "reason": "Absurd physiological design challenge solved by brilliant biology."
+    }
+  },
+  {
+    "id": 494,
+    "pillar": "history",
+    "title": "The WW2 Invention That Turned Ice Into Concrete",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "The WW2 warship made of ice that Hitler couldn't sink.",
+      "reason": "Absurd micro-history combining ice and bullets creates an instant viral hook."
     }
   },
   {
@@ -1029,6 +1155,27 @@
     }
   },
   {
+    "id": 498,
+    "pillar": "animals",
+    "title": "Why Tree Porcupines Secretly Glow Bright Neon Yellow",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 91,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 91,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 19,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Why tree porcupines secretly glow neon yellow in the dark.",
+      "reason": "Bizarre animal superpower with striking visual potential for stickman animations."
+    }
+  },
+  {
     "id": 5,
     "pillar": "mysteries",
     "title": "The Town in Australia Where Almost Everyone Lives Underground",
@@ -1131,6 +1278,27 @@
       },
       "english_angle": "One concrete wall literally slowed down Earth's spin.",
       "reason": "Massive scale shock with easy visual globe + dam diagram."
+    }
+  },
+  {
+    "id": 311,
+    "pillar": "animals",
+    "title": "Các loại cây làm sạch không khí trong nhà",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 90,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 90,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "The top indoor plants that clean your room's air overnight.",
+      "reason": "High-search home utility topic with easy animated stickman plant props."
     }
   },
   {
@@ -1278,6 +1446,27 @@
       },
       "english_angle": "The hidden meaning behind barber shop pole stripes.",
       "reason": "Surprising historical origin story tied to an everyday sight."
+    }
+  },
+  {
+    "id": 496,
+    "pillar": "science",
+    "title": "The Zombie Star That Survived Its Own Supernova",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 90,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 90,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "The zombie star that refused to die in 1181.",
+      "reason": "Space mystery with a catchy zombie analogy appeals strongly to tier-1 viewers."
     }
   },
   {
@@ -1596,6 +1785,27 @@
     }
   },
   {
+    "id": 42,
+    "pillar": "mysteries",
+    "title": "Vay tiền không tiêu nhưng trả lãi đúng hẹn: Bài học và cách trở thành tỷ phú kỳ lạ của một thầy thuốc",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 88,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 88,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 16,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 20,
+        "safety": 15
+      },
+      "english_angle": "The doctor who became a billionaire by never spending borrowed money.",
+      "reason": "Unusual historical finance paradox that triggers curiosity and comments."
+    }
+  },
+  {
     "id": 399,
     "pillar": "animals",
     "title": "Time may be far stranger than we realize. Scientists have a way to test it",
@@ -1719,6 +1929,48 @@
       },
       "english_angle": "What actually lies two miles beneath Antarctica's ice sheet.",
       "reason": "Epic hidden geography mystery with dramatic visual potential."
+    }
+  },
+  {
+    "id": 495,
+    "pillar": "history",
+    "title": "Why Ancient Humans Pulled Out Perfectly Healthy Teeth",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 88,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 88,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 17,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Why ancient humans pulled out their own healthy front teeth.",
+      "reason": "Body shocker history that triggers strong viewer reactions and comments."
+    }
+  },
+  {
+    "id": 499,
+    "pillar": "animals",
+    "title": "Why Wasps Make Honey That Humans Almost Never Eat",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 88,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 88,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 17,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why nobody eats the toxic honey made by killer wasps.",
+      "reason": "Intriguing food and nature mystery that triggers curious comments and debate."
     }
   },
   {
@@ -2037,6 +2289,27 @@
     }
   },
   {
+    "id": 418,
+    "pillar": "animals",
+    "title": "For better mental health, how often you exercise may matter more than how hard",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 85,
+    "verdict": "approve",
+    "details": {
+      "total_score": 85,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 17,
+        "visualizability": 16,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why workout frequency matters more than intensity for mental health.",
+      "reason": "Practical fitness advice that resonates well with general lifestyle audiences."
+    }
+  },
+  {
     "id": 464,
     "pillar": "brain_body",
     "title": "What Actually Happens If You Drink Ultra-Pure Distilled Water",
@@ -2097,6 +2370,27 @@
       },
       "english_angle": "The 1,000-year-old forest perfectly preserved underwater in Kazakhstan.",
       "reason": "Eerie submerged nature mystery with high visual contrast."
+    }
+  },
+  {
+    "id": 502,
+    "pillar": "mysteries",
+    "title": "The Real Reason Why Ancient Geoglyphs Never Disappear",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 85,
+    "verdict": "approve",
+    "details": {
+      "total_score": 85,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 20,
+        "visualizability": 17,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "The real reason desert giant geoglyphs never wash away.",
+      "reason": "Clever mystery explanation with strong visual clarity for desert animations."
     }
   },
   {
@@ -2205,6 +2499,27 @@
     }
   },
   {
+    "id": 451,
+    "pillar": "brain_body",
+    "title": "Brain scans reveal that autistic brains are far more diverse than expected",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 84,
+    "verdict": "approve",
+    "details": {
+      "total_score": 84,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 16,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "What brain scans reveal about how autistic brains actually process movies.",
+      "reason": "Fascinating neuroscience insight but requires careful handling to maintain safety."
+    }
+  },
+  {
     "id": 468,
     "pillar": "mysteries",
     "title": "The Tiny Island That Switches Countries Every Six Months",
@@ -2310,6 +2625,27 @@
     }
   },
   {
+    "id": 416,
+    "pillar": "brain_body",
+    "title": "AI may not work like the human brain after all, scientists discover",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 82,
+    "verdict": "approve",
+    "details": {
+      "total_score": 82,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 15,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "Why AI actually doesn't think like the human brain at all.",
+      "reason": "Tech curiosity gap with solid broad appeal but lower visual stickman potential."
+    }
+  },
+  {
     "id": 397,
     "pillar": "mysteries",
     "title": "A mysterious gap hints at black holes born from stars that never exploded",
@@ -2328,6 +2664,27 @@
       },
       "english_angle": "Massive stars are quietly vanishing without any massive explosion.",
       "reason": "Good space mystery, though slightly complex for casual viewers."
+    }
+  },
+  {
+    "id": 453,
+    "pillar": "brain_body",
+    "title": "Memory loss may not be the first warning sign of Alzheimer’s",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 80,
+    "verdict": "approve",
+    "details": {
+      "total_score": 80,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 16,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 16,
+        "safety": 13
+      },
+      "english_angle": "The hidden brain sign that appears months before memory loss.",
+      "reason": "Intriguing brain science angle touching on neurodegeneration health themes."
     }
   },
   {
@@ -2457,6 +2814,27 @@
     }
   },
   {
+    "id": 175,
+    "pillar": "history",
+    "title": "Thi hài tân nương 5 tuổi trong mộ cổ hé lộ giai đoạn lịch sử đầy thương tâm của Trung Quốc cổ đại",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 76,
+    "verdict": "approve",
+    "details": {
+      "total_score": 76,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 19,
+        "visualizability": 16,
+        "global_tier1_appeal": 14,
+        "comment_share_trigger": 15,
+        "safety": 12
+      },
+      "english_angle": "The tragic history behind ancient child bride tombs.",
+      "reason": "Somewhat sensitive historical topic requiring delicate handling for advertiser safety."
+    }
+  },
+  {
     "id": 384,
     "pillar": "history",
     "title": "AI critics attacked an art show , falsely claiming it featured no human artists or art?",
@@ -2520,6 +2898,27 @@
     }
   },
   {
+    "id": 414,
+    "pillar": "brain_body",
+    "title": "Scientists discover a surprising link between weak bones and faster brain aging",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 71,
+    "verdict": "reject",
+    "details": {
+      "total_score": 71,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 14,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 14,
+        "safety": 12
+      },
+      "english_angle": "Why weak bones might mean your brain is aging faster.",
+      "reason": "Interesting body science link but borders on medical correlation warnings."
+    }
+  },
+  {
     "id": 434,
     "pillar": "science",
     "title": "Scientists may have discovered new branch on the human family tree, 100,000-year-old tooth in China suggests",
@@ -2538,6 +2937,27 @@
       },
       "english_angle": "One ancient tooth in China just rewrote human evolution history.",
       "reason": "Solid origin mystery concept but human evolution topics appear frequently."
+    }
+  },
+  {
+    "id": 452,
+    "pillar": "brain_body",
+    "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 68,
+    "verdict": "reject",
+    "details": {
+      "total_score": 68,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 14,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 14,
+        "safety": 10
+      },
+      "english_angle": "How LSD and psilocybin leave different marks on the brain.",
+      "reason": "Borderline safety due to discussion of illegal psychedelic substances."
     }
   },
   {
@@ -3084,6 +3504,111 @@
       },
       "english_angle": "One single psychedelic dose wiped out depression in 48 hours.",
       "reason": "Promotes controlled psychoactive substances, triggering YouTube advertiser safety flags."
+    }
+  },
+  {
+    "id": 411,
+    "pillar": "history",
+    "title": "Cannabis users develop psychosis years earlier, and the gap grows with age",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 0,
+        "visualizability": 0,
+        "global_tier1_appeal": 0,
+        "comment_share_trigger": 0,
+        "safety": 0
+      },
+      "english_angle": "Medical psychosis risk topic.",
+      "reason": "Violates advertiser safety guidelines regarding medical topics and mental illness."
+    }
+  },
+  {
+    "id": 412,
+    "pillar": "brain_body",
+    "title": "New nose drops restore youthful memory and fight Alzheimer’s in aging mice",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 0,
+        "visualizability": 0,
+        "global_tier1_appeal": 0,
+        "comment_share_trigger": 0,
+        "safety": 0
+      },
+      "english_angle": "Alzheimers nose drop treatment.",
+      "reason": "Violates safety guidelines regarding unverified medical treatments and disease cures."
+    }
+  },
+  {
+    "id": 413,
+    "pillar": "brain_body",
+    "title": "Depression may be an early warning sign of Alzheimer's disease",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 0,
+        "visualizability": 0,
+        "global_tier1_appeal": 0,
+        "comment_share_trigger": 0,
+        "safety": 0
+      },
+      "english_angle": "Depression and Alzheimer's link.",
+      "reason": "Unsafe medical disease correlation topic failing advertiser guidelines."
+    }
+  },
+  {
+    "id": 415,
+    "pillar": "brain_body",
+    "title": "Type 2 diabetes linked to 53% higher Alzheimer’s risk, major review finds",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 0,
+        "visualizability": 0,
+        "global_tier1_appeal": 0,
+        "comment_share_trigger": 0,
+        "safety": 0
+      },
+      "english_angle": "Diabetes and Alzheimer risk.",
+      "reason": "Unsafe medical statistics topic regarding severe chronic diseases."
+    }
+  },
+  {
+    "id": 417,
+    "pillar": "brain_body",
+    "title": "Alzheimer’s breakthrough exposes a hidden flaw in the brain’s cleanup system",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 0,
+        "visualizability": 0,
+        "global_tier1_appeal": 0,
+        "comment_share_trigger": 0,
+        "safety": 0
+      },
+      "english_angle": "Alzheimer gene cleanup flaw.",
+      "reason": "Unsafe medical genetics and disease cure topic."
     }
   },
   {
