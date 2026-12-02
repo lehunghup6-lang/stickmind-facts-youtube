@@ -237,21 +237,53 @@ def _draw_glow_arrow(
     d.polygon([p1, left, right], fill=color)
 
 
-def _split_shock_lines(headline: str) -> list[str]:
-    """Split a 4-7 word core-content clickbait headline into 2 or 3 massive, balanced frameless lines."""
+def _split_shock_lines(headline: str, max_line_chars: int = 13) -> list[str]:
+    """Split a 4-7 word core-content clickbait headline into 2 or 3 character-balanced, frameless lines.
+
+    Prevents long 18-22 char lines (like 'WRESTLING CHAMPION?!') from squeezing or overflowing safe margins.
+    """
     words = (headline or "WAIT... IS THIS ACTUALLY REAL?!").upper().strip().split()[:7]
     n = len(words)
-    if n <= 2:
-        return [" ".join(words)]
-    if n == 3:
-        return [" ".join(words[:2]), words[2]]
-    if n == 4:
-        return [" ".join(words[:2]), " ".join(words[2:])]
-    if n == 5:
-        return [" ".join(words[:2]), " ".join(words[2:4]), words[4]]
-    if n == 6:
-        return [" ".join(words[:2]), " ".join(words[2:4]), " ".join(words[4:])]
-    return [" ".join(words[:2]), " ".join(words[2:5]), " ".join(words[5:])]
+    if n <= 1:
+        return [" ".join(words)] if words else ["WAIT?!"]
+    if n == 2:
+        joined = " ".join(words)
+        return [joined] if len(joined) <= 10 else [words[0], words[1]]
+
+    def _score_split(parts: list[str]) -> float:
+        lens = [len(p) for p in parts]
+        mx, mn = max(lens), min(lens)
+        # Prefer compact, evenly balanced lines; gently penalize tiny 1-2 char orphan lines
+        orphan_pen = sum(2.5 for l in lens if l <= 2)
+        return mx * 2.2 + (mx - mn) * 0.45 + orphan_pen
+
+    best_2: list[str] | None = None
+    best_2_score = 1e9
+    for i in range(1, n):
+        cand = [" ".join(words[:i]), " ".join(words[i:])]
+        sc = _score_split(cand)
+        if sc < best_2_score:
+            best_2_score = sc
+            best_2 = cand
+
+    # Use 2 massive lines if BOTH lines are compact (<= max_line_chars) or only 3 short words
+    if best_2 and max(len(x) for x in best_2) <= max_line_chars:
+        return best_2
+
+    if n >= 3:
+        best_3: list[str] | None = None
+        best_3_score = 1e9
+        for i in range(1, n - 1):
+            for j in range(i + 1, n):
+                cand = [" ".join(words[:i]), " ".join(words[i:j]), " ".join(words[j:])]
+                sc = _score_split(cand)
+                if sc < best_3_score:
+                    best_3_score = sc
+                    best_3 = cand
+        if best_3:
+            return best_3
+
+    return best_2 or [" ".join(words)]
 
 
 def _build_fullbleed_photo_backdrop(
@@ -313,32 +345,70 @@ def _draw_giant_frameless_text(
     start_y: int,
     max_width: int,
     max_font: int,
-    min_font: int = 64,
+    min_font: int = 44,
+    line_gap: int = 24,
 ) -> int:
-    """Draw MASSIVE frameless 21:1 ultra-high-contrast text (WHITE / NEON YELLOW / ELECTRIC RED — ZERO boxes!)."""
+    """Draw MASSIVE frameless 21:1 ultra-high-contrast text strictly clamped inside left/right safe zones.
+
+    Measures exact stroked bounding boxes (`stroke_width=8`) and ALWAYS shrinks until every line + black outline
+    fits 100% inside `max_width` (never falls back to `max_font` and never clips left/right edges!).
+    """
     n = len(lines)
-    # Pure maximum-contrast color hierarchy: White -> Blazing Yellow -> Electric Red-Orange (or Yellow on 2-line)
+    if n == 0:
+        return start_y
     palette = (
         [(255, 232, 0)]
         if n == 1
         else ([(255, 255, 255), (255, 230, 0)] if n == 2 else [(255, 255, 255), (255, 230, 0), (255, 59, 59)])
     )
-    hy = start_y
-    for li, ln in enumerate(lines):
-        f_cov = _font("display", max_font)
-        for sz in range(max_font, min_font - 1, -4):
+    stroke_shadow = 8
+    stroke_main = 6
+    hard_floor = min(min_font, 24)
+
+    # Pass 1: find the largest font per line that fits 100% inside max_width INCLUDING stroke_shadow!
+    chosen_sizes: list[int] = []
+    for ln in lines:
+        best_sz = hard_floor
+        for sz in range(max_font, hard_floor - 1, -2):
             cand = _font("display", sz)
-            if (d.textbbox((0, 0), ln, font=cand)[2]) <= max_width:
-                f_cov = cand
+            lb = d.textbbox((0, 0), ln, font=cand, stroke_width=stroke_shadow)
+            if (lb[2] - lb[0]) <= max_width:
+                best_sz = sz
                 break
-        lb = d.textbbox((0, 0), ln, font=f_cov)
-        lw, lh = lb[2] - lb[0], lb[3] - lb[1]
-        tx = (center_x - lw // 2) if center_x is not None else int(left_x or 48)
+        chosen_sizes.append(best_sz)
+
+    # Pass 2: harmonize visual scale across lines so a short 1-word line never dwarfs an adjacent line (>1.42x)
+    min_chosen = min(chosen_sizes)
+    cap_sz = max(min_font, int(min_chosen * 1.42))
+    chosen_sizes = [min(sz, cap_sz) for sz in chosen_sizes]
+
+    if center_x is not None:
+        safe_min = center_x - max_width // 2
+        safe_max = center_x + max_width // 2
+    else:
+        safe_min = int(left_x or 72)
+        safe_max = safe_min + max_width
+
+    hy = start_y
+    for li, (ln, sz) in enumerate(zip(lines, chosen_sizes)):
+        f_cov = _font("display", sz)
+        lb = d.textbbox((0, 0), ln, font=f_cov, stroke_width=stroke_shadow)
+        lh = lb[3] - lb[1]
+        if center_x is not None:
+            tx = center_x - (lb[0] + lb[2]) // 2
+        else:
+            tx = safe_min - lb[0]
+        # Hard mathematical clamp: visual left (tx + lb[0]) >= safe_min and visual right (tx + lb[2]) <= safe_max
+        if tx + lb[0] < safe_min:
+            tx = safe_min - lb[0]
+        if tx + lb[2] > safe_max:
+            tx = safe_max - lb[2]
+        ty = hy - lb[1]
         col = palette[li % len(palette)]
         # Deep crisp black drop shadow + razor-clean black edge for 21:1 legibility directly over full-bleed photos!
-        d.text((tx, hy + 13), ln, font=f_cov, fill=(0, 0, 0, 245), stroke_width=8, stroke_fill=(0, 0, 0, 245))
-        d.text((tx, hy), ln, font=f_cov, fill=col, stroke_width=6, stroke_fill=(0, 0, 0))
-        hy += lh + 26
+        d.text((tx, ty + 12), ln, font=f_cov, fill=(0, 0, 0, 245), stroke_width=stroke_shadow, stroke_fill=(0, 0, 0, 245))
+        d.text((tx, ty), ln, font=f_cov, fill=col, stroke_width=stroke_main, stroke_fill=(0, 0, 0))
+        hy += lh + line_gap
     return hy
 
 
@@ -367,20 +437,21 @@ def generate_vertical_cover_1080x1920(
                 fill=(255, 230, 0, 16) if ri % 2 == 0 else (255, 255, 255, 10),
             )
 
-    # 1) MASSIVE FRAMELESS HEADLINE (140-170px, ZERO boxes, ZERO borders, conveys FULL core video topic + bait!)
-    lines = _split_shock_lines(script.get("cover_headline") or "WAIT... IS THIS REAL?!")
+    # 1) MASSIVE FRAMELESS HEADLINE strictly inside 9:16 Thumbnail Safe Zone (90px left/right -> x in [90, 990]!)
+    lines = _split_shock_lines(script.get("cover_headline") or "WAIT... IS THIS REAL?!", max_line_chars=13)
     n_lines = len(lines)
-    max_sz = 168 if n_lines <= 2 else 142
-    start_y = 140 if n_lines == 3 else (175 if n_lines == 2 else 260)
+    max_sz = 152 if n_lines <= 2 else 132
+    start_y = 165 if n_lines == 3 else (200 if n_lines == 2 else 280)
     _draw_giant_frameless_text(
         d,
         lines,
         center_x=W // 2,
         left_x=None,
         start_y=start_y,
-        max_width=980,
+        max_width=900,
         max_font=max_sz,
-        min_font=76,
+        min_font=54,
+        line_gap=26,
     )
 
     # 2) FRAMELESS HERO ACTION (Giant Shocked Pip + Open-Air Frameless Prop or Full-Bleed Photo + Bold Red Arrow!)
@@ -439,18 +510,19 @@ def generate_landscape_thumbnail_1280x720(
                 fill=(255, 230, 0, 16) if ri % 2 == 0 else (255, 255, 255, 10),
             )
 
-    # Massive frameless left-aligned headline (ZERO boxes, ZERO eyebrow!)
-    lines = _split_shock_lines(script.get("cover_headline") or "WAIT... IS THIS REAL?!")
+    # Massive frameless left-aligned headline strictly inside 16:9 safe zone (left=72px, max_width=600px -> x in [72, 672]!)
+    lines = _split_shock_lines(script.get("cover_headline") or "WAIT... IS THIS REAL?!", max_line_chars=13)
     n_l = len(lines)
     _draw_giant_frameless_text(
         d,
         lines,
         center_x=None,
-        left_x=52,
-        start_y=46 if n_l == 3 else 70,
-        max_width=640,
-        max_font=106 if n_l <= 2 else 88,
-        min_font=56,
+        left_x=72,
+        start_y=56 if n_l == 3 else 82,
+        max_width=600,
+        max_font=102 if n_l <= 2 else 86,
+        min_font=44,
+        line_gap=18,
     )
 
     sc1 = script["scenes"][0]

@@ -225,15 +225,16 @@ def _draw_editorial_header(
 
         title_txt = (cover_headline if (is_opening_hook and sc_t < 2.2 and cover_headline) else screen_label).upper().strip()
         if title_txt:
-            f_h = _font("display", 46)
-            for sz in (46, 42, 38, 34, 30):
+            f_h = _font("display", 26)
+            for sz in range(46, 25, -2):
                 cand = _font("display", sz)
-                if d.textbbox((0, 0), title_txt, font=cand)[2] <= 1120:
+                tb_c = d.textbbox((0, 0), title_txt, font=cand)
+                if (tb_c[2] - tb_c[0]) <= 1120:
                     f_h = cand
                     break
             tb = d.textbbox((0, 0), title_txt, font=f_h)
             tw = tb[2] - tb[0]
-            tx, ty = (w - tw) // 2, 34
+            tx, ty = (w - tw) // 2 - tb[0], 34
             draw_soft_shadow_text(d, (tx, ty), title_txt, f_h, YELLOW if (is_opening_hook and sc_t < 2.2) else WHITE, shadow_offset=5)
             bar_w = min(96, max(48, tw // 4))
             bar_y = ty + tb[3] + 16
@@ -257,17 +258,18 @@ def _draw_editorial_header(
         hy = 186 + y_off
         last_bot = hy + 60
         for li, ln in enumerate(h_lines):
-            start_sz = 68 if len(h_lines) == 1 else 58
-            f_hk = _font("display", start_sz)
-            for sz in range(start_sz, 38, -4):
+            start_sz = 64 if len(h_lines) == 1 else 56
+            f_hk = _font("display", 28)
+            for sz in range(start_sz, 27, -2):
                 cand = _font("display", sz)
-                if d.textbbox((0, 0), ln, font=cand)[2] <= 900:
+                bb_c = d.textbbox((0, 0), ln, font=cand)
+                if (bb_c[2] - bb_c[0]) <= 860:
                     f_hk = cand
                     break
             bb = d.textbbox((0, 0), ln, font=f_hk)
             lw = bb[2] - bb[0]
             col = WHITE if li == 0 else YELLOW
-            draw_soft_shadow_text(d, (w // 2 - lw // 2, hy), ln, f_hk, col, shadow_offset=6)
+            draw_soft_shadow_text(d, (w // 2 - (bb[0] + bb[2]) // 2, hy), ln, f_hk, col, shadow_offset=6)
             last_bot = hy + bb[3]
             hy += (bb[3] - bb[1]) + 16
         d.rounded_rectangle([w // 2 - 42, last_bot + 14, w // 2 + 42, last_bot + 19], radius=3, fill=accent)
@@ -276,15 +278,16 @@ def _draw_editorial_header(
         if lbl:
             fade_u = min(1.0, sc_t / 0.18)
             y_off = int(10 * (1.0 - fade_u))
-            f_h = _font("display", 52)
-            for sz in (52, 46, 42, 38, 34):
+            f_h = _font("display", 26)
+            for sz in range(52, 25, -2):
                 cand = _font("display", sz)
-                if d.textbbox((0, 0), lbl, font=cand)[2] <= 880:
+                bb_c = d.textbbox((0, 0), lbl, font=cand)
+                if (bb_c[2] - bb_c[0]) <= 860:
                     f_h = cand
                     break
             bb = d.textbbox((0, 0), lbl, font=f_h)
             lw = bb[2] - bb[0]
-            tx, ty = (w - lw) // 2, 194 + y_off
+            tx, ty = w // 2 - (bb[0] + bb[2]) // 2, 194 + y_off
             draw_soft_shadow_text(d, (tx, ty), lbl, f_h, WHITE, shadow_offset=5)
             bar_w = min(84, max(44, lw // 4))
             bar_y = ty + bb[3] + 18
