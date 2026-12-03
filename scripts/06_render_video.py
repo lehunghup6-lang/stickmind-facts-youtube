@@ -122,15 +122,16 @@ def _apply_camera(img: Image.Image, mode: str, sc_t: float, sc_dur: float) -> Im
     w, h = img.size
     zoom, dx, dy = 1.0, 0.0, 0.0
     if mode == "hook_slam":
-        if sc_t < 0.26:
-            u = sc_t / 0.26
-            zoom = 1.15 - 0.13 * (1.0 - (1.0 - u) ** 3)
+        # Explosive 0.0-1.5s scroll-stopping motion punch (fast zoom-in impact -> smooth kinetic push!)
+        if sc_t < 0.24:
+            u = sc_t / 0.24
+            zoom = 1.18 - 0.15 * (1.0 - (1.0 - u) ** 3)
         else:
-            zoom = 1.02 + 0.03 * p
+            zoom = 1.03 + 0.065 * p
     elif mode == "zoom_in":
-        zoom = 1.00 + 0.055 * p
+        zoom = 1.00 + 0.075 * p
     elif mode == "zoom_punch":
-        zoom = 1.07 - 0.05 * min(1.0, sc_t / 0.24)
+        zoom = 1.10 - 0.07 * min(1.0, sc_t / 0.22)
     elif mode == "pan_right":
         zoom = 1.045
         dx = -w * 0.018 + w * 0.036 * p
@@ -567,7 +568,7 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
             if fi < 2:
                 frame = lead_img.copy()
             else:
-                zf = 1.0 + 0.04 * (t / max(0.01, lead_in))
+                zf = 1.0 + 0.11 * ((t - 0.04) / max(0.01, lead_in - 0.04))
                 cw, ch = int(W / zf), int(H / zf)
                 x0, y0 = (W - cw) // 2, (H - ch) // 2
                 frame = lead_img.crop((x0, y0, x0 + cw, y0 + ch)).resize((W, H), Image.Resampling.BILINEAR)
@@ -696,15 +697,27 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                 else:
                     # 9:16 FULL-BLEED VERTICAL COMPOSITION (100% centered at x=540, ZERO cramped box!)
                     if has_photo:
-                        # Hero Cinema Photo Card centered upper-stage (y=310..720) + Pip cleanly below with 50px gap!
+                        # BIGGER Hero Cinema Photo Card (880x500) with energetic spring pop + alternating Ken Burns motion!
                         pol = polaroid_cache[sc["scene_id"]]
-                        u = min(1.0, max(0.10, sc_t / 0.28))
-                        ease = 1.0 - (1.0 - u) ** 3
-                        scale_p = 0.90 + 0.10 * ease + 0.03 * (sc_t / sc_dur)
+                        prog = min(1.0, sc_t / sc_dur)
+                        if is_opening_hook:
+                            # Fast scroll-stop spring slam (0.82 -> 1.02 in 0.22s) + steady punch-in (1.02 -> 1.11)!
+                            u = min(1.0, sc_t / 0.22)
+                            c1 = 1.70158
+                            ease_pop = 1.0 + (c1 + 1.0) * ((u - 1.0) ** 3) + c1 * ((u - 1.0) ** 2)
+                            scale_p = (0.82 + 0.20 * ease_pop) + 0.08 * prog
+                            drift_x = int(math.sin(sc_t * 3.0) * 6.0)
+                        else:
+                            u = min(1.0, max(0.08, sc_t / 0.22))
+                            ease = 1.0 - (1.0 - u) ** 3
+                            # Alternate Ken Burns zoom-in vs zoom-out across scenes for non-stop visual freshness
+                            kb = (0.09 * prog) if (sc["scene_id"] % 2 == 0) else (0.09 * (1.0 - prog))
+                            scale_p = (0.88 + 0.12 * ease) + kb
+                            drift_x = int((-16 + 32 * prog) if (sc["scene_id"] % 2 == 0) else (16 - 32 * prog))
                         pw_s, ph_s = int(pol.width * scale_p), int(pol.height * scale_p)
                         pol_s = pol.resize((pw_s, ph_s), Image.Resampling.BILINEAR)
-                        fy = int(math.sin(sc_t * 2.5) * 4.0)
-                        stage.paste(pol_s, (int(W // 2 - pw_s // 2), int(515 - ph_s // 2 + fy)), pol_s)
+                        fy = int(math.sin(sc_t * 2.8) * 5.0)
+                        stage.paste(pol_s, (int(W // 2 - pw_s // 2 + drift_x), int(585 - ph_s // 2 + fy)), pol_s)
 
                         pip_x = 340 if pip_left else 740
                         if sec_char != "none":
@@ -712,9 +725,9 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                         _paste_pip_cached(
                             stage, pip_x, floor_y,
                             key_tag=("pip_sp", sc["scene_id"], anim_step),
-                            scale=1.02,
-                            pose=sc.get("stickman_pose", "pointing_board"),
-                            expression=sc.get("expression", "curious"),
+                            scale=0.98,
+                            pose="shocked_jump" if is_opening_hook else sc.get("stickman_pose", "pointing_board"),
+                            expression="mindblown" if is_opening_hook else sc.get("expression", "curious"),
                             t=sc_t, lip_open=lip, theme=theme, boil_tick=boil_tick,
                             is_hero=True, facing=facing,
                             speech_bubble="",

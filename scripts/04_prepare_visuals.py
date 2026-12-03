@@ -203,10 +203,15 @@ def _try_download_candidate(img_url: str, out_raw: Path) -> tuple[int, int] | No
         return None
 
 
-def _fetch_wikimedia_photo(query: str, out_raw: Path) -> dict[str, Any] | None:
-    """Fetch a crisp, vibrant, aesthetic-verified real photograph from Wikipedia or Wikimedia Commons."""
+def _fetch_wikimedia_photo(
+    query: str,
+    out_raw: Path,
+    exclude_urls: set[str] | None = None,
+) -> dict[str, Any] | None:
+    """Fetch a crisp, vibrant, brand-safe, aesthetic-verified real photograph from Wikipedia or Wikimedia Commons."""
     if not query or len(query.strip()) < 3:
         return None
+    skip_urls = exclude_urls or set()
 
     clean_q = _clean_wiki_query(query)
     # Also try a shorter 2-word subject query if clean_q has 3+ words (e.g. 'American crow face' -> 'American crow')
@@ -242,6 +247,8 @@ def _fetch_wikimedia_photo(query: str, out_raw: Path) -> dict[str, Any] | None:
                         continue
                     thumb = pg.get("thumbnail", {})
                     img_url = thumb.get("source") or ""
+                    if img_url in skip_urls:
+                        continue
                     if int(thumb.get("width", 0)) < 420 or int(thumb.get("height", 0)) < 300:
                         continue
                     dims = _try_download_candidate(img_url, out_raw)
@@ -286,6 +293,8 @@ def _fetch_wikimedia_photo(query: str, out_raw: Path) -> dict[str, Any] | None:
                 if not str(ii.get("mime", "")).startswith("image/jpeg"):
                     continue
                 img_url = ii.get("thumburl") or ii.get("url") or ""
+                if img_url in skip_urls:
+                    continue
                 dims = _try_download_candidate(img_url, out_raw)
                 if dims:
                     return {
@@ -315,9 +324,12 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
     # 2) Prepare per-scene visuals (sleek Cinema Photo Card OR 2x Studio Cartoon Prop)
     fmt = script.get("format", "short")
     is_wide = fmt in ("long", "compilation")
-    max_online = 10 if fmt == "compilation" else (9 if fmt == "long" else 3)
-    card_w, card_h = (660, 440) if is_wide else (820, 410)
+    max_online = 10 if fmt == "compilation" else (9 if fmt == "long" else 5)
+    card_w, card_h = (660, 440) if is_wide else (860, 440)
     scene_visuals: dict[str, Any] = {}
+    used_urls: set[str] = set()
+    if hero_meta and hero_meta.get("url"):
+        used_urls.add(hero_meta["url"])
     online_count = 0
     for sc in script["scenes"]:
         sid = sc["scene_id"]
@@ -327,8 +339,10 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
 
         if allow_online and vmode == "online_photo" and vq and online_count < max_online:
             raw_p = vis_dir / f"scene_{sid:02d}_raw.jpg"
-            meta = _fetch_wikimedia_photo(vq, raw_p)
+            meta = _fetch_wikimedia_photo(vq, raw_p, exclude_urls=used_urls)
             if meta and raw_p.exists():
+                if meta.get("url"):
+                    used_urls.add(meta["url"])
                 card = build_polaroid_photo(
                     raw_p,
                     card_w,
@@ -358,6 +372,28 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
             if sv["mode"] == "online_polaroid" and cand.exists():
                 hero_photo_path = cand
                 break
+
+    # ANTI-SWIPE SCENE 1 GUARANTEE (Shorts): Scene 1 (0.15s-2.5s) MUST show a real HD Hero Photo Card
+    # (only promote hero_raw.jpg so Scene 1 & Scene 2 never duplicate the exact same scene photo!)
+    if (not is_wide) and hero_photo_path and hero_photo_path.exists() and hero_photo_path.name == "hero_raw.jpg":
+        s1_vis = scene_visuals.get("1", {})
+        if s1_vis.get("mode") != "online_polaroid" and script.get("scenes"):
+            sc1 = script["scenes"][0]
+            p1_path = vis_dir / "scene_01_polaroid.png"
+            card1 = build_polaroid_photo(
+                hero_photo_path,
+                card_w,
+                card_h,
+                label=sc1.get("prop_text") or sc1.get("screen_label", ""),
+                angle=0.0,
+            )
+            card1.save(p1_path, "PNG", optimize=True)
+            scene_visuals["1"] = {
+                "mode": "online_polaroid",
+                "polaroid_path": str(p1_path),
+                "meta": hero_meta or {"source": "hero_promoted"},
+            }
+            online_count += 1
 
     # 3) Generate BOTH High-CTR Vertical Shorts Cover (1080x1920) AND Landscape Thumbnail (1280x720)!
     cover_path = generate_vertical_cover_1080x1920(script, job_dir / "cover_1080x1920.png", hero_photo=hero_photo_path)

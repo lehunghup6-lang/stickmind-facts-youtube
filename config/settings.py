@@ -128,14 +128,14 @@ FORMAT_SPECS = {
     "short": {
         "width": 1080,
         "height": 1920,
-        "min_sec": 20.0,
-        "target_min_sec": 26.0,
-        "target_max_sec": 50.0,
-        "hard_max_sec": 54.0,
-        "min_words": 95,
-        "max_words": 145,
+        "min_sec": 18.0,
+        "target_min_sec": 22.0,    # High-APV sweet spot (22-29s -> pushes APV toward 90-105%+ without killing RPM!)
+        "target_max_sec": 29.0,
+        "hard_max_sec": 36.0,
+        "min_words": 68,
+        "max_words": 98,
         "min_scenes": 6,
-        "max_scenes": 8,
+        "max_scenes": 7,
     },
     "long": {
         "width": 1920,

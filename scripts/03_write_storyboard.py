@@ -237,15 +237,15 @@ def run_storyboard(slot: int = 1, fmt: str = "short") -> dict[str, Any]:
         hashtags_default = ["#FunFacts", "#WeirdScience", "#StickmanAnimation", "#Explained", "#StickMindFacts"]
     else:
         format_brief = (
-            f"ONE ultra-viral vertical 9:16 YouTube Short — STRICTLY 30 to 46 seconds "
-            f"(Strictly {spec['min_words']}-{spec['max_words']} total spoken words across 7-8 fast animated scenes).\n"
-            f"- 5-SECOND DOUBLE-BEAT RETENTION HOOK (CRITICAL!): Split the opening 5 seconds into TWO ultra-fast scenes:\n"
-            f"    * Scene 1 (`role='hook'`): STRICTLY 7 to 11 words (2.0-2.8 seconds MAX!). Instant scroll-stopper using 'You/Your', an impossible contradiction, a 2-second physical test, or a jaw-dropping number in the FIRST 5 WORDS! NEVER start with 'Here's how', 'Scientists discovered', 'For decades', 'Today', 'In this video', or 'Did you know'.\n"
-            f"    * Scene 2 (`role='hook_escalate'`): STRICTLY 10 to 14 words (2.4-3.0 seconds) — immediately widens the curiosity gap ('Wait—it gets weirder...', 'And no, it is NOT what you think...') with a totally different pose & visual/photo!\n"
-            f"- Include `online_photo` with a crisp `visual_query` on 2-3 factual proof scenes (ideally putting one right on Scene 2 or 3 for instant visual proof inside 5 seconds!).\n"
-            f"- CLEAN PUNCHY ENDING (NO REPEATS / NO FAKE LOOPS!): End the final scene (`role='payoff'`) with ONE complete, memorable punchline, twist takeaway, or witty mic-drop sentence ending in `.` or `!`. NEVER repeat or copy Scene 1's opening sentence at the end, NEVER write a 'loop' scene or put 'LOOP' / 'ENDLESS LOOP' / 'AGAIN!' on screen, and NEVER leave the last sentence cut off mid-thought (no trailing '...', 'which is why', 'because', or 'remember that...'). Place your engagement question in `comment_bait` and `pinned_comment`!"
+            f"ONE razor-sharp, high-velocity vertical 9:16 YouTube Short — STRICTLY 22 to 29 seconds "
+            f"(Strictly {spec['min_words']}-{spec['max_words']} total spoken words across 6-7 rapid animated scenes, ZERO filler, ZERO slow buildup!).\n"
+            f"- 0-2 SECOND ANTI-SWIPE HOOK (CRITICAL — MUST BEAT 65%+ VIEWED-VS-SWIPED!):\n"
+            f"    * Scene 1 (`role='hook'`): STRICTLY 6 to 9 words (1.8-2.3 seconds MAX!). Drop straight into a physical dare, shocking assertion, or impossible contradiction using 'You/Your' or a jaw-dropping concrete image in the FIRST 4 WORDS (e.g., 'Pinch your nose and hum—it is literally impossible.', 'Every pen cap hole was designed to save lives.'). NEVER start Scene 1's spoken narration with 'Why', 'How', 'Here's how', 'Scientists discovered', 'For decades', 'Today', 'In this video', or 'Did you know' (no lecture questions in spoken Scene 1!).\n"
+            f"    * Scene 2 (`role='hook_escalate'`): STRICTLY 9 to 13 words (2.2-2.9 seconds) — immediately escalates with a new visual proof/photo!\n"
+            f"- VISUAL RICHNESS (MANDATORY!): Set `visual_mode='online_photo'` with a DISTINCT, concrete 2-4 word English Wikimedia `visual_query` on AT LEAST 4 to 5 scenes INCLUDING Scene 1 AND Scene 2 (never reuse the same visual_query across 2 scenes!) so real HD photos appear immediately at 0.15s and swap fresh imagery every 3-4 seconds!\n"
+            f"- CLEAN PUNCHY ENDING (NO REPEATS / NO FAKE LOOPS!): End the final scene (`role='payoff'`) with ONE complete, memorable punchline or twist sentence ending in `.` or `!`. NEVER repeat Scene 1 at the end, NEVER write 'LOOP'/'ENDLESS LOOP', and NEVER trail off unfinished ('...', 'which is why', 'because'). Place your engagement question in `comment_bait` and `pinned_comment`!"
         )
-        scene_word_guide = "Scene 1: 7-11 words MAX; Scene 2: 10-14 words; Scenes 3-8: 15-21 natural spoken words per scene (7-8 scenes total -> 105-140 words)"
+        scene_word_guide = "Scene 1: 6-9 words MAX (action/shock statement, NO 'Why...' lecture!); Scene 2: 9-13 words; Scenes 3-7: 11-16 ultra-punchy spoken words per scene (6-7 scenes total -> 72-94 words -> 22-29 seconds!)"
         title_guide = (
             "Punchy curiosity English Short title 32-64 chars (DO NOT include #Shorts; pipeline appends it). "
             "MUST match one of YouTube Studio's top 3 proven Shorts outlier formulas (237M+ views): "

@@ -142,14 +142,14 @@ def run_audit(job_dir: Path) -> dict[str, Any]:
         notes.append(f"Slow Scene 1 hook ({s1_dur:.1f}s)")
     if two_beats_in_5s:
         s1 += 2
-    # Punchy non-generic opener (7 pts)
+    # Punchy non-generic opener (7 pts — also rejects slow 'Why...' lecture spoken openers on Shorts!)
     first_l = (scenes[0].get("narration", "") if scenes else "").lower()
-    weak_openers = ("did you know", "ever wondered", "have you ever", "hey guys", "hello", "here's how", "for decades", "in this video", "today we")
+    weak_openers = ("did you know", "ever wondered", "have you ever", "hey guys", "hello", "here's how", "for decades", "in this video", "today we", "why do ", "why does ", "why is ", "why are ")
     if not any(first_l.startswith(b) or (b in ("did you know", "ever wondered", "hey guys") and b in first_l) for b in weak_openers):
         s1 += 7
     else:
         s1 += 3
-        notes.append("Passive/generic opening phrase detected")
+        notes.append("Passive/lecture opening phrase detected in Scene 1")
     s1 += 5 if script.get("topic_score", 80) >= 82 else 3
     s1 = min(20, s1)
 
@@ -159,7 +159,7 @@ def run_audit(job_dir: Path) -> dict[str, Any]:
     min_sc = 14 if fmt == "long" else (8 if is_long else 5)
     min_div = 6 if fmt == "long" else (5 if is_long else 4)
     s2 = 12 if (len(scenes) >= min_sc and u_poses >= min_div and u_props >= min_div) else 7
-    s2 += 8 if vis_m.get("online_photos_used", 0) >= (3 if fmt == "long" else (2 if is_long else 1)) else 5
+    s2 += 8 if vis_m.get("online_photos_used", 0) >= (3 if fmt == "long" else (2 if is_long else 3)) else 5
 
     # 3. Thumbnail & Cover CTR Readiness (15 pts)
     ch_words = len((script.get("cover_headline") or "").split())
@@ -179,7 +179,7 @@ def run_audit(job_dir: Path) -> dict[str, Any]:
     elif fmt == "long":
         in_sweet_dur = 175.0 <= probe["duration_sec"] <= 305.0
     else:
-        in_sweet_dur = 29.0 <= probe["duration_sec"] <= 50.5
+        in_sweet_dur = 20.0 <= probe["duration_sec"] <= 34.0
     s5 = (5 if in_sweet_dur else 3) + (4 if 135 <= wpm <= 245 else 2)
     s5 += 6 if ("?" in (script.get("comment_bait") or "") and len(script.get("pinned_comment") or "") >= 12) else 3
 
