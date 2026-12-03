@@ -29,8 +29,10 @@ import requests
 from PIL import Image, ImageEnhance, ImageOps
 
 from config.settings import FORMAT_SPECS
+from engine.ai_image_gen import generate_flux_3d_image, is_flux_available
 from engine.stock_video_fetcher import (
     extract_clip_frame,
+    fetch_pexels_hd_photo,
     fetch_stock_video_clip,
     get_pexels_api_key,
     get_pixabay_api_key,
@@ -345,17 +347,36 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
     spec = FORMAT_SPECS.get(fmt, FORMAT_SPECS["short"])
     target_w, target_h = int(spec["width"]), int(spec["height"])
     pillar = script.get("pillar", "science")
-    has_stock_api = bool(allow_online and (get_pexels_api_key() or get_pixabay_api_key()))
+    has_stock_api = bool(allow_online)
+    flux_ok = bool(allow_online and is_flux_available())
+    max_flux_images = 4 if is_wide else 2
+    flux_count = 0
 
-    # 1) Fetch Hero Real-World Photo for 0:00 Shock Cover & 16:9 Thumbnail
+    # 1) Fetch Hero Real-World Photo (Wikipedia/Wikimedia -> Cloudflare Flux 3D -> Pexels HD Photo) for 0:00 Cover & Thumbnail
     hero_raw = vis_dir / "hero_raw.jpg"
-    hero_meta = _fetch_wikimedia_photo(script.get("hero_photo_query", ""), hero_raw) if allow_online else None
+    hero_q = (script.get("hero_photo_query") or script.get("title") or "").strip()
+    hero_meta = _fetch_wikimedia_photo(hero_q, hero_raw) if allow_online else None
+    if not hero_meta and flux_ok and hero_q:
+        hero_meta = generate_flux_3d_image(
+            hero_q,
+            hero_raw,
+            pillar=pillar,
+            extra_context=script.get("cover_headline", ""),
+            steps=4,
+        )
+        if hero_meta:
+            flux_count += 1
+    if not hero_meta and allow_online and hero_q:
+        hero_meta = fetch_pexels_hd_photo(
+            hero_q,
+            hero_raw,
+            orientation="landscape" if is_wide else "portrait",
+        )
     hero_photo_path = hero_raw if (hero_meta and hero_raw.exists()) else None
 
-    # 2) Cinema Motion v6: Prepare 1-2 Full-Screen Moving HD B-Roll Cuts (+ Wikimedia Entity Photos) per Scene!
+    # 2) Cinema Motion v6.2: Prepare 1-2 Full-Screen Moving HD B-Roll Cuts + Cloudflare Flux 3D / Wikimedia Entity Photos!
     max_online_photos = 10 if fmt == "compilation" else (9 if fmt == "long" else 5)
     clip_sec = 7.5 if is_wide else 5.2
-    card_w, card_h = (660, 440) if is_wide else (860, 440)
 
     history_ids = load_clip_history()
     used_clip_ids: set[str] = set(history_ids[-160:])
@@ -369,7 +390,18 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
     broll_count = 0
     photo_count = 0
 
-    def _build_scene_media(sc: dict[str, Any]) -> tuple[str, dict[str, Any], int, int]:
+    # Pick up to max_flux_images high-impact / abstract / twist scenes for 3D Pixar x NatGeo Flux illustrations!
+    flux_target_sids: set[int] = set()
+    if flux_ok:
+        for sc in script["scenes"]:
+            role = (sc.get("role") or "").lower()
+            vmode = (sc.get("visual_mode") or "").lower()
+            if role in ("twist", "mechanism", "proof", "hook") or vmode == "cartoon_prop":
+                flux_target_sids.add(int(sc["scene_id"]))
+                if len(flux_target_sids) >= max_flux_images:
+                    break
+
+    def _build_scene_media(sc: dict[str, Any]) -> tuple[str, dict[str, Any], int, int, int]:
         sid = int(sc["scene_id"])
         vmode = sc.get("visual_mode", "cartoon_prop")
         vq = (sc.get("visual_query") or "").strip()
@@ -378,8 +410,9 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
         cuts: list[dict[str, Any]] = []
         loc_broll = 0
         loc_photo = 0
+        loc_flux = 0
 
-        # Cut A: Full-Screen Real Moving Stock Video MP4 (Pexels/Pixabay)
+        # Cut A: Full-Screen Real Moving Stock Video MP4 (Pexels -> Pixabay -> NASA -> Wikimedia Video)
         if has_stock_api and bq1:
             mp4_a = vis_dir / f"scene_{sid:02d}_broll_a.mp4"
             with lock:
@@ -402,10 +435,27 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
                 cuts.append({"type": "video", "path": str(mp4_a), "meta": meta_a})
                 loc_broll += 1
 
-        # Optional Specific Entity Real HD Photo (Wikimedia) -> Full-Screen Ken Burns Cut!
+        # Optional Specific Entity Real HD Photo (Wikimedia) OR Cloudflare Flux 3D Illustration -> Full-Screen Ken Burns Cut!
         full_photo_p: Path | None = None
         photo_meta: dict[str, Any] | None = None
-        if allow_online and vmode == "online_photo" and vq:
+
+        if allow_online and sid in flux_target_sids and is_flux_available():
+            flux_raw = vis_dir / f"scene_{sid:02d}_flux_raw.jpg"
+            flux_subj = vq or bq1 or sc.get("screen_label") or script.get("title", "")
+            fm = generate_flux_3d_image(
+                flux_subj,
+                flux_raw,
+                pillar=pillar,
+                extra_context=sc.get("screen_label", ""),
+                steps=4,
+            )
+            if fm and flux_raw.exists():
+                full_photo_p = _prepare_fullbleed_photo(flux_raw, vis_dir / f"scene_{sid:02d}_fullphoto.jpg", target_w, target_h)
+                photo_meta = fm
+                loc_photo += 1
+                loc_flux += 1
+
+        if not full_photo_p and allow_online and vmode == "online_photo" and vq:
             raw_p = vis_dir / f"scene_{sid:02d}_raw.jpg"
             with lock:
                 u_snap = set(used_urls)
@@ -420,10 +470,10 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
                     photo_meta = pm
                     loc_photo += 1
 
-        # Cut B: Rapid 2.5-3.5s visual switch! Prefer specific Entity Photo if available, else 2nd distinct Pexels MP4!
+        # Cut B: Rapid 2.5-3.5s visual switch! Prefer Flux 3D / Entity Photo if available, else 2nd distinct HD Video MP4!
         want_second_cut = (not is_wide) or (sid % 2 == 1)
         if full_photo_p:
-            # For hyper-specific entity proof scenes, put real photo as Cut B (or Cut A on scene 2/4!)
+            # Blend moving video + vivid 3D/Entity cut smoothly (keep real video first on odd scenes for immediate motion!)
             if cuts and sid % 2 == 1:
                 cuts.append({"type": "photo", "path": str(full_photo_p), "meta": photo_meta or {}})
             else:
@@ -462,6 +512,7 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
                 },
                 loc_broll,
                 loc_photo,
+                loc_flux,
             )
 
         # Graceful legacy fallback if completely offline (Studio Pro Polaroid / Cartoon Prop)
@@ -474,21 +525,23 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
             },
             0,
             0,
+            0,
         )
 
-    # Fetch all scenes in parallel (4 workers keeps Pexels & Wikimedia polite while finishing in ~8-15s!)
+    # Fetch all scenes in parallel (4 workers keeps Pexels, NASA, Cloudflare & Wikimedia polite while finishing in ~8-15s!)
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
         futs = [ex.submit(_build_scene_media, sc) for sc in script["scenes"]]
         for f in concurrent.futures.as_completed(futs):
-            sid_s, sv_obj, lb, lp = f.result()
+            sid_s, sv_obj, lb, lp, lf = f.result()
             scene_visuals[sid_s] = sv_obj
             broll_count += lb
             photo_count += lp
+            flux_count += lf
 
     if newly_used_clip_ids:
         save_clip_history(history_ids + newly_used_clip_ids)
 
-    # If Wikipedia hero lookup missed, extract a razor-sharp HD frame from Scene 1's Pexels HD clip (or scene photo)!
+    # If hero lookup missed, extract a razor-sharp HD frame from Scene 1's Pexels HD clip (or scene photo)!
     if not hero_photo_path:
         s1_cuts = (scene_visuals.get("1") or {}).get("cuts") or []
         for c in s1_cuts:
@@ -502,7 +555,7 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
                 hero_meta = {"source": "scene1_photo"}
                 break
 
-    # Ensure Scene 1 ALWAYS has a full-bleed visual even if Pexels was temporarily unreachable
+    # Ensure Scene 1 ALWAYS has a full-bleed visual even if stock video was temporarily unreachable
     if hero_photo_path and hero_photo_path.exists():
         s1_vis = scene_visuals.get("1") or {}
         if s1_vis.get("mode") != "cinema_cuts":
@@ -521,19 +574,21 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
 
     manifest = {
         "job_id": script["job_id"],
-        "render_style": "cinema_v6" if broll_count > 0 else "studio_v4",
+        "render_style": "cinema_v6.2" if broll_count > 0 else "studio_v4",
         "hero_photo": str(hero_photo_path) if hero_photo_path else "",
         "hero_photo_meta": hero_meta or {},
         "cover_1080x1920": str(cover_path),
         "thumbnail_1280x720": str(thumb_path),
         "broll_clips_used": broll_count,
+        "flux_3d_used": flux_count,
         "online_photos_used": photo_count + broll_count + (1 if hero_photo_path else 0),
         "scenes": scene_visuals,
     }
     (vis_dir / "visuals_manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
 
     print(
-        f"[04_visuals] Ready (Cinema v6) | broll_mp4={broll_count} | photos={photo_count} (hero={'YES' if hero_photo_path else 'PROP'}) | "
+        f"[04_visuals] Ready (Cinema v6.2) | broll_mp4={broll_count} | flux_3d={flux_count} | "
+        f"photos={photo_count} (hero={'YES' if hero_photo_path else 'PROP'}) | "
         f"cover={cover_path.name} | thumb={thumb_path.name}",
         flush=True,
     )
@@ -541,6 +596,7 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
         "stage": "04_prepare_visuals",
         "job_id": script["job_id"],
         "broll_clips": broll_count,
+        "flux_3d": flux_count,
         "online_photos": photo_count,
         "cover": str(cover_path),
         "thumbnail": str(thumb_path),

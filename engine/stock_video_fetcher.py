@@ -1,12 +1,13 @@
-"""Cinema Motion v6 — Free HD Stock Video Fetcher (Pexels -> Pixabay -> Wikimedia Commons Video).
+"""Cinema Motion v6.2 — Free HD Stock Video & Photo Fetcher (Pexels -> Pixabay -> NASA Video -> Wikimedia Video).
 
 Powers 100% full-screen real-motion B-roll (9:16 portrait for Shorts, 16:9 landscape for Longs)
 at $0 cost on GitHub Actions, with persistent cross-episode anti-repetition (`state/pexels_history.json`),
-brand-safety filtering, and fast FFmpeg exact-resolution normalization.
+brand-safety filtering, 2-frame NumPy dark/blank-clip rejection, and fast FFmpeg exact-resolution normalization.
 """
 from __future__ import annotations
 
 import hashlib
+import io
 import json
 import os
 import re
@@ -211,6 +212,185 @@ def _query_pixabay_videos(query: str, per_page: int = 6) -> list[dict[str, Any]]
     return out
 
 
+NASA_QUERY_KEYWORDS = (
+    "space", "planet", "earth", "moon", "sun", "star", "galaxy", "black hole", "asteroid",
+    "comet", "rocket", "orbit", "satellite", "astronaut", "mars", "jupiter", "saturn",
+    "solar", "universe", "nebula", "gravity", "eclipse", "atmosphere", "climate", "hurricane",
+    "volcano", "glacier", "aurora", "lightning", "ocean current", "telescope",
+)
+
+
+def _query_nasa_videos(query: str, per_page: int = 4) -> list[dict[str, Any]]:
+    """Zero-key official NASA Video Library (Public Domain HD MP4s — stellar for space/earth/science!)."""
+    if not query:
+        return []
+    out: list[dict[str, Any]] = []
+    try:
+        r = requests.get(
+            "https://images-api.nasa.gov/search",
+            params={"q": query, "media_type": "video"},
+            headers=HEADERS,
+            timeout=10,
+        )
+        if r.status_code != 200:
+            return []
+        items = (r.json().get("collection") or {}).get("items") or []
+        for item in items[:per_page]:
+            meta_list = item.get("data") or [{}]
+            meta = meta_list[0] if meta_list else {}
+            title = str(meta.get("title") or "")
+            nasa_id = str(meta.get("nasa_id") or "")
+            if not _is_safe_video_meta(title):
+                continue
+            href = str(item.get("href") or "")
+            if not href.endswith(".json"):
+                continue
+            try:
+                ar = requests.get(href, headers=HEADERS, timeout=8)
+                if ar.status_code != 200:
+                    continue
+                assets = ar.json()
+                if not isinstance(assets, list):
+                    continue
+                mp4s = [a for a in assets if isinstance(a, str) and a.lower().endswith(".mp4")]
+                # Prefer ~medium.mp4 or ~mobile.mp4 (fast download, clean 720p/1080p) over massive ~orig.mp4
+                chosen = (
+                    next((u for u in mp4s if "~medium.mp4" in u.lower()), None)
+                    or next((u for u in mp4s if "~large.mp4" in u.lower()), None)
+                    or next((u for u in mp4s if "~mobile.mp4" in u.lower()), None)
+                    or (mp4s[0] if mp4s else None)
+                )
+                if chosen:
+                    chosen_https = chosen.replace("http://", "https://", 1)
+                    out.append(
+                        {
+                            "source": "nasa",
+                            "clip_id": f"nasa:{nasa_id or hashlib.md5(chosen_https.encode()).hexdigest()[:10]}",
+                            "url": chosen_https,
+                            "duration": 10.0,
+                            "width": 1280,
+                            "height": 720,
+                            "query": query,
+                        }
+                    )
+            except Exception:
+                continue
+    except Exception:
+        pass
+    return out
+
+
+def _query_wikimedia_videos(query: str, per_page: int = 4) -> list[dict[str, Any]]:
+    """Zero-key Wikimedia Commons HD Video fallback (.webm / .ogv decoded cleanly by FFmpeg)."""
+    if not query:
+        return []
+    out: list[dict[str, Any]] = []
+    try:
+        r = requests.get(
+            "https://commons.wikimedia.org/w/api.php",
+            params={
+                "action": "query",
+                "generator": "search",
+                "gsrnamespace": 6,
+                "gsrsearch": f"{query} filetype:video",
+                "gsrlimit": per_page + 2,
+                "prop": "imageinfo",
+                "iiprop": "url|mime|size|duration",
+                "format": "json",
+            },
+            headers=HEADERS,
+            timeout=10,
+        )
+        if r.status_code != 200:
+            return []
+        pages = list((r.json().get("query") or {}).get("pages", {}).values())
+        pages.sort(key=lambda p: p.get("index", 99))
+        for pg in pages:
+            title = str(pg.get("title") or "")
+            if not _is_safe_video_meta(title):
+                continue
+            ii = (pg.get("imageinfo") or [{}])[0]
+            mime = str(ii.get("mime") or "").lower()
+            if not (mime.startswith("video/") or mime == "application/ogg"):
+                continue
+            size_b = int(ii.get("size") or 0)
+            w = int(ii.get("width") or 0)
+            h = int(ii.get("height") or 0)
+            dur = float(ii.get("duration") or 6.0)
+            url = str(ii.get("url") or "")
+            if not url or size_b > 26_000_000 or min(w, h) < 480 or dur < 2.2:
+                continue
+            out.append(
+                {
+                    "source": "wikimedia_video",
+                    "clip_id": f"wikivid:{hashlib.md5(url.encode()).hexdigest()[:10]}",
+                    "url": url,
+                    "duration": dur,
+                    "width": w,
+                    "height": h,
+                    "query": query,
+                }
+            )
+            if len(out) >= per_page:
+                break
+    except Exception:
+        pass
+    return out
+
+
+def fetch_pexels_hd_photo(
+    query: str,
+    out_jpg: Path,
+    *,
+    orientation: str = "portrait",
+    exclude_urls: set[str] | None = None,
+) -> dict[str, Any] | None:
+    """Fetch 1 crisp, watermark-free, commercial-safe Pexels HD photograph (uses existing PEXELS_API_KEY)."""
+    api_key = get_pexels_api_key()
+    clean_q = _clean_video_query(query)
+    if not api_key or not clean_q:
+        return None
+    skip = exclude_urls or set()
+    try:
+        params: dict[str, Any] = {"query": clean_q, "per_page": 6}
+        if orientation in ("portrait", "landscape"):
+            params["orientation"] = orientation
+        r = requests.get(
+            "https://api.pexels.com/v1/search",
+            params=params,
+            headers={"Authorization": api_key, "User-Agent": USER_AGENT},
+            timeout=12,
+        )
+        if r.status_code != 200:
+            return None
+        for ph in r.json().get("photos", []):
+            alt = str(ph.get("alt") or ph.get("url") or "")
+            if not _is_safe_video_meta(alt):
+                continue
+            src = ph.get("src") or {}
+            img_url = str(src.get("large2x") or src.get("large") or src.get("original") or "")
+            if not img_url or img_url in skip:
+                continue
+            ir = requests.get(img_url, headers=HEADERS, timeout=14)
+            if ir.status_code != 200 or len(ir.content) < 20_000:
+                continue
+            im = Image.open(io.BytesIO(ir.content)).convert("RGB")
+            if min(im.width, im.height) < 500:
+                continue
+            out_jpg.parent.mkdir(parents=True, exist_ok=True)
+            im.save(out_jpg, "JPEG", quality=92)
+            return {
+                "source": "pexels_photo",
+                "query": clean_q,
+                "url": img_url,
+                "width": im.width,
+                "height": im.height,
+            }
+    except Exception:
+        pass
+    return None
+
+
 def _clip_passes_visual_check(mp4_path: Path) -> bool:
     """Reject pitch-black fade-in clips or flat blank-color/solid-blur Pexels videos via quick 2-frame NumPy audit."""
     tmp_jpg = mp4_path.with_suffix(".chk.jpg")
@@ -357,6 +537,11 @@ def fetch_stock_video_clip(
             cands.extend(_query_pexels_videos(q_try, orientation="", per_page=6, page=1))
         if not cands:
             cands.extend(_query_pixabay_videos(q_try, per_page=6))
+        # Zero-key NASA Video Library boost for space/earth/science topics (or whenever Pexels/Pixabay miss!)
+        if (q_idx == 0 and any(kw in ql for kw in NASA_QUERY_KEYWORDS)) or not cands:
+            cands.extend(_query_nasa_videos(q_try, per_page=3))
+        if not cands and q_idx <= 1:
+            cands.extend(_query_wikimedia_videos(q_try, per_page=3))
 
         fresh = [c for c in cands if c["clip_id"] not in skip]
         for cand in fresh[:5]:

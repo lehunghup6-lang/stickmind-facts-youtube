@@ -33,6 +33,7 @@ from engine.stickman_rig import (
     INK_BLACK,
     WHITE,
     YELLOW,
+    animate_counter_text,
     draw_ambient_environment,
     draw_secondary_character,
     draw_stickman_closeup,
@@ -778,6 +779,256 @@ def _draw_cinema_top_hud(
         d.text((tx, 138), eye, font=f_eye, fill=accent, stroke_width=3, stroke_fill=(0, 0, 0))
 
 
+# ==================== CINEMA MOTION v6.2: PIP SPRING VFX + GLOWING RED ARROW + 3D STAT BADGE ====================
+
+def _ease_out_back(u: float) -> float:
+    u = max(0.0, min(1.0, u))
+    c1 = 1.70158
+    c3 = c1 + 1.0
+    return 1.0 + c3 * ((u - 1.0) ** 3) + c1 * ((u - 1.0) ** 2)
+
+
+def _draw_cinema_edge_speedlines(
+    d: ImageDraw.ImageDraw,
+    w: int,
+    h: int,
+    sc_t: float,
+    accent: tuple[int, int, int],
+) -> None:
+    """Crisp outer-edge comic action speedlines on opening 0.85s of Hook scene (keeps center video 100% clear!)."""
+    if sc_t >= 0.85:
+        return
+    strength = 1.0 - sc_t / 0.85
+    cx, cy = w // 2, int(h * 0.44)
+    r_in = max(w, h) * (0.37 + 0.08 * (1.0 - strength))
+    r_out = max(w, h) * 0.78
+    col = _blend_rgb((255, 255, 255), accent, 0.45)
+    for ri in range(16):
+        deg = (ri * 22.5 + sc_t * 36.0) % 360.0
+        # Keep bottom watermark & progress bar 100% spotless (skip downward cone 58..122 deg)
+        if 58.0 <= deg <= 122.0:
+            continue
+        ang = math.radians(deg)
+        x0, y0 = cx + math.cos(ang) * r_in, cy + math.sin(ang) * r_in
+        x1, y1 = cx + math.cos(ang) * r_out, cy + math.sin(ang) * r_out
+        d.line([(x0, y0), (x1, y1)], fill=(0, 0, 0), width=5)
+        d.line([(x0, y0), (x1, y1)], fill=col, width=2)
+
+
+def _draw_cinema_red_arrow(
+    d: ImageDraw.ImageDraw,
+    sc_t: float,
+    *,
+    is_long: bool,
+    role: str,
+) -> None:
+    """Animated glowing red viral attention arrow sweeping from Pip toward the focal video zone on Hook & Twist scenes."""
+    if role not in ("hook", "twist"):
+        return
+    if sc_t < 0.22 or sc_t > 1.88:
+        return
+
+    # Smooth draw-in (0.22 -> 0.50s) and graceful exit (1.68 -> 1.88s)
+    if sc_t < 0.50:
+        u_end = max(0.06, (sc_t - 0.22) / 0.28)
+        u_start = 0.0
+    elif sc_t > 1.68:
+        u_start = min(0.94, (sc_t - 1.68) / 0.20)
+        u_end = 1.0
+    else:
+        u_start = 0.0
+        u_end = 1.0
+
+    # Quadratic Bezier curving cleanly along open left corridor ABOVE Pip & subtitles into vivid focal video!
+    if is_long:
+        p0, p1, p2 = (265.0, 815.0), (385.0, 560.0), (650.0, 455.0)
+    else:
+        p0, p1, p2 = (108.0, 1298.0), (66.0, 975.0), (415.0, 755.0)
+
+    def _bz(s: float) -> tuple[float, float]:
+        inv = 1.0 - s
+        return (
+            inv * inv * p0[0] + 2.0 * inv * s * p1[0] + s * s * p2[0],
+            inv * inv * p0[1] + 2.0 * inv * s * p1[1] + s * s * p2[1],
+        )
+
+    steps = 18
+    pts = [_bz(u_start + (u_end - u_start) * (i / steps)) for i in range(steps + 1)]
+    if len(pts) < 2:
+        return
+
+    pulse = 1.0 + 0.07 * math.sin(sc_t * 16.0)
+    # 4-layer neon glow stroke: drop shadow -> dark red halo -> bright coral-red core -> hot highlight
+    sh_pts = [(x + 5, y + 7) for x, y in pts]
+    d.line(sh_pts, fill=(0, 0, 0), width=int(20 * pulse), joint="curve")
+    d.line(pts, fill=(145, 16, 22), width=int(20 * pulse), joint="curve")
+    d.line(pts, fill=(255, 59, 48), width=int(12 * pulse), joint="curve")
+    d.line(pts, fill=(255, 175, 165), width=3, joint="curve")
+
+    # Crisp bold arrowhead at the tip once >= 45% drawn
+    if u_end >= 0.45:
+        tip = pts[-1]
+        prev = pts[-3] if len(pts) >= 3 else pts[-2]
+        ang = math.atan2(tip[1] - prev[1], tip[0] - prev[0])
+        head_len = (42.0 if not is_long else 46.0) * pulse
+        spread = 0.56
+        a_l = (tip[0] - head_len * math.cos(ang - spread), tip[1] - head_len * math.sin(ang - spread))
+        a_r = (tip[0] - head_len * math.cos(ang + spread), tip[1] - head_len * math.sin(ang + spread))
+        tri_sh = [(tip[0] + 5, tip[1] + 7), (a_l[0] + 5, a_l[1] + 7), (a_r[0] + 5, a_r[1] + 7)]
+        d.polygon(tri_sh, fill=(0, 0, 0))
+        d.polygon([tip, a_l, a_r], fill=(255, 59, 48), outline=(120, 10, 14))
+        # Subtle pulsing focus ring right beyond the arrow tip once fully landed!
+        if u_end >= 0.98 and sc_t <= 1.68:
+            rx = tip[0] + math.cos(ang) * 34.0
+            ry = tip[1] + math.sin(ang) * 34.0
+            rr = int((22 + 8 * math.sin(sc_t * 12.0)))
+            d.ellipse([rx - rr, ry - rr, rx + rr, ry + rr], outline=(255, 59, 48), width=5)
+            d.ellipse([rx - rr - 3, ry - rr - 3, rx + rr + 3, ry + rr + 3], outline=(255, 242, 0), width=2)
+
+
+def _draw_pip_cinema_vfx(
+    d: ImageDraw.ImageDraw,
+    pip_x: float,
+    pip_y: float,
+    scale: float,
+    *,
+    sc_t: float,
+    role: str,
+    sfx: str,
+    expression: str,
+    accent: tuple[int, int, int],
+) -> None:
+    """Dynamic comic VFX around Brand Host Pip synced to scene SFX & emotion (100% clear below subtitles!)."""
+    if sc_t > 1.70:
+        return
+    pop = _ease_out_back(min(1.0, sc_t / 0.24))
+    # Exact Pip head center derived from stickman_rig.py geometry (head_y = foot_y - 308 * scale)
+    hx = pip_x
+    hy = pip_y - 308.0 * scale
+
+    is_shock = (
+        role in ("hook", "twist")
+        or sfx in ("boom", "gasp", "record_scratch", "whoosh")
+        or expression in ("shocked", "mindblown", "scared")
+    )
+    if is_shock:
+        jitter = math.sin(sc_t * 30.0) * 3.0
+        # 1) Crackling Electric Yellow Lightning Bolt on Pip's LEFT temple
+        lx = hx - 74.0 * scale * pop + jitter
+        ly = hy - 14.0 * scale
+        bolt = [
+            (lx - 14, ly - 32),
+            (lx + 10, ly - 6),
+            (lx - 4, ly - 2),
+            (lx + 18, ly + 26),
+        ]
+        d.line([(x + 3, y + 4) for x, y in bolt], fill=(0, 0, 0), width=9, joint="curve")
+        d.line(bolt, fill=(255, 242, 0), width=5, joint="curve")
+
+        # 2) Sharp Comic Shock Pop Emblem ('?!' on hook/twist, '!' otherwise) cleanly to Pip's RIGHT temple
+        emblem = "?!" if role in ("hook", "twist") else "!"
+        em_sz = max(36, int(56 * scale * min(1.08, pop)))
+        f_em = _font("bangers", em_sz)
+        ex = int(hx + 62.0 * scale + jitter)
+        ey = int(hy - 30.0 * scale)
+        em_col = (255, 84, 56) if role == "hook" else (255, 242, 0)
+        d.text((ex + 4, ey + 5), emblem, font=f_em, fill=(0, 0, 0), stroke_width=6, stroke_fill=(0, 0, 0))
+        d.text((ex, ey), emblem, font=f_em, fill=em_col, stroke_width=4, stroke_fill=(0, 0, 0))
+
+        # 3) Short kinetic impact ticks radiating from Pip's upper-left crown
+        for ang_deg in (148, 170, 194):
+            a = math.radians(ang_deg)
+            r0 = 64.0 * scale
+            r1 = (84.0 + 8.0 * math.sin(sc_t * 18.0)) * scale
+            p_a = (hx + math.cos(a) * r0, hy + math.sin(a) * r0)
+            p_b = (hx + math.cos(a) * r1, hy + math.sin(a) * r1)
+            d.line([p_a, p_b], fill=(0, 0, 0), width=7)
+            d.line([p_a, p_b], fill=(255, 242, 0), width=3)
+    else:
+        # Crisp Golden/Cyan Comic Sparkles twinkling cleanly beside Pip's temples on Mechanism / Proof / Payoff beats!
+        spark_pts = [
+            (hx - 74.0 * scale, hy - 18.0 * scale, (255, 242, 0), 14.0),
+            (hx + 76.0 * scale, hy - 22.0 * scale, accent, 16.0),
+            (hx + 94.0 * scale, hy + 14.0 * scale, (255, 255, 255), 10.0),
+        ]
+        for idx, (sx, sy, col, rad) in enumerate(spark_pts):
+            rr = rad * pop * (0.80 + 0.25 * abs(math.sin(sc_t * 9.0 + idx * 1.4)))
+            d.line([(sx - rr, sy), (sx + rr, sy)], fill=(0, 0, 0), width=6)
+            d.line([(sx, sy - rr), (sx, sy + rr)], fill=(0, 0, 0), width=6)
+            d.line([(sx - rr, sy), (sx + rr, sy)], fill=col, width=3)
+            d.line([(sx, sy - rr), (sx, sy + rr)], fill=col, width=3)
+
+
+def _draw_3d_stat_badge(
+    d: ImageDraw.ImageDraw,
+    raw_text: str,
+    *,
+    sc_t: float,
+    is_long: bool,
+    w: int,
+    accent: tuple[int, int, int],
+) -> None:
+    """Spring-bouncing 3D Neon Glassmorphic Stat/Fact Callout Badge in safe non-overlapping focal zone!
+
+    - 9:16 Shorts: centered around X=635, Y=1495 (strictly X in [365..895], Y in [1440..1550] -> 100% clear of
+      Pip on left, Subtitles above, Shorts right UI buttons >= 935, and bottom Shorts caption >= 1630!)
+    - 16:9 Long: anchored top-right (X_right=1852, Y_center=148) cleanly below scene counter.
+    """
+    clean = re.sub(r"\s+", " ", (raw_text or "").strip())
+    if not clean or sc_t < 0.14:
+        return
+    clean = clean[:24].upper()
+    display_txt = animate_counter_text(clean, max(0.0, sc_t - 0.16), ramp_sec=0.52)
+
+    u = min(1.0, (sc_t - 0.14) / 0.26)
+    ent = _ease_out_back(u)
+    float_y = math.sin(sc_t * 3.8) * 3.0
+
+    max_inner_w = 430 if not is_long else 410
+    chosen_f = _font("display", 26)
+    for sz in (42, 38, 34, 30, 26):
+        cand = _font("display", sz)
+        bb = d.textbbox((0, 0), display_txt, font=cand, stroke_width=2)
+        if (bb[2] - bb[0]) <= max_inner_w:
+            chosen_f = cand
+            break
+
+    bb = d.textbbox((0, 0), display_txt, font=chosen_f, stroke_width=2)
+    tw = bb[2] - bb[0]
+    th = bb[3] - bb[1]
+    pad_l, pad_r, pad_y = 44, 28, 20
+    bw = min(520, max(195, tw + pad_l + pad_r))
+    bh = max(78, th + pad_y * 2)
+
+    has_digit = any(c.isdigit() for c in clean)
+    border_col = (255, 242, 0) if has_digit else accent
+    text_col = (255, 242, 0) if has_digit else (255, 255, 255)
+
+    if is_long:
+        slide_x = int((1.0 - ent) * 48.0)
+        x1 = w - 68 + slide_x
+        x0 = x1 - bw
+        y0 = int(112 + float_y)
+    else:
+        slide_x = int((1.0 - ent) * 42.0)
+        cx_badge = 632 + slide_x
+        x0 = max(365, min(895 - bw, cx_badge - bw // 2))
+        x1 = x0 + bw
+        y0 = int(1495 - bh // 2 + float_y)
+    y1 = y0 + bh
+
+    # 3D depth extrusion shadow + dark frosted glass pill + bright neon rim + glowing accent stripe
+    d.rounded_rectangle([x0 + 6, y0 + 9, x1 + 6, y1 + 9], radius=22, fill=(3, 6, 14))
+    d.rounded_rectangle([x0, y0, x1, y1], radius=22, fill=(13, 19, 36), outline=border_col, width=3)
+    d.rounded_rectangle([x0 + 14, y0 + 16, x0 + 24, y1 - 16], radius=5, fill=border_col)
+
+    # Tiny live pulsing accent dot above/beside stripe for motion polish
+    tx = x0 + pad_l - bb[0]
+    ty = y0 + (bh - th) // 2 - bb[1]
+    d.text((tx + 2, ty + 3), display_txt, font=chosen_f, fill=(0, 0, 0), stroke_width=3, stroke_fill=(0, 0, 0))
+    d.text((tx, ty), display_txt, font=chosen_f, fill=text_col, stroke_width=2, stroke_fill=(0, 0, 0))
+
+
 def run_render_video(job_dir: Path) -> dict[str, Any]:
     script = json.loads((job_dir / "script.json").read_text(encoding="utf-8"))
     audio_m = json.loads((job_dir / "audio_manifest.json").read_text(encoding="utf-8"))
@@ -951,6 +1202,18 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                     is_opening_hook=(is_opening_hook and c_idx == 0),
                 )
                 d = ImageDraw.Draw(frame)
+                sc_role = (sc.get("role") or "").lower()
+                sc_sfx = (sc.get("sfx") or "").lower()
+                sc_expr = "mindblown" if is_opening_hook else sc.get("expression", "curious")
+                sc_pose = "shocked_jump" if is_opening_hook else sc.get("stickman_pose", "pointing_board")
+
+                # 1) Opening Hook subtle outer-edge comic speedlines (0.0-0.85s)
+                if is_opening_hook:
+                    _draw_cinema_edge_speedlines(d, W, H, sc_t=sc_t, accent=accent)
+
+                # 2) Glowing Red Viral Attention Arrow on Hook & Twist scenes (drawn BEFORE subtitles so text stays 100% crisp!)
+                _draw_cinema_red_arrow(d, sc_t=sc_t, is_long=is_long, role=sc_role)
+
                 _draw_cinema_top_hud(
                     d, W,
                     is_long=is_long,
@@ -962,22 +1225,33 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                 )
 
                 prog_visual = min(1.0, (t / max(0.1, total_dur)) ** 0.82)
-                # Brand Signature Host Pip: live lip-synced expressive stickman tucked cleanly in bottom-left safe zone!
-                # Zero obstruction of center moving footage, zero overlap with subtitles or Shorts right/bottom UI!
+                # 3) Brand Signature Host Pip v6.2: Spring-bouncing live lip-synced host + synced Comic VFX + 3D Stat Badge!
+                pip_ent = _ease_out_back(min(1.0, sc_t / 0.30))
                 pip_host_bubble = ""
                 if is_long:
+                    pip_x = 185.0 - 50.0 * (1.0 - pip_ent)
+                    pip_y = 1015.0 + 110.0 * (1.0 - pip_ent)
+                    pip_sc = 0.84
                     _paste_pip_cached(
-                        frame, 185, 1015,
+                        frame, pip_x, pip_y,
                         key_tag=("pip_c6_l", sc["scene_id"], anim_step),
-                        scale=0.84,
-                        pose="shocked_jump" if is_opening_hook else sc.get("stickman_pose", "pointing_board"),
-                        expression="mindblown" if is_opening_hook else sc.get("expression", "curious"),
+                        scale=pip_sc,
+                        pose=sc_pose,
+                        expression=sc_expr,
                         t=sc_t, lip_open=lip, theme=theme, boil_tick=boil_tick,
                         is_hero=True, facing=1,
                         speech_bubble=pip_host_bubble,
                         font_bubble_path=font_comic_bold, font_bubble_size=26,
                     )
                     d = ImageDraw.Draw(frame)
+                    _draw_pip_cinema_vfx(
+                        d, pip_x, pip_y, pip_sc,
+                        sc_t=sc_t, role=sc_role, sfx=sc_sfx, expression=sc_expr, accent=accent,
+                    )
+                    _draw_3d_stat_badge(
+                        d, sc.get("prop_text", ""),
+                        sc_t=sc_t, is_long=True, w=W, accent=accent,
+                    )
                     _draw_cinema_pop_subtitles(
                         d, chunks, t,
                         center_x=1075, center_y=925, max_width=1360,
@@ -989,18 +1263,29 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                     d.rounded_rectangle([bar_x0, bar_y, bar_x0 + fill_w, bar_y + 6], radius=3, fill=accent)
                     d.text((bar_x0, bar_y - 30), CHANNEL_HANDLE.upper(), font=_font("comic_semi", 18), fill=(220, 228, 240))
                 else:
+                    pip_x = 190.0 - 48.0 * (1.0 - pip_ent)
+                    pip_y = 1624.0 + 125.0 * (1.0 - pip_ent)
+                    pip_sc = 0.76
                     _paste_pip_cached(
-                        frame, 190, 1612,
+                        frame, pip_x, pip_y,
                         key_tag=("pip_c6_s", sc["scene_id"], anim_step),
-                        scale=0.78,
-                        pose="shocked_jump" if is_opening_hook else sc.get("stickman_pose", "pointing_board"),
-                        expression="mindblown" if is_opening_hook else sc.get("expression", "curious"),
+                        scale=pip_sc,
+                        pose=sc_pose,
+                        expression=sc_expr,
                         t=sc_t, lip_open=lip, theme=theme, boil_tick=boil_tick,
                         is_hero=True, facing=1,
                         speech_bubble=pip_host_bubble,
                         font_bubble_path=font_comic_bold, font_bubble_size=26,
                     )
                     d = ImageDraw.Draw(frame)
+                    _draw_pip_cinema_vfx(
+                        d, pip_x, pip_y, pip_sc,
+                        sc_t=sc_t, role=sc_role, sfx=sc_sfx, expression=sc_expr, accent=accent,
+                    )
+                    _draw_3d_stat_badge(
+                        d, sc.get("prop_text", ""),
+                        sc_t=sc_t, is_long=False, w=W, accent=accent,
+                    )
                     _draw_cinema_pop_subtitles(
                         d, chunks, t,
                         center_x=W // 2, center_y=1185, max_width=860,
@@ -1262,7 +1547,7 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
         mark_item_status(int(script["item_id"]), "rendered")
     export_git_registries()
 
-    mode_lbl = "CINEMA v6" if use_cinema_v6 else "PRO v4"
+    mode_lbl = "CINEMA v6.2" if use_cinema_v6 else "PRO v4"
     print(
         f"[06_render] Rendered {mode_lbl} {fmt.upper()} {out_mp4.name} "
         f"({W}x{H} | {size_mb:.2f} MB | {total_dur:.2f}s @ 30fps | broll_scenes={len(cinema_cuts_map)} | cinema_cards={len(polaroid_cache)})",
