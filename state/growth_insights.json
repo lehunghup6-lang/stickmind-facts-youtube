@@ -1,192 +1,192 @@
 {
-  "updated_at": "2026-12-02T12:01:06Z",
+  "updated_at": "2026-12-03T12:01:03Z",
   "channel_snapshot": {
     "channel_id": "UC1lLqs297A1j1wnriP8rF9Q",
-    "synced_at": "2026-12-02T12:01:05Z",
+    "synced_at": "2026-12-03T12:01:03Z",
     "title": "StickMind Facts",
-    "subscribers": 63,
-    "total_views": 6916,
-    "video_count": 21
+    "subscribers": 64,
+    "total_views": 12627,
+    "video_count": 27
   },
-  "videos_tracked": 22,
-  "videos_synced_live": 22,
+  "videos_tracked": 28,
+  "videos_synced_live": 28,
   "optimizer_mode": "exploit_70_explore_30",
   "top_hooks": [
     {
-      "id": "secret_blueprint",
+      "id": "shocking_number",
       "videos": 4,
-      "total_views": 4111,
-      "avg_views": 1027.8,
-      "total_likes": 57,
-      "total_comments": 1,
-      "avg_qc": 100.0,
-      "composite_score": 1449.0
+      "total_views": 3815,
+      "avg_views": 953.8,
+      "total_likes": 49,
+      "total_comments": 3,
+      "avg_qc": 99.2,
+      "composite_score": 1354.62
     },
     {
-      "id": "shocking_number",
-      "videos": 3,
-      "total_views": 2160,
-      "avg_views": 720.0,
-      "total_likes": 30,
+      "id": "secret_blueprint",
+      "videos": 5,
+      "total_views": 4169,
+      "avg_views": 833.8,
+      "total_likes": 57,
       "total_comments": 1,
-      "avg_qc": 99.0,
-      "composite_score": 1039.5
+      "avg_qc": 99.6,
+      "composite_score": 1180.6
     },
     {
       "id": "what_if_disaster",
-      "videos": 3,
-      "total_views": 1721,
-      "avg_views": 573.7,
-      "total_likes": 14,
+      "videos": 4,
+      "total_views": 3268,
+      "avg_views": 817.0,
+      "total_likes": 44,
       "total_comments": 0,
-      "avg_qc": 97.7,
-      "composite_score": 739.17
+      "avg_qc": 97.8,
+      "composite_score": 1140.88
     },
     {
       "id": "time_capsule_moment",
-      "videos": 2,
-      "total_views": 712,
-      "avg_views": 356.0,
-      "total_likes": 6,
+      "videos": 3,
+      "total_views": 1879,
+      "avg_views": 626.3,
+      "total_likes": 11,
       "total_comments": 0,
-      "avg_qc": 96.0,
-      "composite_score": 479.0
+      "avg_qc": 95.7,
+      "composite_score": 765.83
     },
     {
       "id": "you_were_lied_to",
-      "videos": 2,
-      "total_views": 594,
-      "avg_views": 297.0,
-      "total_likes": 8,
+      "videos": 3,
+      "total_views": 1477,
+      "avg_views": 492.3,
+      "total_likes": 17,
       "total_comments": 0,
-      "avg_qc": 98.0,
-      "composite_score": 446.0
+      "avg_qc": 97.7,
+      "composite_score": 682.83
     },
     {
       "id": "nature_cheat_code",
       "videos": 2,
-      "total_views": 356,
-      "avg_views": 178.0,
-      "total_likes": 2,
+      "total_views": 542,
+      "avg_views": 271.0,
+      "total_likes": 4,
       "total_comments": 0,
       "avg_qc": 98.5,
-      "composite_score": 252.25
+      "composite_score": 370.25
     }
   ],
   "top_voices": [
     {
       "id": "en-US-GuyNeural",
-      "videos": 5,
-      "total_views": 3728,
-      "avg_views": 745.6,
-      "total_likes": 42,
-      "total_comments": 1,
+      "videos": 7,
+      "total_views": 5548,
+      "avg_views": 792.6,
+      "total_likes": 62,
+      "total_comments": 3,
       "avg_qc": 99.0,
-      "composite_score": 1017.1
-    },
-    {
-      "id": "en-US-AndrewNeural",
-      "videos": 8,
-      "total_views": 4259,
-      "avg_views": 532.4,
-      "total_likes": 65,
-      "total_comments": 1,
-      "avg_qc": 98.9,
-      "composite_score": 792.44
+      "composite_score": 1089.21
     },
     {
       "id": "en-GB-RyanNeural",
-      "videos": 3,
-      "total_views": 1213,
-      "avg_views": 404.3,
-      "total_likes": 7,
+      "videos": 4,
+      "total_views": 2596,
+      "avg_views": 649.0,
+      "total_likes": 36,
       "total_comments": 0,
-      "avg_qc": 98.3,
-      "composite_score": 511.83
+      "avg_qc": 98.2,
+      "composite_score": 923.12
+    },
+    {
+      "id": "en-US-AndrewNeural",
+      "videos": 10,
+      "total_views": 5385,
+      "avg_views": 538.5,
+      "total_likes": 76,
+      "total_comments": 1,
+      "avg_qc": 98.6,
+      "composite_score": 783.8
+    },
+    {
+      "id": "en-US-BrianNeural",
+      "videos": 4,
+      "total_views": 1179,
+      "avg_views": 294.8,
+      "total_likes": 5,
+      "total_comments": 0,
+      "avg_qc": 96.0,
+      "composite_score": 374.0
     },
     {
       "id": "en-US-ChristopherNeural",
       "videos": 2,
-      "total_views": 453,
-      "avg_views": 226.5,
+      "total_views": 452,
+      "avg_views": 226.0,
       "total_likes": 3,
       "total_comments": 0,
       "avg_qc": 96.0,
-      "composite_score": 312.0
-    },
-    {
-      "id": "en-US-BrianNeural",
-      "videos": 3,
-      "total_views": 10,
-      "avg_views": 3.3,
-      "total_likes": 0,
-      "total_comments": 0,
-      "avg_qc": 96.3,
-      "composite_score": 51.5
+      "composite_score": 311.5
     }
   ],
   "top_pillars": [
     {
       "id": "animals",
-      "videos": 2,
-      "total_views": 1335,
-      "avg_views": 667.5,
-      "total_likes": 17,
-      "total_comments": 0,
-      "avg_qc": 98.0,
-      "composite_score": 929.0
+      "videos": 3,
+      "total_views": 2982,
+      "avg_views": 994.0,
+      "total_likes": 36,
+      "total_comments": 2,
+      "avg_qc": 98.7,
+      "composite_score": 1383.33
     },
     {
       "id": "brain_body",
-      "videos": 4,
-      "total_views": 2160,
-      "avg_views": 540.0,
-      "total_likes": 36,
+      "videos": 5,
+      "total_views": 3327,
+      "avg_views": 665.4,
+      "total_likes": 41,
       "total_comments": 2,
-      "avg_qc": 99.2,
-      "composite_score": 844.62
+      "avg_qc": 98.4,
+      "composite_score": 943.6
     },
     {
       "id": "history",
-      "videos": 4,
-      "total_views": 2437,
-      "avg_views": 609.2,
-      "total_likes": 22,
+      "videos": 6,
+      "total_views": 3819,
+      "avg_views": 636.5,
+      "total_likes": 51,
       "total_comments": 0,
-      "avg_qc": 98.8,
-      "composite_score": 796.12
+      "avg_qc": 98.5,
+      "composite_score": 898.25
     },
     {
       "id": "mysteries",
-      "videos": 6,
-      "total_views": 2786,
-      "avg_views": 464.3,
+      "videos": 7,
+      "total_views": 2851,
+      "avg_views": 407.3,
       "total_likes": 38,
       "total_comments": 0,
       "avg_qc": 97.7,
-      "composite_score": 671.5
+      "composite_score": 591.86
     },
     {
       "id": "science",
-      "videos": 6,
-      "total_views": 1020,
-      "avg_views": 170.0,
-      "total_likes": 8,
+      "videos": 7,
+      "total_views": 2256,
+      "avg_views": 322.3,
+      "total_likes": 20,
       "total_comments": 0,
-      "avg_qc": 97.5,
-      "composite_score": 252.08
+      "avg_qc": 97.4,
+      "composite_score": 442.43
     }
   ],
   "format_breakdown": [
     {
       "id": "short",
-      "videos": 18,
-      "total_views": 9734,
-      "avg_views": 540.8,
-      "total_likes": 121,
-      "total_comments": 2,
-      "avg_qc": 98.3,
-      "composite_score": 764.64
+      "videos": 23,
+      "total_views": 15230,
+      "avg_views": 662.2,
+      "total_likes": 186,
+      "total_comments": 4,
+      "avg_qc": 98.1,
+      "composite_score": 923.85
     },
     {
       "id": "compilation",
@@ -200,16 +200,30 @@
     },
     {
       "id": "long",
-      "videos": 3,
-      "total_views": 2,
-      "avg_views": 0.7,
+      "videos": 4,
+      "total_views": 3,
+      "avg_views": 0.8,
       "total_likes": 0,
       "total_comments": 0,
-      "avg_qc": 96.7,
-      "composite_score": 49.0
+      "avg_qc": 97.0,
+      "composite_score": 49.25
     }
   ],
   "top_videos": [
+    {
+      "job_id": "20261202_200139_s3_why-medieval-castle-stairs-were",
+      "youtube_video_id": "cvBW4n14FEw",
+      "youtube_url": "https://youtube.com/shorts/cvBW4n14FEw",
+      "format": "short",
+      "pillar": "history",
+      "hook_id": "what_if_disaster",
+      "voice_id": "en-GB-RyanNeural",
+      "title": "Why Medieval Castle Stairs Were Built Clockwise #Shorts",
+      "views": 1188,
+      "likes": 28,
+      "comments": 0,
+      "viral_qc_score": 98
+    },
     {
       "job_id": "20261129_043611_s1_why-you-cant-hum-while-pinching",
       "youtube_video_id": "gAtRzHBXYLc",
@@ -233,9 +247,23 @@
       "hook_id": "secret_blueprint",
       "voice_id": "en-US-AndrewNeural",
       "title": "Why A Single Tick Bite Can Ruin Red Meat For You #Shorts",
-      "views": 1048,
+      "views": 1104,
       "likes": 23,
       "comments": 0,
+      "viral_qc_score": 100
+    },
+    {
+      "job_id": "20261203_020117_s5_why-your-bedroom-air-is-killing",
+      "youtube_video_id": "sdooruoJOpQ",
+      "youtube_url": "https://youtube.com/shorts/sdooruoJOpQ",
+      "format": "short",
+      "pillar": "animals",
+      "hook_id": "shocking_number",
+      "voice_id": "en-US-GuyNeural",
+      "title": "Why Your Bedroom Air is Killing Your Sleep #Shorts",
+      "views": 1206,
+      "likes": 14,
+      "comments": 2,
       "viral_qc_score": 100
     },
     {
@@ -247,8 +275,22 @@
       "hook_id": "secret_blueprint",
       "voice_id": "en-US-AndrewNeural",
       "title": "The Lawyer Who Was Fined For Pure Sarcasm #Shorts",
-      "views": 1224,
+      "views": 1223,
       "likes": 15,
+      "comments": 0,
+      "viral_qc_score": 100
+    },
+    {
+      "job_id": "20261202_020110_s5_crows-teach-their-kids-to-hate-y",
+      "youtube_video_id": "Zfd8ohUsu-s",
+      "youtube_url": "https://youtube.com/shorts/Zfd8ohUsu-s",
+      "format": "short",
+      "pillar": "animals",
+      "hook_id": "shocking_number",
+      "voice_id": "en-US-GuyNeural",
+      "title": "Crows Teach Their Kids To Hate You Forever #Shorts",
+      "views": 1067,
+      "likes": 16,
       "comments": 0,
       "viral_qc_score": 100
     },
@@ -261,38 +303,38 @@
       "hook_id": "shocking_number",
       "voice_id": "en-US-GuyNeural",
       "title": "Why This US Airport Has Two Graves in the Runway #Shorts",
-      "views": 1208,
+      "views": 1214,
       "likes": 8,
       "comments": 0,
       "viral_qc_score": 97
     },
     {
-      "job_id": "20261202_020110_s5_crows-teach-their-kids-to-hate-y",
-      "youtube_video_id": "Zfd8ohUsu-s",
-      "youtube_url": "https://youtube.com/shorts/Zfd8ohUsu-s",
+      "job_id": "20261202_120113_s1_why-you-literally-cannot-tickle",
+      "youtube_video_id": "ihbgAhwjQ14",
+      "youtube_url": "https://youtube.com/shorts/ihbgAhwjQ14",
       "format": "short",
-      "pillar": "animals",
-      "hook_id": "shocking_number",
-      "voice_id": "en-US-GuyNeural",
-      "title": "Crows Teach Their Kids To Hate You Forever #Shorts",
-      "views": 624,
-      "likes": 11,
+      "pillar": "brain_body",
+      "hook_id": "time_capsule_moment",
+      "voice_id": "en-US-BrianNeural",
+      "title": "Why You Literally Cannot Tickle Yourself #Shorts",
+      "views": 1169,
+      "likes": 5,
       "comments": 0,
-      "viral_qc_score": 100
+      "viral_qc_score": 95
     },
     {
-      "job_id": "20261129_091121_s5_why-wombats-are-natures-only-bri",
-      "youtube_video_id": "BL7vULVz-vA",
-      "youtube_url": "https://youtube.com/shorts/BL7vULVz-vA",
+      "job_id": "20261202_160539_s2_why-opening-this-dam-made-fish-r",
+      "youtube_video_id": "rePaTl3aOcU",
+      "youtube_url": "https://youtube.com/shorts/rePaTl3aOcU",
       "format": "short",
-      "pillar": "animals",
-      "hook_id": "time_capsule_moment",
+      "pillar": "science",
+      "hook_id": "you_were_lied_to",
       "voice_id": "en-US-AndrewNeural",
-      "title": "Why Wombats Are Nature's Only Bricklayers #Shorts",
-      "views": 711,
-      "likes": 6,
+      "title": "Why Opening This Dam Made Fish Rain From the Sky #Shorts",
+      "views": 885,
+      "likes": 9,
       "comments": 0,
-      "viral_qc_score": 96
+      "viral_qc_score": 97
     },
     {
       "job_id": "20261130_160128_s2_why-this-pitch-black-flood-water",
@@ -303,52 +345,10 @@
       "hook_id": "what_if_disaster",
       "voice_id": "en-US-GuyNeural",
       "title": "Why This Pitch-Black Flood Water is Terrifying #Shorts",
-      "views": 658,
-      "likes": 6,
+      "views": 822,
+      "likes": 7,
       "comments": 0,
       "viral_qc_score": 98
-    },
-    {
-      "job_id": "20261130_121808_s1_why-you-forget-everything-when-y",
-      "youtube_video_id": "sEFbJuQOmpQ",
-      "youtube_url": "https://youtube.com/shorts/sEFbJuQOmpQ",
-      "format": "short",
-      "pillar": "brain_body",
-      "hook_id": "you_were_lied_to",
-      "voice_id": "en-US-AndrewNeural",
-      "title": "Why You Forget Everything When You Walk Through A Door #Shorts",
-      "views": 590,
-      "likes": 8,
-      "comments": 0,
-      "viral_qc_score": 100
-    },
-    {
-      "job_id": "20261201_201257_s3_the-7-year-old-kid-who-became-a",
-      "youtube_video_id": "cCZfI6w5Tuk",
-      "youtube_url": "https://youtube.com/shorts/cCZfI6w5Tuk",
-      "format": "short",
-      "pillar": "history",
-      "hook_id": "what_if_disaster",
-      "voice_id": "en-GB-RyanNeural",
-      "title": "The 7-Year-Old Kid Who Became a Pro Wrestling Champion! #Shorts",
-      "views": 611,
-      "likes": 5,
-      "comments": 0,
-      "viral_qc_score": 98
-    },
-    {
-      "job_id": "20261129_090328_s1_why-you-jerk-awake-while-sleepin",
-      "youtube_video_id": "cgU5K7S41Io",
-      "youtube_url": "https://youtube.com/shorts/cgU5K7S41Io",
-      "format": "short",
-      "pillar": "brain_body",
-      "hook_id": "shocking_number",
-      "voice_id": "en-US-AndrewNeural",
-      "title": "Why You Jerk Awake While Sleeping #Shorts",
-      "views": 328,
-      "likes": 11,
-      "comments": 1,
-      "viral_qc_score": 100
     }
   ]
 }
