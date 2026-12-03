@@ -511,5 +511,25 @@
       "post_id": "965052526686326",
       "url": "https://www.facebook.com/reel/4642738759315675"
     }
+  },
+  "20261203_202013_s3_why-suit-jackets-still-have-usel": {
+    "updated_at": "2026-12-03T20:21:34Z",
+    "video_title": "Why Suit Jackets Still Have Useless Buttons #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "3211202705752897",
+      "post_id": "965233163334929",
+      "url": "https://www.facebook.com/reel/3211202705752897"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7715175447188949044"
+    }
   }
 }
