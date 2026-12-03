@@ -17,11 +17,13 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import re
 import subprocess
 import sys
 from pathlib import Path
 from typing import Any
 
+import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 from config.settings import CHANNEL_HANDLE, VISUAL_THEMES, resolve_font
@@ -458,6 +460,324 @@ def _draw_open_kinetic_subtitles(
         y_cur += lh + line_gap
 
 
+# ==================== CINEMA MOTION ENGINE v6 (FACTLAYER x ZACK D. FULL-SCREEN MOTION!) ====================
+
+SHOCK_EMPHASIS_WORDS = {
+    "NEVER", "DEAD", "KILL", "KILLS", "KILLED", "BANNED", "IMPOSSIBLE", "SECRET",
+    "SECRETLY", "ONLY", "ZERO", "MILLION", "MILLIONS", "BILLION", "BILLIONS",
+    "LITERALLY", "ACTUALLY", "EXPLODE", "EXPLODES", "TRAP", "FAKE", "REAL",
+    "DANGEROUS", "FATAL", "POISON", "BLIND", "SHOCKING", "CRAZY", "INSANE",
+    "FOREVER", "INSTANTLY", "SAVED", "DESTROY", "SHATTER", "FREEZE", "BURNS",
+}
+
+
+class _ClipFrameStreamer:
+    """Zero-dependency high-speed FFmpeg RGB24 frame streamer for pre-normalized WxH @ 30fps MP4 clips."""
+
+    def __init__(self, width: int, height: int) -> None:
+        self.w = width
+        self.h = height
+        self.frame_bytes = width * height * 3
+        self.current_path: str | None = None
+        self.proc: subprocess.Popen[bytes] | None = None
+        self.last_raw: bytes | None = None
+
+    def close(self) -> None:
+        if self.proc is not None:
+            try:
+                if self.proc.stdout:
+                    self.proc.stdout.close()
+            except Exception:
+                pass
+            try:
+                self.proc.terminate()
+                self.proc.wait(timeout=2)
+            except Exception:
+                try:
+                    self.proc.kill()
+                except Exception:
+                    pass
+            self.proc = None
+        self.current_path = None
+
+    def _open(self, path_str: str) -> None:
+        self.close()
+        self.current_path = path_str
+        self.last_raw = None
+        self.proc = subprocess.Popen(
+            [
+                "ffmpeg", "-loglevel", "error",
+                "-i", path_str,
+                "-f", "rawvideo", "-pix_fmt", "rgb24",
+                "-",
+            ],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.DEVNULL,
+        )
+
+    def read_frame(self, path_str: str) -> bytes | None:
+        if self.current_path != path_str or self.proc is None:
+            self._open(path_str)
+        assert self.proc is not None and self.proc.stdout is not None
+        buf = bytearray()
+        need = self.frame_bytes
+        while len(buf) < need:
+            chunk = self.proc.stdout.read(need - len(buf))
+            if not chunk:
+                break
+            buf.extend(chunk)
+        if len(buf) == need:
+            self.last_raw = bytes(buf)
+            return self.last_raw
+        # Smoothly hold final frame if clip ends slightly before scene end (no black flicker!)
+        return self.last_raw
+
+
+def _build_cinema_scrim_u16(h: int, is_long: bool) -> np.ndarray:
+    """Pre-compute fast uint16 (0..256) vertical cinema scrim LUT so footage stays vivid & 3D subtitles pop 21:1."""
+    yy = np.linspace(0.0, 1.0, h, dtype=np.float32)
+    if is_long:
+        top_d = np.clip((0.18 - yy) / 0.18, 0.0, 1.0) ** 1.35 * 0.50
+        bot_d = np.clip((yy - 0.68) / 0.32, 0.0, 1.0) ** 1.25 * 0.72
+    else:
+        top_d = np.clip((0.20 - yy) / 0.20, 0.0, 1.0) ** 1.35 * 0.52
+        bot_d = np.clip((yy - 0.54) / 0.42, 0.0, 1.0) ** 1.30 * 0.66
+    keep = np.clip(1.0 - np.maximum(top_d, bot_d), 0.24, 1.0)
+    return (keep * 256.0).astype(np.uint16)[:, None, None]
+
+
+def _render_kenburns_fullbleed(
+    src_img: Image.Image,
+    w: int,
+    h: int,
+    prog: float,
+    variant: int,
+) -> Image.Image:
+    """Render silky smooth full-bleed Ken Burns motion from an oversized 1.18x real HD photograph."""
+    sw, sh = src_img.size
+    p = min(1.0, max(0.0, prog))
+    mode = variant % 4
+    if mode == 0:  # Smooth zoom in
+        scale = 1.02 + 0.14 * p
+        dx_r, dy_r = 0.0, -0.01 * p
+    elif mode == 1:  # Smooth zoom out
+        scale = 1.16 - 0.14 * p
+        dx_r, dy_r = 0.0, 0.01 * (1.0 - p)
+    elif mode == 2:  # Cinema pan right
+        scale = 1.12
+        dx_r, dy_r = -0.04 + 0.08 * p, 0.0
+    else:  # Cinema pan left
+        scale = 1.12
+        dx_r, dy_r = 0.04 - 0.08 * p, 0.0
+
+    cw = min(sw, max(10, int(sw / scale)))
+    ch = min(sh, max(10, int(sh / scale)))
+    # Preserve exact target aspect ratio
+    if cw / max(1, ch) > w / h:
+        cw = int(ch * w / h)
+    else:
+        ch = int(cw * h / w)
+    cx = sw * (0.5 + dx_r)
+    cy = sh * (0.5 + dy_r)
+    x0 = max(0, min(sw - cw, int(cx - cw / 2)))
+    y0 = max(0, min(sh - ch, int(cy - ch / 2)))
+    return src_img.crop((x0, y0, x0 + cw, y0 + ch)).resize((w, h), Image.Resampling.BILINEAR)
+
+
+def _apply_cut_punch_and_scrim(
+    frame_img: Image.Image,
+    scrim_u16: np.ndarray,
+    cut_t: float,
+    cut_dur: float,
+    *,
+    is_video: bool,
+    is_opening_hook: bool,
+) -> Image.Image:
+    """Apply Premiere-style zoom-punch cut transition + subtle push motion + fast NumPy cinema scrim."""
+    w, h = frame_img.size
+    p = min(1.0, max(0.0, cut_t / max(0.4, cut_dur)))
+    zoom = 1.0
+    if cut_t < 0.18:
+        u = cut_t / 0.18
+        ease = 1.0 - (1.0 - u) ** 3
+        peak = 1.14 if is_opening_hook else 1.08
+        zoom = peak - (peak - 1.01) * ease
+    elif is_video:
+        zoom = 1.01 + 0.055 * p
+
+    if zoom > 1.002:
+        cw, ch = int(w / zoom), int(h / zoom)
+        x0, y0 = (w - cw) // 2, (h - ch) // 2
+        frame_img = frame_img.crop((x0, y0, x0 + cw, y0 + ch)).resize((w, h), Image.Resampling.BILINEAR)
+
+    arr = np.asarray(frame_img, dtype=np.uint32)
+    # 2-frame subtle crisp cut flash on entry (CapCut / Premiere snap feel — uint32 prevents overflow!)
+    if cut_t < 0.09:
+        boost = int(256 + 34 * (1.0 - cut_t / 0.09))
+        out_u8 = np.minimum(255, (arr * scrim_u16.astype(np.uint32) * boost) >> 16).astype(np.uint8)
+    else:
+        out_u8 = ((arr * scrim_u16.astype(np.uint32)) >> 8).astype(np.uint8)
+    return Image.fromarray(out_u8)
+
+
+def _draw_cinema_pop_subtitles(
+    d: ImageDraw.ImageDraw,
+    chunks: list[dict[str, Any]],
+    t: float,
+    *,
+    center_x: int,
+    center_y: int,
+    max_width: int,
+    base_font_size: int,
+    min_font_size: int,
+    force_single_line: bool,
+) -> None:
+    """FactLayer x Hormozi 3D Bold Pop Subtitles directly over full-screen moving video (ZERO boxy rectangle!).
+
+    - Crisp uppercase bold words with thick 8px black outline + solid 3D shadow
+    - Active spoken word POPS 1.13x larger in Blazing Neon Yellow (#FFF200) or Electric Coral-Red (#FF5438) for numbers/shock triggers!
+    """
+    active = None
+    for ch in chunks:
+        end_bound = float(ch.get("display_end", ch["end"] + 0.16))
+        if ch["start"] - 0.03 <= t <= end_bound:
+            active = ch
+            break
+    if not active:
+        return
+    txt = active["text"].strip().upper()
+    if not txt:
+        return
+
+    chunk_words: list[dict[str, Any]] = [
+        {"word": w["word"].upper(), "start": w["start"], "end": w["end"]}
+        for w in (active.get("words") or [{"word": x, "start": active["start"], "end": active["end"]} for x in txt.split()])
+    ]
+    stroke_w = 8 if base_font_size >= 60 else 6
+
+    chosen_sz = min_font_size
+    line_word_groups: list[list[dict[str, Any]]] = [chunk_words]
+
+    if force_single_line or len(chunk_words) <= 2:
+        for sz in range(base_font_size, min_font_size - 1, -2):
+            f = _font("display", sz)
+            bb = d.textbbox((0, 0), txt, font=f, stroke_width=stroke_w)
+            if (bb[2] - bb[0]) <= max_width:
+                chosen_sz = sz
+                break
+    else:
+        f_try = _font("display", base_font_size)
+        bb0 = d.textbbox((0, 0), txt, font=f_try, stroke_width=stroke_w)
+        if (bb0[2] - bb0[0]) <= max_width:
+            chosen_sz = base_font_size
+        else:
+            best_split = max(1, len(chunk_words) // 2)
+            best_score = 10**9
+            for sp in range(1, len(chunk_words)):
+                l1 = " ".join(w["word"] for w in chunk_words[:sp])
+                l2 = " ".join(w["word"] for w in chunk_words[sp:])
+                w1 = d.textbbox((0, 0), l1, font=f_try, stroke_width=stroke_w)[2]
+                w2 = d.textbbox((0, 0), l2, font=f_try, stroke_width=stroke_w)[2]
+                sc = max(w1, w2) + abs(w1 - w2) * 0.25
+                if sc < best_score:
+                    best_score = sc
+                    best_split = sp
+            line_word_groups = [chunk_words[:best_split], chunk_words[best_split:]]
+            for sz in range(base_font_size, min_font_size - 1, -2):
+                f = _font("display", sz)
+                widest = max(
+                    (lambda bb: bb[2] - bb[0])(d.textbbox((0, 0), " ".join(w["word"] for w in grp), font=f, stroke_width=stroke_w))
+                    for grp in line_word_groups
+                )
+                if widest <= max_width:
+                    chosen_sz = sz
+                    break
+
+    active_idx = -1
+    for gi, wobj in enumerate(chunk_words):
+        if t >= (wobj["start"] - 0.02):
+            active_idx = gi
+    if active_idx == -1 and chunk_words:
+        active_idx = 0
+
+    f_base = _font("display", chosen_sz)
+    pop_sz = min(int(chosen_sz * 1.13), chosen_sz + 12)
+    f_pop = _font("display", pop_sz)
+    sp_w = int(d.textbbox((0, 0), " ", font=f_base)[2] * 1.45)
+    line_gap = 20 if not force_single_line else 12
+
+    # Measure line widths using active pop font for the spoken word so total layout stays dead-centered!
+    line_metrics = []
+    total_h = 0
+    g_idx = 0
+    for grp in line_word_groups:
+        w_info = []
+        for wobj in grp:
+            is_act = (g_idx == active_idx)
+            wf = f_pop if is_act else f_base
+            bb = d.textbbox((0, 0), wobj["word"], font=wf, stroke_width=stroke_w)
+            w_info.append((wobj, wf, is_act, bb[2] - bb[0], bb[0]))
+            g_idx += 1
+        lw = sum(x[3] for x in w_info) + sp_w * max(0, len(w_info) - 1)
+        ref = d.textbbox((0, 0), "AG", font=f_pop, stroke_width=stroke_w)
+        lh = ref[3] - ref[1]
+        line_metrics.append((w_info, lw, lh))
+        total_h += lh
+    total_h += line_gap * max(0, len(line_metrics) - 1)
+
+    y_cur = center_y - total_h // 2
+    for w_info, lw, lh in line_metrics:
+        x_cur = center_x - lw // 2
+        for wi, (wobj, wf, is_act, w_adv, lb0) in enumerate(w_info):
+            wt = wobj["word"]
+            clean_tok = re.sub(r"[^A-Z0-9]", "", wt)
+            is_shock = any(c.isdigit() for c in wt) or (clean_tok in SHOCK_EMPHASIS_WORDS)
+            y_draw = y_cur - (5 if is_act else 0)
+            if is_act:
+                col = (255, 84, 56) if is_shock else (255, 242, 0)
+            else:
+                col = (255, 255, 255)
+            # Deep solid 3D shadow + razor-crisp black outline!
+            d.text((x_cur - lb0, y_draw + 9), wt, font=wf, fill=(0, 0, 0), stroke_width=stroke_w + 2, stroke_fill=(0, 0, 0))
+            d.text((x_cur - lb0, y_draw), wt, font=wf, fill=col, stroke_width=stroke_w, stroke_fill=(0, 0, 0))
+            x_cur += w_adv + (sp_w if wi < len(w_info) - 1 else 0)
+        y_cur += lh + line_gap
+
+
+def _draw_cinema_top_hud(
+    d: ImageDraw.ImageDraw,
+    w: int,
+    *,
+    is_long: bool,
+    pillar_badge: str,
+    chapter: str,
+    scene_id: int,
+    total_scenes: int,
+    accent: tuple[int, int, int],
+) -> None:
+    """Ultra-clean minimal top Cinema HUD (zero giant banners covering full-screen real video!)."""
+    if is_long:
+        ch_txt = (chapter or pillar_badge or "STICKMIND FACTS").upper()[:30]
+        f_ch = _font("comic_bold", 24)
+        d.text((66, 42 + 3), ch_txt, font=f_ch, fill=(0, 0, 0), stroke_width=4, stroke_fill=(0, 0, 0))
+        d.text((66, 42), ch_txt, font=f_ch, fill=accent, stroke_width=2, stroke_fill=(0, 0, 0))
+        cnt = f"{scene_id:02d} / {total_scenes:02d}"
+        f_cnt = _font("mono", 22)
+        cb = d.textbbox((0, 0), cnt, font=f_cnt)
+        cx = w - 66 - (cb[2] - cb[0])
+        d.text((cx, 44 + 2), cnt, font=f_cnt, fill=(0, 0, 0), stroke_width=4, stroke_fill=(0, 0, 0))
+        d.text((cx, 44), cnt, font=f_cnt, fill=(241, 245, 249))
+    else:
+        # Subtle high-contrast micro-eyebrow high enough to never crowd footage (y=138)
+        eye = (pillar_badge or "STICKMIND FACTS").upper().strip()
+        f_eye = _font("comic_bold", 22)
+        bb = d.textbbox((0, 0), eye, font=f_eye, stroke_width=4)
+        tw = bb[2] - bb[0]
+        tx = w // 2 - tw // 2 - bb[0]
+        d.text((tx, 138 + 3), eye, font=f_eye, fill=(0, 0, 0), stroke_width=5, stroke_fill=(0, 0, 0))
+        d.text((tx, 138), eye, font=f_eye, fill=accent, stroke_width=3, stroke_fill=(0, 0, 0))
+
+
 def run_render_video(job_dir: Path) -> dict[str, Any]:
     script = json.loads((job_dir / "script.json").read_text(encoding="utf-8"))
     audio_m = json.loads((job_dir / "audio_manifest.json").read_text(encoding="utf-8"))
@@ -469,10 +789,25 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
     W, H = (1920, 1080) if is_long else (1080, 1920)
     floor_y = 788 if is_long else 1142
 
+    # Cinema Motion v6 detection: check if full-screen moving B-roll/photo cuts are present!
+    cinema_cuts_map: dict[int, list[dict[str, Any]]] = {}
+    fullphoto_cache: dict[str, Image.Image] = {}
     polaroid_cache: dict[int, Image.Image] = {}
     for sid_str, sv in (vis_m.get("scenes") or {}).items():
-        if sv.get("mode") == "online_polaroid" and sv.get("polaroid_path") and Path(sv["polaroid_path"]).exists():
-            polaroid_cache[int(sid_str)] = Image.open(sv["polaroid_path"]).convert("RGBA")
+        sid_i = int(sid_str)
+        if sv.get("mode") == "cinema_cuts" and sv.get("cuts"):
+            valid_cuts = [c for c in sv["cuts"] if c.get("path") and Path(c["path"]).exists()]
+            if valid_cuts:
+                cinema_cuts_map[sid_i] = valid_cuts
+                for c in valid_cuts:
+                    if c["type"] == "photo":
+                        fullphoto_cache[c["path"]] = Image.open(c["path"]).convert("RGB")
+        elif sv.get("mode") == "online_polaroid" and sv.get("polaroid_path") and Path(sv["polaroid_path"]).exists():
+            polaroid_cache[sid_i] = Image.open(sv["polaroid_path"]).convert("RGBA")
+
+    use_cinema_v6 = len(cinema_cuts_map) > 0
+    scrim_u16 = _build_cinema_scrim_u16(H, is_long) if use_cinema_v6 else None
+    streamer = _ClipFrameStreamer(W, H) if use_cinema_v6 else None
 
     if is_long:
         tp = job_dir / "thumbnail_1280x720.jpg"
@@ -491,8 +826,8 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
 
     chunks = _build_phrase_chunks(
         audio_m.get("words", []),
-        max_words=9 if is_long else 6,
-        max_chars=56 if is_long else 34,
+        max_words=8 if is_long else (3 if use_cinema_v6 else 6),
+        max_chars=52 if is_long else (22 if use_cinema_v6 else 34),
     )
     lip_env: list[float] = audio_m.get("lip_sync_env", [])
 
@@ -557,7 +892,8 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
 
     bumper_ray_col = _blend_rgb(theme.get("bg_top", (14, 18, 36)), WHITE, 0.08)
 
-    for fi in range(total_frames):
+    try:
+      for fi in range(total_frames):
         t = fi / FPS
         anim_step = (fi // 3) if is_long else (fi // 2)
         boil_tick = int(t * 8.0)
@@ -578,8 +914,80 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
             sc_t = max(0.0, t - active_tm["start"])
             sc_dur = max(0.5, active_tm["duration"])
             is_opening_hook = (sc["scene_id"] == 1 and sc.get("role") == "hook")
+            sc_cuts = cinema_cuts_map.get(sc["scene_id"])
 
-            # 1) FULL-BLEED ANIMATED STAGE LAYER (native RGB for 20x speed + 2x AA RGBA sprites!)
+            if sc_cuts and sc.get("role") != "countdown_bumper" and scrim_u16 is not None and streamer is not None:
+                # ===== CINEMA MOTION ENGINE v6: 100% FULL-SCREEN REAL MOVING VIDEO / HD KEN BURNS =====
+                # Split scene evenly across 2 distinct cuts when >= 2.8s so viewers get a fresh visual every 2.0-3.5s!
+                if len(sc_cuts) >= 2 and sc_dur >= 2.8:
+                    half = sc_dur * 0.50
+                    c_idx = 0 if sc_t < half else 1
+                    cut = sc_cuts[c_idx]
+                    cut_t = sc_t if c_idx == 0 else (sc_t - half)
+                    cut_dur = half
+                else:
+                    c_idx = 0
+                    cut = sc_cuts[0]
+                    cut_t = sc_t
+                    cut_dur = sc_dur
+
+                if cut["type"] == "video":
+                    raw_f = streamer.read_frame(cut["path"])
+                    raw_img = Image.frombytes("RGB", (W, H), raw_f) if raw_f else base_bg.copy()
+                else:
+                    src_ph = fullphoto_cache.get(cut["path"])
+                    raw_img = (
+                        _render_kenburns_fullbleed(src_ph, W, H, cut_t / max(0.4, cut_dur), sc["scene_id"] * 2 + c_idx)
+                        if src_ph is not None
+                        else base_bg.copy()
+                    )
+
+                frame = _apply_cut_punch_and_scrim(
+                    raw_img,
+                    scrim_u16,
+                    cut_t,
+                    cut_dur,
+                    is_video=(cut["type"] == "video"),
+                    is_opening_hook=(is_opening_hook and c_idx == 0),
+                )
+                d = ImageDraw.Draw(frame)
+                _draw_cinema_top_hud(
+                    d, W,
+                    is_long=is_long,
+                    pillar_badge=script.get("pillar_badge", "FUN FACT"),
+                    chapter=sc.get("chapter", ""),
+                    scene_id=sc["scene_id"],
+                    total_scenes=len(timings),
+                    accent=accent,
+                )
+
+                prog_visual = min(1.0, (t / max(0.1, total_dur)) ** 0.82)
+                if is_long:
+                    _draw_cinema_pop_subtitles(
+                        d, chunks, t,
+                        center_x=W // 2, center_y=925, max_width=1620,
+                        base_font_size=54, min_font_size=36, force_single_line=True,
+                    )
+                    bar_x0, bar_x1, bar_y = 80, W - 80, 1040
+                    d.rounded_rectangle([bar_x0, bar_y, bar_x1, bar_y + 6], radius=3, fill=(45, 52, 70))
+                    fill_w = max(14, int((bar_x1 - bar_x0) * prog_visual))
+                    d.rounded_rectangle([bar_x0, bar_y, bar_x0 + fill_w, bar_y + 6], radius=3, fill=accent)
+                    d.text((bar_x0, bar_y - 32), CHANNEL_HANDLE.upper(), font=_font("comic_semi", 18), fill=(220, 228, 240))
+                else:
+                    _draw_cinema_pop_subtitles(
+                        d, chunks, t,
+                        center_x=W // 2, center_y=1260, max_width=860,
+                        base_font_size=78, min_font_size=50, force_single_line=False,
+                    )
+                    draw_tracked_text(d, W // 2, 1802, CHANNEL_HANDLE.upper(), _font("comic_semi", 19), (210, 220, 235), tracking=5)
+                    bar_x0, bar_x1, bar_y = 160, W - 160, 1848
+                    d.rounded_rectangle([bar_x0, bar_y, bar_x1, bar_y + 6], radius=3, fill=(45, 52, 70))
+                    fill_w = max(14, int((bar_x1 - bar_x0) * prog_visual))
+                    d.rounded_rectangle([bar_x0, bar_y, bar_x0 + fill_w, bar_y + 6], radius=3, fill=accent)
+                proc.stdin.write(frame.tobytes())
+                continue
+
+            # 1) LEGACY FULL-BLEED STUDIO STAGE (used for countdown bumpers or offline fallback!)
             stage = base_bg.copy()
             sd = ImageDraw.Draw(stage)
             draw_ambient_environment(
@@ -813,6 +1221,9 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                 d.rounded_rectangle([bar_x0, bar_y, bar_x0 + fill_w, bar_y + 6], radius=3, fill=accent)
 
         proc.stdin.write(frame.tobytes())
+    finally:
+        if streamer is not None:
+            streamer.close()
 
     proc.stdin.close()
     if proc.wait() != 0:
@@ -824,9 +1235,10 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
         mark_item_status(int(script["item_id"]), "rendered")
     export_git_registries()
 
+    mode_lbl = "CINEMA v6" if use_cinema_v6 else "PRO v4"
     print(
-        f"[06_render] Rendered PRO v4 {fmt.upper()} {out_mp4.name} "
-        f"({W}x{H} | {size_mb:.2f} MB | {total_dur:.2f}s @ 30fps | cinema_cards={len(polaroid_cache)})",
+        f"[06_render] Rendered {mode_lbl} {fmt.upper()} {out_mp4.name} "
+        f"({W}x{H} | {size_mb:.2f} MB | {total_dur:.2f}s @ 30fps | broll_scenes={len(cinema_cuts_map)} | cinema_cards={len(polaroid_cache)})",
         flush=True,
     )
     return {

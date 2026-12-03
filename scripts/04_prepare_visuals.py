@@ -16,16 +16,27 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import io
 import json
 import sys
+import threading
 from pathlib import Path
 from typing import Any
 
 import numpy as np
 import requests
-from PIL import Image
+from PIL import Image, ImageEnhance, ImageOps
 
+from config.settings import FORMAT_SPECS
+from engine.stock_video_fetcher import (
+    extract_clip_frame,
+    fetch_stock_video_clip,
+    get_pexels_api_key,
+    get_pixabay_api_key,
+    load_clip_history,
+    save_clip_history,
+)
 from engine.thumbnail_maker import (
     build_polaroid_photo,
     generate_landscape_thumbnail_1280x720,
@@ -311,89 +322,198 @@ def _fetch_wikimedia_photo(
     return None
 
 
+def _prepare_fullbleed_photo(src_jpg: Path, out_jpg: Path, target_w: int, target_h: int) -> Path:
+    """Style a verified real Wikimedia photo into a crisp, vivid full-bleed WxH canvas for Cinema Ken Burns."""
+    raw = Image.open(src_jpg).convert("RGB")
+    raw = ImageEnhance.Contrast(raw).enhance(1.10)
+    raw = ImageEnhance.Color(raw).enhance(1.16)
+    raw = ImageEnhance.Sharpness(raw).enhance(1.14)
+    # Render 1.18x oversized so Cinema Ken Burns zooms & pans stay razor-sharp without upscaling blur!
+    ov_w, ov_h = int(target_w * 1.18), int(target_h * 1.18)
+    fitted = ImageOps.fit(raw, (ov_w, ov_h), method=Image.Resampling.LANCZOS)
+    fitted.save(out_jpg, "JPEG", quality=92, optimize=True)
+    return out_jpg
+
+
 def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, Any]:
     script = json.loads((job_dir / "script.json").read_text(encoding="utf-8"))
     vis_dir = job_dir / "visuals"
     vis_dir.mkdir(parents=True, exist_ok=True)
 
-    # 1) Fetch Hero Real-World Photo for Thumbnail / Cover (if online enabled)
+    fmt = script.get("format", "short")
+    is_wide = fmt in ("long", "compilation")
+    spec = FORMAT_SPECS.get(fmt, FORMAT_SPECS["short"])
+    target_w, target_h = int(spec["width"]), int(spec["height"])
+    pillar = script.get("pillar", "science")
+    has_stock_api = bool(allow_online and (get_pexels_api_key() or get_pixabay_api_key()))
+
+    # 1) Fetch Hero Real-World Photo for 0:00 Shock Cover & 16:9 Thumbnail
     hero_raw = vis_dir / "hero_raw.jpg"
     hero_meta = _fetch_wikimedia_photo(script.get("hero_photo_query", ""), hero_raw) if allow_online else None
     hero_photo_path = hero_raw if (hero_meta and hero_raw.exists()) else None
 
-    # 2) Prepare per-scene visuals (sleek Cinema Photo Card OR 2x Studio Cartoon Prop)
-    fmt = script.get("format", "short")
-    is_wide = fmt in ("long", "compilation")
-    max_online = 10 if fmt == "compilation" else (9 if fmt == "long" else 5)
+    # 2) Cinema Motion v6: Prepare 1-2 Full-Screen Moving HD B-Roll Cuts (+ Wikimedia Entity Photos) per Scene!
+    max_online_photos = 10 if fmt == "compilation" else (9 if fmt == "long" else 5)
+    clip_sec = 7.5 if is_wide else 5.2
     card_w, card_h = (660, 440) if is_wide else (860, 440)
-    scene_visuals: dict[str, Any] = {}
+
+    history_ids = load_clip_history()
+    used_clip_ids: set[str] = set(history_ids[-160:])
+    newly_used_clip_ids: list[str] = []
     used_urls: set[str] = set()
     if hero_meta and hero_meta.get("url"):
         used_urls.add(hero_meta["url"])
-    online_count = 0
-    for sc in script["scenes"]:
-        sid = sc["scene_id"]
+
+    lock = threading.Lock()
+    scene_visuals: dict[str, Any] = {}
+    broll_count = 0
+    photo_count = 0
+
+    def _build_scene_media(sc: dict[str, Any]) -> tuple[str, dict[str, Any], int, int]:
+        sid = int(sc["scene_id"])
         vmode = sc.get("visual_mode", "cartoon_prop")
-        vq = sc.get("visual_query", "").strip()
-        polaroid_path = vis_dir / f"scene_{sid:02d}_polaroid.png"
+        vq = (sc.get("visual_query") or "").strip()
+        bq1 = (sc.get("broll_query") or vq or sc.get("screen_label") or script.get("hero_photo_query") or "").strip()
+        bq2 = (sc.get("broll_query_2") or "").strip()
+        cuts: list[dict[str, Any]] = []
+        loc_broll = 0
+        loc_photo = 0
 
-        if allow_online and vmode == "online_photo" and vq and online_count < max_online:
+        # Cut A: Full-Screen Real Moving Stock Video MP4 (Pexels/Pixabay)
+        if has_stock_api and bq1:
+            mp4_a = vis_dir / f"scene_{sid:02d}_broll_a.mp4"
+            with lock:
+                ex_snap = set(used_clip_ids)
+            meta_a = fetch_stock_video_clip(
+                bq1,
+                mp4_a,
+                target_w=target_w,
+                target_h=target_h,
+                clip_sec=clip_sec,
+                pillar=pillar,
+                exclude_ids=ex_snap,
+                allow_pillar_fallback=True,
+            )
+            if meta_a and mp4_a.exists():
+                with lock:
+                    if meta_a["clip_id"] not in used_clip_ids:
+                        used_clip_ids.add(meta_a["clip_id"])
+                        newly_used_clip_ids.append(meta_a["clip_id"])
+                cuts.append({"type": "video", "path": str(mp4_a), "meta": meta_a})
+                loc_broll += 1
+
+        # Optional Specific Entity Real HD Photo (Wikimedia) -> Full-Screen Ken Burns Cut!
+        full_photo_p: Path | None = None
+        photo_meta: dict[str, Any] | None = None
+        if allow_online and vmode == "online_photo" and vq:
             raw_p = vis_dir / f"scene_{sid:02d}_raw.jpg"
-            meta = _fetch_wikimedia_photo(vq, raw_p, exclude_urls=used_urls)
-            if meta and raw_p.exists():
-                if meta.get("url"):
-                    used_urls.add(meta["url"])
-                card = build_polaroid_photo(
-                    raw_p,
-                    card_w,
-                    card_h,
-                    label=sc.get("prop_text") or sc.get("screen_label", ""),
-                    angle=0.0,
-                )
-                card.save(polaroid_path, "PNG", optimize=True)
-                scene_visuals[str(sid)] = {
-                    "mode": "online_polaroid",
-                    "polaroid_path": str(polaroid_path),
-                    "meta": meta,
-                }
-                online_count += 1
-                continue
+            with lock:
+                u_snap = set(used_urls)
+                allow_p = photo_count < max_online_photos
+            if allow_p:
+                pm = _fetch_wikimedia_photo(vq, raw_p, exclude_urls=u_snap)
+                if pm and raw_p.exists():
+                    with lock:
+                        if pm.get("url"):
+                            used_urls.add(pm["url"])
+                    full_photo_p = _prepare_fullbleed_photo(raw_p, vis_dir / f"scene_{sid:02d}_fullphoto.jpg", target_w, target_h)
+                    photo_meta = pm
+                    loc_photo += 1
 
-        scene_visuals[str(sid)] = {
-            "mode": "procedural_cartoon_prop",
-            "prop": sc.get("prop", "lightbulb_idea"),
-            "prop_text": sc.get("prop_text", ""),
-        }
+        # Cut B: Rapid 2.5-3.5s visual switch! Prefer specific Entity Photo if available, else 2nd distinct Pexels MP4!
+        want_second_cut = (not is_wide) or (sid % 2 == 1)
+        if full_photo_p:
+            # For hyper-specific entity proof scenes, put real photo as Cut B (or Cut A on scene 2/4!)
+            if cuts and sid % 2 == 1:
+                cuts.append({"type": "photo", "path": str(full_photo_p), "meta": photo_meta or {}})
+            else:
+                cuts.insert(0, {"type": "photo", "path": str(full_photo_p), "meta": photo_meta or {}})
+        elif has_stock_api and want_second_cut:
+            q2 = bq2 or f"{bq1} closeup"
+            mp4_b = vis_dir / f"scene_{sid:02d}_broll_b.mp4"
+            with lock:
+                ex_snap = set(used_clip_ids)
+            meta_b = fetch_stock_video_clip(
+                q2,
+                mp4_b,
+                target_w=target_w,
+                target_h=target_h,
+                clip_sec=clip_sec,
+                pillar=pillar,
+                exclude_ids=ex_snap,
+                allow_pillar_fallback=not is_wide,
+            )
+            if meta_b and mp4_b.exists():
+                with lock:
+                    if meta_b["clip_id"] not in used_clip_ids:
+                        used_clip_ids.add(meta_b["clip_id"])
+                        newly_used_clip_ids.append(meta_b["clip_id"])
+                cuts.append({"type": "video", "path": str(mp4_b), "meta": meta_b})
+                loc_broll += 1
 
-    # If hero lookup missed but a scene succeeded, promote that scene's verified photo to hero!
+        if cuts:
+            return (
+                str(sid),
+                {
+                    "mode": "cinema_cuts",
+                    "cuts": cuts,
+                    "prop": sc.get("prop", "lightbulb_idea"),
+                    "prop_text": sc.get("prop_text", ""),
+                },
+                loc_broll,
+                loc_photo,
+            )
+
+        # Graceful legacy fallback if completely offline (Studio Pro Polaroid / Cartoon Prop)
+        return (
+            str(sid),
+            {
+                "mode": "procedural_cartoon_prop",
+                "prop": sc.get("prop", "lightbulb_idea"),
+                "prop_text": sc.get("prop_text", ""),
+            },
+            0,
+            0,
+        )
+
+    # Fetch all scenes in parallel (4 workers keeps Pexels & Wikimedia polite while finishing in ~8-15s!)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
+        futs = [ex.submit(_build_scene_media, sc) for sc in script["scenes"]]
+        for f in concurrent.futures.as_completed(futs):
+            sid_s, sv_obj, lb, lp = f.result()
+            scene_visuals[sid_s] = sv_obj
+            broll_count += lb
+            photo_count += lp
+
+    if newly_used_clip_ids:
+        save_clip_history(history_ids + newly_used_clip_ids)
+
+    # If Wikipedia hero lookup missed, extract a razor-sharp HD frame from Scene 1's Pexels HD clip (or scene photo)!
     if not hero_photo_path:
-        for sid_k, sv in scene_visuals.items():
-            cand = vis_dir / f"scene_{int(sid_k):02d}_raw.jpg"
-            if sv["mode"] == "online_polaroid" and cand.exists():
-                hero_photo_path = cand
+        s1_cuts = (scene_visuals.get("1") or {}).get("cuts") or []
+        for c in s1_cuts:
+            if c["type"] == "video" and Path(c["path"]).exists():
+                if extract_clip_frame(Path(c["path"]), hero_raw, t_sec=0.6):
+                    hero_photo_path = hero_raw
+                    hero_meta = {"source": "pexels_scene1_frame"}
+                    break
+            elif c["type"] == "photo" and Path(c["path"]).exists():
+                hero_photo_path = Path(c["path"])
+                hero_meta = {"source": "scene1_photo"}
                 break
 
-    # ANTI-SWIPE SCENE 1 GUARANTEE (Shorts): Scene 1 (0.15s-2.5s) MUST show a real HD Hero Photo Card
-    # (only promote hero_raw.jpg so Scene 1 & Scene 2 never duplicate the exact same scene photo!)
-    if (not is_wide) and hero_photo_path and hero_photo_path.exists() and hero_photo_path.name == "hero_raw.jpg":
-        s1_vis = scene_visuals.get("1", {})
-        if s1_vis.get("mode") != "online_polaroid" and script.get("scenes"):
-            sc1 = script["scenes"][0]
-            p1_path = vis_dir / "scene_01_polaroid.png"
-            card1 = build_polaroid_photo(
-                hero_photo_path,
-                card_w,
-                card_h,
-                label=sc1.get("prop_text") or sc1.get("screen_label", ""),
-                angle=0.0,
-            )
-            card1.save(p1_path, "PNG", optimize=True)
+    # Ensure Scene 1 ALWAYS has a full-bleed visual even if Pexels was temporarily unreachable
+    if hero_photo_path and hero_photo_path.exists():
+        s1_vis = scene_visuals.get("1") or {}
+        if s1_vis.get("mode") != "cinema_cuts":
+            fp1 = _prepare_fullbleed_photo(hero_photo_path, vis_dir / "scene_01_fullphoto.jpg", target_w, target_h)
             scene_visuals["1"] = {
-                "mode": "online_polaroid",
-                "polaroid_path": str(p1_path),
-                "meta": hero_meta or {"source": "hero_promoted"},
+                "mode": "cinema_cuts",
+                "cuts": [{"type": "photo", "path": str(fp1), "meta": hero_meta or {}}],
+                "prop": script["scenes"][0].get("prop", "lightbulb_idea"),
+                "prop_text": script["scenes"][0].get("prop_text", ""),
             }
-            online_count += 1
+            photo_count += 1
 
     # 3) Generate BOTH High-CTR Vertical Shorts Cover (1080x1920) AND Landscape Thumbnail (1280x720)!
     cover_path = generate_vertical_cover_1080x1920(script, job_dir / "cover_1080x1920.png", hero_photo=hero_photo_path)
@@ -401,24 +521,27 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
 
     manifest = {
         "job_id": script["job_id"],
+        "render_style": "cinema_v6" if broll_count > 0 else "studio_v4",
         "hero_photo": str(hero_photo_path) if hero_photo_path else "",
         "hero_photo_meta": hero_meta or {},
         "cover_1080x1920": str(cover_path),
         "thumbnail_1280x720": str(thumb_path),
-        "online_photos_used": online_count + (1 if hero_photo_path else 0),
+        "broll_clips_used": broll_count,
+        "online_photos_used": photo_count + broll_count + (1 if hero_photo_path else 0),
         "scenes": scene_visuals,
     }
     (vis_dir / "visuals_manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
 
     print(
-        f"[04_visuals] Ready | online_photos={online_count} (hero={'YES' if hero_photo_path else 'PROP'}) | "
+        f"[04_visuals] Ready (Cinema v6) | broll_mp4={broll_count} | photos={photo_count} (hero={'YES' if hero_photo_path else 'PROP'}) | "
         f"cover={cover_path.name} | thumb={thumb_path.name}",
         flush=True,
     )
     return {
         "stage": "04_prepare_visuals",
         "job_id": script["job_id"],
-        "online_photos": online_count,
+        "broll_clips": broll_count,
+        "online_photos": photo_count,
         "cover": str(cover_path),
         "thumbnail": str(thumb_path),
     }

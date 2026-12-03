@@ -121,6 +121,8 @@ jobs:
       - name: Run 8-Stage Stickman Production Pipeline (+ Official FB / IG / TikTok Cross-Post)
         env:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           YT_OAUTH_TOKEN_B64: ${{ secrets.YT_OAUTH_TOKEN_B64 }}
           YT_OAUTH_TOKEN_B64_LONG: ${{ secrets.YT_OAUTH_TOKEN_B64_LONG }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -208,7 +210,7 @@ jobs:
           git config user.name "StickMindFacts Bot"
           git config user.email "bot@stickmindfacts.local"
           git add state/content_hub.db state/topic_evaluations.json state/registry_items.json state/registry_videos.json state/playlist_cache.json config/outlier_watchlist.json
-          git add -f state/growth_insights.json state/weekly_outliers_report.json state/community_polls.json state/latest_community_poll.txt state/replied_comments.json state/crosspost_log.json state/recent_scripts/ 2>/dev/null || true
+          git add -f state/growth_insights.json state/weekly_outliers_report.json state/pexels_history.json state/community_polls.json state/latest_community_poll.txt state/replied_comments.json state/crosspost_log.json state/recent_scripts/ 2>/dev/null || true
           if ! git diff --staged --quiet; then
             git commit -m "chore(state): sync registry & growth boosters after daily run [skip ci]"
             for i in 1 2 3; do

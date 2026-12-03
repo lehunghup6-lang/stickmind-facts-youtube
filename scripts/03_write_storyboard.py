@@ -304,7 +304,9 @@ RETURN STRICT JSON ONLY:
       "screen_label": "2-4 WORD COMIC HEADER",
       "fact_note": "Short 3-6 word sticky-note fact callout (used on 16:9 widescreen chalkboard)",
       "visual_mode": "cartoon_prop | online_photo",
-      "visual_query": "optional 2-4 word Wikimedia photo query if visual_mode is online_photo else empty string",
+      "visual_query": "optional 2-4 word specific Wikipedia entity photo query (landmark, animal, historical object) if visual_mode is online_photo else empty string",
+      "broll_query": "REQUIRED 2-3 simple everyday English Pexels stock-video keywords showing concrete visual motion for this scene (e.g. 'airplane window clouds', 'person writing pen', 'waves crashing ocean', 'human eye closeup', 'ancient stone castle') — NEVER proper nouns or abstract words!",
+      "broll_query_2": "REQUIRED 2nd DIFFERENT 2-3 word concrete Pexels stock-video query for a rapid 2.5s mid-scene visual cut",
       "stickman_pose": "one of ALLOWED_POSES",
       "expression": "one of ALLOWED_EXPRESSIONS",
       "secondary_character": "none | crowd | skeptic | scientist | tiny_animal",
@@ -348,6 +350,8 @@ RETURN STRICT JSON ONLY:
                     "fact_note": (sc.get("fact_note") or "").strip()[:48],
                     "visual_mode": vmode,
                     "visual_query": (sc.get("visual_query") or "").strip()[:60],
+                    "broll_query": (sc.get("broll_query") or sc.get("visual_query") or "").strip()[:50],
+                    "broll_query_2": (sc.get("broll_query_2") or "").strip()[:50],
                     "stickman_pose": pose,
                     "expression": expr,
                     "secondary_character": sec,
@@ -391,7 +395,7 @@ RETURN STRICT JSON ONLY:
                 f"- prop: {json.dumps(ALLOWED_PROPS)}\n"
                 f"- camera: {json.dumps(ALLOWED_CAMERAS)}\n"
                 f"- sfx: {json.dumps(ALLOWED_SFX)}\n\n"
-                f"RETURN STRICT JSON ONLY:\n{{\"scenes\": [{{ \"chapter\": \"The Wild Twist\", \"role\": \"twist | proof | deeper_fact | payoff\", \"narration\": \"30-38 natural spoken words\", \"screen_label\": \"2-4 WORD HEADER\", \"fact_note\": \"3-6 word takeaway\", \"visual_mode\": \"cartoon_prop | online_photo\", \"visual_query\": \"optional 2-4 word clean photo query\", \"stickman_pose\": \"...\", \"expression\": \"...\", \"secondary_character\": \"none\", \"prop\": \"...\", \"prop_text\": \"1-3 words\", \"camera\": \"...\", \"sfx\": \"...\", \"speech_bubble\": \"\" }}]}}"
+                f"RETURN STRICT JSON ONLY:\n{{\"scenes\": [{{ \"chapter\": \"The Wild Twist\", \"role\": \"twist | proof | deeper_fact | payoff\", \"narration\": \"30-38 natural spoken words\", \"screen_label\": \"2-4 WORD HEADER\", \"fact_note\": \"3-6 word takeaway\", \"visual_mode\": \"cartoon_prop | online_photo\", \"visual_query\": \"optional 2-4 word clean photo query\", \"broll_query\": \"2-3 concrete Pexels stock video words\", \"broll_query_2\": \"2nd concrete Pexels stock video words\", \"stickman_pose\": \"...\", \"expression\": \"...\", \"secondary_character\": \"none\", \"prop\": \"...\", \"prop_text\": \"1-3 words\", \"camera\": \"...\", \"sfx\": \"...\", \"speech_bubble\": \"\" }}]}}"
             )
             try:
                 raw_c = _call_gemini_json(cont_prompt, prefer_full=True)
