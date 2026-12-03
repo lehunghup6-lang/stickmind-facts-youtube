@@ -962,21 +962,48 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
                 )
 
                 prog_visual = min(1.0, (t / max(0.1, total_dur)) ** 0.82)
+                # Brand Signature Host Pip: live lip-synced expressive stickman tucked cleanly in bottom-left safe zone!
+                # Zero obstruction of center moving footage, zero overlap with subtitles or Shorts right/bottom UI!
+                pip_host_bubble = ""
                 if is_long:
+                    _paste_pip_cached(
+                        frame, 185, 1015,
+                        key_tag=("pip_c6_l", sc["scene_id"], anim_step),
+                        scale=0.84,
+                        pose="shocked_jump" if is_opening_hook else sc.get("stickman_pose", "pointing_board"),
+                        expression="mindblown" if is_opening_hook else sc.get("expression", "curious"),
+                        t=sc_t, lip_open=lip, theme=theme, boil_tick=boil_tick,
+                        is_hero=True, facing=1,
+                        speech_bubble=pip_host_bubble,
+                        font_bubble_path=font_comic_bold, font_bubble_size=26,
+                    )
+                    d = ImageDraw.Draw(frame)
                     _draw_cinema_pop_subtitles(
                         d, chunks, t,
-                        center_x=W // 2, center_y=925, max_width=1620,
+                        center_x=1075, center_y=925, max_width=1360,
                         base_font_size=54, min_font_size=36, force_single_line=True,
                     )
-                    bar_x0, bar_x1, bar_y = 80, W - 80, 1040
+                    bar_x0, bar_x1, bar_y = 80, W - 80, 1044
                     d.rounded_rectangle([bar_x0, bar_y, bar_x1, bar_y + 6], radius=3, fill=(45, 52, 70))
                     fill_w = max(14, int((bar_x1 - bar_x0) * prog_visual))
                     d.rounded_rectangle([bar_x0, bar_y, bar_x0 + fill_w, bar_y + 6], radius=3, fill=accent)
-                    d.text((bar_x0, bar_y - 32), CHANNEL_HANDLE.upper(), font=_font("comic_semi", 18), fill=(220, 228, 240))
+                    d.text((bar_x0, bar_y - 30), CHANNEL_HANDLE.upper(), font=_font("comic_semi", 18), fill=(220, 228, 240))
                 else:
+                    _paste_pip_cached(
+                        frame, 190, 1612,
+                        key_tag=("pip_c6_s", sc["scene_id"], anim_step),
+                        scale=0.78,
+                        pose="shocked_jump" if is_opening_hook else sc.get("stickman_pose", "pointing_board"),
+                        expression="mindblown" if is_opening_hook else sc.get("expression", "curious"),
+                        t=sc_t, lip_open=lip, theme=theme, boil_tick=boil_tick,
+                        is_hero=True, facing=1,
+                        speech_bubble=pip_host_bubble,
+                        font_bubble_path=font_comic_bold, font_bubble_size=26,
+                    )
+                    d = ImageDraw.Draw(frame)
                     _draw_cinema_pop_subtitles(
                         d, chunks, t,
-                        center_x=W // 2, center_y=1260, max_width=860,
+                        center_x=W // 2, center_y=1185, max_width=860,
                         base_font_size=78, min_font_size=50, force_single_line=False,
                     )
                     draw_tracked_text(d, W // 2, 1802, CHANNEL_HANDLE.upper(), _font("comic_semi", 19), (210, 220, 235), tracking=5)
