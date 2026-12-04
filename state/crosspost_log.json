@@ -551,5 +551,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7715216924971485191"
     }
+  },
+  "20261204_020122_s5_why-wombats-are-the-only-animals": {
+    "updated_at": "2026-12-04T02:02:49Z",
+    "video_title": "Why Wombats Are the Only Animals That Poop Cubes #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1928698625234525",
+      "post_id": "965436623314583",
+      "url": "https://www.facebook.com/reel/1928698625234525"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7715263297754564614"
+    }
   }
 }
