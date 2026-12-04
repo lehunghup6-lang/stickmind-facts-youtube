@@ -611,5 +611,19 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7715480084773423111"
     }
+  },
+  "20261204_200153_s3_the-ww2-warship-made-of-ice": {
+    "updated_at": "2026-12-04T20:03:32Z",
+    "video_title": "The WW2 Warship Made of Ice #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1773207757083385",
+      "post_id": "966295399895372",
+      "url": "https://www.facebook.com/reel/1773207757083385"
+    }
   }
 }
