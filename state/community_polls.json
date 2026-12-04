@@ -230,5 +230,28 @@
     "fb_post_id": "116752784845309_964848186706760",
     "fb_post_url": "https://www.facebook.com/116752784845309_964848186706760",
     "fb_posted_at": "2026-12-03T12:02:48Z"
+  },
+  {
+    "id": "poll_0012",
+    "created_at": "2026-12-04T12:03:29Z",
+    "pillar": "mysteries",
+    "source_title": "What Happens If You Fall Into Invisible Gas #Shorts",
+    "related_url": "https://youtube.com/shorts/hlfb90us1Kk",
+    "question": "Weird real-world fact: What actually happens to your body if you suddenly fall into a massive pocket of invisible, dense gas?",
+    "options": [
+      "You instantly freeze solid from thermal shock",
+      "You immediately sink and cannot swim back up",
+      "Your lungs fill with heavy gas and you float",
+      "Gravity reverses and pulls you into the air"
+    ],
+    "correct_index": 1,
+    "correct_option": "You immediately sink and cannot swim back up",
+    "answer_reveal_comment": "Surprise! Heavy invisible gases like sulfur hexafluoride are so dense that humans literally float on top of them like a boat—making it impossible to swim back up if you fall in! Watch our #Shorts to see the full breakdown.\n🎬 Watch the animated story: https://youtube.com/shorts/hlfb90us1Kk",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0012.png",
+    "fb_post_id": "116752784845309_965890506602528",
+    "fb_post_url": "https://www.facebook.com/116752784845309_965890506602528",
+    "fb_posted_at": "2026-12-04T12:03:35Z"
   }
 ]
