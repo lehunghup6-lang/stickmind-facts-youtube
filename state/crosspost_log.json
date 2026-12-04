@@ -625,5 +625,25 @@
       "post_id": "966295399895372",
       "url": "https://www.facebook.com/reel/1773207757083385"
     }
+  },
+  "20261204_230152_s4_the-1518-plague-where-people-lit": {
+    "updated_at": "2026-12-04T23:03:43Z",
+    "video_title": "The 1518 Plague Where People Literally Danced To Death #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "4601721740104043",
+      "post_id": "966406173217628",
+      "url": "https://www.facebook.com/reel/4601721740104043"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7715588350731880500"
+    }
   }
 }
