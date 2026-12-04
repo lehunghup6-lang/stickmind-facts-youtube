@@ -591,5 +591,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7715418205800171527"
     }
+  },
+  "20261204_160145_s2_why-pen-caps-have-that-tiny-hole": {
+    "updated_at": "2026-12-04T16:03:36Z",
+    "video_title": "Why Pen Caps Have That Tiny Hole on Top #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1526251576036301",
+      "post_id": "966112303247015",
+      "url": "https://www.facebook.com/reel/1526251576036301"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7715480084773423111"
+    }
   }
 }
