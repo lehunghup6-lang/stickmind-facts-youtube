@@ -705,5 +705,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7715851032915691540"
     }
+  },
+  "20261205_200215_s3_the-dark-reason-old-sailors-wore": {
+    "updated_at": "2026-12-05T20:03:55Z",
+    "video_title": "The Dark Reason Old Sailors Wore Gold Earrings #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "2314624659402200",
+      "post_id": "967395776452001",
+      "url": "https://www.facebook.com/reel/2314624659402200"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7715913036711626760"
+    }
   }
 }
