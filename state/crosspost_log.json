@@ -725,5 +725,19 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7715913036711626760"
     }
+  },
+  "20261205_230124_s4_the-brutal-origin-of-barber-shop": {
+    "updated_at": "2026-12-05T23:02:52Z",
+    "video_title": "The Brutal Origin of Barber Shop Poles #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1681889879974181",
+      "post_id": "967512266440352",
+      "url": "https://www.facebook.com/reel/1681889879974181"
+    }
   }
 }
