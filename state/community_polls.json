@@ -253,5 +253,28 @@
     "fb_post_id": "116752784845309_965890506602528",
     "fb_post_url": "https://www.facebook.com/116752784845309_965890506602528",
     "fb_posted_at": "2026-12-04T12:03:35Z"
+  },
+  {
+    "id": "poll_0013",
+    "created_at": "2026-12-05T12:03:46Z",
+    "pillar": "brain_body",
+    "source_title": "Your Brain Won't Let You Stop Breathing #Shorts",
+    "related_url": "https://youtube.com/shorts/tUjIMdmoggQ",
+    "question": "Pop quiz: What happens if you consciously try to hold your breath until you pass out from lack of oxygen?",
+    "options": [
+      "You completely pass out and suffocate",
+      "Your autonomic nervous system takes over",
+      "Your brain triggers a harmless temporary coma",
+      "Your heart rate instantly drops to zero"
+    ],
+    "correct_index": 1,
+    "correct_option": "Your autonomic nervous system takes over",
+    "answer_reveal_comment": "Your brain won't let you suffocate yourself! Once carbon dioxide builds up too much, your autonomic nervous system automatically forces you to breathe. Watch the full Short to see why!\n🎬 Watch the animated story: https://youtube.com/shorts/tUjIMdmoggQ",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0013.png",
+    "fb_post_id": "116752784845309_966976476493931",
+    "fb_post_url": "https://www.facebook.com/116752784845309_966976476493931",
+    "fb_posted_at": "2026-12-05T12:03:50Z"
   }
 ]
