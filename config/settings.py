@@ -331,6 +331,9 @@ def resolve_font(role: str = "comic_bold") -> str:
     """Resolve bundled modern editorial geometric TTFs consistently across Windows & Ubuntu GitHub Actions."""
     bundled = {
         "display": FONTS_DIR / "BeVietnamPro-ExtraBold.ttf",
+        "anton": FONTS_DIR / "Anton-Regular.ttf",
+        "barlow": FONTS_DIR / "BarlowCondensed-ExtraBold.ttf",
+        "bebas": FONTS_DIR / "BebasNeue-Regular.ttf",
         "bangers": FONTS_DIR / "BeVietnamPro-ExtraBold.ttf",
         "comic_bold": FONTS_DIR / "BeVietnamPro-Bold.ttf",
         "comic_semi": FONTS_DIR / "BeVietnamPro-SemiBold.ttf",
