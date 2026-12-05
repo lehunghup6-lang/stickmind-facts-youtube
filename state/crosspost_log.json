@@ -685,5 +685,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7715789356343429172"
     }
+  },
+  "20261205_160108_s2_why-airplane-windows-arent-squar": {
+    "updated_at": "2026-12-05T16:03:01Z",
+    "video_title": "Why Airplane Windows Aren't Square Anymore #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1492767296327642",
+      "post_id": "967197313138514",
+      "url": "https://www.facebook.com/reel/1492767296327642"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7715851032915691540"
+    }
   }
 }
