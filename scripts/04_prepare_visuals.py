@@ -352,10 +352,24 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
     max_flux_images = 4 if is_wide else (3 if fmt == "short_long" else 2)
     flux_count = 0
 
-    # 1) Fetch Hero Real-World Photo (Wikipedia/Wikimedia -> Cloudflare Flux 3D -> Pexels HD Photo) for 0:00 Cover & Thumbnail
+    # 1) Fetch Hero Cover Visual for 0:00 Cover & 16:9 Thumbnail:
+    #    For Long / Extended Shorts, prioritize dramatic Cloudflare Flux 3D illustrations first (avoids off-topic Wikipedia
+    #    literal-name mismatches like a Chinese gate for 'Door to Hell'!), falling back cleanly to Wikipedia -> Pexels HD!
     hero_raw = vis_dir / "hero_raw.jpg"
     hero_q = (script.get("hero_photo_query") or script.get("title") or "").strip()
-    hero_meta = _fetch_wikimedia_photo(hero_q, hero_raw) if allow_online else None
+    hero_meta = None
+    if flux_ok and hero_q and fmt in ("long", "short_long"):
+        hero_meta = generate_flux_3d_image(
+            hero_q,
+            hero_raw,
+            pillar=pillar,
+            extra_context=script.get("cover_headline", ""),
+            steps=4,
+        )
+        if hero_meta:
+            flux_count += 1
+    if not hero_meta and allow_online and hero_q:
+        hero_meta = _fetch_wikimedia_photo(hero_q, hero_raw)
     if not hero_meta and flux_ok and hero_q:
         hero_meta = generate_flux_3d_image(
             hero_q,
