@@ -276,5 +276,28 @@
     "fb_post_id": "116752784845309_966976476493931",
     "fb_post_url": "https://www.facebook.com/116752784845309_966976476493931",
     "fb_posted_at": "2026-12-05T12:03:50Z"
+  },
+  {
+    "id": "poll_0014",
+    "created_at": "2026-12-06T12:11:52Z",
+    "pillar": "brain_body",
+    "source_title": "The Real Reason Your Fingers Wrinkle in the Bath #Shorts",
+    "related_url": "https://youtube.com/shorts/Xg0ekft1J7s",
+    "question": "Ever notice your fingers prune up in the bath? What is the surprising evolutionary reason your body actually does this?",
+    "options": [
+      "To shed dead skin layers more easily",
+      "To grip wet objects like underwater tools",
+      "To prevent water loss through the pores",
+      "To block bacteria from entering cuts"
+    ],
+    "correct_index": 1,
+    "correct_option": "To grip wet objects like underwater tools",
+    "answer_reveal_comment": "It's an active nervous system response! Prunty fingers act like tire treads, giving you a better grip on slippery underwater objects. Pretty wild, right?\n🎬 Watch the animated story: https://youtube.com/shorts/Xg0ekft1J7s",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0014.png",
+    "fb_post_id": "116752784845309_968099846381594",
+    "fb_post_url": "https://www.facebook.com/116752784845309_968099846381594",
+    "fb_posted_at": "2026-12-06T12:11:56Z"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-06",
   "source": "YouTube Studio Research — CHANNEL_RELEVANT_OUTLIERS (Shorts + Long-form)",
   "title_patterns": {
     "shorts": [
@@ -22,7 +22,7 @@
       "pillar_hint": "science",
       "format_focus": "shorts",
       "seed_outlier_title": "The Unusual Design of Soviet Keys",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCu2gsGUuKkyyF6Y1D-kLVvg",
@@ -30,7 +30,7 @@
       "pillar_hint": "mysteries",
       "format_focus": "shorts",
       "seed_outlier_title": "Your Phone Won't Save You in the Amazon",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCddVZwTYz8dZrrwcf8JgMmA",
@@ -38,7 +38,7 @@
       "pillar_hint": "science",
       "format_focus": "shorts",
       "seed_outlier_title": "What If You Dug a 60-Foot Pool in Your Backyard?",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCRjAkxgaKK_XUNGBLqCF3tQ",
@@ -46,7 +46,7 @@
       "pillar_hint": "history",
       "format_focus": "shorts",
       "seed_outlier_title": "This Chinese Exam Took 9 Days in a Tiny Box 😨",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCM9sb2EHsPe0-zLLfVC3vgw",
@@ -54,7 +54,7 @@
       "pillar_hint": "brain_body",
       "format_focus": "shorts",
       "seed_outlier_title": "Who took your baby teeth?",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCmAcO9K0JwyJoIkVdtj1GJA",
@@ -62,7 +62,7 @@
       "pillar_hint": "animals",
       "format_focus": "shorts",
       "seed_outlier_title": "Why Do Animals Fear Something as Weak as Us?",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCK0qJ9LKfKLqeGE34wi3w3Q",
@@ -70,7 +70,7 @@
       "pillar_hint": "science",
       "format_focus": "shorts",
       "seed_outlier_title": "Why saw teeth are bent",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCu4MldRSkH4FRwAsMKlksIw",
@@ -78,7 +78,7 @@
       "pillar_hint": "history",
       "format_focus": "shorts",
       "seed_outlier_title": "Russia Guarded an Empty Lawn for 60 Years",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCttOM-F6u45rRMM8WkAExFQ",
@@ -86,7 +86,7 @@
       "pillar_hint": "science",
       "format_focus": "shorts",
       "seed_outlier_title": "NASA Turned Capillary Action Into A Coffee Cup For Space.",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UC3irRpRKGqQxDZggyQkosFA",
@@ -94,14 +94,15 @@
       "pillar_hint": "brain_body",
       "format_focus": "shorts",
       "seed_outlier_title": "Can You Eat Moldy Bread?",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UChkERgQuq0tDILxm-91msxA",
       "name": "TTM-III",
       "pillar_hint": "science",
       "format_focus": "shorts",
-      "seed_outlier_title": "How Do You Ship Something That Turns to Stone When It Cools?"
+      "seed_outlier_title": "How Do You Ship Something That Turns to Stone When It Cools?",
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCp8ngFEDoQqwUMKLY21LseA",
@@ -109,7 +110,7 @@
       "pillar_hint": "history",
       "format_focus": "shorts",
       "seed_outlier_title": "The symbol that protected you! #history",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UC4d5_z3g3ThYt_IVdeLF_PQ",
@@ -117,7 +118,7 @@
       "pillar_hint": "science",
       "format_focus": "shorts",
       "seed_outlier_title": "Astronauts Don't Float, They Fall",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCOG1DuW9BI_pm8-J_uT0C1w",
@@ -125,7 +126,7 @@
       "pillar_hint": "animals",
       "format_focus": "shorts",
       "seed_outlier_title": "Swans Learned To Ring Their Own Dinner Bell.",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCvTMhxvINRGer7ZcUmR7vSg",
@@ -133,7 +134,7 @@
       "pillar_hint": "history",
       "format_focus": "shorts",
       "seed_outlier_title": "THE MIRROR KNEW",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCvgB83am2RqgHRvvGcTmmOg",
@@ -141,7 +142,7 @@
       "pillar_hint": "animals",
       "format_focus": "shorts",
       "seed_outlier_title": "THE SOFT WEAPON",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCwUW5FqzfXYRZYrTZH8P-gg",
@@ -149,7 +150,7 @@
       "pillar_hint": "animals",
       "format_focus": "shorts",
       "seed_outlier_title": "The Unwritten Rule of the Wild #shorts",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCiic54VFQDoP5BUDyVccyCw",
@@ -157,7 +158,7 @@
       "pillar_hint": "science",
       "format_focus": "shorts",
       "seed_outlier_title": "Why Is There a TINY HOLE in Every Soda Can Tab 🥤🤯",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCXbwF95WVsqu4W1g5Mgd52Q",
@@ -165,7 +166,7 @@
       "pillar_hint": "history",
       "format_focus": "shorts",
       "seed_outlier_title": "What does the “O” in O’clock mean? #facts #history #didyouknow",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UC6BqYkmp-7DaJIVYJNnolRQ",
@@ -173,7 +174,7 @@
       "pillar_hint": "mysteries",
       "format_focus": "shorts",
       "seed_outlier_title": "Oxford’s Bell Rang for 170+ Years. How Did Its Battery Last?",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCiQtkTO-jrzkNx6G6E7AMfw",
@@ -188,7 +189,7 @@
       "pillar_hint": "mysteries",
       "format_focus": "long",
       "seed_outlier_title": "The Real Reason Why the Soviets Abandoned Earth’s Deepest Hole",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCmIQKT-RzmE1qFTpMK9a_rA",
@@ -196,7 +197,7 @@
       "pillar_hint": "animals",
       "format_focus": "long",
       "seed_outlier_title": "Bees Have Discovered... Fun?",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UC725RW3Vr69Z9VpCqFT1Ujw",
@@ -211,7 +212,7 @@
       "pillar_hint": "animals",
       "format_focus": "long",
       "seed_outlier_title": "Why Purple is So Hard for Animals to Make",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCCaqZuf3oz-xd7Ut4LWY8dA",
@@ -219,7 +220,7 @@
       "pillar_hint": "mysteries",
       "format_focus": "long",
       "seed_outlier_title": "What Antarctica Looks Like Without Ice",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCthWFGKW0KiaSxPLeQt0gtQ",
@@ -227,7 +228,7 @@
       "pillar_hint": "mysteries",
       "format_focus": "long",
       "seed_outlier_title": "Objects So Guarded Almost Nobody Alive Has Seen Them",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCIHVYxXnwAzTvNU0PE_ZLsg",
@@ -235,7 +236,7 @@
       "pillar_hint": "science",
       "format_focus": "long",
       "seed_outlier_title": "What IF You Had Creative Mode in Real Life?",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCrGDUlj_hjaNz97jdXCOReA",
@@ -243,7 +244,7 @@
       "pillar_hint": "brain_body",
       "format_focus": "long",
       "seed_outlier_title": "What If You Kept Getting Luckier and Couldn't Stop?",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCHpe0VGgt2dm63CxJVCPrYw",
@@ -251,7 +252,7 @@
       "pillar_hint": "mysteries",
       "format_focus": "long",
       "seed_outlier_title": "We Finally Know What’s Hidden Under The Mediterranean Sea",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UC41l_Utsx2TEx3LbWFhtO0w",
@@ -259,7 +260,7 @@
       "pillar_hint": "animals",
       "format_focus": "long",
       "seed_outlier_title": "Do Dragonflies Get Dizzy Like We Do? I Tested the Viral Finger Trick",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UC4xDcLGTEslWvwBD7HAogqQ",
@@ -267,7 +268,7 @@
       "pillar_hint": "science",
       "format_focus": "long",
       "seed_outlier_title": "The Rarest Things in the Universe",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCm17VXHNs8VhKOzVrnAmPCw",
@@ -277,7 +278,7 @@
       "seed_outlier_title": "How to Survive a Zombie Apocalypse",
       "discovered_via": "global_search",
       "discovered_at": "2026-12-02",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCftwRNsjfRo08xYE31tkiyw",
@@ -287,7 +288,7 @@
       "seed_outlier_title": "Food Historian Answers Food History Questions",
       "discovered_via": "global_search",
       "discovered_at": "2026-12-02",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCvK4bOhULCpmLabd2pDMtnA",
@@ -297,7 +298,7 @@
       "seed_outlier_title": "50 hours in a Secret Russian town in America",
       "discovered_via": "global_search",
       "discovered_at": "2026-12-02",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCeIKdSZRSAUm88iS4G9_ohA",
@@ -307,7 +308,7 @@
       "seed_outlier_title": "Places You Can’t Go Iceberg (Full Video)",
       "discovered_via": "global_search",
       "discovered_at": "2026-12-02",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
     },
     {
       "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
@@ -317,7 +318,57 @@
       "seed_outlier_title": "I Tested The World's Most Dangerous Animals",
       "discovered_via": "global_search",
       "discovered_at": "2026-12-02",
-      "last_breakout_at": "2026-12-02"
+      "last_breakout_at": "2026-12-06"
+    },
+    {
+      "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
+      "name": "MinuteEarth",
+      "pillar_hint": "animals",
+      "format_focus": "long",
+      "seed_outlier_title": "Why Do We Have 3 Or 4 Holes?",
+      "discovered_via": "global_search",
+      "discovered_at": "2026-12-06",
+      "last_breakout_at": "2026-12-06"
+    },
+    {
+      "channel_id": "UCgBg0aacyJnw4qUnb1FlfEQ",
+      "name": "Institute of Human Anatomy",
+      "pillar_hint": "brain_body",
+      "format_focus": "long",
+      "seed_outlier_title": "What Happens When You Donate Your Body to Science?",
+      "discovered_via": "global_search",
+      "discovered_at": "2026-12-06",
+      "last_breakout_at": "2026-12-06"
+    },
+    {
+      "channel_id": "UC2TsKs8KgTLPZf5d0hcJcGQ",
+      "name": "Chat History Compilations",
+      "pillar_hint": "history",
+      "format_focus": "long",
+      "seed_outlier_title": "Two Hours of the Best History Facts for Comfy Gaming [NO AI]",
+      "discovered_via": "global_search",
+      "discovered_at": "2026-12-06",
+      "last_breakout_at": "2026-12-06"
+    },
+    {
+      "channel_id": "UCw50uhS7NdIrTz4Ob70M-vQ",
+      "name": "Wildvious",
+      "pillar_hint": "animals",
+      "format_focus": "long",
+      "seed_outlier_title": "Why Do Some Animals Look Calm While Being Eaten Alive?",
+      "discovered_via": "global_search",
+      "discovered_at": "2026-12-06",
+      "last_breakout_at": "2026-12-06"
+    },
+    {
+      "channel_id": "UCKZX25a5OB4w7K4PEFOI3fA",
+      "name": "Fauna Sticks",
+      "pillar_hint": "animals",
+      "format_focus": "long",
+      "seed_outlier_title": "Why Do Some Animals Look Calm While Being Eaten Alive?",
+      "discovered_via": "global_search",
+      "discovered_at": "2026-12-06",
+      "last_breakout_at": "2026-12-06"
     }
   ]
 }

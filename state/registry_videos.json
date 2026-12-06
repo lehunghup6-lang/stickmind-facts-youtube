@@ -1,5 +1,30 @@
 [
   {
+    "job_id": "20261206_120336_s1_the-real-reason-your-fingers-wri",
+    "item_id": 492,
+    "slot": 1,
+    "pillar": "brain_body",
+    "hook_id": "you_were_lied_to",
+    "voice_id": "en-US-AndrewNeural",
+    "video_title": "The Real Reason Your Fingers Wrinkle in the Bath #Shorts",
+    "youtube_video_id": "Xg0ekft1J7s",
+    "youtube_url": "https://youtube.com/shorts/Xg0ekft1J7s",
+    "publish_mode": "public",
+    "scheduled_for": "",
+    "topic_score": 95,
+    "viral_qc_score": 100,
+    "viral_tier": "S-TIER (HIGH VIRAL BREAKOUT)",
+    "duration_sec": 161.05,
+    "status": "uploaded",
+    "created_at": "2026-12-06T12:03:36Z",
+    "updated_at": "2026-12-06T12:11:31Z",
+    "format": "short_long",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "last_synced_at": ""
+  },
+  {
     "job_id": "20261206_020145_s5_why-giraffes-never-get-dizzy-whe",
     "item_id": 493,
     "slot": 5,
@@ -19,10 +44,10 @@
     "created_at": "2026-12-06T02:01:45Z",
     "updated_at": "2026-12-06T02:03:03Z",
     "format": "short",
-    "views": 0,
-    "likes": 0,
+    "views": 1047,
+    "likes": 11,
     "comments": 0,
-    "last_synced_at": ""
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261205_230124_s4_the-brutal-origin-of-barber-shop",
@@ -44,10 +69,10 @@
     "created_at": "2026-12-05T23:01:24Z",
     "updated_at": "2026-12-05T23:02:42Z",
     "format": "short",
-    "views": 0,
-    "likes": 0,
+    "views": 890,
+    "likes": 9,
     "comments": 0,
-    "last_synced_at": ""
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261205_200215_s3_the-dark-reason-old-sailors-wore",
@@ -69,10 +94,10 @@
     "created_at": "2026-12-05T20:02:15Z",
     "updated_at": "2026-12-05T20:03:41Z",
     "format": "short",
-    "views": 0,
-    "likes": 0,
+    "views": 937,
+    "likes": 3,
     "comments": 0,
-    "last_synced_at": ""
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261205_180305_long_the-real-life-door-to-hell-that",
@@ -94,10 +119,10 @@
     "created_at": "2026-12-05T18:03:06Z",
     "updated_at": "2026-12-05T18:10:45Z",
     "format": "long",
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": ""
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261205_160108_s2_why-airplane-windows-arent-squar",
@@ -119,10 +144,10 @@
     "created_at": "2026-12-05T16:01:08Z",
     "updated_at": "2026-12-05T16:02:47Z",
     "format": "short",
-    "views": 0,
-    "likes": 0,
+    "views": 873,
+    "likes": 5,
     "comments": 0,
-    "last_synced_at": ""
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261205_120125_s1_your-brain-wont-let-you-stop-bre",
@@ -144,10 +169,10 @@
     "created_at": "2026-12-05T12:01:25Z",
     "updated_at": "2026-12-05T12:03:28Z",
     "format": "short",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "last_synced_at": ""
+    "views": 935,
+    "likes": 5,
+    "comments": 2,
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261205_020110_s5_why-sea-otters-hold-hands-every",
@@ -169,10 +194,10 @@
     "created_at": "2026-12-05T02:01:10Z",
     "updated_at": "2026-12-05T02:02:18Z",
     "format": "short",
-    "views": 873,
+    "views": 1038,
     "likes": 8,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261204_230152_s4_the-1518-plague-where-people-lit",
@@ -197,7 +222,7 @@
     "views": 6,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261204_200153_s3_the-ww2-warship-made-of-ice",
@@ -219,10 +244,10 @@
     "created_at": "2026-12-04T20:01:53Z",
     "updated_at": "2026-12-04T20:03:24Z",
     "format": "short",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261204_180218_long_the-real-reason-why-this-tiny-sh",
@@ -247,7 +272,7 @@
     "views": 2,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261204_160145_s2_why-pen-caps-have-that-tiny-hole",
@@ -269,10 +294,10 @@
     "created_at": "2026-12-04T16:01:45Z",
     "updated_at": "2026-12-04T16:03:21Z",
     "format": "short",
-    "views": 979,
+    "views": 1026,
     "likes": 2,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261204_120121_s1_your-body-steals-water-from-its",
@@ -294,10 +319,10 @@
     "created_at": "2026-12-04T12:01:21Z",
     "updated_at": "2026-12-04T12:03:10Z",
     "format": "short",
-    "views": 942,
-    "likes": 7,
+    "views": 1007,
+    "likes": 8,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261204_020122_s5_why-wombats-are-the-only-animals",
@@ -319,10 +344,10 @@
     "created_at": "2026-12-04T02:01:22Z",
     "updated_at": "2026-12-04T02:02:37Z",
     "format": "short",
-    "views": 1034,
+    "views": 1040,
     "likes": 15,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261203_230106_s4_what-happens-if-you-fall-into-in",
@@ -347,7 +372,7 @@
     "views": 1021,
     "likes": 10,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261203_202013_s3_why-suit-jackets-still-have-usel",
@@ -369,10 +394,10 @@
     "created_at": "2026-12-03T20:20:13Z",
     "updated_at": "2026-12-03T20:21:20Z",
     "format": "short",
-    "views": 1705,
+    "views": 1738,
     "likes": 19,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261203_180137_long_the-real-reason-your-brain-repla",
@@ -397,7 +422,7 @@
     "views": 4,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261203_160247_s2_why-massive-highways-have-giant",
@@ -419,10 +444,10 @@
     "created_at": "2026-12-03T16:02:47Z",
     "updated_at": "2026-12-03T16:05:18Z",
     "format": "short",
-    "views": 958,
+    "views": 1013,
     "likes": 12,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261203_120108_s1_why-time-speeds-up-every-single",
@@ -444,10 +469,10 @@
     "created_at": "2026-12-03T12:01:08Z",
     "updated_at": "2026-12-03T12:02:29Z",
     "format": "short",
-    "views": 1071,
+    "views": 1078,
     "likes": 20,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261203_020117_s5_why-your-bedroom-air-is-killing",
@@ -469,10 +494,10 @@
     "created_at": "2026-12-03T02:01:17Z",
     "updated_at": "2026-12-03T02:02:03Z",
     "format": "short",
-    "views": 1196,
+    "views": 1186,
     "likes": 13,
     "comments": 2,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261202_230106_s4_the-billionaire-who-borrowed-mon",
@@ -497,7 +522,7 @@
     "views": 4,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261202_200139_s3_why-medieval-castle-stairs-were",
@@ -522,7 +547,7 @@
     "views": 1223,
     "likes": 29,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261202_180319_long_the-real-reason-why-archaeologis",
@@ -547,7 +572,7 @@
     "views": 0,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261202_160539_s2_why-opening-this-dam-made-fish-r",
@@ -569,10 +594,10 @@
     "created_at": "2026-12-02T16:05:39Z",
     "updated_at": "2026-12-02T16:08:15Z",
     "format": "short",
-    "views": 1054,
+    "views": 1052,
     "likes": 12,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261202_120113_s1_why-you-literally-cannot-tickle",
@@ -597,7 +622,7 @@
     "views": 1278,
     "likes": 5,
     "comments": 2,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261202_020110_s5_crows-teach-their-kids-to-hate-y",
@@ -619,10 +644,10 @@
     "created_at": "2026-12-02T02:01:10Z",
     "updated_at": "2026-12-02T02:02:17Z",
     "format": "short",
-    "views": 1201,
+    "views": 1208,
     "likes": 16,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261201_230137_s4_why-a-single-tick-bite-can-ruin",
@@ -644,10 +669,10 @@
     "created_at": "2026-12-01T23:01:37Z",
     "updated_at": "2026-12-01T23:03:33Z",
     "format": "short",
-    "views": 1253,
+    "views": 1250,
     "likes": 23,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261201_201257_s3_the-7-year-old-kid-who-became-a",
@@ -672,7 +697,7 @@
     "views": 850,
     "likes": 6,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261201_182512_long_how-a-single-paint-fleck-hits-li",
@@ -697,7 +722,7 @@
     "views": 2,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261201_160128_s2_why-magnets-can-literally-bully",
@@ -722,7 +747,7 @@
     "views": 555,
     "likes": 4,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261201_120131_s1_drinking-ice-water-too-fast-can",
@@ -747,7 +772,7 @@
     "views": 5,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261130_230132_s4_why-this-us-airport-has-two-grav",
@@ -772,7 +797,7 @@
     "views": 1215,
     "likes": 8,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261130_200105_s3_the-lawyer-who-was-fined-for-pur",
@@ -797,7 +822,7 @@
     "views": 1221,
     "likes": 15,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261130_180302_long_an-atom-sized-black-hole-can-eat",
@@ -822,7 +847,7 @@
     "views": 1,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261130_160128_s2_why-this-pitch-black-flood-water",
@@ -847,7 +872,7 @@
     "views": 821,
     "likes": 7,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261130_145359_top5_why-you-jerk-awake-while",
@@ -872,7 +897,7 @@
     "views": 2,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261130_121808_s1_why-you-forget-everything-when-y",
@@ -897,7 +922,7 @@
     "views": 590,
     "likes": 8,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261130_120342_s1_your-brain-is-hiding-your-nose-f",
@@ -972,7 +997,7 @@
     "views": 709,
     "likes": 6,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261129_090940_s4_why-are-there-two-graves-directl",
@@ -997,7 +1022,7 @@
     "views": 451,
     "likes": 3,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261129_090638_s3_the-secret-reason-men-ignore-you",
@@ -1022,7 +1047,7 @@
     "views": 601,
     "likes": 2,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261129_090501_s2_the-dam-that-literally-slowed-do",
@@ -1047,7 +1072,7 @@
     "views": 4,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261129_090328_s1_why-you-jerk-awake-while-sleepin",
@@ -1072,7 +1097,7 @@
     "views": 328,
     "likes": 11,
     "comments": 1,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261129_050304_s4_why-silence-can-make-you-halluci",
@@ -1097,7 +1122,7 @@
     "views": 75,
     "likes": 4,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261129_050042_s3_the-time-australia-lost-a-war-to",
@@ -1122,7 +1147,7 @@
     "views": 0,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261129_045812_s2_how-one-dam-actually-slowed-down",
@@ -1147,7 +1172,7 @@
     "views": 1,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261129_043917_long_how-skyscraper-infinity-pools-su",
@@ -1172,7 +1197,7 @@
     "views": 0,
     "likes": 0,
     "comments": 0,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261129_043611_s1_why-you-cant-hum-while-pinching",
@@ -1197,7 +1222,7 @@
     "views": 1239,
     "likes": 17,
     "comments": 1,
-    "last_synced_at": "2026-12-05T12:00:57Z"
+    "last_synced_at": "2026-12-06T12:01:19Z"
   },
   {
     "job_id": "20261129_041845_long_how-skyscraper-infinity-pools-do",

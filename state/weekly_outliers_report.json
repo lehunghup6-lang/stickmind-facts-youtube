@@ -1,494 +1,542 @@
 {
-  "updated_at": "2026-12-02T08:11:42Z",
-  "watchlist_size": 37,
-  "watchlist_outliers_detected": 108,
-  "global_unknown_breakouts": 16,
+  "updated_at": "2026-12-06T12:01:42Z",
+  "watchlist_size": 42,
+  "watchlist_outliers_detected": 143,
+  "global_unknown_breakouts": 17,
   "newly_promoted_channels": [
     {
-      "channel_id": "UCm17VXHNs8VhKOzVrnAmPCw",
-      "name": "One Wild Story",
+      "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
+      "name": "MinuteEarth",
       "pillar_hint": "animals",
-      "format_focus": "shorts",
-      "seed_outlier_title": "How to Survive a Zombie Apocalypse",
+      "format_focus": "long",
+      "seed_outlier_title": "Why Do We Have 3 Or 4 Holes?",
       "discovered_via": "global_search",
-      "discovered_at": "2026-12-02",
-      "last_breakout_at": "2026-12-02"
+      "discovered_at": "2026-12-06",
+      "last_breakout_at": "2026-12-06"
     },
     {
-      "channel_id": "UCftwRNsjfRo08xYE31tkiyw",
-      "name": "WIRED",
+      "channel_id": "UCgBg0aacyJnw4qUnb1FlfEQ",
+      "name": "Institute of Human Anatomy",
+      "pillar_hint": "brain_body",
+      "format_focus": "long",
+      "seed_outlier_title": "What Happens When You Donate Your Body to Science?",
+      "discovered_via": "global_search",
+      "discovered_at": "2026-12-06",
+      "last_breakout_at": "2026-12-06"
+    },
+    {
+      "channel_id": "UC2TsKs8KgTLPZf5d0hcJcGQ",
+      "name": "Chat History Compilations",
       "pillar_hint": "history",
       "format_focus": "long",
-      "seed_outlier_title": "Food Historian Answers Food History Questions",
+      "seed_outlier_title": "Two Hours of the Best History Facts for Comfy Gaming [NO AI]",
       "discovered_via": "global_search",
-      "discovered_at": "2026-12-02",
-      "last_breakout_at": "2026-12-02"
+      "discovered_at": "2026-12-06",
+      "last_breakout_at": "2026-12-06"
     },
     {
-      "channel_id": "UCvK4bOhULCpmLabd2pDMtnA",
-      "name": "Yes Theory",
-      "pillar_hint": "mysteries",
-      "format_focus": "long",
-      "seed_outlier_title": "50 hours in a Secret Russian town in America",
-      "discovered_via": "global_search",
-      "discovered_at": "2026-12-02",
-      "last_breakout_at": "2026-12-02"
-    },
-    {
-      "channel_id": "UCeIKdSZRSAUm88iS4G9_ohA",
-      "name": "Psychopoly",
-      "pillar_hint": "mysteries",
-      "format_focus": "long",
-      "seed_outlier_title": "Places You Can’t Go Iceberg (Full Video)",
-      "discovered_via": "global_search",
-      "discovered_at": "2026-12-02",
-      "last_breakout_at": "2026-12-02"
-    },
-    {
-      "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
-      "name": "Mark Rober",
+      "channel_id": "UCw50uhS7NdIrTz4Ob70M-vQ",
+      "name": "Wildvious",
       "pillar_hint": "animals",
       "format_focus": "long",
-      "seed_outlier_title": "I Tested The World's Most Dangerous Animals",
+      "seed_outlier_title": "Why Do Some Animals Look Calm While Being Eaten Alive?",
       "discovered_via": "global_search",
-      "discovered_at": "2026-12-02",
-      "last_breakout_at": "2026-12-02"
+      "discovered_at": "2026-12-06",
+      "last_breakout_at": "2026-12-06"
+    },
+    {
+      "channel_id": "UCKZX25a5OB4w7K4PEFOI3fA",
+      "name": "Fauna Sticks",
+      "pillar_hint": "animals",
+      "format_focus": "long",
+      "seed_outlier_title": "Why Do Some Animals Look Calm While Being Eaten Alive?",
+      "discovered_via": "global_search",
+      "discovered_at": "2026-12-06",
+      "last_breakout_at": "2026-12-06"
     }
   ],
-  "pre_youtube_leads_harvested": 43,
+  "pre_youtube_leads_harvested": 44,
   "top_live_outliers": [
     {
       "video_id": "xkW3lhCWOPE",
       "title": "Why Do Some Animals Look Calm While Being Eaten Alive?",
-      "views": 890793,
+      "views": 946489,
       "published": "2026-11-26T19:08:42+00:00",
-      "age_days": 5.5,
+      "age_days": 9.7,
       "channel_id": "UCw50uhS7NdIrTz4Ob70M-vQ",
       "channel_name": "Wildvious",
       "pillar_hint": "animals",
       "format_focus": "long",
       "channel_median_views": 1500,
-      "outlier_ratio": 593.86,
-      "breakout_score": 475.98,
+      "outlier_ratio": 630.99,
+      "breakout_score": 478.09,
+      "newly_discovered_channel": true
+    },
+    {
+      "video_id": "CaB1wY8wXj0",
+      "title": "Why Do Some Animals Look Calm While Being Eaten Alive?",
+      "views": 416562,
+      "published": "2026-12-01T00:00:20+00:00",
+      "age_days": 5.5,
+      "channel_id": "UCKZX25a5OB4w7K4PEFOI3fA",
+      "channel_name": "Fauna Sticks",
+      "pillar_hint": "animals",
+      "format_focus": "long",
+      "channel_median_views": 4339,
+      "outlier_ratio": 96.0,
+      "breakout_score": 449.57,
+      "newly_discovered_channel": true
+    },
+    {
+      "video_id": "q8oCn6_ok3g",
+      "title": "What Happens To Your Body After You Die?",
+      "views": 166186,
+      "published": "2026-11-30T10:15:59+00:00",
+      "age_days": 6.1,
+      "channel_id": "UCbcmxJkWk0AtTatxAY6h7Zw",
+      "channel_name": "Hourline",
+      "pillar_hint": "brain_body",
+      "format_focus": "long",
+      "channel_median_views": 1500,
+      "outlier_ratio": 110.79,
+      "breakout_score": 417.65,
       "newly_discovered_channel": true
     },
     {
       "video_id": "wfGo-1kM9OQ",
       "title": "Why Do We Have 3 Or 4 Holes?",
-      "views": 2219071,
+      "views": 2384409,
       "published": "2026-11-13T18:32:06+00:00",
-      "age_days": 18.6,
+      "age_days": 22.7,
       "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
       "channel_name": "MinuteEarth",
       "pillar_hint": "animals",
       "format_focus": "long",
-      "channel_median_views": 54221,
-      "outlier_ratio": 40.93,
-      "breakout_score": 259.75,
+      "channel_median_views": 42903,
+      "outlier_ratio": 55.58,
+      "breakout_score": 354.45,
       "newly_discovered_channel": true
     },
     {
-      "video_id": "ITXUIimEhts",
-      "title": "Wasps Make Honey Too. So Why Have You Never Eaten It?",
-      "views": 217533,
-      "published": "2026-11-20T09:28:32+00:00",
-      "age_days": 11.9,
-      "channel_id": "UCKZX25a5OB4w7K4PEFOI3fA",
-      "channel_name": "Fauna Sticks",
+      "video_id": "MuDgSVzD17Y",
+      "title": "Why Scientists Believe Appalachia Hides More History Than We Ever Realized",
+      "views": 191656,
+      "published": "2026-11-16T16:38:10+00:00",
+      "age_days": 19.8,
+      "channel_id": "UCzEudBPVyZGwQA5WqfpLfhA",
+      "channel_name": "Rust & Hollow",
+      "pillar_hint": "mysteries",
+      "format_focus": "long",
+      "channel_median_views": 4608,
+      "outlier_ratio": 41.59,
+      "breakout_score": 219.7,
+      "newly_discovered_channel": true
+    },
+    {
+      "video_id": "4poCRGYzzUg",
+      "title": "The Strange Reason Evolution Made Dogs Sleep Right Next To You (It’s Not For Comfort).",
+      "views": 927917,
+      "published": "2026-11-11T22:00:31+00:00",
+      "age_days": 24.6,
+      "channel_id": "UCQoyos7Iob0vTLe1xcAFtdA",
+      "channel_name": "Apefully Extra",
       "pillar_hint": "animals",
       "format_focus": "long",
-      "channel_median_views": 5466,
-      "outlier_ratio": 39.8,
-      "breakout_score": 212.43,
-      "newly_discovered_channel": true
-    },
-    {
-      "video_id": "UtbqJ4GmQGw",
-      "title": "✨🤯 This designer’s ideas are truly out of this world!",
-      "views": 64970,
-      "published": "2026-12-01T00:30:11+00:00",
-      "age_days": 1.3,
-      "channel_id": "UC8SMgXgs7IRPih2Dj-rSiFA",
-      "channel_name": "Dino Ince",
-      "pillar_hint": "science",
-      "format_focus": "shorts",
-      "channel_median_views": 1500,
-      "outlier_ratio": 43.31,
-      "breakout_score": 208.44,
-      "newly_discovered_channel": true
-    },
-    {
-      "video_id": "XVItUTI0OvA",
-      "title": "How to Survive a Zombie Apocalypse",
-      "views": 2010752,
-      "published": "2026-11-29T11:00:12+00:00",
-      "age_days": 2.9,
-      "channel_id": "UCm17VXHNs8VhKOzVrnAmPCw",
-      "channel_name": "One Wild Story",
-      "pillar_hint": "animals",
-      "format_focus": "shorts",
-      "channel_median_views": 90798,
-      "outlier_ratio": 22.15,
-      "breakout_score": 139.62,
-      "newly_discovered_channel": true
-    },
-    {
-      "video_id": "D66CiMKPu08",
-      "title": "National Lampoon's Christmas Vacation (1989): 15 Weird Facts You Didn't Know!",
-      "views": 892754,
-      "published": "2026-11-20T11:15:21+00:00",
-      "age_days": 11.9,
-      "channel_id": "UCII0HsHMG7yT0MNrKhjeF5g",
-      "channel_name": "Remember When",
-      "pillar_hint": "history",
-      "format_focus": "long",
-      "channel_median_views": 53376,
-      "outlier_ratio": 16.73,
-      "breakout_score": 99.56,
+      "channel_median_views": 44718,
+      "outlier_ratio": 20.75,
+      "breakout_score": 123.83,
       "newly_discovered_channel": true
     },
     {
       "video_id": "JwL7d30JmKA",
       "title": "The Most Beautiful Machine Ever Built 🚂",
-      "views": 39716892,
+      "views": 43428474,
       "published": "2026-11-10T16:52:23+00:00",
-      "age_days": 21.6,
+      "age_days": 25.8,
       "channel_id": "UCu2gsGUuKkyyF6Y1D-kLVvg",
       "channel_name": "FactLayer",
       "pillar_hint": "mysteries",
       "format_focus": "shorts",
-      "channel_median_views": 403867,
-      "outlier_ratio": 98.34,
-      "breakout_score": 607.92
-    },
-    {
-      "video_id": "5SMz83lJtgI",
-      "title": "The Unusual Design of Soviet Keys",
-      "views": 18199762,
-      "published": "2026-11-26T21:00:16+00:00",
-      "age_days": 5.5,
-      "channel_id": "UCJoZwwAVNXzw77ny18iMadw",
-      "channel_name": "Daily Curiously",
-      "pillar_hint": "science",
-      "format_focus": "shorts",
-      "channel_median_views": 77884,
-      "outlier_ratio": 233.68,
-      "breakout_score": 580.81
-    },
-    {
-      "video_id": "jy95mci9egU",
-      "title": "The Real Reason Why the Soviets Abandoned Earth’s Deepest Hole",
-      "views": 3117730,
-      "published": "2026-11-05T16:00:36+00:00",
-      "age_days": 26.7,
-      "channel_id": "UCSTAsRH85wPdUHYeBNDaf7A",
-      "channel_name": "Zoufry",
-      "pillar_hint": "mysteries",
-      "format_focus": "long",
-      "channel_median_views": 9813,
-      "outlier_ratio": 317.71,
-      "breakout_score": 519.51
+      "channel_median_views": 448413,
+      "outlier_ratio": 96.85,
+      "breakout_score": 611.02
     },
     {
       "video_id": "A5P6Z_UX8Ww",
       "title": "What Every Flyby Speed Looks Like at Street Level",
-      "views": 4436026,
+      "views": 4640724,
       "published": "2026-11-01T19:06:46+00:00",
-      "age_days": 30.5,
+      "age_days": 34.7,
       "channel_id": "UC4d5_z3g3ThYt_IVdeLF_PQ",
       "channel_name": "Airplane Mode 101",
       "pillar_hint": "science",
       "format_focus": "shorts",
-      "channel_median_views": 58447,
-      "outlier_ratio": 75.9,
-      "breakout_score": 504.51
+      "channel_median_views": 58516,
+      "outlier_ratio": 79.31,
+      "breakout_score": 528.73
+    },
+    {
+      "video_id": "jy95mci9egU",
+      "title": "The Real Reason Why the Soviets Abandoned Earth’s Deepest Hole",
+      "views": 3146964,
+      "published": "2026-11-05T16:00:36+00:00",
+      "age_days": 30.8,
+      "channel_id": "UCSTAsRH85wPdUHYeBNDaf7A",
+      "channel_name": "Zoufry",
+      "pillar_hint": "mysteries",
+      "format_focus": "long",
+      "channel_median_views": 9846,
+      "outlier_ratio": 319.62,
+      "breakout_score": 519.83
     },
     {
       "video_id": "y4fw5E9Mn4E",
       "title": "What does the “O” in O’clock mean? #facts #history #didyouknow",
-      "views": 647438,
+      "views": 675367,
       "published": "2026-11-09T14:00:22+00:00",
-      "age_days": 22.8,
+      "age_days": 26.9,
       "channel_id": "UCXbwF95WVsqu4W1g5Mgd52Q",
       "channel_name": "Austin Knows 🤯",
       "pillar_hint": "history",
       "format_focus": "shorts",
-      "channel_median_views": 6569,
-      "outlier_ratio": 98.56,
-      "breakout_score": 464.9
+      "channel_median_views": 6577,
+      "outlier_ratio": 102.69,
+      "breakout_score": 466.36
     },
     {
       "video_id": "EKEnbtnbzpE",
       "title": "Astronauts Don't Float, They Fall",
-      "views": 3822595,
+      "views": 3822892,
       "published": "2026-10-26T18:40:44+00:00",
-      "age_days": 36.6,
+      "age_days": 40.7,
       "channel_id": "UC4d5_z3g3ThYt_IVdeLF_PQ",
       "channel_name": "Airplane Mode 101",
       "pillar_hint": "science",
       "format_focus": "shorts",
-      "channel_median_views": 58447,
-      "outlier_ratio": 65.4,
-      "breakout_score": 430.49
+      "channel_median_views": 58516,
+      "outlier_ratio": 65.33,
+      "breakout_score": 430.03
     },
     {
       "video_id": "iWqHutJxFA8",
       "title": "The Flying King and Queen 👑✈️",
-      "views": 22717366,
+      "views": 24498140,
       "published": "2026-10-30T16:35:21+00:00",
-      "age_days": 32.6,
+      "age_days": 36.8,
       "channel_id": "UCu2gsGUuKkyyF6Y1D-kLVvg",
       "channel_name": "FactLayer",
       "pillar_hint": "mysteries",
       "format_focus": "shorts",
-      "channel_median_views": 403867,
-      "outlier_ratio": 56.25,
-      "breakout_score": 413.8
+      "channel_median_views": 448413,
+      "outlier_ratio": 54.63,
+      "breakout_score": 403.67
     },
     {
       "video_id": "wbdZ7mxxwlk",
       "title": "Why saw teeth are bent",
-      "views": 4489009,
+      "views": 4938426,
       "published": "2026-11-04T19:06:52+00:00",
-      "age_days": 27.5,
+      "age_days": 31.7,
       "channel_id": "UCK0qJ9LKfKLqeGE34wi3w3Q",
       "channel_name": "Under Six Minutes Studio",
       "pillar_hint": "science",
       "format_focus": "shorts",
-      "channel_median_views": 104606,
-      "outlier_ratio": 42.91,
-      "breakout_score": 285.44
+      "channel_median_views": 126431,
+      "outlier_ratio": 39.06,
+      "breakout_score": 261.45
     },
     {
-      "video_id": "Bi1pc_FWbh8",
-      "title": "Your Phone Won't Save You in the Amazon",
-      "views": 12848201,
-      "published": "2026-10-19T19:41:13+00:00",
-      "age_days": 43.5,
-      "channel_id": "UCu2gsGUuKkyyF6Y1D-kLVvg",
-      "channel_name": "FactLayer",
-      "pillar_hint": "mysteries",
+      "video_id": "lMNjV6okRmU",
+      "title": "How a Fake ATM Steals Your Card",
+      "views": 2398508,
+      "published": "2026-11-28T12:48:12+00:00",
+      "age_days": 8.0,
+      "channel_id": "UC3irRpRKGqQxDZggyQkosFA",
+      "channel_name": "In Plain Motion",
+      "pillar_hint": "brain_body",
       "format_focus": "shorts",
-      "channel_median_views": 403867,
-      "outlier_ratio": 31.81,
-      "breakout_score": 226.13
+      "channel_median_views": 60125,
+      "outlier_ratio": 39.89,
+      "breakout_score": 254.5
     },
     {
-      "video_id": "OlDC5XKtAOY",
-      "title": "How The Largest Plane in the Sky is Built (Airbus A380)",
-      "views": 1683150,
-      "published": "2026-10-30T16:00:29+00:00",
-      "age_days": 32.7,
-      "channel_id": "UC4d5_z3g3ThYt_IVdeLF_PQ",
-      "channel_name": "Airplane Mode 101",
+      "video_id": "AqXOV3Df6Jw",
+      "title": "How Security Tags Hide a Glass Bomb",
+      "views": 1853912,
+      "published": "2026-12-01T19:22:37+00:00",
+      "age_days": 4.7,
+      "channel_id": "UC3irRpRKGqQxDZggyQkosFA",
+      "channel_name": "In Plain Motion",
+      "pillar_hint": "brain_body",
+      "format_focus": "shorts",
+      "channel_median_views": 60125,
+      "outlier_ratio": 30.83,
+      "breakout_score": 193.25
+    },
+    {
+      "video_id": "5cIBz5tByGU",
+      "title": "What Force-Feeding Does to a Duck's Liver",
+      "views": 2457005,
+      "published": "2026-11-27T14:10:14+00:00",
+      "age_days": 8.9,
+      "channel_id": "UCddVZwTYz8dZrrwcf8JgMmA",
+      "channel_name": "Mildly Elsewhere",
       "pillar_hint": "science",
       "format_focus": "shorts",
-      "channel_median_views": 58447,
-      "outlier_ratio": 28.8,
-      "breakout_score": 179.31
+      "channel_median_views": 81334,
+      "outlier_ratio": 30.21,
+      "breakout_score": 193.05
     }
   ],
   "sample_pre_youtube_leads": [
     {
       "source": "Smithsonian_SmartNews",
       "pillar_hint": "history",
-      "title": "Fourteen French Runners Allegedly Filmed a Promotional Video on a Hill Bearing an Ancient Geoglyph in Chile. Five Days Later, They Were Arrested",
-      "summary": "Ahead of a 310-mile desert relay race, the athletes allegedly walked and waved a flag on Cerro Unita, the protected hillside in the Atacama Desert where Giant of Tarapacá, a massive pre-Hispanic geoglyph, is located"
+      "title": "While Excavating the Site of a Future Wind Farm, Archaeologists in Germany Unearthed a Bronze Age Skeleton With an Arrowhead Embedded in His Ribs",
+      "summary": "The remains of a possible murder mystery were among several unusual discoveries at the excavation site in central Germany, including a rare \"antenna sword\" that may have belonged to a warrior and elaborate jewelry"
     },
     {
       "source": "Smithsonian_SmartNews",
       "pillar_hint": "history",
-      "title": "England Launches World-First National Program Offering 'Liquid Biopsies' That Can Help Identify Mystery Cancers Via Blood Samples",
-      "summary": "The test analyzes fragments of DNA shed by tumors. It's now being offered through the National Health Service in England to patients whose cancer has metastasized—spread to another location in the body—but doctors can't figure out where the disease originated"
+      "title": "A Nine-Word Telegram Reporting the Pearl Harbor Attack Has Been Discovered, 85 Years After the 'Date Which Will Live in Infamy'",
+      "summary": "Ahead of the attack's 85th anniversary, the National Archives has recovered the historic message, which arrived in Washington, D.C. on the afternoon of December 7, 1941"
     },
     {
       "source": "Smithsonian_SmartNews",
       "pillar_hint": "history",
-      "title": "In 1885, an English Ship Rescued Three Pearl Divers Stranded in the Indian Ocean. A Teenage Sailor's Diary Reveals What Happened Next",
-      "summary": "Colin Nicholson recorded his travels between 1880 and 1885 in a leatherbound journal. A London bookseller is offering the newly transcribed manuscript for £1,750"
+      "title": "This Ancient City Was Once the Sculpture Capital of the Roman Empire. Archaeologists Excavating Its Ruins Just Discovered a Life-Size Statue of a Mysterious Woman",
+      "summary": "A dig in southwestern Turkey unearthed a marble sculpture that may depict a prominent aristocrat who lived in Perge during the second century C.E."
     },
     {
       "source": "Smithsonian_SmartNews",
       "pillar_hint": "history",
-      "title": "Located in a Massive Old Meat Market, the Newly Reopened London Museum Tells the City's Story 'in All Its Grit and Glitter'",
-      "summary": "At the world's largest city museum, seven million objects—from Roman mosaics to gargantuan sewage clogs and glittering jewels—tell thousands of years of London's history, ranging from the grotesque to the gorgeous"
+      "title": "The World's Largest Wildlife Bridge Opens Near Los Angeles. It Should Help Pumas Bounce Back From the Brink of Local Extinction",
+      "summary": "The Wallis Annenberg Wildlife Crossing is a nearly 13-acre bridge that will help animals travel across a deadly eight-lane stretch of Highway 101 around 33 miles from downtown L.A."
     },
     {
       "source": "Smithsonian_SmartNews",
       "pillar_hint": "history",
-      "title": "A Clinical Trial Shows a GLP-1 Can Help Young Kids With Obesity Shed Pounds. But Should Children Take This Type of Medication?",
-      "summary": "A study that tracked kids ages 6 to 11 for two years found that those who took the active ingredient in Ozempic and Wegovy had a greater reduction in body mass index than those who took a placebo. Some experts praise the possibility of a new medical tool, but "
+      "title": "Forget Snowmen and Reindeer. These Surreal Victorian Christmas Cards Featured Killer Frogs, Dead Robins and Roasted Rats",
+      "summary": "A set of reprinted 19th-century card designs shows that in Victorian England, seasons greetings could be gruesome, macabre and violent, a far cry from the festive warmth associated with the holidays today"
     },
     {
       "source": "Smithsonian_SmartNews",
       "pillar_hint": "history",
-      "title": "Eavesdropping Seabirds Are Helping Scientists Spot Hidden Ships, Which Could Further Reveal How Vessels Are Affecting Wildlife",
-      "summary": "Scientists outfitted avians with lightweight GPS devices and audio recorders. When they approach the water to feed, the tech can pick up the hum of boats, some of which have their tracking systems turned off"
+      "title": "European Space Agency Unveils Unprecedented Catalog of Stars, Black Holes and Potential Exoplanets Spotted by Its Gaia Spacecraft",
+      "summary": "Gaia retired in early 2025, but researchers have just released half the data it captured during its nearly 11-year mission. The observations will help shed light on our galaxy's origin, structure and evolutionary history"
     },
     {
-      "source": "LiveScience",
-      "pillar_hint": "brain_body",
-      "title": "3,600-year-old skeleton with arrowhead lodged in ribs is a 'highly remarkable and rare' Bronze Age burial, archaeologists say",
-      "summary": "Archaeologists have unearthed a rare Bronze Age burial of a man who likely died from the arrowhead still embedded in his chest."
+      "source": "Wikipedia_DYK",
+      "pillar_hint": "history",
+      "title": "That a brick kiln in California (pictured) became a restaurant?",
+      "summary": "a brick kiln in California (pictured) became a restaurant?"
     },
     {
-      "source": "LiveScience",
-      "pillar_hint": "brain_body",
-      "title": "New tumor-freezing procedure may be as effective as surgery for early breast cancer",
-      "summary": "A late-stage trial is still underway, but early results suggest that a procedure called cryoablation can help some breast-cancer patients avoid surgery."
+      "source": "Wikipedia_DYK",
+      "pillar_hint": "history",
+      "title": "That one of the greatest threats to whales today is being entangled in fishing gear ?",
+      "summary": "one of the greatest threats to whales today is being entangled in fishing gear ?"
     },
     {
-      "source": "LiveScience",
-      "pillar_hint": "brain_body",
-      "title": "Alexander the Great's tomb complex has been found in Alexandria, archaeologist claims",
-      "summary": "An archaeologist in Egypt claims to have found the burial complex of Alexander the Great, but others want to see more evidence."
+      "source": "Wikipedia_DYK",
+      "pillar_hint": "history",
+      "title": "That the Ryukyuan government directed its citizens on how to remove preacher Bernard Jean Bettelheim from their homes?",
+      "summary": "the Ryukyuan government directed its citizens on how to remove preacher Bernard Jean Bettelheim from their homes?"
     },
     {
-      "source": "LiveScience",
-      "pillar_hint": "brain_body",
-      "title": "Were the Los Angeles, Alaska and Mexico City earthquakes related — and will they make the 'Big One' more likely?",
-      "summary": "Three quakes struck the West Coast over the weekend, but were they linked?"
+      "source": "Wikipedia_DYK",
+      "pillar_hint": "history",
+      "title": "That Lin-Manuel Miranda wanted to write Warriors with someone \"smarter and cooler\" than himself?",
+      "summary": "Lin-Manuel Miranda wanted to write Warriors with someone \"smarter and cooler\" than himself?"
     },
     {
-      "source": "LiveScience",
-      "pillar_hint": "brain_body",
-      "title": "Ancient Indonesians pulled out healthy teeth to 'show their identity,' 3,700-year-old skeletons reveal",
-      "summary": "People purposefully extracted healthy teeth as a status marker in prehistoric Indonesia, according to archaeologists."
+      "source": "Wikipedia_DYK",
+      "pillar_hint": "history",
+      "title": "That philosophers discuss whether propositions exist outside space and time?",
+      "summary": "philosophers discuss whether propositions exist outside space and time?"
     },
     {
-      "source": "LiveScience",
-      "pillar_hint": "brain_body",
-      "title": "Mexican hairy dwarf porcupines glow bright colors under UV light, and scientists have captured it on camera for the first time",
-      "summary": "Mexico's tree-dwelling porcupines glow bright green, yellow and blue under UV light, helping researchers catch them in the dark."
+      "source": "Wikipedia_DYK",
+      "pillar_hint": "history",
+      "title": "That member-elect of the U.S. House of Representatives Bob Brooks has worked as a bartender, truck driver, cook, pizza deliveryman, dishwasher, and firefig",
+      "summary": "member-elect of the U.S. House of Representatives Bob Brooks has worked as a bartender, truck driver, cook, pizza deliveryman, dishwasher, and firefighter?"
     }
   ],
   "curated_inserted": 0,
-  "ai_synthesized_inserted": 10,
+  "ai_synthesized_inserted": 18,
   "skipped_duplicates": 0,
   "new_topics": [
     {
-      "id": 494,
+      "id": 561,
       "pillar": "history",
-      "title": "The WW2 Invention That Turned Ice Into Concrete",
-      "inspired_by": "Stream3: ScienceDaily_Top"
+      "title": "The Real Reason Why Victorian Christmas Cards Featured Killer Frogs",
+      "inspired_by": "Stream 3: Smithsonian_SmartNews"
     },
     {
-      "id": 495,
+      "id": 562,
+      "pillar": "mysteries",
+      "title": "What Julian’s Bower Labyrinth Actually Looks Like from Above",
+      "inspired_by": "Stream 3: AtlasObscura"
+    },
+    {
+      "id": 563,
+      "pillar": "science",
+      "title": "Why the European Space Agency’s Gaia Star Map Changed Astronomy",
+      "inspired_by": "Stream 3: Smithsonian_SmartNews"
+    },
+    {
+      "id": 564,
       "pillar": "history",
-      "title": "Why Ancient Humans Pulled Out Perfectly Healthy Teeth",
-      "inspired_by": "Stream3: LiveScience"
+      "title": "The Real Reason Why Archaeologists Found an Antenna Sword in Germany",
+      "inspired_by": "Stream 3: Smithsonian_SmartNews"
     },
     {
-      "id": 496,
-      "pillar": "science",
-      "title": "The Zombie Star That Survived Its Own Supernova",
-      "inspired_by": "Stream3: ScienceDaily_Top"
-    },
-    {
-      "id": 497,
-      "pillar": "science",
-      "title": "Why Bridges Have Rubber Teeth Built Into the Road",
-      "inspired_by": "Stream1: OutlierDNA"
-    },
-    {
-      "id": 498,
+      "id": 565,
       "pillar": "animals",
-      "title": "Why Tree Porcupines Secretly Glow Bright Neon Yellow",
-      "inspired_by": "Stream3: LiveScience"
+      "title": "Why Whales Face Deadly Traps from Commercial Fishing Gear",
+      "inspired_by": "Stream 3: Wikipedia_DYK"
     },
     {
-      "id": 499,
+      "id": 566,
+      "pillar": "mysteries",
+      "title": "What Dolly’s House in Alaska Reveals About Gold Rush Secrets",
+      "inspired_by": "Stream 3: AtlasObscura"
+    },
+    {
+      "id": 567,
+      "pillar": "science",
+      "title": "Why Street-Level Flyby Speed Looks Totally Different in Slow Motion",
+      "inspired_by": "Stream 1: Airplane Mode 101"
+    },
+    {
+      "id": 568,
+      "pillar": "history",
+      "title": "The Real Reason Why the Soviets Abandoned Their Deepest Hole",
+      "inspired_by": "Stream 1: Zoufry"
+    },
+    {
+      "id": 569,
+      "pillar": "science",
+      "title": "How Fake ATMs Install Hidden Glass Bombs to Steal Cards",
+      "inspired_by": "Stream 1: In Plain Motion"
+    },
+    {
+      "id": 570,
       "pillar": "animals",
-      "title": "Why Wasps Make Honey That Humans Almost Never Eat",
-      "inspired_by": "Stream2: NewChannel"
+      "title": "Why Some Animals Appear Unusually Calm While Under Attack",
+      "inspired_by": "Stream 2: Wildvious"
     },
     {
-      "id": 500,
+      "id": 571,
       "pillar": "brain_body",
-      "title": "Why Your Brain Remembers Embarrassing Moments at Night",
-      "inspired_by": "Stream1: OutlierDNA"
+      "title": "What Happens to Your Biological Systems After You Die?",
+      "inspired_by": "Stream 2: Hourline"
     },
     {
-      "id": 501,
+      "id": 572,
+      "pillar": "science",
+      "title": "Why Saw Teeth Are Specifically Bent in Alternate Directions",
+      "inspired_by": "Stream 1: Under Six Minutes Studio"
+    },
+    {
+      "id": 573,
       "pillar": "brain_body",
-      "title": "What Happens If You Only Drink Soda Instead of Water",
-      "inspired_by": "Stream1: OutlierDNA"
+      "title": "Why the Human Body Features Three or Four Core Body Openings",
+      "inspired_by": "Stream 2: MinuteEarth"
     },
     {
-      "id": 502,
-      "pillar": "mysteries",
-      "title": "The Real Reason Why Ancient Geoglyphs Never Disappear",
-      "inspired_by": "Stream3: Smithsonian_SmartNews"
+      "id": 574,
+      "pillar": "animals",
+      "title": "The Real Reason Why Dogs Choose to Sleep Right Next to You",
+      "inspired_by": "Stream 2: Apefully Extra"
     },
     {
-      "id": 503,
+      "id": 575,
       "pillar": "mysteries",
-      "title": "What Happens If You Fall Into an Abandoned Salt Mine",
-      "inspired_by": "Stream1: OutlierDNA"
+      "title": "Why Appalachia Hides More Undiscovered History Than Anyone Realized",
+      "inspired_by": "Stream 2: Rust & Hollow"
+    },
+    {
+      "id": 576,
+      "pillar": "history",
+      "title": "What the Word 'O’Clock' Actually Stood for in Old English",
+      "inspired_by": "Stream 1: Austin Knows 🤯"
+    },
+    {
+      "id": 577,
+      "pillar": "science",
+      "title": "Why Astronauts Inside Orbiting Stations Are Actually in Freefall",
+      "inspired_by": "Stream 1: Airplane Mode 101"
+    },
+    {
+      "id": 578,
+      "pillar": "history",
+      "title": "The Real Reason Why Kansas Planners Created Forbidden Zones",
+      "inspired_by": "Stream 2: Faded Main Street"
     }
   ],
   "eval_summary": {
     "stage": "02_evaluate_topics",
     "evaluated": 25,
-    "viral_gold": 12,
-    "approved": 18,
-    "rejected": 7,
+    "viral_gold": 8,
+    "approved": 23,
+    "rejected": 2,
     "top_topics": [
       {
-        "id": 497,
+        "id": 572,
         "pillar": "science",
         "score": 97,
         "verdict": "viral_gold",
-        "title": "Why Bridges Have Rubber Teeth Built Into the Road"
+        "title": "Why Saw Teeth Are Specifically Bent in Alternate Directions"
       },
       {
-        "id": 500,
-        "pillar": "brain_body",
-        "score": 96,
-        "verdict": "viral_gold",
-        "title": "Why Your Brain Remembers Embarrassing Moments at Night"
-      },
-      {
-        "id": 501,
-        "pillar": "brain_body",
-        "score": 95,
-        "verdict": "viral_gold",
-        "title": "What Happens If You Only Drink Soda Instead of Water"
-      },
-      {
-        "id": 503,
-        "pillar": "mysteries",
+        "id": 568,
+        "pillar": "history",
         "score": 94,
         "verdict": "viral_gold",
-        "title": "What Happens If You Fall Into an Abandoned Salt Mine"
+        "title": "The Real Reason Why the Soviets Abandoned Their Deepest Hole"
       },
       {
-        "id": 494,
-        "pillar": "history",
-        "score": 93,
-        "verdict": "viral_gold",
-        "title": "The WW2 Invention That Turned Ice Into Concrete"
-      },
-      {
-        "id": 112,
-        "pillar": "science",
-        "score": 93,
-        "verdict": "viral_gold",
-        "title": "Lần đầu tiên trong lịch sử, đập thủy điện TQ mở toàn bộ cửa xả, khiến "
-      },
-      {
-        "id": 498,
+        "id": 574,
         "pillar": "animals",
+        "score": 93,
+        "verdict": "viral_gold",
+        "title": "The Real Reason Why Dogs Choose to Sleep Right Next to You"
+      },
+      {
+        "id": 569,
+        "pillar": "science",
+        "score": 92,
+        "verdict": "viral_gold",
+        "title": "How Fake ATMs Install Hidden Glass Bombs to Steal Cards"
+      },
+      {
+        "id": 577,
+        "pillar": "science",
+        "score": 92,
+        "verdict": "viral_gold",
+        "title": "Why Astronauts Inside Orbiting Stations Are Actually in Freefall"
+      },
+      {
+        "id": 571,
+        "pillar": "brain_body",
         "score": 91,
         "verdict": "viral_gold",
-        "title": "Why Tree Porcupines Secretly Glow Bright Neon Yellow"
+        "title": "What Happens to Your Biological Systems After You Die?"
       },
       {
-        "id": 496,
+        "id": 567,
         "pillar": "science",
         "score": 90,
         "verdict": "viral_gold",
-        "title": "The Zombie Star That Survived Its Own Supernova"
+        "title": "Why Street-Level Flyby Speed Looks Totally Different in Slow Motion"
+      },
+      {
+        "id": 561,
+        "pillar": "history",
+        "score": 88,
+        "verdict": "viral_gold",
+        "title": "The Real Reason Why Victorian Christmas Cards Featured Killer Frogs"
       }
     ]
   }

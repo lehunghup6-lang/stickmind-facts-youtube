@@ -105,6 +105,27 @@
     }
   },
   {
+    "id": 572,
+    "pillar": "science",
+    "title": "Why Saw Teeth Are Specifically Bent in Alternate Directions",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 97,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 97,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 24,
+        "visualizability": 20,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Why are saw teeth bent in opposite directions?",
+      "reason": "Direct hit on the proven 'Hidden Engineering in Everyday Objects' archetype with flawless visual clarity."
+    }
+  },
+  {
     "id": 456,
     "pillar": "science",
     "title": "Why Every Pen Cap Has a Tiny Hole at the Top",
@@ -186,6 +207,27 @@
       },
       "english_angle": "Why your brain replays embarrassing moments right before you sleep.",
       "reason": "Relatable body paradox that hits every single viewer emotionally and drives massive shares."
+    }
+  },
+  {
+    "id": 519,
+    "pillar": "animals",
+    "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 96,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 96,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 25,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "This WWII 'Super Ice' is actually stronger than concrete.",
+      "reason": "Perfect mix of hidden engineering and absurd history outlier."
     }
   },
   {
@@ -312,6 +354,48 @@
       },
       "english_angle": "What happens to your body if you stop drinking water completely.",
       "reason": "High-fear survival health topic with clear stickman visual props and high shareability."
+    }
+  },
+  {
+    "id": 522,
+    "pillar": "brain_body",
+    "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 95,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 95,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 24,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Scientists just built a computer using actual living brain cells.",
+      "reason": "Shocking 'Body Paradox' content that triggers intense comment section debates."
+    }
+  },
+  {
+    "id": 538,
+    "pillar": "science",
+    "title": "Why can't rodents vomit?",
+    "source": "livescience",
+    "viral_topic_score": 95,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 95,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 24,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why rats literally cannot throw up (and why it’s deadly).",
+      "reason": "Classic 'Body Paradox' that is both gross and fascinatingly visual."
     }
   },
   {
@@ -546,6 +630,48 @@
     }
   },
   {
+    "id": 521,
+    "pillar": "brain_body",
+    "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 94,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 94,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "You can now play video games using only your thoughts.",
+      "reason": "Body paradox and tech survival themes perform exceptionally well."
+    }
+  },
+  {
+    "id": 568,
+    "pillar": "history",
+    "title": "The Real Reason Why the Soviets Abandoned Their Deepest Hole",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 94,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 94,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why the Soviets suddenly abandoned their deepest hole on Earth.",
+      "reason": "Classic high-curiosity underground mystery that scores high on global tier-1 engagement."
+    }
+  },
+  {
     "id": 1,
     "pillar": "mysteries",
     "title": "Why There Are Two Real Graves Buried Inside an Active US Airport Runway",
@@ -777,6 +903,90 @@
     }
   },
   {
+    "id": 513,
+    "pillar": "animals",
+    "title": "Scientists discover fish from the 1800s still swimming in an American river",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "This fish was alive during the Civil War and is still swimming.",
+      "reason": "Nature outlier archetypes about extreme longevity always trigger high shares."
+    }
+  },
+  {
+    "id": 514,
+    "pillar": "mysteries",
+    "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 24,
+        "visualizability": 19,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Scientists finally cracked this 400-year-old shipwreck’s secret combination lock.",
+      "reason": "Hidden engineering and mystery locks are proven high-retention topics."
+    }
+  },
+  {
+    "id": 515,
+    "pillar": "history",
+    "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 20,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "These gorillas built a literal ladder to outsmart an electric fence.",
+      "reason": "Smart nature rules and funny animal problem-solving are highly visualizable."
+    }
+  },
+  {
+    "id": 574,
+    "pillar": "animals",
+    "title": "The Real Reason Why Dogs Choose to Sleep Right Next to You",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 18,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Why your dog chooses to sleep flush against your body.",
+      "reason": "High emotional and relatable pet behavior hook that drives massive comment and share triggers."
+    }
+  },
+  {
     "id": 36,
     "pillar": "animals",
     "title": "Why Wombats Are the Only Animals on Earth That Poop Perfect Cubes",
@@ -942,6 +1152,48 @@
       },
       "english_angle": "How octopuses edit their own genetic code like real hackers.",
       "reason": "Sci-fi style real-world animal adaptation that blows minds."
+    }
+  },
+  {
+    "id": 569,
+    "pillar": "science",
+    "title": "How Fake ATMs Install Hidden Glass Bombs to Steal Cards",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 92,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 92,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "How modern fake ATMs use hidden glass bombs to steal your card.",
+      "reason": "Extremely relatable everyday threat archetype with high visual demonstration potential."
+    }
+  },
+  {
+    "id": 577,
+    "pillar": "science",
+    "title": "Why Astronauts Inside Orbiting Stations Are Actually in Freefall",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 92,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 92,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Why astronauts in orbit are actually in perpetual freefall.",
+      "reason": "Classic space physics paradox that stickman animation can explain brilliantly in seconds."
     }
   },
   {
@@ -1173,6 +1425,48 @@
       },
       "english_angle": "Why tree porcupines secretly glow neon yellow in the dark.",
       "reason": "Bizarre animal superpower with striking visual potential for stickman animations."
+    }
+  },
+  {
+    "id": 523,
+    "pillar": "animals",
+    "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 91,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 91,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 18,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "There is a microscopic 'dragon ball' living inside this creature.",
+      "reason": "Wild nature rules with a strong pop-culture keyword hook."
+    }
+  },
+  {
+    "id": 571,
+    "pillar": "brain_body",
+    "title": "What Happens to Your Biological Systems After You Die?",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 91,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 91,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "What actually happens to your biological systems after you die?",
+      "reason": "Strong body paradox and forensic science curiosity gap that heavily appeals to broad audiences."
     }
   },
   {
@@ -1467,6 +1761,27 @@
       },
       "english_angle": "The zombie star that refused to die in 1181.",
       "reason": "Space mystery with a catchy zombie analogy appeals strongly to tier-1 viewers."
+    }
+  },
+  {
+    "id": 567,
+    "pillar": "science",
+    "title": "Why Street-Level Flyby Speed Looks Totally Different in Slow Motion",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 90,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 90,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 19,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Watch what happens when an airplane breaks the sound barrier in slow motion.",
+      "reason": "Exceptional aerodynamic physics visualization that works perfectly for stickman props and visual breakdowns."
     }
   },
   {
@@ -1974,6 +2289,27 @@
     }
   },
   {
+    "id": 561,
+    "pillar": "history",
+    "title": "The Real Reason Why Victorian Christmas Cards Featured Killer Frogs",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 88,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 88,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Why did Victorians send greeting cards featuring violent killer frogs?",
+      "reason": "Absurd micro-history hook creates an instant WTF reaction with highly humorous stickman animation potential."
+    }
+  },
+  {
     "id": 4,
     "pillar": "mysteries",
     "title": "The Desert Where 700-Pound Boulders Move Across Dry Mud By Themselves",
@@ -2394,6 +2730,48 @@
     }
   },
   {
+    "id": 543,
+    "pillar": "history",
+    "title": "Hundreds of human skulls discovered at site of ancient Roman battle in Spain",
+    "source": "livescience",
+    "viral_topic_score": 85,
+    "verdict": "approve",
+    "details": {
+      "total_score": 85,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 18,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 16,
+        "safety": 13
+      },
+      "english_angle": "Hundreds of skulls found under an ancient Roman amphitheater.",
+      "reason": "Shocking history with a strong visual hook, though slightly edgy."
+    }
+  },
+  {
+    "id": 570,
+    "pillar": "animals",
+    "title": "Why Some Animals Appear Unusually Calm While Under Attack",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 85,
+    "verdict": "approve",
+    "details": {
+      "total_score": 85,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 20,
+        "visualizability": 16,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "Why do some animals look totally calm while under attack?",
+      "reason": "Fascinating evolutionary psychology and survival biology hook that keeps retention high."
+    }
+  },
+  {
     "id": 37,
     "pillar": "animals",
     "title": "Why Sharks Are Actually Older Than Trees and Saturn's Rings",
@@ -2604,6 +2982,48 @@
     }
   },
   {
+    "id": 557,
+    "pillar": "mysteries",
+    "title": "Orrido di Bellano in Bellano, Italy",
+    "source": "atlas_obscura",
+    "viral_topic_score": 83,
+    "verdict": "approve",
+    "details": {
+      "total_score": 83,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 19,
+        "visualizability": 17,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "Walking along the terrifying pathway carved into a raging Italian gorge.",
+      "reason": "Strong adventure-travel visual appeal with good suspense elements for viewers."
+    }
+  },
+  {
+    "id": 575,
+    "pillar": "mysteries",
+    "title": "Why Appalachia Hides More Undiscovered History Than Anyone Realized",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 83,
+    "verdict": "approve",
+    "details": {
+      "total_score": 83,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 19,
+        "visualizability": 16,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "What advanced LIDAR is finally revealing beneath Appalachia's trees.",
+      "reason": "Great modern tech discovery angle that captivates US and global history enthusiasts."
+    }
+  },
+  {
     "id": 21,
     "pillar": "history",
     "title": "Why Oxford University Is Older Than the Aztec Empire",
@@ -2646,6 +3066,27 @@
     }
   },
   {
+    "id": 536,
+    "pillar": "animals",
+    "title": "A rift system in southern Africa was frozen for 100 million years — it just woke up",
+    "source": "livescience",
+    "viral_topic_score": 82,
+    "verdict": "approve",
+    "details": {
+      "total_score": 82,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 20,
+        "visualizability": 17,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 15,
+        "safety": 14
+      },
+      "english_angle": "A 100-million-year-old crack in the Earth just woke up.",
+      "reason": "Large-scale geological threats create a strong survival curiosity gap."
+    }
+  },
+  {
     "id": 397,
     "pillar": "mysteries",
     "title": "A mysterious gap hints at black holes born from stars that never exploded",
@@ -2685,6 +3126,132 @@
       },
       "english_angle": "The hidden brain sign that appears months before memory loss.",
       "reason": "Intriguing brain science angle touching on neurodegeneration health themes."
+    }
+  },
+  {
+    "id": 546,
+    "pillar": "mysteries",
+    "title": "Mars' widest volcano is surrounded by giant, underground glaciers — and they could be vital to future missions",
+    "source": "livescience",
+    "viral_topic_score": 80,
+    "verdict": "approve",
+    "details": {
+      "total_score": 80,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 19,
+        "visualizability": 17,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 14,
+        "safety": 14
+      },
+      "english_angle": "Giant glaciers are hiding inside Mars’ biggest volcano.",
+      "reason": "Strong 'What If' survival potential for future space missions."
+    }
+  },
+  {
+    "id": 576,
+    "pillar": "history",
+    "title": "What the Word 'O’Clock' Actually Stood for in Old English",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 80,
+    "verdict": "approve",
+    "details": {
+      "total_score": 80,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 15,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "What the word 'O'Clock' actually stood for in Old English.",
+      "reason": "Clean linguistic trivia with solid educational appeal, though lower immediate shock value."
+    }
+  },
+  {
+    "id": 555,
+    "pillar": "mysteries",
+    "title": "The Swinery in Bedford, Pennsylvania",
+    "source": "atlas_obscura",
+    "viral_topic_score": 79,
+    "verdict": "approve",
+    "details": {
+      "total_score": 79,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 16,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "Inside the quirky American small-town shrine entirely dedicated to pigs.",
+      "reason": "Weird Americana novelty factor provides decent curiosity, though slightly niche."
+    }
+  },
+  {
+    "id": 564,
+    "pillar": "history",
+    "title": "The Real Reason Why Archaeologists Found an Antenna Sword in Germany",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 79,
+    "verdict": "approve",
+    "details": {
+      "total_score": 79,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 16,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 14,
+        "safety": 15
+      },
+      "english_angle": "Why archaeologists found a mysterious antenna sword stuck in a rib.",
+      "reason": "Engaging ancient mystery though somewhat dependent on standard historical storytelling beats."
+    }
+  },
+  {
+    "id": 565,
+    "pillar": "animals",
+    "title": "Why Whales Face Deadly Traps from Commercial Fishing Gear",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 79,
+    "verdict": "approve",
+    "details": {
+      "total_score": 79,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 17,
+        "visualizability": 15,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "The hidden ocean traps threatening the world's largest whales.",
+      "reason": "High animal appeal and conservation awareness, though slightly less shocking than daily life hacks."
+    }
+  },
+  {
+    "id": 573,
+    "pillar": "brain_body",
+    "title": "Why the Human Body Features Three or Four Core Body Openings",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 79,
+    "verdict": "approve",
+    "details": {
+      "total_score": 79,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 15,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "Why does the human body feature this exact number of core openings?",
+      "reason": "Intriguing anatomical fact, though slightly abstract compared to mechanical engineering topics."
     }
   },
   {
@@ -2793,6 +3360,48 @@
     }
   },
   {
+    "id": 533,
+    "pillar": "animals",
+    "title": "Closest black hole to Earth uncovered in Gaia telescope's record-breaking map of Milky Way stars",
+    "source": "livescience",
+    "viral_topic_score": 78,
+    "verdict": "approve",
+    "details": {
+      "total_score": 78,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 16,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 13,
+        "safety": 15
+      },
+      "english_angle": "The closest black hole to Earth was just found hiding.",
+      "reason": "Space facts are solid but 'dormant' black holes feel less urgent."
+    }
+  },
+  {
+    "id": 554,
+    "pillar": "animals",
+    "title": "Hôtel Cornavin’s Giant Pendulum Clock in Geneva, Switzerland",
+    "source": "atlas_obscura",
+    "viral_topic_score": 78,
+    "verdict": "approve",
+    "details": {
+      "total_score": 78,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 17,
+        "visualizability": 16,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 14,
+        "safety": 15
+      },
+      "english_angle": "Why this Swiss airport greets you with a massive giant pendulum clock.",
+      "reason": "Quirky design trivia that fits short-form loops decently well."
+    }
+  },
+  {
     "id": 449,
     "pillar": "mysteries",
     "title": "8 Gargoyles and Grotesques Hiding in Plain Sight",
@@ -2811,6 +3420,27 @@
       },
       "english_angle": "Why medieval architects hid creepy little ghouls everywhere.",
       "reason": "Visual ghouls are fun to animate, though slightly niche in thematic impact."
+    }
+  },
+  {
+    "id": 556,
+    "pillar": "history",
+    "title": "Yates Mill in Raleigh, North Carolina",
+    "source": "atlas_obscura",
+    "viral_topic_score": 77,
+    "verdict": "approve",
+    "details": {
+      "total_score": 77,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 17,
+        "visualizability": 17,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 13,
+        "safety": 15
+      },
+      "english_angle": "How this 1750s water-powered grist mill still operates today.",
+      "reason": "Good historical engineering loop, but less shocking than modern mechanical anomalies."
     }
   },
   {
@@ -2877,6 +3507,27 @@
     }
   },
   {
+    "id": 544,
+    "pillar": "brain_body",
+    "title": "The brain cells of baby squid grow in an unexpected place, study finds",
+    "source": "livescience",
+    "viral_topic_score": 75,
+    "verdict": "approve",
+    "details": {
+      "total_score": 75,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 17,
+        "visualizability": 16,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "Baby squid grow their brains in the weirdest place.",
+      "reason": "Good 'Body Paradox' but less relatable than human or mammal facts."
+    }
+  },
+  {
     "id": 431,
     "pillar": "animals",
     "title": "Ancient 'supermountains' under Antarctica supercharged complex life on Earth, study claims ‪—‬ but not everyone agrees",
@@ -2895,6 +3546,132 @@
       },
       "english_angle": "Buried Antarctic supervolcanoes may have created all complex life on Earth.",
       "reason": "Fascinating macro-prehistory concept that animates well with dramatic stickman scenes."
+    }
+  },
+  {
+    "id": 563,
+    "pillar": "science",
+    "title": "Why the European Space Agency’s Gaia Star Map Changed Astronomy",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 74,
+    "verdict": "approve",
+    "details": {
+      "total_score": 74,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 16,
+        "visualizability": 14,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "How this secret star map completely rewrote human space history.",
+      "reason": "Strong space theme, but slightly too abstract and historical to hit peak short-form virality."
+    }
+  },
+  {
+    "id": 578,
+    "pillar": "history",
+    "title": "The Real Reason Why Kansas Planners Created Forbidden Zones",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 74,
+    "verdict": "approve",
+    "details": {
+      "total_score": 74,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 17,
+        "visualizability": 14,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 13,
+        "safety": 15
+      },
+      "english_angle": "The real reason Kansas planners created secret forbidden zones.",
+      "reason": "A bit too regionally specific and subdued for elite viral short-form performance."
+    }
+  },
+  {
+    "id": 553,
+    "pillar": "history",
+    "title": "Son Long Pagoda in Quy Nhơn, Vietnam",
+    "source": "atlas_obscura",
+    "viral_topic_score": 73,
+    "verdict": "approve",
+    "details": {
+      "total_score": 73,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 16,
+        "visualizability": 15,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "The hidden cave temple tucked quietly inside a Vietnamese mountain.",
+      "reason": "Visually neat location story, but structurally weak for a high-retention fact short."
+    }
+  },
+  {
+    "id": 545,
+    "pillar": "mysteries",
+    "title": "42,000 years ago, humans brought wallabies to a remote Indonesian island as 'a supply of fresh meat,' unearthed bones reveal",
+    "source": "livescience",
+    "viral_topic_score": 72,
+    "verdict": "approve",
+    "details": {
+      "total_score": 72,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 16,
+        "visualizability": 15,
+        "global_tier1_appeal": 14,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "Humans were farming wallabies 42,000 years ago.",
+      "reason": "Decent 'Smart Wild Nature' history but lacks a high-stakes hook."
+    }
+  },
+  {
+    "id": 552,
+    "pillar": "mysteries",
+    "title": "Crypt of St. Sophrony in Tolleshunt Knights, England",
+    "source": "atlas_obscura",
+    "viral_topic_score": 72,
+    "verdict": "approve",
+    "details": {
+      "total_score": 72,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 16,
+        "visualizability": 14,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "Inside the rare British monastery where monks and nuns live together.",
+      "reason": "Mildly interesting architectural/cultural fact but lacks broad global engagement triggers."
+    }
+  },
+  {
+    "id": 566,
+    "pillar": "mysteries",
+    "title": "What Dolly’s House in Alaska Reveals About Gold Rush Secrets",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 72,
+    "verdict": "approve",
+    "details": {
+      "total_score": 72,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 16,
+        "visualizability": 14,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "What this preserved gold rush house reveals about frontier secrets.",
+      "reason": "Interesting local history piece but lacks universal global shock value."
     }
   },
   {
@@ -2940,6 +3717,27 @@
     }
   },
   {
+    "id": 518,
+    "pillar": "brain_body",
+    "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 70,
+    "verdict": "reject",
+    "details": {
+      "total_score": 70,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 18,
+        "global_tier1_appeal": 14,
+        "comment_share_trigger": 12,
+        "safety": 11
+      },
+      "english_angle": "The Milky Way is literally staring back at us.",
+      "reason": "Strong visual but lacks a deeper 'why' to keep viewers watching."
+    }
+  },
+  {
     "id": 452,
     "pillar": "brain_body",
     "title": "LSD and psilocybin leave surprisingly different marks on the brain",
@@ -2958,6 +3756,27 @@
       },
       "english_angle": "How LSD and psilocybin leave different marks on the brain.",
       "reason": "Borderline safety due to discussion of illegal psychedelic substances."
+    }
+  },
+  {
+    "id": 520,
+    "pillar": "brain_body",
+    "title": "Ancient skulls challenge decades of thinking about human evolution",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 68,
+    "verdict": "reject",
+    "details": {
+      "total_score": 68,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 14,
+        "visualizability": 14,
+        "global_tier1_appeal": 13,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "Ancient skulls are proving everything we knew about evolution wrong.",
+      "reason": "Evolutionary theory is often too slow-paced for the Shorts format."
     }
   },
   {
@@ -3003,6 +3822,27 @@
     }
   },
   {
+    "id": 551,
+    "pillar": "mysteries",
+    "title": "The Top 10 New Place Pages of 2026",
+    "source": "atlas_obscura",
+    "viral_topic_score": 67,
+    "verdict": "reject",
+    "details": {
+      "total_score": 67,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 12,
+        "global_tier1_appeal": 14,
+        "comment_share_trigger": 11,
+        "safety": 15
+      },
+      "english_angle": "Discover the strangest new hidden destinations added to the map.",
+      "reason": "Too much like a general travel listicle rather than a focused single-topic curiosity bomb."
+    }
+  },
+  {
     "id": 383,
     "pillar": "animals",
     "title": "On-anong Piyanatavajirabaddha , a royal concubine of King Vajiralongkorn of Thailand, also holds the military rank of lieutenant general?",
@@ -3045,6 +3885,48 @@
     }
   },
   {
+    "id": 517,
+    "pillar": "brain_body",
+    "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 65,
+    "verdict": "reject",
+    "details": {
+      "total_score": 65,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 13,
+        "visualizability": 12,
+        "global_tier1_appeal": 13,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "How your DNA is secretly choosing your personality for you.",
+      "reason": "Too abstract to visualize effectively with stickmen."
+    }
+  },
+  {
+    "id": 562,
+    "pillar": "mysteries",
+    "title": "What Julian’s Bower Labyrinth Actually Looks Like from Above",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 65,
+    "verdict": "reject",
+    "details": {
+      "total_score": 65,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 12,
+        "global_tier1_appeal": 13,
+        "comment_share_trigger": 10,
+        "safety": 15
+      },
+      "english_angle": "Inside the bizarre medieval maze built for ancient ritual walking games.",
+      "reason": "Too niche and lacks a high-impact everyday curiosity gap for broad audiences."
+    }
+  },
+  {
     "id": 379,
     "pillar": "history",
     "title": "Jules Maincave 's commitment to good food may have led to his death?",
@@ -3063,6 +3945,27 @@
       },
       "english_angle": "The French chef whose obsession with tasty food got him killed.",
       "reason": "Intriguing premise but lacks detailed context in the historical reference."
+    }
+  },
+  {
+    "id": 537,
+    "pillar": "animals",
+    "title": "'He's almost remedying a past evil': Archaeologist uses tunnels made by looters to find royal Maya tombs in Guatemala",
+    "source": "livescience",
+    "viral_topic_score": 62,
+    "verdict": "reject",
+    "details": {
+      "total_score": 62,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 12,
+        "visualizability": 14,
+        "global_tier1_appeal": 11,
+        "comment_share_trigger": 10,
+        "safety": 15
+      },
+      "english_angle": "Using looters' tunnels to find hidden Maya royal tombs.",
+      "reason": "Interesting history but lacks the 'absurd' factor of top-tier outliers."
     }
   },
   {
@@ -3168,6 +4071,27 @@
       },
       "english_angle": "The mysterious man walking away from the office in Hong Kong.",
       "reason": "Lacks a strong narrative or curiosity gap to keep viewers watching past 3 seconds."
+    }
+  },
+  {
+    "id": 559,
+    "pillar": "mysteries",
+    "title": "Discover Prague’s Hidden Secrets",
+    "source": "atlas_obscura",
+    "viral_topic_score": 55,
+    "verdict": "reject",
+    "details": {
+      "total_score": 55,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 10,
+        "visualizability": 12,
+        "global_tier1_appeal": 10,
+        "comment_share_trigger": 8,
+        "safety": 15
+      },
+      "english_angle": "Prague’s hidden secrets that tourists never get to see.",
+      "reason": "Lacks a specific 'Wait, what?!' hook for high-retention Shorts."
     }
   },
   {
@@ -3297,6 +4221,27 @@
     }
   },
   {
+    "id": 558,
+    "pillar": "brain_body",
+    "title": "‘Two Cultures in Love’ in Madrid, Spain",
+    "source": "atlas_obscura",
+    "viral_topic_score": 50,
+    "verdict": "reject",
+    "details": {
+      "total_score": 50,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 8,
+        "visualizability": 10,
+        "global_tier1_appeal": 10,
+        "comment_share_trigger": 7,
+        "safety": 15
+      },
+      "english_angle": "The secret meaning behind Madrid's giant Chinese archway.",
+      "reason": "Too local and travel-focused for a global viral stickman channel."
+    }
+  },
+  {
     "id": 445,
     "pillar": "brain_body",
     "title": "Historic Park Theatre in Estes Park, Colorado",
@@ -3336,6 +4281,27 @@
       },
       "english_angle": "A hidden historical treasure in the heart of Brussels.",
       "reason": "Too obscure for a general English-speaking audience; lacks a viral 'hook'."
+    }
+  },
+  {
+    "id": 560,
+    "pillar": "mysteries",
+    "title": "Written by the Wild: How Alberta Inspired Some of Our Time’s Greatest Stories",
+    "source": "atlas_obscura",
+    "viral_topic_score": 45,
+    "verdict": "reject",
+    "details": {
+      "total_score": 45,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 7,
+        "visualizability": 8,
+        "global_tier1_appeal": 8,
+        "comment_share_trigger": 7,
+        "safety": 15
+      },
+      "english_angle": "How the wild landscapes of Alberta inspired modern storytelling.",
+      "reason": "Too vague and educational without a shocking outlier fact."
     }
   },
   {
@@ -3423,6 +4389,27 @@
     }
   },
   {
+    "id": 534,
+    "pillar": "science",
+    "title": "How many black holes are in the Milky Way?",
+    "source": "livescience",
+    "viral_topic_score": 40,
+    "verdict": "reject",
+    "details": {
+      "total_score": 40,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 6,
+        "visualizability": 7,
+        "global_tier1_appeal": 7,
+        "comment_share_trigger": 5,
+        "safety": 15
+      },
+      "english_angle": "How many black holes are actually in our galaxy?",
+      "reason": "Too generic and feels like a school textbook question."
+    }
+  },
+  {
     "id": 380,
     "pillar": "history",
     "title": "The Luther Draffen Bridge was the first bridge where prefabricated tied-arches were slid horizontally into place during construction?",
@@ -3444,6 +4431,48 @@
     }
   },
   {
+    "id": 535,
+    "pillar": "science",
+    "title": "Astronomers discover what may be the faintest supernova ever — and it's hiding a dead star's ghost",
+    "source": "livescience",
+    "viral_topic_score": 38,
+    "verdict": "reject",
+    "details": {
+      "total_score": 38,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 5,
+        "visualizability": 6,
+        "global_tier1_appeal": 7,
+        "comment_share_trigger": 5,
+        "safety": 15
+      },
+      "english_angle": "The ghost star that was too weak to die.",
+      "reason": "Highly abstract and difficult to represent with stickman props."
+    }
+  },
+  {
+    "id": 548,
+    "pillar": "animals",
+    "title": "Cute alert! Check out this adorable rhino calf being born and taking its first steps",
+    "source": "livescience",
+    "viral_topic_score": 38,
+    "verdict": "reject",
+    "details": {
+      "total_score": 38,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 3,
+        "visualizability": 10,
+        "global_tier1_appeal": 5,
+        "comment_share_trigger": 5,
+        "safety": 15
+      },
+      "english_angle": "Watch this rare rhino take its very first steps.",
+      "reason": "Too 'wholesome' and lacks the curiosity gap needed for viral growth."
+    }
+  },
+  {
     "id": 381,
     "pillar": "history",
     "title": "A Spanish poem by Mercedes Roffé included complex wordplay that she asked her translators to reproduce in their respective languages?",
@@ -3462,6 +4491,27 @@
       },
       "english_angle": "The Spanish poet who challenged translators with impossible wordplay games.",
       "reason": "Linguistic topic that relies heavily on text rather than engaging visuals."
+    }
+  },
+  {
+    "id": 541,
+    "pillar": "mysteries",
+    "title": "CERN physicists glimpse first evidence of bizarre 'quantum tunneling' events predicted 50 years ago",
+    "source": "livescience",
+    "viral_topic_score": 30,
+    "verdict": "reject",
+    "details": {
+      "total_score": 30,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 5,
+        "visualizability": 4,
+        "global_tier1_appeal": 6,
+        "comment_share_trigger": 5,
+        "safety": 10
+      },
+      "english_angle": "Quantum tunneling has finally been proven by CERN.",
+      "reason": "Quantum physics is notoriously difficult to visualize for general audiences."
     }
   },
   {
@@ -3630,6 +4680,111 @@
       },
       "english_angle": "Never mix these two common cleaning products unless you want disaster.",
       "reason": "Unsafe chemical mixture topic flagged under safety guidelines."
+    }
+  },
+  {
+    "id": 516,
+    "pillar": "animals",
+    "title": "Scientists discover how Viagra may help stop cancer from spreading",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 20,
+        "visualizability": 15,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 15,
+        "safety": 0
+      },
+      "english_angle": "How a famous blue pill might actually stop cancer.",
+      "reason": "Medical claims and pharmaceutical content are high-risk for advertiser safety."
+    }
+  },
+  {
+    "id": 539,
+    "pillar": "history",
+    "title": "What happens when there's a 'catastrophic misalignment' between human prompts and ruthless artificial intelligence?",
+    "source": "livescience",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 10,
+        "visualizability": 5,
+        "global_tier1_appeal": 10,
+        "comment_share_trigger": 5,
+        "safety": 5
+      },
+      "english_angle": "The terrifying 'King Midas' problem with artificial intelligence.",
+      "reason": "Too philosophical and abstract for a fast-paced cartoon format."
+    }
+  },
+  {
+    "id": 540,
+    "pillar": "science",
+    "title": "Do you need a measles booster? Experts say some adults should get one.",
+    "source": "livescience",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 10,
+        "visualizability": 8,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 10,
+        "safety": 0
+      },
+      "english_angle": "Why you might need another measles shot right now.",
+      "reason": "Medical advice and vaccine topics are strictly avoided for channel safety."
+    }
+  },
+  {
+    "id": 542,
+    "pillar": "animals",
+    "title": "Reed Timmer on 30 years chasing storms, the last frontier of tornado science — and why he wants to ride out the most violent twisters inside a 'flying saucer'",
+    "source": "livescience",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 5,
+        "visualizability": 5,
+        "global_tier1_appeal": 5,
+        "comment_share_trigger": 5,
+        "safety": 5
+      },
+      "english_angle": "The man who wants to ride inside a tornado.",
+      "reason": "Personality-driven content doesn't fit the 'StickMind Facts' brand."
+    }
+  },
+  {
+    "id": 547,
+    "pillar": "animals",
+    "title": "No, Anthropic didn't break encryption. Here's why cryptographers are still worried.",
+    "source": "livescience",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 4,
+        "visualizability": 3,
+        "global_tier1_appeal": 5,
+        "comment_share_trigger": 3,
+        "safety": 5
+      },
+      "english_angle": "Why your encrypted data is still safe from AI.",
+      "reason": "Extremely dry and impossible to visualize with stickmen."
     }
   }
 ]

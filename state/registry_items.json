@@ -39,6 +39,19 @@
     "updated_at": "2026-11-29T04:36:47Z"
   },
   {
+    "id": 572,
+    "slug": "why-saw-teeth-are-specifically-bent-in-alter",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "science",
+    "title": "Why Saw Teeth Are Specifically Bent in Alternate Directions",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 97,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
     "id": 497,
     "slug": "why-bridges-have-rubber-teeth-built-into-the",
     "source": "weekly_outlier_radar_v2",
@@ -63,6 +76,19 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-12-04T02:02:37Z"
+  },
+  {
+    "id": 519,
+    "slug": "a-forgotten-world-war-ii-invention-inspires",
+    "source": "sciencedaily_strange",
+    "pillar": "animals",
+    "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
+    "lang": "en",
+    "popularity": 780000,
+    "viral_topic_score": 96,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:02:15Z"
   },
   {
     "id": 500,
@@ -117,6 +143,32 @@
     "updated_at": "2026-12-04T16:03:21Z"
   },
   {
+    "id": 538,
+    "slug": "why-cant-rodents-vomit",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "Why can't rodents vomit?",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 95,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
+    "id": 522,
+    "slug": "princeton-scientists-build-a-computer-with-l",
+    "source": "sciencedaily_strange",
+    "pillar": "brain_body",
+    "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+    "lang": "en",
+    "popularity": 780000,
+    "viral_topic_score": 95,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
     "id": 501,
     "slug": "what-happens-if-you-only-drink-soda-instead",
     "source": "weekly_outlier_radar_v2",
@@ -139,8 +191,8 @@
     "popularity": 965000,
     "viral_topic_score": 95,
     "topic_verdict": "viral_gold",
-    "status": "approved",
-    "updated_at": "2026-12-02T07:58:50Z"
+    "status": "uploaded",
+    "updated_at": "2026-12-06T12:11:31Z"
   },
   {
     "id": 487,
@@ -193,6 +245,32 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-11-29T04:58:56Z"
+  },
+  {
+    "id": 568,
+    "slug": "the-real-reason-why-the-soviets-abandoned-th",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "history",
+    "title": "The Real Reason Why the Soviets Abandoned Their Deepest Hole",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 94,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 521,
+    "slug": "yale-scientists-develop-brain-computer-inter",
+    "source": "sciencedaily_strange",
+    "pillar": "brain_body",
+    "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+    "lang": "en",
+    "popularity": 780000,
+    "viral_topic_score": 94,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:02:15Z"
   },
   {
     "id": 503,
@@ -338,6 +416,58 @@
     "updated_at": "2026-11-29T04:18:22Z"
   },
   {
+    "id": 574,
+    "slug": "the-real-reason-why-dogs-choose-to-sleep-rig",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "animals",
+    "title": "The Real Reason Why Dogs Choose to Sleep Right Next to You",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 93,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 515,
+    "slug": "two-gorillas-form-an-ingenious-living-ladder",
+    "source": "sciencedaily_strange",
+    "pillar": "history",
+    "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+    "lang": "en",
+    "popularity": 780000,
+    "viral_topic_score": 93,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
+    "id": 514,
+    "slug": "scientists-finally-crack-the-secret-code-of",
+    "source": "sciencedaily_strange",
+    "pillar": "mysteries",
+    "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+    "lang": "en",
+    "popularity": 780000,
+    "viral_topic_score": 93,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
+    "id": 513,
+    "slug": "scientists-discover-fish-from-the-1800s-stil",
+    "source": "sciencedaily_strange",
+    "pillar": "animals",
+    "title": "Scientists discover fish from the 1800s still swimming in an American river",
+    "lang": "en",
+    "popularity": 780000,
+    "viral_topic_score": 93,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
     "id": 494,
     "slug": "the-ww2-invention-that-turned-ice-into-concr",
     "source": "weekly_outlier_radar_v2",
@@ -481,6 +611,32 @@
     "updated_at": "2026-11-30T23:02:42Z"
   },
   {
+    "id": 577,
+    "slug": "why-astronauts-inside-orbiting-stations-are",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "science",
+    "title": "Why Astronauts Inside Orbiting Stations Are Actually in Freefall",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 92,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 569,
+    "slug": "how-fake-atms-install-hidden-glass-bombs-to",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "science",
+    "title": "How Fake ATMs Install Hidden Glass Bombs to Steal Cards",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 92,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
     "id": 482,
     "slug": "how-octopuses-edit-their-own-genetic-code-li",
     "source": "studio_research_seed",
@@ -583,6 +739,32 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-11-29T09:12:22Z"
+  },
+  {
+    "id": 571,
+    "slug": "what-happens-to-your-biological-systems-afte",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "brain_body",
+    "title": "What Happens to Your Biological Systems After You Die?",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 91,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 523,
+    "slug": "scientists-discover-a-microscopic-dragon-bal",
+    "source": "sciencedaily_strange",
+    "pillar": "animals",
+    "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+    "lang": "en",
+    "popularity": 780000,
+    "viral_topic_score": 91,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:02:15Z"
   },
   {
     "id": 498,
@@ -726,6 +908,19 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-12-04T23:03:33Z"
+  },
+  {
+    "id": 567,
+    "slug": "why-street-level-flyby-speed-looks-totally-d",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "science",
+    "title": "Why Street-Level Flyby Speed Looks Totally Different in Slow Motion",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 90,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
   },
   {
     "id": 496,
@@ -1038,6 +1233,19 @@
     "topic_verdict": "viral_gold",
     "status": "approved",
     "updated_at": "2026-11-29T03:40:01Z"
+  },
+  {
+    "id": 561,
+    "slug": "the-real-reason-why-victorian-christmas-card",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "history",
+    "title": "The Real Reason Why Victorian Christmas Cards Featured Killer Frogs",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 88,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
   },
   {
     "id": 499,
@@ -1378,6 +1586,32 @@
     "updated_at": "2026-11-29T04:18:23Z"
   },
   {
+    "id": 570,
+    "slug": "why-some-animals-appear-unusually-calm-while",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "animals",
+    "title": "Why Some Animals Appear Unusually Calm While Under Attack",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 85,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 543,
+    "slug": "hundreds-of-human-skulls-discovered-at-site",
+    "source": "livescience",
+    "pillar": "history",
+    "title": "Hundreds of human skulls discovered at site of ancient Roman battle in Spain",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 85,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
     "id": 502,
     "slug": "the-real-reason-why-ancient-geoglyphs-never",
     "source": "weekly_outlier_radar_v2",
@@ -1573,6 +1807,32 @@
     "updated_at": "2026-11-29T04:56:22Z"
   },
   {
+    "id": 575,
+    "slug": "why-appalachia-hides-more-undiscovered-histo",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "mysteries",
+    "title": "Why Appalachia Hides More Undiscovered History Than Anyone Realized",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 83,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 557,
+    "slug": "orrido-di-bellano-in-bellano-italy",
+    "source": "atlas_obscura",
+    "pillar": "mysteries",
+    "title": "Orrido di Bellano in Bellano, Italy",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 83,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
     "id": 454,
     "slug": "new-images-reveal-stadium-size-crater-on-ast",
     "source": "livescience",
@@ -1610,6 +1870,19 @@
     "topic_verdict": "approve",
     "status": "approved",
     "updated_at": "2026-11-29T03:40:02Z"
+  },
+  {
+    "id": 536,
+    "slug": "a-rift-system-in-southern-africa-was-frozen",
+    "source": "livescience",
+    "pillar": "animals",
+    "title": "A rift system in southern Africa was frozen for 100 million years — it just woke up",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 82,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:02:15Z"
   },
   {
     "id": 416,
@@ -1651,6 +1924,32 @@
     "updated_at": "2026-11-29T09:02:10Z"
   },
   {
+    "id": 576,
+    "slug": "what-the-word-oclock-actually-stood-for-in-o",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "history",
+    "title": "What the Word 'O’Clock' Actually Stood for in Old English",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 80,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 546,
+    "slug": "mars-widest-volcano-is-surrounded-by-giant-u",
+    "source": "livescience",
+    "pillar": "mysteries",
+    "title": "Mars' widest volcano is surrounded by giant, underground glaciers — and they could be vital to future missions",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 80,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
     "id": 453,
     "slug": "memory-loss-may-not-be-the-first-warning-sig",
     "source": "sciencedaily_mind",
@@ -1662,6 +1961,84 @@
     "topic_verdict": "approve",
     "status": "approved",
     "updated_at": "2026-12-02T08:11:42Z"
+  },
+  {
+    "id": 573,
+    "slug": "why-the-human-body-features-three-or-four-co",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "brain_body",
+    "title": "Why the Human Body Features Three or Four Core Body Openings",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 79,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 565,
+    "slug": "why-whales-face-deadly-traps-from-commercial",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "animals",
+    "title": "Why Whales Face Deadly Traps from Commercial Fishing Gear",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 79,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 564,
+    "slug": "the-real-reason-why-archaeologists-found-an",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "history",
+    "title": "The Real Reason Why Archaeologists Found an Antenna Sword in Germany",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 79,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 555,
+    "slug": "the-swinery-in-bedford-pennsylvania",
+    "source": "atlas_obscura",
+    "pillar": "mysteries",
+    "title": "The Swinery in Bedford, Pennsylvania",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 79,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 554,
+    "slug": "htel-cornavins-giant-pendulum-clock-in-genev",
+    "source": "atlas_obscura",
+    "pillar": "animals",
+    "title": "Hôtel Cornavin’s Giant Pendulum Clock in Geneva, Switzerland",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 78,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 533,
+    "slug": "closest-black-hole-to-earth-uncovered-in-gai",
+    "source": "livescience",
+    "pillar": "animals",
+    "title": "Closest black hole to Earth uncovered in Gaia telescope's record-breaking map of Milky Way stars",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 78,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:02:15Z"
   },
   {
     "id": 448,
@@ -1729,6 +2106,19 @@
     "updated_at": "2026-11-29T09:02:10Z"
   },
   {
+    "id": 556,
+    "slug": "yates-mill-in-raleigh-north-carolina",
+    "source": "atlas_obscura",
+    "pillar": "history",
+    "title": "Yates Mill in Raleigh, North Carolina",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 77,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
     "id": 449,
     "slug": "8-gargoyles-and-grotesques-hiding-in-plain-s",
     "source": "atlas_obscura",
@@ -1768,6 +2158,19 @@
     "updated_at": "2026-12-02T18:08:22Z"
   },
   {
+    "id": 544,
+    "slug": "the-brain-cells-of-baby-squid-grow-in-an-une",
+    "source": "livescience",
+    "pillar": "brain_body",
+    "title": "The brain cells of baby squid grow in an unexpected place, study finds",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 75,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
     "id": 109,
     "slug": "dng-nc-l-en-s-kht-lt-xut-hin-m-v-cnh-bo-ng-s",
     "source": "khoahocfull_sheet",
@@ -1779,6 +2182,32 @@
     "topic_verdict": "approve",
     "status": "uploaded",
     "updated_at": "2026-11-30T16:02:08Z"
+  },
+  {
+    "id": 578,
+    "slug": "the-real-reason-why-kansas-planners-created",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "history",
+    "title": "The Real Reason Why Kansas Planners Created Forbidden Zones",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 74,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 563,
+    "slug": "why-the-european-space-agencys-gaia-star-map",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "science",
+    "title": "Why the European Space Agency’s Gaia Star Map Changed Astronomy",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 74,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
   },
   {
     "id": 431,
@@ -1794,6 +2223,58 @@
     "updated_at": "2026-11-29T15:17:46Z"
   },
   {
+    "id": 553,
+    "slug": "son-long-pagoda-in-quy-nhn-vietnam",
+    "source": "atlas_obscura",
+    "pillar": "history",
+    "title": "Son Long Pagoda in Quy Nhơn, Vietnam",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 73,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 566,
+    "slug": "what-dollys-house-in-alaska-reveals-about-go",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "mysteries",
+    "title": "What Dolly’s House in Alaska Reveals About Gold Rush Secrets",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 72,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 552,
+    "slug": "crypt-of-st-sophrony-in-tolleshunt-knights-e",
+    "source": "atlas_obscura",
+    "pillar": "mysteries",
+    "title": "Crypt of St. Sophrony in Tolleshunt Knights, England",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 72,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 545,
+    "slug": "42000-years-ago-humans-brought-wallabies-to",
+    "source": "livescience",
+    "pillar": "mysteries",
+    "title": "42,000 years ago, humans brought wallabies to a remote Indonesian island as 'a supply of fresh meat,' unearthed bones reveal",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 72,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
     "id": 414,
     "slug": "scientists-discover-a-surprising-link-betwee",
     "source": "sciencedaily_mind",
@@ -1805,6 +2286,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-12-02T08:11:41Z"
+  },
+  {
+    "id": 518,
+    "slug": "the-milky-way-appears-to-stare-back-at-earth",
+    "source": "sciencedaily_strange",
+    "pillar": "brain_body",
+    "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+    "lang": "en",
+    "popularity": 780000,
+    "viral_topic_score": 70,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:02:15Z"
   },
   {
     "id": 434,
@@ -1820,6 +2314,19 @@
     "updated_at": "2026-11-29T15:17:46Z"
   },
   {
+    "id": 520,
+    "slug": "ancient-skulls-challenge-decades-of-thinking",
+    "source": "sciencedaily_strange",
+    "pillar": "brain_body",
+    "title": "Ancient skulls challenge decades of thinking about human evolution",
+    "lang": "en",
+    "popularity": 780000,
+    "viral_topic_score": 68,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
     "id": 452,
     "slug": "lsd-and-psilocybin-leave-surprisingly-differ",
     "source": "sciencedaily_mind",
@@ -1831,6 +2338,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-12-02T08:11:42Z"
+  },
+  {
+    "id": 551,
+    "slug": "the-top-10-new-place-pages-of-2026",
+    "source": "atlas_obscura",
+    "pillar": "mysteries",
+    "title": "The Top 10 New Place Pages of 2026",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 67,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:01:42Z"
   },
   {
     "id": 447,
@@ -1872,6 +2392,32 @@
     "updated_at": "2026-11-29T15:17:46Z"
   },
   {
+    "id": 562,
+    "slug": "what-julians-bower-labyrinth-actually-looks",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "mysteries",
+    "title": "What Julian’s Bower Labyrinth Actually Looks Like from Above",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 65,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 517,
+    "slug": "massive-study-of-11-million-people-reveals-h",
+    "source": "sciencedaily_strange",
+    "pillar": "brain_body",
+    "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+    "lang": "en",
+    "popularity": 780000,
+    "viral_topic_score": 65,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
     "id": 430,
     "slug": "earliest-monster-black-hole-found-at-the-uni",
     "source": "livescience",
@@ -1896,6 +2442,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 537,
+    "slug": "hes-almost-remedying-a-past-evil-archaeologi",
+    "source": "livescience",
+    "pillar": "animals",
+    "title": "'He's almost remedying a past evil': Archaeologist uses tunnels made by looters to find royal Maya tombs in Guatemala",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 62,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:02:15Z"
   },
   {
     "id": 446,
@@ -1935,6 +2494,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 559,
+    "slug": "discover-pragues-hidden-secrets",
+    "source": "atlas_obscura",
+    "pillar": "mysteries",
+    "title": "Discover Prague’s Hidden Secrets",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 55,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:02:15Z"
   },
   {
     "id": 443,
@@ -2028,6 +2600,19 @@
     "updated_at": "2026-11-29T04:56:22Z"
   },
   {
+    "id": 558,
+    "slug": "two-cultures-in-love-in-madrid-spain",
+    "source": "atlas_obscura",
+    "pillar": "brain_body",
+    "title": "‘Two Cultures in Love’ in Madrid, Spain",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 50,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
     "id": 438,
     "slug": "the-hidden-spiegeltent-in-chicago-illinois",
     "source": "atlas_obscura",
@@ -2065,6 +2650,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T04:56:22Z"
+  },
+  {
+    "id": 560,
+    "slug": "written-by-the-wild-how-alberta-inspired-som",
+    "source": "atlas_obscura",
+    "pillar": "mysteries",
+    "title": "Written by the Wild: How Alberta Inspired Some of Our Time’s Greatest Stories",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 45,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:02:15Z"
   },
   {
     "id": 439,
@@ -2106,6 +2704,19 @@
     "updated_at": "2026-11-29T15:17:46Z"
   },
   {
+    "id": 534,
+    "slug": "how-many-black-holes-are-in-the-milky-way",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "How many black holes are in the Milky Way?",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 40,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
     "id": 382,
     "slug": "agriculture-rapidly-expanded-into-europe-dur",
     "source": "wikipedia_dyk",
@@ -2117,6 +2728,32 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 548,
+    "slug": "cute-alert-check-out-this-adorable-rhino-cal",
+    "source": "livescience",
+    "pillar": "animals",
+    "title": "Cute alert! Check out this adorable rhino calf being born and taking its first steps",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 38,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
+    "id": 535,
+    "slug": "astronomers-discover-what-may-be-the-faintes",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "Astronomers discover what may be the faintest supernova ever — and it's hiding a dead star's ghost",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 38,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:02:15Z"
   },
   {
     "id": 380,
@@ -2145,6 +2782,19 @@
     "updated_at": "2026-11-29T15:17:46Z"
   },
   {
+    "id": 541,
+    "slug": "cern-physicists-glimpse-first-evidence-of-bi",
+    "source": "livescience",
+    "pillar": "mysteries",
+    "title": "CERN physicists glimpse first evidence of bizarre 'quantum tunneling' events predicted 50 years ago",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 30,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
     "id": 427,
     "slug": "stars-in-your-eyes-these-are-the-best-black",
     "source": "livescience",
@@ -2156,6 +2806,71 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 547,
+    "slug": "no-anthropic-didnt-break-encryption-heres-wh",
+    "source": "livescience",
+    "pillar": "animals",
+    "title": "No, Anthropic didn't break encryption. Here's why cryptographers are still worried.",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
+    "id": 542,
+    "slug": "reed-timmer-on-30-years-chasing-storms-the-l",
+    "source": "livescience",
+    "pillar": "animals",
+    "title": "Reed Timmer on 30 years chasing storms, the last frontier of tornado science — and why he wants to ride out the most violent twisters inside a 'flying saucer'",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
+    "id": 540,
+    "slug": "do-you-need-a-measles-booster-experts-say-so",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "Do you need a measles booster? Experts say some adults should get one.",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
+    "id": 539,
+    "slug": "what-happens-when-theres-a-catastrophic-misa",
+    "source": "livescience",
+    "pillar": "history",
+    "title": "What happens when there's a 'catastrophic misalignment' between human prompts and ruthless artificial intelligence?",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
+    "id": 516,
+    "slug": "scientists-discover-how-viagra-may-help-stop",
+    "source": "sciencedaily_strange",
+    "pillar": "animals",
+    "title": "Scientists discover how Viagra may help stop cancer from spreading",
+    "lang": "en",
+    "popularity": 780000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T12:02:15Z"
   },
   {
     "id": 420,
@@ -2247,6 +2962,266 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 550,
+    "slug": "dragon-dinosaur-named-after-a-tolkien-charac",
+    "source": "livescience",
+    "pillar": "animals",
+    "title": "'Dragon' dinosaur named after a Tolkien character shakes up the tyrannosaur family tree",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:23Z"
+  },
+  {
+    "id": 549,
+    "slug": "is-post-quantum-cryptography-still-unhackabl",
+    "source": "livescience",
+    "pillar": "animals",
+    "title": "Is post-quantum cryptography still 'unhackable'?",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:23Z"
+  },
+  {
+    "id": 532,
+    "slug": "ultra-processed-foods-may-change-your-brain",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Ultra-processed foods may change your brain in just two weeks",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:22Z"
+  },
+  {
+    "id": 531,
+    "slug": "scientists-discover-an-overlooked-protein-th",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Scientists discover an overlooked protein that may play a key role in Alzheimer’s",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:22Z"
+  },
+  {
+    "id": 530,
+    "slug": "ai-reveals-why-deadly-brain-cancer-may-be-so",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:22Z"
+  },
+  {
+    "id": 529,
+    "slug": "a-tiny-electronic-device-that-learns-like-th",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "A tiny electronic device that learns like the brain could transform AI",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:22Z"
+  },
+  {
+    "id": 528,
+    "slug": "just-20-minutes-of-exercise-triggers-a-burst",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:22Z"
+  },
+  {
+    "id": 527,
+    "slug": "scientists-discover-a-hidden-brain-circuit-t",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Scientists discover a hidden brain circuit that makes exercise more effective",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:21Z"
+  },
+  {
+    "id": 526,
+    "slug": "low-vitamin-d-levels-may-be-costing-you-slee",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Low vitamin D levels may be costing you sleep every night",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:21Z"
+  },
+  {
+    "id": 525,
+    "slug": "600-years-of-collective-happiness-research-p",
+    "source": "sciencedaily_mind",
+    "pillar": "mysteries",
+    "title": "600 years of collective happiness research points to one surprisingly simple secret",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:21Z"
+  },
+  {
+    "id": 524,
+    "slug": "scientists-uncover-a-hidden-link-between-bre",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:21Z"
+  },
+  {
+    "id": 512,
+    "slug": "mona-lisa-bought-snail-water",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Mona Lisa bought snail water ?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:20Z"
+  },
+  {
+    "id": 511,
+    "slug": "the-new-york-village-of-pulaski-commissioned",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "The New York village of Pulaski commissioned an iron statue of Bella , a deer who regularly walked there and interacted with the residents?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:20Z"
+  },
+  {
+    "id": 510,
+    "slug": "a-1999-toyota-ad-was-controversial-for-using",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "A 1999 Toyota ad was controversial for using a historical term for sodomy ?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:20Z"
+  },
+  {
+    "id": 509,
+    "slug": "member-elect-of-the-us-house-of-representati",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Member-elect of the U.S. House of Representatives Bob Brooks has worked as a bartender, truck driver, cook, pizza deliveryman, dishwasher, and firefighter?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:20Z"
+  },
+  {
+    "id": 508,
+    "slug": "philosophers-discuss-whether-propositions-ex",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Philosophers discuss whether propositions exist outside space and time?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:20Z"
+  },
+  {
+    "id": 507,
+    "slug": "lin-manuel-miranda-wanted-to-write-warriors",
+    "source": "wikipedia_dyk",
+    "pillar": "animals",
+    "title": "Lin-Manuel Miranda wanted to write Warriors with someone \"smarter and cooler\" than himself?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:20Z"
+  },
+  {
+    "id": 506,
+    "slug": "the-ryukyuan-government-directed-its-citizen",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "The Ryukyuan government directed its citizens on how to remove preacher Bernard Jean Bettelheim from their homes?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:20Z"
+  },
+  {
+    "id": 505,
+    "slug": "one-of-the-greatest-threats-to-whales-today",
+    "source": "wikipedia_dyk",
+    "pillar": "animals",
+    "title": "One of the greatest threats to whales today is being entangled in fishing gear ?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:20Z"
+  },
+  {
+    "id": 504,
+    "slug": "a-brick-kiln-in-california-became-a-restaura",
+    "source": "wikipedia_dyk",
+    "pillar": "animals",
+    "title": "A brick kiln in California became a restaurant?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-06T12:01:20Z"
   },
   {
     "id": 378,
