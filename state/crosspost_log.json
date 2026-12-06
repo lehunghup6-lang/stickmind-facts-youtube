@@ -769,5 +769,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7716162175543248902"
     }
+  },
+  "20261206_160106_s2_inside-the-mega-dam-that-slows-e": {
+    "updated_at": "2026-12-06T16:02:23Z",
+    "video_title": "Inside the Mega Dam That Slows Earth #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1158484660216069",
+      "post_id": "968334949691417",
+      "url": "https://www.facebook.com/reel/1158484660216069"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7716221949000583188"
+    }
   }
 }
