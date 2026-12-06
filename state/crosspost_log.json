@@ -802,5 +802,25 @@
       "video_id": "1411333297743530",
       "url": "https://www.facebook.com/116752784845309/videos/1411333297743530"
     }
+  },
+  "20261206_200128_s3_why-the-soviets-suddenly-stopped": {
+    "updated_at": "2026-12-06T20:03:03Z",
+    "video_title": "Why the Soviets Suddenly Stopped Drilling Their Deepest Hole #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1467648938856150",
+      "post_id": "968541599670752",
+      "url": "https://www.facebook.com/reel/1467648938856150"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7716283839484561460"
+    }
   }
 }
