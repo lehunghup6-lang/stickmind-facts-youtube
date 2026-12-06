@@ -273,6 +273,27 @@
     }
   },
   {
+    "id": 113,
+    "pillar": "science",
+    "title": "Có gì bên trong con đập Tam Hiệp lớn nhất thế giới?",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 95,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 95,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 24,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "What's actually hiding inside the world's largest mega-dam?",
+      "reason": "Matches the proven hidden engineering outlier archetype with massive global scale."
+    }
+  },
+  {
     "id": 458,
     "pillar": "science",
     "title": "Why Airplane Windows Are Rounded Instead of Square",
@@ -651,6 +672,27 @@
     }
   },
   {
+    "id": 532,
+    "pillar": "brain_body",
+    "title": "Ultra-processed foods may change your brain in just two weeks",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 94,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 94,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Just 2 weeks of junk food physically rewires your brain's reward system.",
+      "reason": "High-fear, highly relatable dietary body fact that triggers massive shares and debates."
+    }
+  },
+  {
     "id": 568,
     "pillar": "history",
     "title": "The Real Reason Why the Soviets Abandoned Their Deepest Hole",
@@ -774,6 +816,27 @@
       },
       "english_angle": "What happens when a mega dam opens every single floodgate at once.",
       "reason": "Massive scale engineering disaster curiosity with phenomenal stickman visual action."
+    }
+  },
+  {
+    "id": 312,
+    "pillar": "animals",
+    "title": "Video: \"Vòi đen\" khổng lồ bất ngờ vọt lên từ dưới nước, đoạt mạng linh dương trong chớp mắt",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 19,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why you never swim in murky water after seeing this giant river monster.",
+      "reason": "Classic high-view wild nature survival shocker with extreme visual impact."
     }
   },
   {
@@ -1197,6 +1260,27 @@
     }
   },
   {
+    "id": 579,
+    "pillar": "brain_body",
+    "title": "Just 20 minutes of exercise may match a key brain benefit of sleep",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 92,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 92,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Can a 20-minute workout really replace a 90-minute nap?",
+      "reason": "Ultimate productivity/body life hack question that hooks sleep-deprived viewers instantly."
+    }
+  },
+  {
     "id": 3,
     "pillar": "mysteries",
     "title": "The 1518 Plague Where Hundreds of People Literally Couldn't Stop Dancing",
@@ -1446,6 +1530,27 @@
       },
       "english_angle": "There is a microscopic 'dragon ball' living inside this creature.",
       "reason": "Wild nature rules with a strong pop-culture keyword hook."
+    }
+  },
+  {
+    "id": 528,
+    "pillar": "brain_body",
+    "title": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 91,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 91,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Just 20 minutes of exercise instantly unlocks your brain's memory mode.",
+      "reason": "Actionable body hack that motivates viewers to try it out immediately."
     }
   },
   {
@@ -1890,6 +1995,27 @@
     }
   },
   {
+    "id": 43,
+    "pillar": "mysteries",
+    "title": "“Dịch chuyển tức thời”: Một trường hợp kỳ lạ",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 89,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 89,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 17,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "The terrifying true story of a man who supposedly teleported.",
+      "reason": "Unexplained mystery archetype that sparks intense comment section theories."
+    }
+  },
+  {
     "id": 422,
     "pillar": "animals",
     "title": "James Webb telescope discovers mysterious red object just 450 million years after the Big Bang — and it could be a baby black hole",
@@ -1992,6 +2118,27 @@
       },
       "english_angle": "The giant underground salt cathedral carved 600 feet below Colombia.",
       "reason": "Visually striking architectural wonder with strong exploratory appeal."
+    }
+  },
+  {
+    "id": 526,
+    "pillar": "brain_body",
+    "title": "Low vitamin D levels may be costing you sleep every night",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 89,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 89,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 20,
+        "visualizability": 17,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why a lack of vitamin D is stealing your sleep.",
+      "reason": "Direct health/body hook affecting millions, driving high self-assessment comments."
     }
   },
   {
@@ -2562,6 +2709,27 @@
     }
   },
   {
+    "id": 525,
+    "pillar": "mysteries",
+    "title": "600 years of collective happiness research points to one surprisingly simple secret",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 86,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 86,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 16,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "600 years of research proved this is the secret to happiness.",
+      "reason": "Universal life advice topic that triggers massive comment and share activity."
+    }
+  },
+  {
     "id": 22,
     "pillar": "history",
     "title": "Why Astronauts Stopped Using Pencils After One Terrifying Spark Risk",
@@ -2727,6 +2895,48 @@
       },
       "english_angle": "The real reason desert giant geoglyphs never wash away.",
       "reason": "Clever mystery explanation with strong visual clarity for desert animations."
+    }
+  },
+  {
+    "id": 524,
+    "pillar": "brain_body",
+    "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 85,
+    "verdict": "approve",
+    "details": {
+      "total_score": 85,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 19,
+        "visualizability": 17,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "Every single breath you take rewires your brainwaves.",
+      "reason": "Strong body paradox hook that makes viewers instantly test their own breathing."
+    }
+  },
+  {
+    "id": 527,
+    "pillar": "brain_body",
+    "title": "Scientists discover a hidden brain circuit that makes exercise more effective",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 85,
+    "verdict": "approve",
+    "details": {
+      "total_score": 85,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 19,
+        "visualizability": 17,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "Scientists found the hidden brain switch that builds instant endurance.",
+      "reason": "Fitness and body hack angle with great stickman visual potential."
     }
   },
   {
@@ -2982,6 +3192,27 @@
     }
   },
   {
+    "id": 511,
+    "pillar": "history",
+    "title": "The New York village of Pulaski commissioned an iron statue of Bella , a deer who regularly walked there and interacted with the residents?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 83,
+    "verdict": "approve",
+    "details": {
+      "total_score": 83,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 17,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "This town built a solid iron statue for a wild deer.",
+      "reason": "Wholesome animal story with a surprising monument twist that drives high engagement."
+    }
+  },
+  {
     "id": 557,
     "pillar": "mysteries",
     "title": "Orrido di Bellano in Bellano, Italy",
@@ -3066,6 +3297,27 @@
     }
   },
   {
+    "id": 505,
+    "pillar": "animals",
+    "title": "One of the greatest threats to whales today is being entangled in fishing gear ?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 82,
+    "verdict": "approve",
+    "details": {
+      "total_score": 82,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 17,
+        "visualizability": 16,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "The hidden trap in the ocean that is slowly catching giant whales.",
+      "reason": "High awareness topic on marine life danger with strong emotional and shareable weight."
+    }
+  },
+  {
     "id": 536,
     "pillar": "animals",
     "title": "A rift system in southern Africa was frozen for 100 million years — it just woke up",
@@ -3108,6 +3360,27 @@
     }
   },
   {
+    "id": 529,
+    "pillar": "brain_body",
+    "title": "A tiny electronic device that learns like the brain could transform AI",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 81,
+    "verdict": "approve",
+    "details": {
+      "total_score": 81,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 16,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "This tiny new computer chip actually thinks like a human brain.",
+      "reason": "Futuristic tech concept easy to visualize with glowing brain animations."
+    }
+  },
+  {
     "id": 453,
     "pillar": "brain_body",
     "title": "Memory loss may not be the first warning sign of Alzheimer’s",
@@ -3147,6 +3420,27 @@
       },
       "english_angle": "Giant glaciers are hiding inside Mars’ biggest volcano.",
       "reason": "Strong 'What If' survival potential for future space missions."
+    }
+  },
+  {
+    "id": 550,
+    "pillar": "animals",
+    "title": "'Dragon' dinosaur named after a Tolkien character shakes up the tyrannosaur family tree",
+    "source": "livescience",
+    "viral_topic_score": 80,
+    "verdict": "approve",
+    "details": {
+      "total_score": 80,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 16,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 14,
+        "safety": 15
+      },
+      "english_angle": "Meet the Tolkien dinosaur that ruled Canada!",
+      "reason": "Cool dinosaur angle with pop culture crossover appeal for general audiences."
     }
   },
   {
@@ -3357,6 +3651,27 @@
       },
       "english_angle": "Texas once imported a massive army of angry camels!",
       "reason": "Fun historical oddity that translates nicely into quirky stickman animations."
+    }
+  },
+  {
+    "id": 509,
+    "pillar": "history",
+    "title": "Member-elect of the U.S. House of Representatives Bob Brooks has worked as a bartender, truck driver, cook, pizza deliveryman, dishwasher, and firefighter?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 78,
+    "verdict": "approve",
+    "details": {
+      "total_score": 78,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 17,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "This politician had 6 completely different jobs before Congress.",
+      "reason": "Relatable career-hop concept that works well with rapid stickman costume gags."
     }
   },
   {
@@ -3591,6 +3906,48 @@
     }
   },
   {
+    "id": 504,
+    "pillar": "animals",
+    "title": "A brick kiln in California became a restaurant?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 73,
+    "verdict": "approve",
+    "details": {
+      "total_score": 73,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 16,
+        "visualizability": 15,
+        "global_tier1_appeal": 14,
+        "comment_share_trigger": 13,
+        "safety": 15
+      },
+      "english_angle": "How a massive brick kiln turned into a trendy restaurant.",
+      "reason": "Quirky architectural history that translates well into simple cartoon transformations."
+    }
+  },
+  {
+    "id": 512,
+    "pillar": "history",
+    "title": "Mona Lisa bought snail water ?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 73,
+    "verdict": "approve",
+    "details": {
+      "total_score": 73,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 16,
+        "visualizability": 15,
+        "global_tier1_appeal": 13,
+        "comment_share_trigger": 14,
+        "safety": 15
+      },
+      "english_angle": "Why did the Mona Lisa's buyer actually purchase snail water?",
+      "reason": "Bizarre historical medical oddity that sparks immediate curiosity."
+    }
+  },
+  {
     "id": 553,
     "pillar": "history",
     "title": "Son Long Pagoda in Quy Nhơn, Vietnam",
@@ -3822,6 +4179,27 @@
     }
   },
   {
+    "id": 507,
+    "pillar": "animals",
+    "title": "Lin-Manuel Miranda wanted to write Warriors with someone \"smarter and cooler\" than himself?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 67,
+    "verdict": "reject",
+    "details": {
+      "total_score": 67,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 13,
+        "visualizability": 12,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "Why Lin-Manuel Miranda searched for someone cooler than himself.",
+      "reason": "Celebrity trivia is moderately interesting but lacks explosive viral props."
+    }
+  },
+  {
     "id": 551,
     "pillar": "mysteries",
     "title": "The Top 10 New Place Pages of 2026",
@@ -3861,6 +4239,27 @@
       },
       "english_angle": "The royal concubine who somehow became a two-star army general.",
       "reason": "Bizarre title advancement story, though politically obscure outside regional interest."
+    }
+  },
+  {
+    "id": 549,
+    "pillar": "animals",
+    "title": "Is post-quantum cryptography still 'unhackable'?",
+    "source": "livescience",
+    "viral_topic_score": 66,
+    "verdict": "reject",
+    "details": {
+      "total_score": 66,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 10,
+        "global_tier1_appeal": 14,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "Why your passwords will stop working very soon.",
+      "reason": "Important tech concept, but a bit abstract for rapid visual stickman gags."
     }
   },
   {
@@ -3966,6 +4365,27 @@
       },
       "english_angle": "Using looters' tunnels to find hidden Maya royal tombs.",
       "reason": "Interesting history but lacks the 'absurd' factor of top-tier outliers."
+    }
+  },
+  {
+    "id": 506,
+    "pillar": "history",
+    "title": "The Ryukyuan government directed its citizens on how to remove preacher Bernard Jean Bettelheim from their homes?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 61,
+    "verdict": "reject",
+    "details": {
+      "total_score": 61,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 14,
+        "visualizability": 12,
+        "global_tier1_appeal": 10,
+        "comment_share_trigger": 10,
+        "safety": 15
+      },
+      "english_angle": "When an entire country banded together to evict one preacher.",
+      "reason": "Too niche and historically obscure for mainstream Western viewer retention."
     }
   },
   {
@@ -4134,6 +4554,27 @@
       },
       "english_angle": "How a hardware store became a legendary Colorado bookstore.",
       "reason": "The story is too local and lacks the high-stakes or weirdness required for viral growth."
+    }
+  },
+  {
+    "id": 508,
+    "pillar": "history",
+    "title": "Philosophers discuss whether propositions exist outside space and time?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 54,
+    "verdict": "reject",
+    "details": {
+      "total_score": 54,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 10,
+        "visualizability": 8,
+        "global_tier1_appeal": 11,
+        "comment_share_trigger": 10,
+        "safety": 15
+      },
+      "english_angle": "Do thoughts exist even when nobody is thinking them?",
+      "reason": "Too abstract and philosophical for fast-paced stickman short-form entertainment."
     }
   },
   {
@@ -4683,6 +5124,27 @@
     }
   },
   {
+    "id": 510,
+    "pillar": "history",
+    "title": "A 1999 Toyota ad was controversial for using a historical term for sodomy ?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 12,
+        "visualizability": 10,
+        "global_tier1_appeal": 12,
+        "comment_share_trigger": 11,
+        "safety": 0
+      },
+      "english_angle": "The 1999 car commercial that got instantly banned.",
+      "reason": "Involves sensitive historical terminology that triggers safety and suitability filters."
+    }
+  },
+  {
     "id": 516,
     "pillar": "animals",
     "title": "Scientists discover how Viagra may help stop cancer from spreading",
@@ -4701,6 +5163,48 @@
       },
       "english_angle": "How a famous blue pill might actually stop cancer.",
       "reason": "Medical claims and pharmaceutical content are high-risk for advertiser safety."
+    }
+  },
+  {
+    "id": 530,
+    "pillar": "brain_body",
+    "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 17,
+        "visualizability": 15,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 13,
+        "safety": 0
+      },
+      "english_angle": "How deadly brain cancer cells outsmart medicine.",
+      "reason": "Severe medical/cancer topic violates advertiser safety guidelines for general entertainment channels."
+    }
+  },
+  {
+    "id": 531,
+    "pillar": "brain_body",
+    "title": "Scientists discover an overlooked protein that may play a key role in Alzheimer’s",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 14,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 12,
+        "safety": 0
+      },
+      "english_angle": "The hidden protein behind Alzheimer's disease.",
+      "reason": "Degenerative brain disease topics trigger strict health and safety restrictions."
     }
   },
   {
@@ -4785,6 +5289,27 @@
       },
       "english_angle": "Why your encrypted data is still safe from AI.",
       "reason": "Extremely dry and impossible to visualize with stickmen."
+    }
+  },
+  {
+    "id": 580,
+    "pillar": "science",
+    "title": "Scientists invent a molecular 'glue' to help restore viability of aging eggs",
+    "source": "livescience",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 12,
+        "visualizability": 10,
+        "global_tier1_appeal": 12,
+        "comment_share_trigger": 10,
+        "safety": 0
+      },
+      "english_angle": "Scientists invented a molecular glue for cells.",
+      "reason": "Fertility and biological interventions violate safety guidelines for broad advertiser-safe health content."
     }
   }
 ]

@@ -221,6 +221,19 @@
     "updated_at": "2026-12-05T16:02:47Z"
   },
   {
+    "id": 113,
+    "slug": "c-g-bn-trong-con-p-tam-hip-ln-nht-th-gii",
+    "source": "khoahocfull_sheet",
+    "pillar": "science",
+    "title": "Có gì bên trong con đập Tam Hiệp lớn nhất thế giới?",
+    "lang": "vi",
+    "popularity": 302899,
+    "viral_topic_score": 95,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T15:25:43Z"
+  },
+  {
     "id": 30,
     "slug": "why-you-randomly-jerk-awake-like-youre-falli",
     "source": "evergreen_en",
@@ -258,6 +271,19 @@
     "topic_verdict": "viral_gold",
     "status": "approved",
     "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 532,
+    "slug": "ultra-processed-foods-may-change-your-brain",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Ultra-processed foods may change your brain in just two weeks",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 94,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T15:25:43Z"
   },
   {
     "id": 521,
@@ -546,6 +572,19 @@
     "updated_at": "2026-12-02T07:58:45Z"
   },
   {
+    "id": 312,
+    "slug": "video-vi-en-khng-l-bt-ng-vt-ln-t-di-nc-ot-mn",
+    "source": "khoahocfull_sheet",
+    "pillar": "animals",
+    "title": "Video: \"Vòi đen\" khổng lồ bất ngờ vọt lên từ dưới nước, đoạt mạng linh dương trong chớp mắt",
+    "lang": "vi",
+    "popularity": 335807,
+    "viral_topic_score": 93,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T15:25:43Z"
+  },
+  {
     "id": 112,
     "slug": "ln-u-tin-trong-lch-s-p-thy-in-tq-m-ton-b-ca",
     "source": "khoahocfull_sheet",
@@ -609,6 +648,19 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-11-30T23:02:42Z"
+  },
+  {
+    "id": 579,
+    "slug": "just-20-minutes-of-exercise-may-match-a-key",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Just 20 minutes of exercise may match a key brain benefit of sleep",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 92,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T15:25:43Z"
   },
   {
     "id": 577,
@@ -752,6 +804,19 @@
     "topic_verdict": "viral_gold",
     "status": "approved",
     "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 528,
+    "slug": "just-20-minutes-of-exercise-triggers-a-burst",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 91,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T15:25:43Z"
   },
   {
     "id": 523,
@@ -1105,6 +1170,19 @@
     "updated_at": "2026-11-29T04:18:23Z"
   },
   {
+    "id": 526,
+    "slug": "low-vitamin-d-levels-may-be-costing-you-slee",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Low vitamin D levels may be costing you sleep every night",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 89,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T15:25:43Z"
+  },
+  {
     "id": 472,
     "slug": "the-giant-underground-salt-cathedral-carved",
     "source": "studio_research_seed",
@@ -1168,6 +1246,19 @@
     "topic_verdict": "viral_gold",
     "status": "approved",
     "updated_at": "2026-11-29T09:02:10Z"
+  },
+  {
+    "id": 43,
+    "slug": "dch-chuyn-tc-thi-mt-trng-hp-k-l",
+    "source": "khoahocfull_sheet",
+    "pillar": "mysteries",
+    "title": "“Dịch chuyển tức thời”: Một trường hợp kỳ lạ",
+    "lang": "vi",
+    "popularity": 291196,
+    "viral_topic_score": 89,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T15:25:43Z"
   },
   {
     "id": 40,
@@ -1508,6 +1599,19 @@
     "updated_at": "2026-11-29T04:18:23Z"
   },
   {
+    "id": 525,
+    "slug": "600-years-of-collective-happiness-research-p",
+    "source": "sciencedaily_mind",
+    "pillar": "mysteries",
+    "title": "600 years of collective happiness research points to one surprisingly simple secret",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 86,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-06T15:25:43Z"
+  },
+  {
     "id": 491,
     "slug": "why-ancient-romans-paved-roads-with-massive",
     "source": "weekly_outlier_radar",
@@ -1610,6 +1714,32 @@
     "topic_verdict": "approve",
     "status": "approved",
     "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
+    "id": 527,
+    "slug": "scientists-discover-a-hidden-brain-circuit-t",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Scientists discover a hidden brain circuit that makes exercise more effective",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 85,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T15:25:43Z"
+  },
+  {
+    "id": 524,
+    "slug": "scientists-uncover-a-hidden-link-between-bre",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 85,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T15:25:43Z"
   },
   {
     "id": 502,
@@ -1833,6 +1963,19 @@
     "updated_at": "2026-12-06T12:01:42Z"
   },
   {
+    "id": 511,
+    "slug": "the-new-york-village-of-pulaski-commissioned",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "The New York village of Pulaski commissioned an iron statue of Bella , a deer who regularly walked there and interacted with the residents?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 83,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T15:25:43Z"
+  },
+  {
     "id": 454,
     "slug": "new-images-reveal-stadium-size-crater-on-ast",
     "source": "livescience",
@@ -1885,6 +2028,19 @@
     "updated_at": "2026-12-06T12:02:15Z"
   },
   {
+    "id": 505,
+    "slug": "one-of-the-greatest-threats-to-whales-today",
+    "source": "wikipedia_dyk",
+    "pillar": "animals",
+    "title": "One of the greatest threats to whales today is being entangled in fishing gear ?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 82,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T15:25:43Z"
+  },
+  {
     "id": 416,
     "slug": "ai-may-not-work-like-the-human-brain-after-a",
     "source": "sciencedaily_mind",
@@ -1911,6 +2067,19 @@
     "updated_at": "2026-11-29T04:56:22Z"
   },
   {
+    "id": 529,
+    "slug": "a-tiny-electronic-device-that-learns-like-th",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "A tiny electronic device that learns like the brain could transform AI",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 81,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T15:25:43Z"
+  },
+  {
     "id": 397,
     "slug": "a-mysterious-gap-hints-at-black-holes-born-f",
     "source": "sciencedaily_strange",
@@ -1935,6 +2104,19 @@
     "topic_verdict": "approve",
     "status": "approved",
     "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 550,
+    "slug": "dragon-dinosaur-named-after-a-tolkien-charac",
+    "source": "livescience",
+    "pillar": "animals",
+    "title": "'Dragon' dinosaur named after a Tolkien character shakes up the tyrannosaur family tree",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 80,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T15:25:43Z"
   },
   {
     "id": 546,
@@ -2039,6 +2221,19 @@
     "topic_verdict": "approve",
     "status": "approved",
     "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
+    "id": 509,
+    "slug": "member-elect-of-the-us-house-of-representati",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Member-elect of the U.S. House of Representatives Bob Brooks has worked as a bartender, truck driver, cook, pizza deliveryman, dishwasher, and firefighter?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 78,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T15:25:43Z"
   },
   {
     "id": 448,
@@ -2236,6 +2431,32 @@
     "updated_at": "2026-12-06T12:01:42Z"
   },
   {
+    "id": 512,
+    "slug": "mona-lisa-bought-snail-water",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Mona Lisa bought snail water ?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 73,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T15:25:43Z"
+  },
+  {
+    "id": 504,
+    "slug": "a-brick-kiln-in-california-became-a-restaura",
+    "source": "wikipedia_dyk",
+    "pillar": "animals",
+    "title": "A brick kiln in California became a restaurant?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 73,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-06T15:25:43Z"
+  },
+  {
     "id": 566,
     "slug": "what-dollys-house-in-alaska-reveals-about-go",
     "source": "weekly_outlier_radar_v2",
@@ -2353,6 +2574,19 @@
     "updated_at": "2026-12-06T12:01:42Z"
   },
   {
+    "id": 507,
+    "slug": "lin-manuel-miranda-wanted-to-write-warriors",
+    "source": "wikipedia_dyk",
+    "pillar": "animals",
+    "title": "Lin-Manuel Miranda wanted to write Warriors with someone \"smarter and cooler\" than himself?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 67,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T15:25:43Z"
+  },
+  {
     "id": 447,
     "slug": "el-vagamundos-in-madrid-spain",
     "source": "atlas_obscura",
@@ -2377,6 +2611,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 549,
+    "slug": "is-post-quantum-cryptography-still-unhackabl",
+    "source": "livescience",
+    "pillar": "animals",
+    "title": "Is post-quantum cryptography still 'unhackable'?",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 66,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T15:25:43Z"
   },
   {
     "id": 383,
@@ -2457,6 +2704,19 @@
     "updated_at": "2026-12-06T12:02:15Z"
   },
   {
+    "id": 506,
+    "slug": "the-ryukyuan-government-directed-its-citizen",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "The Ryukyuan government directed its citizens on how to remove preacher Bernard Jean Bettelheim from their homes?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 61,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T15:25:43Z"
+  },
+  {
     "id": 446,
     "slug": "wasserspeier-water-spitter-in-bern-switzerla",
     "source": "atlas_obscura",
@@ -2533,6 +2793,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 508,
+    "slug": "philosophers-discuss-whether-propositions-ex",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Philosophers discuss whether propositions exist outside space and time?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 54,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T15:25:43Z"
   },
   {
     "id": 444,
@@ -2808,6 +3081,19 @@
     "updated_at": "2026-11-29T15:17:46Z"
   },
   {
+    "id": 580,
+    "slug": "scientists-invent-a-molecular-glue-to-help-r",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "Scientists invent a molecular 'glue' to help restore viability of aging eggs",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T15:25:43Z"
+  },
+  {
     "id": 547,
     "slug": "no-anthropic-didnt-break-encryption-heres-wh",
     "source": "livescience",
@@ -2860,6 +3146,32 @@
     "updated_at": "2026-12-06T12:02:15Z"
   },
   {
+    "id": 531,
+    "slug": "scientists-discover-an-overlooked-protein-th",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Scientists discover an overlooked protein that may play a key role in Alzheimer’s",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T15:25:43Z"
+  },
+  {
+    "id": 530,
+    "slug": "ai-reveals-why-deadly-brain-cancer-may-be-so",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T15:25:43Z"
+  },
+  {
     "id": 516,
     "slug": "scientists-discover-how-viagra-may-help-stop",
     "source": "sciencedaily_strange",
@@ -2871,6 +3183,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
+    "id": 510,
+    "slug": "a-1999-toyota-ad-was-controversial-for-using",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "A 1999 Toyota ad was controversial for using a historical term for sodomy ?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-06T15:25:43Z"
   },
   {
     "id": 420,
@@ -2962,266 +3287,6 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
-  },
-  {
-    "id": 550,
-    "slug": "dragon-dinosaur-named-after-a-tolkien-charac",
-    "source": "livescience",
-    "pillar": "animals",
-    "title": "'Dragon' dinosaur named after a Tolkien character shakes up the tyrannosaur family tree",
-    "lang": "en",
-    "popularity": 770000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:23Z"
-  },
-  {
-    "id": 549,
-    "slug": "is-post-quantum-cryptography-still-unhackabl",
-    "source": "livescience",
-    "pillar": "animals",
-    "title": "Is post-quantum cryptography still 'unhackable'?",
-    "lang": "en",
-    "popularity": 770000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:23Z"
-  },
-  {
-    "id": 532,
-    "slug": "ultra-processed-foods-may-change-your-brain",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Ultra-processed foods may change your brain in just two weeks",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:22Z"
-  },
-  {
-    "id": 531,
-    "slug": "scientists-discover-an-overlooked-protein-th",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Scientists discover an overlooked protein that may play a key role in Alzheimer’s",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:22Z"
-  },
-  {
-    "id": 530,
-    "slug": "ai-reveals-why-deadly-brain-cancer-may-be-so",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "AI reveals why deadly brain cancer may be so difficult to stop",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:22Z"
-  },
-  {
-    "id": 529,
-    "slug": "a-tiny-electronic-device-that-learns-like-th",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "A tiny electronic device that learns like the brain could transform AI",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:22Z"
-  },
-  {
-    "id": 528,
-    "slug": "just-20-minutes-of-exercise-triggers-a-burst",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:22Z"
-  },
-  {
-    "id": 527,
-    "slug": "scientists-discover-a-hidden-brain-circuit-t",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Scientists discover a hidden brain circuit that makes exercise more effective",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:21Z"
-  },
-  {
-    "id": 526,
-    "slug": "low-vitamin-d-levels-may-be-costing-you-slee",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Low vitamin D levels may be costing you sleep every night",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:21Z"
-  },
-  {
-    "id": 525,
-    "slug": "600-years-of-collective-happiness-research-p",
-    "source": "sciencedaily_mind",
-    "pillar": "mysteries",
-    "title": "600 years of collective happiness research points to one surprisingly simple secret",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:21Z"
-  },
-  {
-    "id": 524,
-    "slug": "scientists-uncover-a-hidden-link-between-bre",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:21Z"
-  },
-  {
-    "id": 512,
-    "slug": "mona-lisa-bought-snail-water",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "Mona Lisa bought snail water ?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:20Z"
-  },
-  {
-    "id": 511,
-    "slug": "the-new-york-village-of-pulaski-commissioned",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "The New York village of Pulaski commissioned an iron statue of Bella , a deer who regularly walked there and interacted with the residents?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:20Z"
-  },
-  {
-    "id": 510,
-    "slug": "a-1999-toyota-ad-was-controversial-for-using",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "A 1999 Toyota ad was controversial for using a historical term for sodomy ?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:20Z"
-  },
-  {
-    "id": 509,
-    "slug": "member-elect-of-the-us-house-of-representati",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "Member-elect of the U.S. House of Representatives Bob Brooks has worked as a bartender, truck driver, cook, pizza deliveryman, dishwasher, and firefighter?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:20Z"
-  },
-  {
-    "id": 508,
-    "slug": "philosophers-discuss-whether-propositions-ex",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "Philosophers discuss whether propositions exist outside space and time?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:20Z"
-  },
-  {
-    "id": 507,
-    "slug": "lin-manuel-miranda-wanted-to-write-warriors",
-    "source": "wikipedia_dyk",
-    "pillar": "animals",
-    "title": "Lin-Manuel Miranda wanted to write Warriors with someone \"smarter and cooler\" than himself?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:20Z"
-  },
-  {
-    "id": 506,
-    "slug": "the-ryukyuan-government-directed-its-citizen",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "The Ryukyuan government directed its citizens on how to remove preacher Bernard Jean Bettelheim from their homes?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:20Z"
-  },
-  {
-    "id": 505,
-    "slug": "one-of-the-greatest-threats-to-whales-today",
-    "source": "wikipedia_dyk",
-    "pillar": "animals",
-    "title": "One of the greatest threats to whales today is being entangled in fishing gear ?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:20Z"
-  },
-  {
-    "id": 504,
-    "slug": "a-brick-kiln-in-california-became-a-restaura",
-    "source": "wikipedia_dyk",
-    "pillar": "animals",
-    "title": "A brick kiln in California became a restaurant?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-06T12:01:20Z"
   },
   {
     "id": 378,
@@ -4076,19 +4141,6 @@
     "title": "Video: Rắn hai đầu cùng lúc nuốt chửng hai con chuột",
     "lang": "vi",
     "popularity": 267915,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:38:17Z"
-  },
-  {
-    "id": 312,
-    "slug": "video-vi-en-khng-l-bt-ng-vt-ln-t-di-nc-ot-mn",
-    "source": "khoahocfull_sheet",
-    "pillar": "animals",
-    "title": "Video: \"Vòi đen\" khổng lồ bất ngờ vọt lên từ dưới nước, đoạt mạng linh dương trong chớp mắt",
-    "lang": "vi",
-    "popularity": 335807,
     "viral_topic_score": -1,
     "topic_verdict": "pending",
     "status": "new",
@@ -6643,19 +6695,6 @@
     "updated_at": "2026-11-29T03:37:36Z"
   },
   {
-    "id": 113,
-    "slug": "c-g-bn-trong-con-p-tam-hip-ln-nht-th-gii",
-    "source": "khoahocfull_sheet",
-    "pillar": "science",
-    "title": "Có gì bên trong con đập Tam Hiệp lớn nhất thế giới?",
-    "lang": "vi",
-    "popularity": 302899,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:37:36Z"
-  },
-  {
     "id": 108,
     "slug": "b-mt-n-che-giu-ngn-nm-nhng-cu-hi-kh-cho-nh-k",
     "source": "khoahocfull_sheet",
@@ -7495,19 +7534,6 @@
     "title": "Bí Ẩn Về Loài Chim Báo Hiệu Cái Chết",
     "lang": "vi",
     "popularity": 291034,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:37:25Z"
-  },
-  {
-    "id": 43,
-    "slug": "dch-chuyn-tc-thi-mt-trng-hp-k-l",
-    "source": "khoahocfull_sheet",
-    "pillar": "mysteries",
-    "title": "“Dịch chuyển tức thời”: Một trường hợp kỳ lạ",
-    "lang": "vi",
-    "popularity": 291196,
     "viral_topic_score": -1,
     "topic_verdict": "pending",
     "status": "new",
