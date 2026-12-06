@@ -739,5 +739,25 @@
       "post_id": "967512266440352",
       "url": "https://www.facebook.com/reel/1681889879974181"
     }
+  },
+  "20261206_020145_s5_why-giraffes-never-get-dizzy-whe": {
+    "updated_at": "2026-12-06T02:03:24Z",
+    "video_title": "Why Giraffes Never Get Dizzy When They Drink Water #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "2149436752600037",
+      "post_id": "967638639761048",
+      "url": "https://www.facebook.com/reel/2149436752600037"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7716005621925103617"
+    }
   }
 }
