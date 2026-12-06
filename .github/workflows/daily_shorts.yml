@@ -8,7 +8,7 @@ on:
         required: false
         default: 'auto'
       format:
-        description: 'Mode (auto | daily_full | short | long | compilation)'
+        description: 'Mode (auto | daily_full | short | short_long | long | compilation)'
         required: false
         default: 'auto'
       count:
@@ -69,17 +69,17 @@ jobs:
           UTC_H=$((10#$(date -u +%H)))
           if [ "$RAW_SLOT" = "auto" ]; then
             if [ "$UTC_H" -ge 11 ] && [ "$UTC_H" -le 14 ]; then
-              SLOT="1"; FMT="short"
+              SLOT="1"; FMT="auto"
             elif [ "$UTC_H" -ge 15 ] && [ "$UTC_H" -le 17 ]; then
-              SLOT="2"; FMT="short"
+              SLOT="2"; FMT="auto"
             elif [ "$UTC_H" -ge 18 ] && [ "$UTC_H" -le 19 ]; then
               SLOT="6"; FMT="long"
             elif [ "$UTC_H" -ge 20 ] && [ "$UTC_H" -le 22 ]; then
-              SLOT="3"; FMT="short"
+              SLOT="3"; FMT="auto"
             elif [ "$UTC_H" -eq 23 ] || [ "$UTC_H" -eq 0 ]; then
-              SLOT="4"; FMT="short"
+              SLOT="4"; FMT="auto"
             else
-              SLOT="5"; FMT="short"
+              SLOT="5"; FMT="auto"
             fi
           else
             SLOT="$RAW_SLOT"

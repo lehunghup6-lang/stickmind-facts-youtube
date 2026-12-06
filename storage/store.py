@@ -346,6 +346,49 @@ def list_uploaded_videos(limit: int = 100) -> list[dict[str, Any]]:
         conn.close()
 
 
+def resolve_next_short_format(pending_offset: int = 0) -> str:
+    """Alternate vertical Shorts cleanly: 2 quick Shorts -> 1 Extended Vertical Short (2m20-2m45s) -> 3 quick -> 1 Extended.
+
+    Reads persisted uploaded vertical Shorts from SQLite so the 2/3 cadence holds across restarts & skipped slots.
+    `pending_offset` allows batch (`--daily-full`) runs to plan multiple slots sequentially before upload.
+    """
+    init_db()
+    conn = get_conn()
+    try:
+        total_ext = int(
+            conn.execute(
+                "SELECT COUNT(*) FROM videos WHERE status = 'uploaded' AND format = 'short_long'"
+            ).fetchone()[0]
+        )
+        rows = conn.execute(
+            """
+            SELECT format FROM videos
+            WHERE status = 'uploaded' AND format IN ('short', 'short_long')
+            ORDER BY created_at DESC LIMIT 12
+            """
+        ).fetchall()
+    finally:
+        conn.close()
+
+    since_last = 0
+    for r in rows:
+        if r["format"] == "short_long":
+            break
+        since_last += 1
+
+    # Simulate pending batch steps if called from --daily-full
+    for _ in range(max(0, pending_offset)):
+        need_gap = 2 if (total_ext % 2 == 0) else 3
+        if since_last >= need_gap:
+            total_ext += 1
+            since_last = 0
+        else:
+            since_last += 1
+
+    need_gap = 2 if (total_ext % 2 == 0) else 3
+    return "short_long" if since_last >= need_gap else "short"
+
+
 def update_video_metrics(youtube_video_id: str, views: int, likes: int, comments: int) -> None:
     init_db()
     conn = get_conn()

@@ -21,7 +21,7 @@ from pathlib import Path
 from typing import Any
 
 from config.settings import DAILY_LONG_SLOT, DAILY_SLOTS_5
-from storage.store import count_ready_by_pillar, init_db, list_uploaded_videos, mark_item_status
+from storage.store import count_ready_by_pillar, init_db, list_uploaded_videos, mark_item_status, resolve_next_short_format
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
@@ -60,7 +60,7 @@ def produce_slot(slot: int, fmt: str, backend: str, mode: str, notify: bool, all
         except Exception as exc:
             return {"ok": False, "format": "compilation", "slot": DAILY_LONG_SLOT["slot"], "error": str(exc)}
 
-    fmt = "long" if (fmt == "long" or slot == 6) else "short"
+    fmt = "long" if (fmt == "long" or slot == 6) else ("short_long" if fmt == "short_long" else "short")
     slot_cfg = DAILY_LONG_SLOT if fmt == "long" else next((s for s in DAILY_SLOTS_5 if s["slot"] == slot), DAILY_SLOTS_5[0])
     counts = count_ready_by_pillar()
     pref_p = slot_cfg["preferred_pillars"][0]
@@ -107,7 +107,7 @@ def produce_slot(slot: int, fmt: str, backend: str, mode: str, notify: bool, all
 def main() -> None:
     parser = argparse.ArgumentParser(description="StickMind Facts 8-Stage Orchestrator (5 Shorts 30-50s + 1 Long <=2m)")
     parser.add_argument("--slot", type=int, default=0, choices=[0, 1, 2, 3, 4, 5, 6], help="1..5 = Short slot, 6 = Long/Compilation slot, 0 = batch")
-    parser.add_argument("--format", dest="fmt", choices=["auto", "short", "long", "compilation"], default="auto")
+    parser.add_argument("--format", dest="fmt", choices=["auto", "short", "short_long", "long", "compilation"], default="auto")
     parser.add_argument("--count", type=int, default=5, help="Shorts count if slot=0")
     parser.add_argument("--daily-full", action="store_true", help="Run full daily slate: 5 Shorts + 1 Long (or Sunday Top 5 Compilation)")
     parser.add_argument("--sunday-top5", action="store_true", help="On Sundays in --daily-full, replace Slot 6 Long with Weekly Top 5 Compilation")
@@ -128,14 +128,20 @@ def main() -> None:
     if args.daily_full:
         is_sunday = datetime.now(timezone.utc).weekday() == 6
         slot6_fmt = "compilation" if (args.sunday_top5 and is_sunday) else "long"
-        tasks = [(1, "short"), (2, "short"), (3, "short"), (4, "short"), (5, "short"), (6, slot6_fmt)]
+        tasks = [(i, resolve_next_short_format(pending_offset=i - 1)) for i in range(1, 6)] + [(6, slot6_fmt)]
     elif args.fmt == "compilation":
         tasks = [(6, "compilation")]
     elif args.slot > 0:
         if args.slot == 6 and args.sunday_top5 and datetime.now(timezone.utc).weekday() == 6 and args.fmt in ("auto", "long"):
             resolved_fmt = "compilation"
+        elif args.slot == 6:
+            resolved_fmt = "long" if args.fmt == "auto" else args.fmt
         else:
-            resolved_fmt = ("long" if args.slot == 6 else "short") if args.fmt == "auto" else args.fmt
+            if args.fmt == "auto":
+                resolved_fmt = resolve_next_short_format()
+                print(f"[orchestrator] Auto Short cadence (2-3 quick -> 1 extended 2m30s) resolved Slot {args.slot} -> {resolved_fmt.upper()}", flush=True)
+            else:
+                resolved_fmt = args.fmt
         # Daily YouTube quota-day guard (resets at 08:00 UTC = 15:00 VN = 00:00 PST):
         # Prevents busting the 10,000-unit daily YouTube API cap when a manual makeup video was run earlier in the same cycle!
         if args.backend != "dry-run" and args.fmt != "compilation":

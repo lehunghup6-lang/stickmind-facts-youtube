@@ -138,6 +138,18 @@ FORMAT_SPECS = {
         "min_scenes": 6,
         "max_scenes": 7,
     },
+    "short_long": {
+        "width": 1080,
+        "height": 1920,
+        "min_sec": 115.0,          # Hard QC floor (1m55s)
+        "target_min_sec": 140.0,   # Extended Vertical Short: 2m20s - 2m45s (15-40s safety margin under YouTube 180s Shorts max!)
+        "target_max_sec": 165.0,
+        "hard_max_sec": 175.0,     # Hard cap 2m55s (guaranteed <= 180s YouTube Shorts classification!)
+        "min_words": 420,
+        "max_words": 540,
+        "min_scenes": 13,
+        "max_scenes": 19,
+    },
     "long": {
         "width": 1920,
         "height": 1080,

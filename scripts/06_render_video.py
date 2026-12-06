@@ -1037,6 +1037,7 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
 
     fmt = script.get("format", "short")
     is_long = fmt in ("long", "compilation")
+    is_extended_dur = fmt in ("long", "compilation", "short_long")
     W, H = (1920, 1080) if is_long else (1080, 1920)
     floor_y = 788 if is_long else 1142
 
@@ -1104,7 +1105,7 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
             "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
             "-i", "-",
             "-i", audio_m["master_audio"],
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20" if is_long else "19",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20" if is_extended_dur else "19",
             "-pix_fmt", "yuv420p", "-r", str(FPS), "-vsync", "cfr",
             "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
             "-movflags", "+faststart", "-shortest",
@@ -1146,7 +1147,7 @@ def run_render_video(job_dir: Path) -> dict[str, Any]:
     try:
       for fi in range(total_frames):
         t = fi / FPS
-        anim_step = (fi // 3) if is_long else (fi // 2)
+        anim_step = (fi // 3) if is_extended_dur else (fi // 2)
         boil_tick = int(t * 8.0)
         lip = lip_env[fi] if fi < len(lip_env) else 0.0
 

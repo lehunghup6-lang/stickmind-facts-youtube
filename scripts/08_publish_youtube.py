@@ -40,15 +40,16 @@ def compute_schedule_utc(preferred_slot: int = 1, fmt: str = "short") -> tuple[d
     now_utc = datetime.now(timezone.utc)
     booked: set[str] = set()
     reg_path = STATE_DIR / "registry_videos.json"
+    is_wide = fmt in ("long", "compilation")
     if reg_path.exists():
         try:
             for v in json.loads(reg_path.read_text(encoding="utf-8")):
-                if v.get("status") == "uploaded" and v.get("scheduled_for") and v.get("format", "short") == fmt:
+                v_wide = v.get("format", "short") in ("long", "compilation")
+                if v.get("status") == "uploaded" and v.get("scheduled_for") and (v_wide == is_wide):
                     booked.add(v["scheduled_for"].replace(" UTC", "").strip())
         except Exception:
             pass
 
-    is_wide = fmt in ("long", "compilation")
     if is_wide:
         all_times = [DAILY_LONG_SLOT["time_utc"]]
     else:
@@ -122,7 +123,7 @@ def _resolve_playlist_id(yt: Any, title: str) -> str:
 
 def _build_final_description(job_dir: Path, script: dict[str, Any]) -> str:
     desc = script["video_description"]
-    if script.get("format") in ("long", "compilation"):
+    if script.get("format") in ("long", "compilation", "short_long"):
         am_path = job_dir / "audio_manifest.json"
         if am_path.exists():
             chapters = json.loads(am_path.read_text(encoding="utf-8")).get("chapters", [])
@@ -275,7 +276,10 @@ def run_publish(job_dir: Path, backend: str = "dry-run", mode: str = "scheduled"
 
     if notify:
         va = qc.get("viral_assessment", {})
-        badge = "16:9 TOP 5 COMPILATION" if fmt == "compilation" else ("16:9 LONG (3-5m)" if fmt == "long" else "9:16 SHORT (30-50s)")
+        badge = (
+            "16:9 TOP 5 COMPILATION" if fmt == "compilation"
+            else ("16:9 LONG (3-5m)" if fmt == "long" else ("9:16 EXTENDED SHORT (2m20-2m50s)" if fmt == "short_long" else "9:16 SHORT (22-29s)"))
+        )
         icon = "✅ AUTO-PUBLISHED" if uploaded_ok else ("⚠️ MANUAL FALLBACK" if err else "🧪 DRY-RUN READY")
         xp_cap = script.get("cross_platform_caption", "").strip()
         msg = (
@@ -291,7 +295,7 @@ def run_publish(job_dir: Path, backend: str = "dry-run", mode: str = "scheduled"
         )
         attach = [job_dir / "thumbnail_1280x720.jpg", job_dir / "qc_sheet_3x3.png"]
         # Always attach clean watermark-free Short MP4 (<=46MB) for instant 1-tap TikTok/FB/IG Reels cross-posting!
-        if mp4_path.exists() and mp4_path.stat().st_size <= 46 * 1024 * 1024 and (fmt == "short" or not uploaded_ok):
+        if mp4_path.exists() and mp4_path.stat().st_size <= 46 * 1024 * 1024 and (fmt in ("short", "short_long") or not uploaded_ok):
             attach.append(mp4_path)
         send_telegram_alert(msg, files=[p for p in attach if p.exists()])
 

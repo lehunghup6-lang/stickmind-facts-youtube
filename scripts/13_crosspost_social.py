@@ -297,7 +297,7 @@ def publish_facebook(
             "url": reel_url,
         }
 
-    # 16:9 Long / Compilation -> Standard Facebook Page Video (supports native scheduling!)
+    # 16:9 Long / Compilation & Extended 2m30s Vertical Shorts (`short_long` > 90s Reels API limit) -> Standard FB Page Video!
     vid_data: dict[str, str] = {
         "title": raw_title,
         "description": caption,
@@ -447,7 +447,7 @@ def _get_tiktok_access_token() -> tuple[str | None, str]:
 
 
 def publish_tiktok(mp4_path: Path, script: dict[str, Any], dry_run: bool = False) -> dict[str, Any]:
-    if script.get("format", "short") != "short":
+    if script.get("format", "short") not in ("short", "short_long"):
         return {"ok": False, "skipped": True, "reason": "TikTok cross-post is for 9:16 Shorts only"}
 
     has_creds = bool(os.environ.get("TIKTOK_ACCESS_TOKEN") or (os.environ.get("TIKTOK_CLIENT_KEY") and os.environ.get("TIKTOK_REFRESH_TOKEN")))
@@ -469,11 +469,20 @@ def publish_tiktok(mp4_path: Path, script: dict[str, Any], dry_run: bool = False
     size = len(mp4_bytes)
     headers = {"Authorization": f"Bearer {access_token}", "Content-Type": "application/json; charset=UTF-8"}
 
+    # TikTok FILE_UPLOAD allows single chunk up to 64MB; split larger 2m30s extended Shorts cleanly into 10MB chunks!
+    max_single = 60 * 1024 * 1024
+    if size <= max_single:
+        chunk_size = size
+        total_chunks = 1
+    else:
+        chunk_size = 10 * 1024 * 1024
+        total_chunks = max(1, size // chunk_size)
+
     source_info = {
         "source": "FILE_UPLOAD",
         "video_size": size,
-        "chunk_size": size,
-        "total_chunk_count": 1,
+        "chunk_size": chunk_size,
+        "total_chunk_count": total_chunks,
     }
     if mode == "direct":
         init_url = f"{TIKTOK_BASE}/post/publish/video/init/"
@@ -503,18 +512,22 @@ def publish_tiktok(mp4_path: Path, script: dict[str, Any], dry_run: bool = False
     if not upload_url:
         return {"ok": False, "platform": "tiktok", "step": "init", "error": f"Missing upload_url: {r1.text[:220]}"}
 
-    r2 = requests.put(
-        upload_url,
-        headers={
-            "Content-Type": "video/mp4",
-            "Content-Length": str(size),
-            "Content-Range": f"bytes 0-{size - 1}/{size}",
-        },
-        data=mp4_bytes,
-        timeout=180,
-    )
-    if r2.status_code not in (200, 201):
-        return {"ok": False, "platform": "tiktok", "step": "upload", "status_code": r2.status_code, "error": r2.text[:260]}
+    for ci in range(total_chunks):
+        start_b = ci * chunk_size
+        end_b = size if (ci == total_chunks - 1) else (start_b + chunk_size)
+        part = mp4_bytes[start_b:end_b]
+        r2 = requests.put(
+            upload_url,
+            headers={
+                "Content-Type": "video/mp4",
+                "Content-Length": str(len(part)),
+                "Content-Range": f"bytes {start_b}-{end_b - 1}/{size}",
+            },
+            data=part,
+            timeout=180,
+        )
+        if r2.status_code not in (200, 201, 206):
+            return {"ok": False, "platform": "tiktok", "step": f"upload_chunk_{ci}", "status_code": r2.status_code, "error": r2.text[:260]}
 
     print(f"[13_crosspost] TikTok ({mode}) uploaded OK: publish_id={publish_id}", flush=True)
     return {"ok": True, "platform": "tiktok", "mode": mode, "publish_id": publish_id}

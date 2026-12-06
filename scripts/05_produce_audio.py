@@ -275,7 +275,7 @@ async def _produce_async(job_dir: Path) -> dict[str, Any]:
     pitch = script.get("voice_pitch", "+0Hz")
     # 0.14s (4 frames) crisp uncropped Shock Thumbnail at 0:00 for easy phone thumbnail selection + zero dead air!
     lead_in_sec = 0.18 if is_wide else 0.14
-    gap_sec = 0.13 if is_wide else 0.10
+    gap_sec = 0.13 if is_wide else (0.11 if fmt == "short_long" else 0.10)
 
     scene_timings, all_words, segments = [], [], []
     # Immediate tactile audio hook at 0.02s so viewers hear impact in the first 20 milliseconds!
@@ -342,10 +342,14 @@ async def _produce_async(job_dir: Path) -> dict[str, Any]:
     _write_wav(raw_wav, mix, SR)
 
     # STRICT DURATION GUARD:
-    # - Shorts max <= 49.5s (target 26-50s)
-    # - Long videos max <= 305.0s (target 3-5 minutes!)
+    # - Quick Shorts max <= 49.5s (target 22-29s)
+    # - Extended Vertical Shorts (`short_long`) max <= 171.0s (2m51s — 9s safety buffer under YouTube's 3-min / 180s Shorts limit!)
+    # - Long 16:9 videos max <= 305.0s (target 3-5 minutes!)
     # - Weekly Top 5 Compilation <= 315.0s (~2.5-5 min watch-time engine)
-    max_cap = 315.0 if fmt == "compilation" else (305.0 if fmt == "long" else 49.5)
+    max_cap = (
+        315.0 if fmt == "compilation"
+        else (305.0 if fmt == "long" else (171.0 if fmt == "short_long" else 49.5))
+    )
     tempo_factor = 1.0
     if total_dur > max_cap:
         tempo_factor = min(1.32, total_dur / (max_cap - 0.5))

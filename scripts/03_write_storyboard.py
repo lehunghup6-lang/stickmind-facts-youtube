@@ -127,6 +127,13 @@ def _call_gemini_json(prompt: str, prefer_full: bool = False) -> dict[str, Any]:
                     txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
                     txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", txt.strip())
                     parsed = json.loads(txt)
+                    if isinstance(parsed, list):
+                        if parsed and isinstance(parsed[0], dict):
+                            parsed = parsed[0] if ("scenes" in parsed[0] or "video_title" in parsed[0]) else {"scenes": parsed}
+                        else:
+                            raise ValueError("Gemini returned non-dict JSON list")
+                    if not isinstance(parsed, dict):
+                        raise ValueError(f"Gemini returned unexpected JSON type: {type(parsed).__name__}")
                     print(f"[03_script] Gemini OK via {kid}/{model}", flush=True)
                     return parsed
                 last_err = f"{kid}/{model} HTTP {r.status_code}"
@@ -184,7 +191,7 @@ def _clean_narr(text: str) -> str:
 
 
 def run_storyboard(slot: int = 1, fmt: str = "short") -> dict[str, Any]:
-    fmt = "long" if fmt == "long" else "short"
+    fmt = fmt if fmt in ("short", "short_long", "long") else "short"
     spec = FORMAT_SPECS[fmt]
     if fmt == "long":
         slot_cfg = DAILY_LONG_SLOT
@@ -235,6 +242,26 @@ def run_storyboard(slot: int = 1, fmt: str = "short") -> dict[str, Any]:
             "'What If [Wild Experiment] Happened to You?'"
         )
         hashtags_default = ["#FunFacts", "#WeirdScience", "#StickmanAnimation", "#Explained", "#StickMindFacts"]
+    elif fmt == "short_long":
+        format_brief = (
+            f"ONE binge-worthy, deep-dive EXTENDED vertical 9:16 YouTube Short — STRICTLY 2m20s to 2m45s "
+            f"(140 to 165 seconds — safely under YouTube's 3-minute Shorts cap! Strictly {spec['min_words']}-{spec['max_words']} total spoken words "
+            f"across 14-18 rapid, richly paced vertical scenes grouped into 4 clear chapters: 'The Hook', 'How It Really Works', 'The Wild Twist', 'The Final Truth').\n"
+            f"- 0-2 SECOND ANTI-SWIPE HOOK (CRITICAL — MUST BEAT 65%+ VIEWED-VS-SWIPED!):\n"
+            f"    * Scene 1 (`role='hook'`): STRICTLY 6 to 9 words (1.8-2.3 seconds MAX!). Drop straight into a jaw-dropping assertion, dare, or contradiction in the FIRST 4 WORDS. NEVER start Scene 1 spoken narration with 'Why', 'How', 'Here's how', 'Scientists discovered', 'For decades', 'Today', 'In this video', or 'Did you know'.\n"
+            f"    * Scene 2 (`role='hook_escalate'`): STRICTLY 9 to 13 words — immediately escalates with concrete visual stakes!\n"
+            f"- 2.5-MINUTE VERTICAL RETENTION ENGINE: Every 30-35 seconds (around Scenes 5, 9, and 13), drop a sharp curiosity pattern interrupt ('Wait—that's not even the craziest part...', 'Turns out, engineers missed one tiny detail...') with real numbers, vivid analogies, and unexpected twists so vertical viewers watch past minute 2!\n"
+            f"- VISUAL RICHNESS: Set `visual_mode='online_photo'` with DISTINCT concrete 2-4 word English Wikimedia `visual_query` on 6-8 key proof scenes (including Scenes 1 & 2) + concrete 2-3 word Pexels `broll_query` on EVERY scene!\n"
+            f"- CLEAN PUNCHY ENDING: End the final scene (`role='payoff'`) with ONE complete, memorable punchline ending in `.` or `!`. NEVER repeat Scene 1, NEVER write 'LOOP', NEVER trail off with '...'."
+        )
+        scene_word_guide = "Scene 1: 6-9 words MAX (NO 'Why...' lecture!); Scene 2: 9-13 words; Scenes 3-18: 25-34 punchy storytelling words per scene (14-18 scenes total -> 440-525 words -> 2m20s-2m45s!)"
+        title_guide = (
+            "Punchy curiosity English Extended Short title 32-64 chars (DO NOT include #Shorts; pipeline appends it). "
+            "Follow proven 1M+ vertical storytelling formulas: "
+            "'The Real Reason [Everyday/Wild Thing] Happens' | 'What Actually Happens If [Wild Scenario]' | "
+            "'Why [Shocking Fact] Is Actually Terrifying' | 'How One [Tiny Thing] Changed Everything'."
+        )
+        hashtags_default = ["#Shorts", "#FunFacts", "#DidYouKnow", "#WeirdScience", "#StickMindFacts"]
     else:
         format_brief = (
             f"ONE razor-sharp, high-velocity vertical 9:16 YouTube Short — STRICTLY 22 to 29 seconds "
@@ -364,29 +391,31 @@ RETURN STRICT JSON ONLY:
             )
         return out
 
-    is_long = (fmt == "long")
-    raw = _call_gemini_json(prompt, prefer_full=is_long)
+    is_wide = (fmt == "long")
+    is_extended = fmt in ("long", "short_long")
+    raw = _call_gemini_json(prompt, prefer_full=is_extended)
     scenes = _parse_scenes(raw)
     wc = sum(len(s["narration"].split()) for s in scenes)
 
-    if is_long and (len(scenes) < spec["min_scenes"] or wc < spec["min_words"]):
-        # Smart Part-2 Continuation Append: instead of throwing away a good 13-15 scene draft on Lite models,
-        # keep Scenes 1..(N-1) and ask Gemini to write ONLY the remaining deep-dive scenes (Chapters 4-5) to hit 3-5m!
+    if is_extended and (len(scenes) < spec["min_scenes"] or wc < spec["min_words"]):
+        # Smart Part-2 Continuation Append: instead of throwing away a good draft on Lite models,
+        # keep Scenes 1..(N-1) and ask Gemini to write ONLY the remaining deep-dive scenes to hit target duration!
         for cont_pass in range(2):
             if len(scenes) >= spec["min_scenes"] and wc >= spec["min_words"]:
                 break
-            words_needed = max(160, (spec["min_words"] + 90) - wc)
-            scenes_needed = max(6, min(spec["max_scenes"] - len(scenes) + 1, 10))
+            words_needed = max(130, (spec["min_words"] + 55) - wc)
+            scenes_needed = max(5, min(spec["max_scenes"] - len(scenes) + 1, 9))
             kept = scenes[:-1] if len(scenes) >= 6 else scenes
             kept_summary = "\n".join(f"- Scene {s['scene_id']} ({s['chapter']}): {s['narration']}" for s in kept[-6:])
             print(
-                f"[03_script] Long draft at {wc}w / {len(scenes)} scenes (< {spec['min_words']}w / {spec['min_scenes']}s) -> appending Part 2 continuation (pass {cont_pass + 1})...",
+                f"[03_script] {fmt.upper()} draft at {wc}w / {len(scenes)} scenes (< {spec['min_words']}w / {spec['min_scenes']}s) -> appending Part 2 continuation (pass {cont_pass + 1})...",
                 flush=True,
             )
+            per_sc_w = "25-34" if fmt == "short_long" else "30-38"
             cont_prompt = (
                 f"You are continuing an American English stickman-cartoon deep-dive YouTube video for \"{CHANNEL_NAME}\" on: {item['title']}.\n"
                 f"Here are the most recent scenes already written:\n{kept_summary}\n\n"
-                f"TASK: Write the NEXT {scenes_needed} scenes (~{words_needed} to {words_needed + 110} NEW spoken words total, ~30-38 words per scene) "
+                f"TASK: Write the NEXT {scenes_needed} scenes (~{words_needed} to {words_needed + 85} NEW spoken words total, ~{per_sc_w} words per scene) "
                 f"to seamlessly continue from the last scene above into Chapters 'The Wild Twist' and 'The Big Takeaway', ending on a strong standalone closing punchline (NEVER repeat Scene 1, NEVER trail off with '...').\n"
                 f"Use exact ENUMS:\n"
                 f"- stickman_pose: {json.dumps(ALLOWED_POSES)}\n"
@@ -395,7 +424,7 @@ RETURN STRICT JSON ONLY:
                 f"- prop: {json.dumps(ALLOWED_PROPS)}\n"
                 f"- camera: {json.dumps(ALLOWED_CAMERAS)}\n"
                 f"- sfx: {json.dumps(ALLOWED_SFX)}\n\n"
-                f"RETURN STRICT JSON ONLY:\n{{\"scenes\": [{{ \"chapter\": \"The Wild Twist\", \"role\": \"twist | proof | deeper_fact | payoff\", \"narration\": \"30-38 natural spoken words\", \"screen_label\": \"2-4 WORD HEADER\", \"fact_note\": \"3-6 word takeaway\", \"visual_mode\": \"cartoon_prop | online_photo\", \"visual_query\": \"optional 2-4 word clean photo query\", \"broll_query\": \"2-3 concrete Pexels stock video words\", \"broll_query_2\": \"2nd concrete Pexels stock video words\", \"stickman_pose\": \"...\", \"expression\": \"...\", \"secondary_character\": \"none\", \"prop\": \"...\", \"prop_text\": \"1-3 words\", \"camera\": \"...\", \"sfx\": \"...\", \"speech_bubble\": \"\" }}]}}"
+                f"RETURN STRICT JSON ONLY:\n{{\"scenes\": [{{ \"chapter\": \"The Wild Twist\", \"role\": \"twist | proof | deeper_fact | payoff\", \"narration\": \"{per_sc_w} natural spoken words\", \"screen_label\": \"2-4 WORD HEADER\", \"fact_note\": \"3-6 word takeaway\", \"visual_mode\": \"cartoon_prop | online_photo\", \"visual_query\": \"optional 2-4 word clean photo query\", \"broll_query\": \"2-3 concrete Pexels stock video words\", \"broll_query_2\": \"2nd concrete Pexels stock video words\", \"stickman_pose\": \"...\", \"expression\": \"...\", \"secondary_character\": \"none\", \"prop\": \"...\", \"prop_text\": \"1-3 words\", \"camera\": \"...\", \"sfx\": \"...\", \"speech_bubble\": \"\" }}]}}"
             )
             try:
                 raw_c = _call_gemini_json(cont_prompt, prefer_full=True)
@@ -413,7 +442,7 @@ RETURN STRICT JSON ONLY:
             except Exception as exc:
                 print(f"[03_script] Continuation warn: {exc}", flush=True)
                 break
-    elif (not is_long) and (len(scenes) < spec["min_scenes"] or wc < spec["min_words"]):
+    elif (not is_extended) and (len(scenes) < spec["min_scenes"] or wc < spec["min_words"]):
         print(
             f"[03_script] Draft too short ({wc} words / {len(scenes)} scenes < {spec['min_words']}w / {spec['min_scenes']}s) -> expanding once...",
             flush=True,
@@ -462,7 +491,7 @@ RETURN STRICT JSON ONLY:
             f"Make the final scene a brand-new, complete, witty closing sentence ending cleanly with '.' or '!'."
         )
         try:
-            raw_fix = _call_gemini_json(fix_prompt, prefer_full=is_long)
+            raw_fix = _call_gemini_json(fix_prompt, prefer_full=is_extended)
             scenes_fix = _parse_scenes(raw_fix)
             wc_fix = sum(len(s["narration"].split()) for s in scenes_fix)
             if len(scenes_fix) >= spec["min_scenes"] - 1 and wc_fix >= max(spec["min_words"] - 80, wc - 120) and not _ending_repeat_reason(scenes_fix):
@@ -483,23 +512,24 @@ RETURN STRICT JSON ONLY:
     if len(scenes) < spec["min_scenes"] - 1:
         raise ValueError(f"Storyboard produced only {len(scenes)} valid scenes for {fmt} (need >= {spec['min_scenes'] - 1}).")
 
+    is_vertical_short = fmt in ("short", "short_long")
     raw_title = re.sub(r"#shorts\b", "", (raw.get("video_title") or item["title"]).strip(), flags=re.I).strip()
     if len(raw_title) > 68:
         raw_title = raw_title[:65].rsplit(" ", 1)[0].strip()
-    video_title = f"{raw_title} #Shorts" if fmt == "short" else raw_title
+    video_title = f"{raw_title} #Shorts" if is_vertical_short else raw_title
 
     ch = " ".join((raw.get("cover_headline") or "WAIT... IS THIS REAL?!").upper().split()[:7])
     hashtags = [h if h.startswith("#") else f"#{h}" for h in (raw.get("hashtags") or hashtags_default)[:6]]
-    if fmt == "short" and "#Shorts" not in hashtags:
+    if is_vertical_short and "#Shorts" not in hashtags:
         hashtags.insert(0, "#Shorts")
-    if fmt == "long":
+    if is_wide:
         hashtags = [h for h in hashtags if h.lower() != "#shorts"]
     if "#StickMindFacts" not in hashtags:
         hashtags.append("#StickMindFacts")
 
     tags = [str(t).strip().lower() for t in (raw.get("tags") or []) if str(t).strip()]
     base_tags = ["fun facts", "did you know", "stickman animation", "weird facts", "mind blowing facts", "stickmind facts"]
-    if fmt == "short":
+    if is_vertical_short:
         base_tags.extend(["animated shorts", "youtube shorts"])
     else:
         base_tags.extend(["explained", "mini documentary", "weird science"])
@@ -520,13 +550,13 @@ RETURN STRICT JSON ONLY:
     )
 
     stamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
-    tag_prefix = "long" if fmt == "long" else f"s{slot_cfg['slot']}"
+    tag_prefix = "long" if is_wide else f"s{slot_cfg['slot']}"
     job_id = f"{stamp}_{tag_prefix}_{slugify(raw_title, max_len=32)}"
     job_dir = JOBS_DIR / job_id
     job_dir.mkdir(parents=True, exist_ok=True)
 
-    # Slightly calmer narration speed (+8%) on 16:9 mini-explainers vs snappy (+12%) on Shorts
-    v_rate = "+8%" if fmt == "long" else voice["rate"]
+    # Calmer storytelling pace (+8%) on 16:9 Long, crisp (+10%) on 2m30s Extended Short, punchy (+12%) on quick Short
+    v_rate = "+8%" if is_wide else ("+10%" if fmt == "short_long" else voice["rate"])
     word_count = len(" ".join(s["narration"] for s in scenes).split())
 
     # Ready-to-copy Cross-Platform Caption (TikTok / Facebook Reels / Instagram Reels — zero #Shorts!)
@@ -619,7 +649,7 @@ RETURN STRICT JSON ONLY:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Script 03: Write Viral English Script & Stickman Storyboard (Short or <=2m Long)")
     parser.add_argument("--slot", type=int, default=1, choices=[1, 2, 3, 4, 5, 6])
-    parser.add_argument("--format", dest="fmt", choices=["short", "long"], default="short")
+    parser.add_argument("--format", dest="fmt", choices=["short", "short_long", "long"], default="short")
     args = parser.parse_args()
     print(json.dumps(run_storyboard(slot=args.slot, fmt=args.fmt), ensure_ascii=False, indent=2), flush=True)
 

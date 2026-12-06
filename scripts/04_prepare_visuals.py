@@ -349,7 +349,7 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
     pillar = script.get("pillar", "science")
     has_stock_api = bool(allow_online)
     flux_ok = bool(allow_online and is_flux_available())
-    max_flux_images = 4 if is_wide else 2
+    max_flux_images = 4 if is_wide else (3 if fmt == "short_long" else 2)
     flux_count = 0
 
     # 1) Fetch Hero Real-World Photo (Wikipedia/Wikimedia -> Cloudflare Flux 3D -> Pexels HD Photo) for 0:00 Cover & Thumbnail
@@ -375,8 +375,8 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
     hero_photo_path = hero_raw if (hero_meta and hero_raw.exists()) else None
 
     # 2) Cinema Motion v6.2: Prepare 1-2 Full-Screen Moving HD B-Roll Cuts + Cloudflare Flux 3D / Wikimedia Entity Photos!
-    max_online_photos = 10 if fmt == "compilation" else (9 if fmt == "long" else 5)
-    clip_sec = 7.5 if is_wide else 5.2
+    max_online_photos = 10 if fmt == "compilation" else (9 if fmt == "long" else (8 if fmt == "short_long" else 5))
+    clip_sec = 7.5 if is_wide else (6.8 if fmt == "short_long" else 5.2)
 
     history_ids = load_clip_history()
     used_clip_ids: set[str] = set(history_ids[-160:])
@@ -470,8 +470,8 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
                     photo_meta = pm
                     loc_photo += 1
 
-        # Cut B: Rapid 2.5-3.5s visual switch! Prefer Flux 3D / Entity Photo if available, else 2nd distinct HD Video MP4!
-        want_second_cut = (not is_wide) or (sid % 2 == 1)
+        # Cut B: Rapid 2.5-4.0s visual switch! Keep Pexels lean on 15-scene extended formats (odd scenes + entity photos).
+        want_second_cut = (fmt == "short") or (sid % 2 == 1)
         if full_photo_p:
             # Blend moving video + vivid 3D/Entity cut smoothly (keep real video first on odd scenes for immediate motion!)
             if cuts and sid % 2 == 1:
@@ -491,7 +491,7 @@ def run_prepare_visuals(job_dir: Path, allow_online: bool = True) -> dict[str, A
                 clip_sec=clip_sec,
                 pillar=pillar,
                 exclude_ids=ex_snap,
-                allow_pillar_fallback=not is_wide,
+                allow_pillar_fallback=(fmt == "short"),
             )
             if meta_b and mp4_b.exists():
                 with lock:
