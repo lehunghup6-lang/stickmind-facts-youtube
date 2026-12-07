@@ -866,5 +866,25 @@
       "post_id": "969221226269456",
       "url": "https://www.facebook.com/reel/1462237099459098"
     }
+  },
+  "20261207_160204_s2_why-your-saws-teeth-are-bent-sid": {
+    "updated_at": "2026-12-07T16:03:34Z",
+    "video_title": "Why Your Saw's Teeth Are Bent Sideways #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1339183141666914",
+      "post_id": "969435149581397",
+      "url": "https://www.facebook.com/reel/1339183141666914"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7716593294423377972"
+    }
   }
 }
