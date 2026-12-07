@@ -852,5 +852,19 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7716377829524506676"
     }
+  },
+  "20261207_120123_s1_your-next-computer-is-alive": {
+    "updated_at": "2026-12-07T12:02:56Z",
+    "video_title": "Your Next Computer Is Alive #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1462237099459098",
+      "post_id": "969221226269456",
+      "url": "https://www.facebook.com/reel/1462237099459098"
+    }
   }
 }

@@ -299,5 +299,28 @@
     "fb_post_id": "116752784845309_968099846381594",
     "fb_post_url": "https://www.facebook.com/116752784845309_968099846381594",
     "fb_posted_at": "2026-12-06T12:11:56Z"
+  },
+  {
+    "id": "poll_0015",
+    "created_at": "2026-12-07T12:02:57Z",
+    "pillar": "brain_body",
+    "source_title": "Your Next Computer Is Alive #Shorts",
+    "related_url": "https://youtube.com/shorts/VTbteAPMq_E",
+    "question": "If future computers use actual living human brain cells to process data, what unexpected limitation do scientists say they still face?",
+    "options": [
+      "They require coffee breaks",
+      "They can experience a hangover",
+      "They still need time to sleep",
+      "They get distracted by memes"
+    ],
+    "correct_index": 2,
+    "correct_option": "They still need time to sleep",
+    "answer_reveal_comment": "Just like us, biocomputers made from human brain tissue need downtime to rest and consolidate information. Crazy to think machines might soon need bedtime too!\n🎬 Watch the animated story: https://youtube.com/shorts/VTbteAPMq_E",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0015.png",
+    "fb_post_id": "116752784845309_969221396269439",
+    "fb_post_url": "https://www.facebook.com/116752784845309_969221396269439",
+    "fb_posted_at": "2026-12-07T12:03:02Z"
   }
 ]
