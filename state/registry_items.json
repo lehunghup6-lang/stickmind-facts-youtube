@@ -295,8 +295,8 @@
     "popularity": 780000,
     "viral_topic_score": 94,
     "topic_verdict": "viral_gold",
-    "status": "approved",
-    "updated_at": "2026-12-06T12:02:15Z"
+    "status": "uploaded",
+    "updated_at": "2026-12-08T12:03:54Z"
   },
   {
     "id": 503,
@@ -425,8 +425,8 @@
     "popularity": 975000,
     "viral_topic_score": 94,
     "topic_verdict": "viral_gold",
-    "status": "approved",
-    "updated_at": "2026-11-30T15:17:31Z"
+    "status": "rendered",
+    "updated_at": "2026-12-08T12:02:05Z"
   },
   {
     "id": 2,

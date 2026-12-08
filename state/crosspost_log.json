@@ -936,5 +936,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7716747755598956552"
     }
+  },
+  "20261208_120238_s1_your-brain-is-the-new-controller": {
+    "updated_at": "2026-12-08T12:04:08Z",
+    "video_title": "Your Brain Is the New Controller #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "4590017241211783",
+      "post_id": "970352882822957",
+      "url": "https://www.facebook.com/reel/4590017241211783"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7716902728438269953"
+    }
   }
 }

@@ -322,5 +322,28 @@
     "fb_post_id": "116752784845309_969221396269439",
     "fb_post_url": "https://www.facebook.com/116752784845309_969221396269439",
     "fb_posted_at": "2026-12-07T12:03:02Z"
+  },
+  {
+    "id": "poll_0016",
+    "created_at": "2026-12-08T12:05:17Z",
+    "pillar": "animals",
+    "source_title": "The Super Ice Stronger Than Concrete #Shorts",
+    "related_url": "https://youtube.com/shorts/zp0jK-psfDY",
+    "question": "Deep in the freezing Arctic, which animal has a specialized protein in its blood that acts as a natural biological antifreeze?",
+    "options": [
+      "Arctic Fox",
+      "Polar Bear",
+      "Antarctic Notothenioid Fish",
+      "Beluga Whale"
+    ],
+    "correct_index": 2,
+    "correct_option": "Antarctic Notothenioid Fish",
+    "answer_reveal_comment": "It's the Notothenioid fish! They produce antifreeze glycoproteins that prevent ice crystals from forming in their bodies, allowing them to survive in water that would turn other animals into solid ice.\n🎬 Watch the animated story: https://youtube.com/shorts/zp0jK-psfDY",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0016.png",
+    "fb_post_id": "116752784845309_970354076156171",
+    "fb_post_url": "https://www.facebook.com/116752784845309_970354076156171",
+    "fb_posted_at": "2026-12-08T12:05:21Z"
   }
 ]
