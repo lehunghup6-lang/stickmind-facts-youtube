@@ -989,5 +989,25 @@
       "post_id": "970790456112533",
       "url": "https://www.facebook.com/reel/4399240666875232"
     }
+  },
+  "20261208_230115_s4_the-library-where-you-walk-into": {
+    "updated_at": "2026-12-08T23:02:58Z",
+    "video_title": "The Library Where You Walk Into Canada Indoors #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1183863077415207",
+      "post_id": "970914866100092",
+      "url": "https://www.facebook.com/reel/1183863077415207"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7717072497527343110"
+    }
   }
 }
