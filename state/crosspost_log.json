@@ -916,5 +916,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7716701293821134855"
     }
+  },
+  "20261208_020139_s5_the-super-ice-stronger-than-conc": {
+    "updated_at": "2026-12-08T02:03:00Z",
+    "video_title": "The Super Ice Stronger Than Concrete #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1712934730176047",
+      "post_id": "969887882869457",
+      "url": "https://www.facebook.com/reel/1712934730176047"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7716747755598956552"
+    }
   }
 }
