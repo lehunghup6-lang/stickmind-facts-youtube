@@ -1068,5 +1068,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7717335433054603284"
     }
+  },
+  "20261209_200131_s3_the-genius-reason-medieval-castl": {
+    "updated_at": "2026-12-09T20:03:13Z",
+    "video_title": "The Genius Reason Medieval Castle Stairs Always Curved Clockwise #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1167104666106806",
+      "post_id": "971897712668474",
+      "url": "https://www.facebook.com/reel/1167104666106806"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7717397231326840884"
+    }
   }
 }
