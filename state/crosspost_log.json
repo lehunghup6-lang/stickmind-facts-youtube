@@ -1088,5 +1088,24 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7717397231326840884"
     }
+  },
+  "20261209_230145_s4_the-real-reason-this-arctic-moun": {
+    "updated_at": "2026-12-09T23:07:46Z",
+    "video_title": "The Real Reason This Arctic Mountain Is Humanity's Backup #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "video",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "29397926049899498",
+      "url": "https://www.facebook.com/116752784845309/videos/29397926049899498"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7717444614558550034"
+    }
   }
 }
