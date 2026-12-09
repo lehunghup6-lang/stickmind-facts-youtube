@@ -1048,5 +1048,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7717273806410942471"
     }
+  },
+  "20261209_160146_s2_why-microwave-doors-have-tiny-ho": {
+    "updated_at": "2026-12-09T16:03:16Z",
+    "video_title": "Why Microwave Doors Have Tiny Holes #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1398591332186608",
+      "post_id": "971716049353307",
+      "url": "https://www.facebook.com/reel/1398591332186608"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7717335433054603284"
+    }
   }
 }
