@@ -33,7 +33,7 @@ concurrency:
 
 jobs:
   produce-stickman-video:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 45
 
     steps:
@@ -54,8 +54,15 @@ jobs:
 
       - name: Install FFmpeg
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            for i in 1 2 3; do
+              sudo apt-get update -qq && sudo apt-get install -y -qq --fix-missing ffmpeg fonts-dejavu-core && break
+              sleep 5
+            done
+          else
+            echo "FFmpeg pre-installed: $(ffmpeg -version | head -n 1)"
+          fi
+          ffmpeg -version | head -n 1
 
       - name: Install Python dependencies
         run: pip install -r requirements.txt
