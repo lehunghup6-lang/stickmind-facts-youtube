@@ -1151,5 +1151,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7717708672235554837"
     }
+  },
+  "20261210_200245_s3_these-weird-new-materials-can-ac": {
+    "updated_at": "2026-12-10T20:06:00Z",
+    "video_title": "These Weird New Materials Can Actually Walk #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1474544844190786",
+      "post_id": "973005952557650",
+      "url": "https://www.facebook.com/reel/1474544844190786"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7717769037249267713"
+    }
   }
 }
