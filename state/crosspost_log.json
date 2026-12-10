@@ -1121,5 +1121,25 @@
       "post_id": "972118259313086",
       "url": "https://www.facebook.com/reel/2934226730304002"
     }
+  },
+  "20261210_121000_s1_why-yawns-are-contagiously-infec": {
+    "updated_at": "2026-12-10T12:11:52Z",
+    "video_title": "Why Yawns Are Contagiously Infectious Across Species #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1337610478496096",
+      "post_id": "972571535934425",
+      "url": "https://www.facebook.com/reel/1337610478496096"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7717646688118327314"
+    }
   }
 }

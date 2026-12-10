@@ -368,5 +368,28 @@
     "fb_post_id": "116752784845309_971487116042867",
     "fb_post_url": "https://www.facebook.com/116752784845309_971487116042867",
     "fb_posted_at": "2026-12-09T12:04:13Z"
+  },
+  {
+    "id": "poll_0018",
+    "created_at": "2026-12-10T12:11:53Z",
+    "pillar": "brain_body",
+    "source_title": "Why Yawns Are Contagiously Infectious Across Species #Shorts",
+    "related_url": "https://youtube.com/shorts/6CSTywTrfd4",
+    "question": "Science mystery: Why are yawns surprisingly contagious not just between humans, but even across entirely different animal species?",
+    "options": [
+      "It triggers a shared temperature-cooling reflex",
+      "It is a primal display of pack dominance",
+      "It signals an involuntary empathy and brain mirroring",
+      "It balances oxygen levels in nearby predators"
+    ],
+    "correct_index": 2,
+    "correct_option": "It signals an involuntary empathy and brain mirroring",
+    "answer_reveal_comment": "Yawns are deeply linked to empathy and mirror neurons! Even dogs can catch a human yawn because their brains mimic our social bonds. Did you yawn reading this? 👀\n🎬 Watch the animated story: https://youtube.com/shorts/6CSTywTrfd4",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0018.png",
+    "fb_post_id": "116752784845309_972571712601074",
+    "fb_post_url": "https://www.facebook.com/116752784845309_972571712601074",
+    "fb_posted_at": "2026-12-10T12:11:58Z"
   }
 ]
