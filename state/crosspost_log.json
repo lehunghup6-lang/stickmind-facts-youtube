@@ -1171,5 +1171,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7717769037249267713"
     }
+  },
+  "20261210_230142_s4_the-giant-salt-cathedral-hidden": {
+    "updated_at": "2026-12-10T23:03:11Z",
+    "video_title": "The Giant Salt Cathedral Hidden Underground #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1485385583809094",
+      "post_id": "973117752546470",
+      "url": "https://www.facebook.com/reel/1485385583809094"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7717814755587524609"
+    }
   }
 }
