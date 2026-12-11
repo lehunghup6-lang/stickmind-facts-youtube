@@ -1244,5 +1244,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7718077625543100436"
     }
+  },
+  "20261211_200152_s3_cleopatra-lived-closer-to-the-ip": {
+    "updated_at": "2026-12-11T20:03:24Z",
+    "video_title": "Cleopatra Lived Closer to the iPhone Than the Pyramids #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1945584366425024",
+      "post_id": "974034595788119",
+      "url": "https://www.facebook.com/reel/1945584366425024"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7718139401410398260"
+    }
   }
 }
