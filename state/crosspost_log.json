@@ -1224,5 +1224,25 @@
       "video_id": "2804234180029904",
       "url": "https://www.facebook.com/116752784845309/videos/2804234180029904"
     }
+  },
+  "20261211_160155_s2_the-genius-reason-golf-balls-are": {
+    "updated_at": "2026-12-11T16:03:27Z",
+    "video_title": "The Genius Reason Golf Balls Aren't Smooth #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1212418204580357",
+      "post_id": "973837529141159",
+      "url": "https://www.facebook.com/reel/1212418204580357"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7718077625543100436"
+    }
   }
 }
