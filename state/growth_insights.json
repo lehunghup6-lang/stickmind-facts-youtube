@@ -1,118 +1,118 @@
 {
-  "updated_at": "2026-12-10T12:09:55Z",
+  "updated_at": "2026-12-11T12:01:40Z",
   "channel_snapshot": {
     "channel_id": "UC1lLqs297A1j1wnriP8rF9Q",
-    "synced_at": "2026-12-10T12:09:55Z",
+    "synced_at": "2026-12-11T12:01:39Z",
     "title": "StickMind Facts",
-    "subscribers": 71,
-    "total_views": 36723,
-    "video_count": 69
+    "subscribers": 74,
+    "total_views": 38965,
+    "video_count": 75
   },
-  "videos_tracked": 70,
-  "videos_synced_live": 70,
+  "videos_tracked": 76,
+  "videos_synced_live": 76,
   "optimizer_mode": "exploit_70_explore_30",
   "top_hooks": [
     {
       "id": "weird_everyday_object",
-      "videos": 7,
-      "total_views": 6118,
-      "avg_views": 874.0,
+      "videos": 8,
+      "total_views": 6280,
+      "avg_views": 785.0,
       "total_likes": 65,
       "total_comments": 0,
-      "avg_qc": 96.9,
-      "composite_score": 1154.57
-    },
-    {
-      "id": "what_if_disaster",
-      "videos": 10,
-      "total_views": 7808,
-      "avg_views": 780.8,
-      "total_likes": 84,
-      "total_comments": 0,
-      "avg_qc": 98.2,
-      "composite_score": 1039.9
+      "avg_qc": 96.6,
+      "composite_score": 1036.44
     },
     {
       "id": "secret_blueprint",
+      "videos": 12,
+      "total_views": 8524,
+      "avg_views": 710.3,
+      "total_likes": 105,
+      "total_comments": 3,
+      "avg_qc": 99.1,
+      "composite_score": 993.62
+    },
+    {
+      "id": "what_if_disaster",
       "videos": 11,
-      "total_views": 7953,
-      "avg_views": 723.0,
-      "total_likes": 99,
-      "total_comments": 2,
-      "avg_qc": 99.0,
-      "composite_score": 1008.41
+      "total_views": 7990,
+      "avg_views": 726.4,
+      "total_likes": 89,
+      "total_comments": 0,
+      "avg_qc": 98.1,
+      "composite_score": 977.68
     },
     {
       "id": "shocking_number",
       "videos": 9,
-      "total_views": 6171,
-      "avg_views": 685.7,
+      "total_views": 6173,
+      "avg_views": 685.9,
       "total_likes": 70,
       "total_comments": 5,
       "avg_qc": 99.3,
-      "composite_score": 963.11
-    },
-    {
-      "id": "time_capsule_moment",
-      "videos": 5,
-      "total_views": 2239,
-      "avg_views": 447.8,
-      "total_likes": 13,
-      "total_comments": 2,
-      "avg_qc": 96.8,
-      "composite_score": 585.2
+      "composite_score": 963.33
     },
     {
       "id": "you_were_lied_to",
       "videos": 8,
-      "total_views": 3137,
-      "avg_views": 392.1,
+      "total_views": 3135,
+      "avg_views": 391.9,
       "total_likes": 37,
       "total_comments": 2,
       "avg_qc": 98.8,
-      "composite_score": 572.12
+      "composite_score": 571.88
+    },
+    {
+      "id": "brain_test_interactive",
+      "videos": 4,
+      "total_views": 1597,
+      "avg_views": 399.2,
+      "total_likes": 11,
+      "total_comments": 0,
+      "avg_qc": 99.2,
+      "composite_score": 517.62
     }
   ],
   "top_voices": [
     {
       "id": "en-US-GuyNeural",
-      "videos": 18,
-      "total_views": 11154,
-      "avg_views": 619.7,
-      "total_likes": 113,
+      "videos": 20,
+      "total_views": 11431,
+      "avg_views": 571.5,
+      "total_likes": 120,
       "total_comments": 3,
-      "avg_qc": 98.8,
-      "composite_score": 836.0
+      "avg_qc": 98.6,
+      "composite_score": 779.85
     },
     {
       "id": "en-US-AndrewNeural",
-      "videos": 21,
-      "total_views": 12093,
-      "avg_views": 575.9,
-      "total_likes": 129,
+      "videos": 23,
+      "total_views": 13029,
+      "avg_views": 566.5,
+      "total_likes": 135,
       "total_comments": 3,
-      "avg_qc": 98.8,
-      "composite_score": 787.38
-    },
-    {
-      "id": "en-US-BrianNeural",
-      "videos": 9,
-      "total_views": 5013,
-      "avg_views": 557.0,
-      "total_likes": 45,
-      "total_comments": 7,
-      "avg_qc": 96.7,
-      "composite_score": 777.0
+      "avg_qc": 98.5,
+      "composite_score": 770.3
     },
     {
       "id": "en-GB-RyanNeural",
       "videos": 15,
-      "total_views": 7827,
-      "avg_views": 521.8,
+      "total_views": 7837,
+      "avg_views": 522.5,
       "total_likes": 93,
       "total_comments": 0,
       "avg_qc": 98.3,
-      "composite_score": 725.93
+      "composite_score": 726.6
+    },
+    {
+      "id": "en-US-BrianNeural",
+      "videos": 11,
+      "total_views": 5586,
+      "avg_views": 507.8,
+      "total_likes": 51,
+      "total_comments": 8,
+      "avg_qc": 97.3,
+      "composite_score": 716.0
     },
     {
       "id": "en-US-ChristopherNeural",
@@ -128,75 +128,75 @@
   "top_pillars": [
     {
       "id": "animals",
-      "videos": 11,
-      "total_views": 8097,
-      "avg_views": 736.1,
-      "total_likes": 91,
-      "total_comments": 3,
-      "avg_qc": 98.3,
-      "composite_score": 1008.41
-    },
-    {
-      "id": "brain_body",
-      "videos": 13,
-      "total_views": 8094,
-      "avg_views": 622.6,
-      "total_likes": 94,
-      "total_comments": 8,
-      "avg_qc": 98.0,
-      "composite_score": 889.31
+      "videos": 12,
+      "total_views": 8670,
+      "avg_views": 722.5,
+      "total_likes": 97,
+      "total_comments": 4,
+      "avg_qc": 98.4,
+      "composite_score": 993.79
     },
     {
       "id": "history",
-      "videos": 14,
-      "total_views": 8458,
-      "avg_views": 604.1,
-      "total_likes": 91,
+      "videos": 15,
+      "total_views": 9244,
+      "avg_views": 616.3,
+      "total_likes": 97,
       "total_comments": 2,
-      "avg_qc": 98.5,
-      "composite_score": 824.46
+      "avg_qc": 98.4,
+      "composite_score": 835.13
+    },
+    {
+      "id": "brain_body",
+      "videos": 15,
+      "total_views": 8260,
+      "avg_views": 550.7,
+      "total_likes": 94,
+      "total_comments": 8,
+      "avg_qc": 97.9,
+      "composite_score": 788.3
     },
     {
       "id": "science",
-      "videos": 15,
-      "total_views": 8573,
-      "avg_views": 571.5,
-      "total_likes": 72,
+      "videos": 16,
+      "total_views": 8749,
+      "avg_views": 546.8,
+      "total_likes": 77,
       "total_comments": 0,
-      "avg_qc": 98.0,
-      "composite_score": 740.53
+      "avg_qc": 97.9,
+      "composite_score": 716.09
     },
     {
       "id": "mysteries",
-      "videos": 17,
-      "total_views": 5570,
-      "avg_views": 327.6,
-      "total_likes": 59,
+      "videos": 18,
+      "total_views": 5665,
+      "avg_views": 314.7,
+      "total_likes": 61,
       "total_comments": 0,
-      "avg_qc": 98.7,
-      "composite_score": 463.76
+      "avg_qc": 98.6,
+      "composite_score": 448.75
     }
   ],
   "format_breakdown": [
     {
       "id": "short",
-      "videos": 52,
-      "total_views": 37576,
-      "avg_views": 722.6,
-      "total_likes": 391,
-      "total_comments": 11,
-      "avg_qc": 98.0,
-      "composite_score": 972.27
+      "videos": 56,
+      "total_views": 39257,
+      "avg_views": 701.0,
+      "total_likes": 406,
+      "total_comments": 12,
+      "avg_qc": 97.9,
+      "composite_score": 944.08
     },
     {
       "id": "short_long",
-      "videos": 6,
-      "total_views": 1191,
-      "avg_views": 198.5,
-      "total_likes": 16,
+      "videos": 7,
+      "total_views": 1305,
+      "avg_views": 186.4,
+      "total_likes": 20,
       "total_comments": 2,
-      "avg_qc": 100.0,
-      "composite_score": 335.17
+      "avg_qc": 99.6,
+      "composite_score": 324.79
     },
     {
       "id": "compilation",
@@ -210,13 +210,13 @@
     },
     {
       "id": "long",
-      "videos": 10,
-      "total_views": 15,
+      "videos": 11,
+      "total_views": 16,
       "avg_views": 1.5,
       "total_likes": 0,
       "total_comments": 0,
-      "avg_qc": 98.8,
-      "composite_score": 50.9
+      "avg_qc": 98.9,
+      "composite_score": 50.91
     }
   ],
   "top_videos": [
@@ -299,7 +299,7 @@
       "hook_id": "shocking_number",
       "voice_id": "en-US-GuyNeural",
       "title": "Crows Teach Their Kids To Hate You Forever #Shorts",
-      "views": 1211,
+      "views": 1212,
       "likes": 16,
       "comments": 0,
       "viral_qc_score": 100
@@ -333,6 +333,20 @@
       "viral_qc_score": 93
     },
     {
+      "job_id": "20261210_020110_s5_this-river-fish-was-alive-during",
+      "youtube_video_id": "js07yBA9FjQ",
+      "youtube_url": "https://youtube.com/shorts/js07yBA9FjQ",
+      "format": "short",
+      "pillar": "animals",
+      "hook_id": "secret_blueprint",
+      "voice_id": "en-US-BrianNeural",
+      "title": "This River Fish Was Alive During the Civil War #Shorts",
+      "views": 1048,
+      "likes": 16,
+      "comments": 2,
+      "viral_qc_score": 97
+    },
+    {
       "job_id": "20261202_120113_s1_why-you-literally-cannot-tickle",
       "youtube_video_id": "ihbgAhwjQ14",
       "youtube_url": "https://youtube.com/shorts/ihbgAhwjQ14",
@@ -345,20 +359,6 @@
       "likes": 5,
       "comments": 2,
       "viral_qc_score": 95
-    },
-    {
-      "job_id": "20261210_020110_s5_this-river-fish-was-alive-during",
-      "youtube_video_id": "js07yBA9FjQ",
-      "youtube_url": "https://youtube.com/shorts/js07yBA9FjQ",
-      "format": "short",
-      "pillar": "animals",
-      "hook_id": "secret_blueprint",
-      "voice_id": "en-US-BrianNeural",
-      "title": "This River Fish Was Alive During the Civil War #Shorts",
-      "views": 1010,
-      "likes": 15,
-      "comments": 1,
-      "viral_qc_score": 97
     }
   ]
 }

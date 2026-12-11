@@ -391,5 +391,28 @@
     "fb_post_id": "116752784845309_972571712601074",
     "fb_post_url": "https://www.facebook.com/116752784845309_972571712601074",
     "fb_posted_at": "2026-12-10T12:11:58Z"
+  },
+  {
+    "id": "poll_0019",
+    "created_at": "2026-12-11T12:09:11Z",
+    "pillar": "animals",
+    "source_title": "How Octopuses Hack Their Own DNA on Purpose #Shorts",
+    "related_url": "https://youtube.com/shorts/Ke0Y3_OGr54",
+    "question": "Wild animal fact: How do octopuses rapidly adapt to freezing ocean temperatures without waiting thousands of years for evolution?",
+    "options": [
+      "They physically migrate to deep warm vents",
+      "They actively rewrite their own RNA",
+      "They shed their outer skin layers instantly",
+      "They absorb heat through specialized tentacles"
+    ],
+    "correct_index": 1,
+    "correct_option": "They actively rewrite their own RNA",
+    "answer_reveal_comment": "Octopuses can actually hack their own genetic code on the fly! Instead of waiting for traditional evolution, they recode their RNA to survive freezing waters.\n🎬 Watch the animated story: https://youtube.com/shorts/Ke0Y3_OGr54",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0019.png",
+    "fb_post_id": "116752784845309_973633672494878",
+    "fb_post_url": "https://www.facebook.com/116752784845309_973633672494878",
+    "fb_posted_at": "2026-12-11T12:09:15Z"
   }
 ]
