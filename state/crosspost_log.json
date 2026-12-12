@@ -1362,5 +1362,19 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7718511987499878407"
     }
+  },
+  "20261212_230107_s4_the-desert-where-700-pound-rocks": {
+    "updated_at": "2026-12-12T23:02:18Z",
+    "video_title": "The Desert Where 700-Pound Rocks Move Alone #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1520659353251656",
+      "post_id": "975209979003914",
+      "url": "https://www.facebook.com/reel/1520659353251656"
+    }
   }
 }
