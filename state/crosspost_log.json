@@ -1343,5 +1343,24 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7718448718063781940"
     }
+  },
+  "20261212_200124_s3_the-real-reason-ancient-humans-p": {
+    "updated_at": "2026-12-12T20:09:57Z",
+    "video_title": "The Real Reason Ancient Humans Pulled Their Own Teeth #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "video",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1741637870670741",
+      "url": "https://www.facebook.com/116752784845309/videos/1741637870670741"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7718511987499878407"
+    }
   }
 }
