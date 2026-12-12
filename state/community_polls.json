@@ -414,5 +414,28 @@
     "fb_post_id": "116752784845309_973633672494878",
     "fb_post_url": "https://www.facebook.com/116752784845309_973633672494878",
     "fb_posted_at": "2026-12-11T12:09:15Z"
+  },
+  {
+    "id": "poll_0020",
+    "created_at": "2026-12-12T12:03:56Z",
+    "pillar": "brain_body",
+    "source_title": "Your Sweat Can Replace Your Sleep #Shorts",
+    "related_url": "https://youtube.com/shorts/ofHcIjxAm2A",
+    "question": "Wild body fact: What hidden superpower does intense sweat actually share with getting a full night of deep sleep?",
+    "options": [
+      "It triggers muscle protein synthesis",
+      "It flushes out brain metabolic waste",
+      "It resets your REM sleep cycle clocks",
+      "It completely stops cellular aging"
+    ],
+    "correct_index": 1,
+    "correct_option": "It flushes out brain metabolic waste",
+    "answer_reveal_comment": "Just like a full night of deep rest, intense sweating triggers your brain's glymphatic system to flush out daily metabolic waste! Check out the linked Short to see how it works.\n🎬 Watch the animated story: https://youtube.com/shorts/ofHcIjxAm2A",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0020.png",
+    "fb_post_id": "116752784845309_974695759055336",
+    "fb_post_url": "https://www.facebook.com/116752784845309_974695759055336",
+    "fb_posted_at": "2026-12-12T12:04:00Z"
   }
 ]
