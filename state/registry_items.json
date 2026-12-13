@@ -208,6 +208,19 @@
     "updated_at": "2026-12-04T16:03:21Z"
   },
   {
+    "id": 313,
+    "slug": "video-rn-hai-u-cng-lc-nut-chng-hai-con-chut",
+    "source": "khoahocfull_sheet",
+    "pillar": "animals",
+    "title": "Video: Rắn hai đầu cùng lúc nuốt chửng hai con chuột",
+    "lang": "vi",
+    "popularity": 267915,
+    "viral_topic_score": 96,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
+  },
+  {
     "id": 644,
     "slug": "what-if-you-lived-on-a-planet-that-never-sto",
     "source": "weekly_outlier_radar_v2",
@@ -219,6 +232,19 @@
     "topic_verdict": "viral_gold",
     "status": "approved",
     "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
+    "id": 606,
+    "slug": "your-brain-has-a-hidden-filter-that-helps-de",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Your brain has a hidden filter that helps decide which memories to keep",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 95,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
   },
   {
     "id": 538,
@@ -349,6 +375,32 @@
     "topic_verdict": "viral_gold",
     "status": "approved",
     "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
+    "id": 598,
+    "slug": "this-simple-weekly-habit-is-linked-to-up-to",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "This simple weekly habit is linked to up to 67% lower dementia risk",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 94,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
+  },
+  {
+    "id": 594,
+    "slug": "creatine-may-help-build-muscle-and-strength",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Creatine may help build muscle and strength even without exercise",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 94,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
   },
   {
     "id": 568,
@@ -494,6 +546,32 @@
     "updated_at": "2026-11-30T20:02:22Z"
   },
   {
+    "id": 314,
+    "slug": "cy-c-cc-bo-k-mo-khoang-tt-rn-c-ny-om-m-mt",
+    "source": "khoahocfull_sheet",
+    "pillar": "animals",
+    "title": "Cậy có cóc \"bảo kê\", mèo khoang tát rắn độc nảy đom đóm mắt",
+    "lang": "vi",
+    "popularity": 264457,
+    "viral_topic_score": 94,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
+  },
+  {
+    "id": 44,
+    "slug": "b-n-v-loi-chim-bo-hiu-ci-cht",
+    "source": "khoahocfull_sheet",
+    "pillar": "mysteries",
+    "title": "Bí Ẩn Về Loài Chim Báo Hiệu Cái Chết",
+    "lang": "vi",
+    "popularity": 291034,
+    "viral_topic_score": 94,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
+  },
+  {
     "id": 29,
     "slug": "why-you-instantly-forget-why-you-walked-into",
     "source": "evergreen_en",
@@ -531,6 +609,19 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-11-29T04:18:22Z"
+  },
+  {
+    "id": 601,
+    "slug": "scientists-link-popular-childhood-foods-to-a",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 93,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
   },
   {
     "id": 593,
@@ -713,6 +804,19 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-12-02T16:08:15Z"
+  },
+  {
+    "id": 45,
+    "slug": "ma-dc-trong-m-c-n-hong-khin-ngi-maya-bin-mt",
+    "source": "khoahocfull_sheet",
+    "pillar": "mysteries",
+    "title": "\"Ma dược\" trong mộ cổ Nữ Hoàng Đỏ khiến người Maya biến mất?",
+    "lang": "vi",
+    "popularity": 286551,
+    "viral_topic_score": 93,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
   },
   {
     "id": 41,
@@ -975,6 +1079,19 @@
     "updated_at": "2026-12-13T12:02:56Z"
   },
   {
+    "id": 595,
+    "slug": "cannabis-may-be-ruining-your-sleep-without-y",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Cannabis may be ruining your sleep without you even realizing it",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 91,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
+  },
+  {
     "id": 589,
     "slug": "fossilized-vomit-reveals-the-secret-lives-of",
     "source": "sciencedaily_strange",
@@ -986,6 +1103,19 @@
     "topic_verdict": "viral_gold",
     "status": "approved",
     "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
+    "id": 587,
+    "slug": "marble-racing-has-become-a-competitive-pheno",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Marble racing has become a competitive phenomenon since 2020, with organized leagues, official teams, and a massive global fanbase?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 91,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
   },
   {
     "id": 571,
@@ -1404,6 +1534,32 @@
     "updated_at": "2026-12-13T12:03:07Z"
   },
   {
+    "id": 604,
+    "slug": "people-with-dementia-who-carry-extra-weight",
+    "source": "sciencedaily_mind",
+    "pillar": "animals",
+    "title": "People with dementia who carry extra weight may live longer",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 89,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
+  },
+  {
+    "id": 603,
+    "slug": "tiny-magnets-implanted-in-muscles-could-make",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Tiny magnets implanted in muscles could make prosthetic hands feel real",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 89,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
+  },
+  {
     "id": 526,
     "slug": "low-vitamin-d-levels-may-be-costing-you-slee",
     "source": "sciencedaily_mind",
@@ -1571,6 +1727,19 @@
     "topic_verdict": "viral_gold",
     "status": "approved",
     "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
+    "id": 597,
+    "slug": "our-obsession-with-perfect-sleep-may-be-what",
+    "source": "sciencedaily_mind",
+    "pillar": "mysteries",
+    "title": "Our obsession with perfect sleep may be what’s keeping us awake",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 88,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
   },
   {
     "id": 561,
@@ -2327,6 +2496,19 @@
     "updated_at": "2026-11-29T03:40:02Z"
   },
   {
+    "id": 656,
+    "slug": "nasas-roman-telescope-could-find-100000-new",
+    "source": "livescience",
+    "pillar": "brain_body",
+    "title": "NASA's Roman telescope could find 100,000 new planets in this star-studded image",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 82,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
+  },
+  {
     "id": 642,
     "slug": "why-plesiosaurs-swam-to-shallow-waters-to-vo",
     "source": "weekly_outlier_radar_v2",
@@ -2455,6 +2637,19 @@
     "topic_verdict": "approve",
     "status": "approved",
     "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
+    "id": 596,
+    "slug": "ai-beats-humans-at-creative-writing-but-has",
+    "source": "sciencedaily_mind",
+    "pillar": "history",
+    "title": "AI beats humans at creative writing but has one surprising weakness",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 80,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
   },
   {
     "id": 576,
@@ -2600,6 +2795,19 @@
     "updated_at": "2026-12-13T12:03:07Z"
   },
   {
+    "id": 599,
+    "slug": "a-seemingly-obvious-way-to-reverse-cognitive",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "A seemingly obvious way to reverse cognitive decline just failed a major test",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 78,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
+  },
+  {
     "id": 554,
     "slug": "htel-cornavins-giant-pendulum-clock-in-genev",
     "source": "atlas_obscura",
@@ -2743,6 +2951,19 @@
     "updated_at": "2026-11-29T09:02:10Z"
   },
   {
+    "id": 585,
+    "slug": "florida-a-nontraditional-hockey-market-has-t",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Florida , a nontraditional hockey market , has the third highest number of registered adult hockey players in the US?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 76,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
+  },
+  {
     "id": 384,
     "slug": "ai-critics-attacked-an-art-show-falsely-clai",
     "source": "wikipedia_dyk",
@@ -2871,6 +3092,19 @@
     "topic_verdict": "approve",
     "status": "approved",
     "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
+    "id": 602,
+    "slug": "the-secret-to-better-brain-stimulation-may-b",
+    "source": "sciencedaily_mind",
+    "pillar": "mysteries",
+    "title": "The secret to better brain stimulation may be all in the timing",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 73,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T21:05:14Z"
   },
   {
     "id": 553,
@@ -3055,6 +3289,19 @@
     "updated_at": "2026-12-13T12:03:07Z"
   },
   {
+    "id": 588,
+    "slug": "a-monument-to-a-poet-was-installed-on-a-repu",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "A monument to a poet was installed on a repurposed industrial chimney?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 69,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T21:05:14Z"
+  },
+  {
     "id": 520,
     "slug": "ancient-skulls-challenge-decades-of-thinking",
     "source": "sciencedaily_strange",
@@ -3079,6 +3326,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-12-02T08:11:42Z"
+  },
+  {
+    "id": 655,
+    "slug": "how-albert-einstein-lost-the-biggest-fight-o",
+    "source": "livescience",
+    "pillar": "history",
+    "title": "How Albert Einstein lost the biggest fight of his career to Neils Bohr — over the nature of reality",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 67,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T21:05:14Z"
   },
   {
     "id": 551,
@@ -3131,6 +3391,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 654,
+    "slug": "time-itself-may-have-a-tiny-flaw-that-no-clo",
+    "source": "sciencedaily_strange",
+    "pillar": "animals",
+    "title": "Time itself may have a tiny flaw that no clock can escape",
+    "lang": "en",
+    "popularity": 780000,
+    "viral_topic_score": 66,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T21:05:14Z"
   },
   {
     "id": 590,
@@ -3339,6 +3612,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
+    "id": 586,
+    "slug": "nol-eadie-s-performance-as-the-queen-of-the",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Noël Eadie 's performance as the Queen of the Night at the Royal Opera House was recorded for the first radio broadcast of an opera transmitted from Europe to America?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 59,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T21:05:14Z"
   },
   {
     "id": 446,
@@ -3679,6 +3965,19 @@
     "updated_at": "2026-11-29T15:17:46Z"
   },
   {
+    "id": 584,
+    "slug": "a-2010-rally-against-dinosaur-judges-in-taip",
+    "source": "wikipedia_dyk",
+    "pillar": "animals",
+    "title": "A 2010 rally against \"dinosaur judges\" in Taipei helped bring about Taiwan's Judges Act ?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 41,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T21:05:14Z"
+  },
+  {
     "id": 534,
     "slug": "how-many-black-holes-are-in-the-milky-way",
     "source": "livescience",
@@ -3794,6 +4093,32 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 605,
+    "slug": "ai-reveals-a-hidden-weakness-in-the-deadlies",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T21:05:14Z"
+  },
+  {
+    "id": 600,
+    "slug": "a-simple-pill-could-dramatically-improve-rec",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "A simple pill could dramatically improve recovery after a stroke",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T21:05:14Z"
   },
   {
     "id": 580,
@@ -4002,240 +4327,6 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
-  },
-  {
-    "id": 606,
-    "slug": "your-brain-has-a-hidden-filter-that-helps-de",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Your brain has a hidden filter that helps decide which memories to keep",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:14Z"
-  },
-  {
-    "id": 605,
-    "slug": "ai-reveals-a-hidden-weakness-in-the-deadlies",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:14Z"
-  },
-  {
-    "id": 604,
-    "slug": "people-with-dementia-who-carry-extra-weight",
-    "source": "sciencedaily_mind",
-    "pillar": "animals",
-    "title": "People with dementia who carry extra weight may live longer",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:13Z"
-  },
-  {
-    "id": 603,
-    "slug": "tiny-magnets-implanted-in-muscles-could-make",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Tiny magnets implanted in muscles could make prosthetic hands feel real",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:13Z"
-  },
-  {
-    "id": 602,
-    "slug": "the-secret-to-better-brain-stimulation-may-b",
-    "source": "sciencedaily_mind",
-    "pillar": "mysteries",
-    "title": "The secret to better brain stimulation may be all in the timing",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:13Z"
-  },
-  {
-    "id": 601,
-    "slug": "scientists-link-popular-childhood-foods-to-a",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:13Z"
-  },
-  {
-    "id": 600,
-    "slug": "a-simple-pill-could-dramatically-improve-rec",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "A simple pill could dramatically improve recovery after a stroke",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:13Z"
-  },
-  {
-    "id": 599,
-    "slug": "a-seemingly-obvious-way-to-reverse-cognitive",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "A seemingly obvious way to reverse cognitive decline just failed a major test",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:13Z"
-  },
-  {
-    "id": 598,
-    "slug": "this-simple-weekly-habit-is-linked-to-up-to",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "This simple weekly habit is linked to up to 67% lower dementia risk",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:13Z"
-  },
-  {
-    "id": 597,
-    "slug": "our-obsession-with-perfect-sleep-may-be-what",
-    "source": "sciencedaily_mind",
-    "pillar": "mysteries",
-    "title": "Our obsession with perfect sleep may be what’s keeping us awake",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:13Z"
-  },
-  {
-    "id": 596,
-    "slug": "ai-beats-humans-at-creative-writing-but-has",
-    "source": "sciencedaily_mind",
-    "pillar": "history",
-    "title": "AI beats humans at creative writing but has one surprising weakness",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:13Z"
-  },
-  {
-    "id": 595,
-    "slug": "cannabis-may-be-ruining-your-sleep-without-y",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Cannabis may be ruining your sleep without you even realizing it",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:13Z"
-  },
-  {
-    "id": 594,
-    "slug": "creatine-may-help-build-muscle-and-strength",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Creatine may help build muscle and strength even without exercise",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:12Z"
-  },
-  {
-    "id": 588,
-    "slug": "a-monument-to-a-poet-was-installed-on-a-repu",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "A monument to a poet was installed on a repurposed industrial chimney?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:12Z"
-  },
-  {
-    "id": 587,
-    "slug": "marble-racing-has-become-a-competitive-pheno",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "Marble racing has become a competitive phenomenon since 2020, with organized leagues, official teams, and a massive global fanbase?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:12Z"
-  },
-  {
-    "id": 586,
-    "slug": "nol-eadie-s-performance-as-the-queen-of-the",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "Noël Eadie 's performance as the Queen of the Night at the Royal Opera House was recorded for the first radio broadcast of an opera transmitted from Europe to America?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:11Z"
-  },
-  {
-    "id": 585,
-    "slug": "florida-a-nontraditional-hockey-market-has-t",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "Florida , a nontraditional hockey market , has the third highest number of registered adult hockey players in the US?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:11Z"
-  },
-  {
-    "id": 584,
-    "slug": "a-2010-rally-against-dinosaur-judges-in-taip",
-    "source": "wikipedia_dyk",
-    "pillar": "animals",
-    "title": "A 2010 rally against \"dinosaur judges\" in Taipei helped bring about Taiwan's Judges Act ?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-13T12:01:11Z"
   },
   {
     "id": 378,
@@ -5068,32 +5159,6 @@
     "topic_verdict": "pending",
     "status": "new",
     "updated_at": "2026-11-29T03:38:18Z"
-  },
-  {
-    "id": 314,
-    "slug": "cy-c-cc-bo-k-mo-khoang-tt-rn-c-ny-om-m-mt",
-    "source": "khoahocfull_sheet",
-    "pillar": "animals",
-    "title": "Cậy có cóc \"bảo kê\", mèo khoang tát rắn độc nảy đom đóm mắt",
-    "lang": "vi",
-    "popularity": 264457,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:38:17Z"
-  },
-  {
-    "id": 313,
-    "slug": "video-rn-hai-u-cng-lc-nut-chng-hai-con-chut",
-    "source": "khoahocfull_sheet",
-    "pillar": "animals",
-    "title": "Video: Rắn hai đầu cùng lúc nuốt chửng hai con chuột",
-    "lang": "vi",
-    "popularity": 267915,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:38:17Z"
   },
   {
     "id": 310,
@@ -8461,31 +8526,5 @@
     "topic_verdict": "pending",
     "status": "new",
     "updated_at": "2026-11-29T03:37:26Z"
-  },
-  {
-    "id": 45,
-    "slug": "ma-dc-trong-m-c-n-hong-khin-ngi-maya-bin-mt",
-    "source": "khoahocfull_sheet",
-    "pillar": "mysteries",
-    "title": "\"Ma dược\" trong mộ cổ Nữ Hoàng Đỏ khiến người Maya biến mất?",
-    "lang": "vi",
-    "popularity": 286551,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:37:26Z"
-  },
-  {
-    "id": 44,
-    "slug": "b-n-v-loi-chim-bo-hiu-ci-cht",
-    "source": "khoahocfull_sheet",
-    "pillar": "mysteries",
-    "title": "Bí Ẩn Về Loài Chim Báo Hiệu Cái Chết",
-    "lang": "vi",
-    "popularity": 291034,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:37:25Z"
   }
 ]

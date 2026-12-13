@@ -210,6 +210,27 @@
     }
   },
   {
+    "id": 313,
+    "pillar": "animals",
+    "title": "Video: Rắn hai đầu cùng lúc nuốt chửng hai con chuột",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 96,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 96,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 20,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 20,
+        "safety": 15
+      },
+      "english_angle": "Watch what happens when a two-headed snake eats two mice at once.",
+      "reason": "Absurd wild nature rule with elite visual slapstick and high comment triggers."
+    }
+  },
+  {
     "id": 456,
     "pillar": "science",
     "title": "Why Every Pen Cap Has a Tiny Hole at the Top",
@@ -525,6 +546,27 @@
     }
   },
   {
+    "id": 606,
+    "pillar": "brain_body",
+    "title": "Your brain has a hidden filter that helps decide which memories to keep",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 95,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 95,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 19,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Your brain has a hidden filter that deletes your memories.",
+      "reason": "Direct YOU/body mechanism with fantastic visual stickman brain-filter animation potential."
+    }
+  },
+  {
     "id": 644,
     "pillar": "mysteries",
     "title": "What If You Lived on a Planet That Never Stopped Raining?",
@@ -606,6 +648,48 @@
       },
       "english_angle": "Walking through doorways literally wipes your short-term memory clean.",
       "reason": "High daily relatability paired with visual brain 'file deletion' concept."
+    }
+  },
+  {
+    "id": 44,
+    "pillar": "mysteries",
+    "title": "Bí Ẩn Về Loài Chim Báo Hiệu Cái Chết",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 94,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 94,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 19,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "The spooky bird that ancient legends say predicts death.",
+      "reason": "High-mystery animal behavior hook with proven high-view viral framework."
+    }
+  },
+  {
+    "id": 314,
+    "pillar": "animals",
+    "title": "Cậy có cóc \"bảo kê\", mèo khoang tát rắn độc nảy đom đóm mắt",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 94,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 94,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 20,
+        "safety": 15
+      },
+      "english_angle": "When a cat brings a toad bodyguard to slap a venomous snake.",
+      "reason": "Wild animal comedy dynamic that guarantees high shares and laughs."
     }
   },
   {
@@ -840,6 +924,48 @@
     }
   },
   {
+    "id": 594,
+    "pillar": "brain_body",
+    "title": "Creatine may help build muscle and strength even without exercise",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 94,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 94,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 20,
+        "safety": 15
+      },
+      "english_angle": "Can you build muscle without even working out?",
+      "reason": "Direct body paradox with massive share and try-it-yourself comment potential."
+    }
+  },
+  {
+    "id": 598,
+    "pillar": "brain_body",
+    "title": "This simple weekly habit is linked to up to 67% lower dementia risk",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 94,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 94,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "This one simple weekly habit cuts dementia risk by 67%.",
+      "reason": "High-impact health statistic with broad Tier-1 appeal and strong shareability."
+    }
+  },
+  {
     "id": 650,
     "pillar": "mysteries",
     "title": "What Happens If You Get Trapped in a Blizzard for 44 Hours?",
@@ -942,6 +1068,27 @@
       },
       "english_angle": "Why are there two real graves embedded inside a busy runway?",
       "reason": "Fascinating airport mystery with visual potential for stickman plane landing."
+    }
+  },
+  {
+    "id": 45,
+    "pillar": "mysteries",
+    "title": "\"Ma dược\" trong mộ cổ Nữ Hoàng Đỏ khiến người Maya biến mất?",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 18,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Was a mysterious magic drug the real reason the Maya vanished?",
+      "reason": "Absurd historical mystery with high curiosity gap and easy stickman reenactment."
     }
   },
   {
@@ -1236,6 +1383,27 @@
       },
       "english_angle": "T-Rex didn't bite like a dagger—it used teeth like a steak knife!",
       "reason": "Classic dinosaur biomechanics myth-buster with brilliant stickman prop potential."
+    }
+  },
+  {
+    "id": 601,
+    "pillar": "brain_body",
+    "title": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 20,
+        "safety": 15
+      },
+      "english_angle": "How kid snacks are secretly causing anxiety and aggression.",
+      "reason": "High parental concern and food impact make this an instant comment and share trigger."
     }
   },
   {
@@ -1806,6 +1974,27 @@
     }
   },
   {
+    "id": 587,
+    "pillar": "history",
+    "title": "Marble racing has become a competitive phenomenon since 2020, with organized leagues, official teams, and a massive global fanbase?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 91,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 91,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 20,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why millions of adults are obsessed with competitive marble racing.",
+      "reason": "Incredible visual potential and high comment trigger for nostalgic competitive fans."
+    }
+  },
+  {
     "id": 589,
     "pillar": "mysteries",
     "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
@@ -1824,6 +2013,27 @@
       },
       "english_angle": "Why Jurassic sea monsters swam to shore just to throw up.",
       "reason": "Combines prehistoric monsters with gross-out science curiosity perfectly."
+    }
+  },
+  {
+    "id": 595,
+    "pillar": "brain_body",
+    "title": "Cannabis may be ruining your sleep without you even realizing it",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 91,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 91,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 17,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Why your favorite habit is secretly ruining your sleep.",
+      "reason": "Relatable body/lifestyle hook that drives massive comments and shares."
     }
   },
   {
@@ -2499,6 +2709,48 @@
     }
   },
   {
+    "id": 603,
+    "pillar": "brain_body",
+    "title": "Tiny magnets implanted in muscles could make prosthetic hands feel real",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 89,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 89,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 20,
+        "visualizability": 19,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "How tiny magnets can make prosthetic hands feel totally real.",
+      "reason": "Futuristic cyborg-body tech that stickman animation can easily make fascinating."
+    }
+  },
+  {
+    "id": 604,
+    "pillar": "animals",
+    "title": "People with dementia who carry extra weight may live longer",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 89,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 89,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 16,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Why carrying extra weight might actually help you live longer.",
+      "reason": "Counter-intuitive health paradox that triggers intense comment debates."
+    }
+  },
+  {
     "id": 617,
     "pillar": "science",
     "title": "NASA may have just discovered an unknown structure at the edge of the solar system",
@@ -2832,6 +3084,27 @@
       },
       "english_angle": "Why did Victorians send greeting cards featuring violent killer frogs?",
       "reason": "Absurd micro-history hook creates an instant WTF reaction with highly humorous stickman animation potential."
+    }
+  },
+  {
+    "id": 597,
+    "pillar": "mysteries",
+    "title": "Our obsession with perfect sleep may be what’s keeping us awake",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 88,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 88,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 20,
+        "visualizability": 17,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why trying too hard to sleep is keeping you awake.",
+      "reason": "Classic relatable sleep paradox that triggers instant self-reflection and comments."
     }
   },
   {
@@ -3864,6 +4137,27 @@
     }
   },
   {
+    "id": 656,
+    "pillar": "brain_body",
+    "title": "NASA's Roman telescope could find 100,000 new planets in this star-studded image",
+    "source": "livescience",
+    "viral_topic_score": 82,
+    "verdict": "approve",
+    "details": {
+      "total_score": 82,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 16,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "NASA is about to find 100,000 new planets!",
+      "reason": "Strong space exploration appeal with clear cosmic stickman scaling visuals."
+    }
+  },
+  {
     "id": 397,
     "pillar": "mysteries",
     "title": "A mysterious gap hints at black holes born from stars that never exploded",
@@ -4029,6 +4323,27 @@
       },
       "english_angle": "What the word 'O'Clock' actually stood for in Old English.",
       "reason": "Clean linguistic trivia with solid educational appeal, though lower immediate shock value."
+    }
+  },
+  {
+    "id": 596,
+    "pillar": "history",
+    "title": "AI beats humans at creative writing but has one surprising weakness",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 80,
+    "verdict": "approve",
+    "details": {
+      "total_score": 80,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 17,
+        "visualizability": 15,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "AI beats humans at writing, but has one hilarious weakness.",
+      "reason": "Tech-curiosity angle with strong visual stickman AI vs human comedy."
     }
   },
   {
@@ -4326,6 +4641,27 @@
     }
   },
   {
+    "id": 599,
+    "pillar": "brain_body",
+    "title": "A seemingly obvious way to reverse cognitive decline just failed a major test",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 78,
+    "verdict": "approve",
+    "details": {
+      "total_score": 78,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 14,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "The obvious medical fix that surprisingly just failed.",
+      "reason": "Medical twist on blood flow creates mild curiosity but lower engagement."
+    }
+  },
+  {
     "id": 619,
     "pillar": "history",
     "title": "Rare traces of Charlemagne's ninth-century invasions of Bohemia discovered in Czech Republic",
@@ -4470,6 +4806,27 @@
       },
       "english_angle": "AI haters protested an art gallery only to get embarrassed.",
       "reason": "Modern internet drama topic that triggers strong opinions in comment section."
+    }
+  },
+  {
+    "id": 585,
+    "pillar": "history",
+    "title": "Florida , a nontraditional hockey market , has the third highest number of registered adult hockey players in the US?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 76,
+    "verdict": "approve",
+    "details": {
+      "total_score": 76,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 16,
+        "visualizability": 15,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 14,
+        "safety": 15
+      },
+      "english_angle": "Why Florida has way more hockey players than you think.",
+      "reason": "Fun geographic paradox that works well with funny stickman sports props."
     }
   },
   {
@@ -4659,6 +5016,27 @@
       },
       "english_angle": "The hidden cave temple tucked quietly inside a Vietnamese mountain.",
       "reason": "Visually neat location story, but structurally weak for a high-retention fact short."
+    }
+  },
+  {
+    "id": 602,
+    "pillar": "mysteries",
+    "title": "The secret to better brain stimulation may be all in the timing",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 73,
+    "verdict": "approve",
+    "details": {
+      "total_score": 73,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 16,
+        "visualizability": 14,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 13,
+        "safety": 15
+      },
+      "english_angle": "The secret to brain stimulation is all about timing.",
+      "reason": "A bit too academic for viral short-form pacing."
     }
   },
   {
@@ -4893,6 +5271,27 @@
     }
   },
   {
+    "id": 588,
+    "pillar": "history",
+    "title": "A monument to a poet was installed on a repurposed industrial chimney?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 69,
+    "verdict": "reject",
+    "details": {
+      "total_score": 69,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 14,
+        "global_tier1_appeal": 13,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "Why this poet's monument was hidden inside an industrial chimney.",
+      "reason": "Quirky architecture fact that fits short-form oddities nicely."
+    }
+  },
+  {
     "id": 618,
     "pillar": "brain_body",
     "title": "Special DNA test could help find cause of epilepsy in many babies with the disorder, study finds",
@@ -5061,6 +5460,27 @@
     }
   },
   {
+    "id": 655,
+    "pillar": "history",
+    "title": "How Albert Einstein lost the biggest fight of his career to Neils Bohr — over the nature of reality",
+    "source": "livescience",
+    "viral_topic_score": 67,
+    "verdict": "reject",
+    "details": {
+      "total_score": 67,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 14,
+        "visualizability": 12,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 11,
+        "safety": 15
+      },
+      "english_angle": "How Einstein lost the biggest scientific fight of his life.",
+      "reason": "More suited to long-form history deep dives than quick short viral shocks."
+    }
+  },
+  {
     "id": 383,
     "pillar": "animals",
     "title": "On-anong Piyanatavajirabaddha , a royal concubine of King Vajiralongkorn of Thailand, also holds the military rank of lieutenant general?",
@@ -5121,6 +5541,27 @@
       },
       "english_angle": "Scientists just found a forgotten body part hidden inside human ovaries.",
       "reason": "Strong body paradox potential, but slightly limited by medical/fertility context."
+    }
+  },
+  {
+    "id": 654,
+    "pillar": "animals",
+    "title": "Time itself may have a tiny flaw that no clock can escape",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 66,
+    "verdict": "reject",
+    "details": {
+      "total_score": 66,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 10,
+        "global_tier1_appeal": 14,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "Why time itself might actually be broken!",
+      "reason": "Too abstract and quantum-heavy for quick stickman visualization."
     }
   },
   {
@@ -5394,6 +5835,27 @@
       },
       "english_angle": "The dragon that spits water on the streets of Switzerland.",
       "reason": "Mildly interesting but lacks the 'shock' or 'mystery' needed to trigger shares."
+    }
+  },
+  {
+    "id": 586,
+    "pillar": "history",
+    "title": "Noël Eadie 's performance as the Queen of the Night at the Royal Opera House was recorded for the first radio broadcast of an opera transmitted from Europe to America?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 59,
+    "verdict": "reject",
+    "details": {
+      "total_score": 59,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 12,
+        "visualizability": 10,
+        "global_tier1_appeal": 12,
+        "comment_share_trigger": 10,
+        "safety": 15
+      },
+      "english_angle": "The historic opera broadcast that crossed the Atlantic.",
+      "reason": "Historical broadcast trivia lacks strong mass-market viral punch."
     }
   },
   {
@@ -5943,6 +6405,27 @@
     }
   },
   {
+    "id": 584,
+    "pillar": "animals",
+    "title": "A 2010 rally against \"dinosaur judges\" in Taipei helped bring about Taiwan's Judges Act ?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 41,
+    "verdict": "reject",
+    "details": {
+      "total_score": 41,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 8,
+        "visualizability": 8,
+        "global_tier1_appeal": 5,
+        "comment_share_trigger": 5,
+        "safety": 15
+      },
+      "english_angle": "Why people protested against dinosaur judges.",
+      "reason": "Too localized to Taiwan and politically obscure for Tier-1 general audiences."
+    }
+  },
+  {
     "id": 382,
     "pillar": "history",
     "title": "Agriculture rapidly expanded into Europe during the 7th millennium BC ?",
@@ -6465,6 +6948,48 @@
       },
       "english_angle": "Scientists invented a molecular glue for cells.",
       "reason": "Fertility and biological interventions violate safety guidelines for broad advertiser-safe health content."
+    }
+  },
+  {
+    "id": 600,
+    "pillar": "brain_body",
+    "title": "A simple pill could dramatically improve recovery after a stroke",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 16,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 15,
+        "safety": 0
+      },
+      "english_angle": "The simple pill that completely changes stroke recovery.",
+      "reason": "Medical treatment claim violates strict advertiser safety guidelines."
+    }
+  },
+  {
+    "id": 605,
+    "pillar": "brain_body",
+    "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 19,
+        "visualizability": 15,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 15,
+        "safety": 0
+      },
+      "english_angle": "How AI just cracked the code on brain cancer.",
+      "reason": "Cancer treatment content violates health and safety monetization policies."
     }
   }
 ]
