@@ -1415,5 +1415,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7718760011882629141"
     }
+  },
+  "20261213_160121_s2_why-you-can-never-loop-a-swing": {
+    "updated_at": "2026-12-13T16:04:12Z",
+    "video_title": "Why You Can NEVER Loop a Swing #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1495652925859116",
+      "post_id": "975997085591870",
+      "url": "https://www.facebook.com/reel/1495652925859116"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7718820039603882002"
+    }
   }
 }
