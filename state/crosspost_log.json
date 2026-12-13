@@ -1468,5 +1468,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7718881452531828757"
     }
+  },
+  "20261213_230138_s4_the-deadliest-bird-sound-in-the": {
+    "updated_at": "2026-12-13T23:03:00Z",
+    "video_title": "The Deadliest Bird Sound in the Village #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1697381941969353",
+      "post_id": "976292512228994",
+      "url": "https://www.facebook.com/reel/1697381941969353"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7718927929216059412"
+    }
   }
 }
