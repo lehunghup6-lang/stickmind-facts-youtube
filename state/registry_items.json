@@ -1,5 +1,31 @@
 [
   {
+    "id": 652,
+    "slug": "why-you-cant-physically-swing-all-the-way-ar",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "science",
+    "title": "Why You Can’t Physically Swing All the Way Around a Swingset",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 99,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
+    "id": 622,
+    "slug": "physicists-tied-a-laser-beam-into-a-glowing",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "Physicists tied a laser beam into a glowing knot and spiral in world-first experiment",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 98,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
     "id": 462,
     "slug": "why-you-literally-cannot-tickle-yourself",
     "source": "studio_research_seed",
@@ -39,6 +65,32 @@
     "updated_at": "2026-11-29T04:36:47Z"
   },
   {
+    "id": 608,
+    "slug": "what-would-it-take-to-swing-all-the-way-arou",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "What would it take to swing all the way around a swing set?",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 97,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
+    "id": 592,
+    "slug": "man-starts-seeing-his-cats-eyes-on-human-fac",
+    "source": "sciencedaily_strange",
+    "pillar": "brain_body",
+    "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+    "lang": "en",
+    "popularity": 780000,
+    "viral_topic_score": 97,
+    "topic_verdict": "viral_gold",
+    "status": "uploaded",
+    "updated_at": "2026-12-13T12:11:23Z"
+  },
+  {
     "id": 572,
     "slug": "why-saw-teeth-are-specifically-bent-in-alter",
     "source": "weekly_outlier_radar_v2",
@@ -76,6 +128,19 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-12-04T02:02:37Z"
+  },
+  {
+    "id": 638,
+    "slug": "what-happens-if-you-never-stop-drinking-wate",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "brain_body",
+    "title": "What Happens If You Never Stop Drinking Water for 24 Hours?",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 96,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
   },
   {
     "id": 519,
@@ -141,6 +206,19 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-12-04T16:03:21Z"
+  },
+  {
+    "id": 644,
+    "slug": "what-if-you-lived-on-a-planet-that-never-sto",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "mysteries",
+    "title": "What If You Lived on a Planet That Never Stopped Raining?",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 95,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
   },
   {
     "id": 538,
@@ -258,6 +336,19 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-11-29T04:58:56Z"
+  },
+  {
+    "id": 650,
+    "slug": "what-happens-if-you-get-trapped-in-a-blizzar",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "mysteries",
+    "title": "What Happens If You Get Trapped in a Blizzard for 44 Hours?",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 94,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
   },
   {
     "id": 568,
@@ -440,6 +531,32 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-11-29T04:18:22Z"
+  },
+  {
+    "id": 593,
+    "slug": "meat-eating-dinosaurs-may-have-eaten-very-di",
+    "source": "sciencedaily_strange",
+    "pillar": "animals",
+    "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
+    "lang": "en",
+    "popularity": 780000,
+    "viral_topic_score": 93,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
+    "id": 591,
+    "slug": "astronomers-discover-the-first-known-disappe",
+    "source": "sciencedaily_strange",
+    "pillar": "mysteries",
+    "title": "Astronomers discover the first known “disappearing planet”",
+    "lang": "en",
+    "popularity": 780000,
+    "viral_topic_score": 93,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:03:07Z"
   },
   {
     "id": 574,
@@ -650,6 +767,32 @@
     "updated_at": "2026-11-30T23:02:42Z"
   },
   {
+    "id": 623,
+    "slug": "worlds-oldest-known-wild-bird-wisdom-the-alb",
+    "source": "livescience",
+    "pillar": "animals",
+    "title": "World's oldest known wild bird, Wisdom the albatross, returns to breeding grounds for 70th year in a row with a new beau in tow",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 92,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
+    "id": 583,
+    "slug": "the-gallo-roman-town-of-montaigu-la-brisette",
+    "source": "wikipedia_dyk",
+    "pillar": "brain_body",
+    "title": "The Gallo-Roman town of Montaigu-la-Brisette had a well less than 100 metres (330 ft) from a stream, possibly because its inhabitants doubted the running water was safe to drink?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 92,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
     "id": 579,
     "slug": "just-20-minutes-of-exercise-may-match-a-key",
     "source": "sciencedaily_mind",
@@ -791,6 +934,58 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-11-29T09:12:22Z"
+  },
+  {
+    "id": 651,
+    "slug": "the-real-reason-why-some-people-see-animals",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "mysteries",
+    "title": "The Real Reason Why Some People See Animals on Human Faces",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 91,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
+    "id": 649,
+    "slug": "why-baby-squid-brains-grow-using-organs-outs",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "animals",
+    "title": "Why Baby Squid Brains Grow Using Organs Outside the Head",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 91,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
+    "id": 639,
+    "slug": "why-your-brain-deletes-memories-you-think-ar",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "brain_body",
+    "title": "Why Your Brain Deletes Memories You Think Are Important",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 91,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
+    "id": 589,
+    "slug": "fossilized-vomit-reveals-the-secret-lives-of",
+    "source": "sciencedaily_strange",
+    "pillar": "mysteries",
+    "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+    "lang": "en",
+    "popularity": 780000,
+    "viral_topic_score": 91,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:03:07Z"
   },
   {
     "id": 571,
@@ -973,6 +1168,32 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-12-04T23:03:33Z"
+  },
+  {
+    "id": 646,
+    "slug": "how-dinosaurs-used-their-teeth-like-speciali",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "science",
+    "title": "How Dinosaurs Used Their Teeth Like Specialized Steak Knives",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 90,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
+    "id": 621,
+    "slug": "the-colorado-river-is-vanishing-can-experts",
+    "source": "livescience",
+    "pillar": "mysteries",
+    "title": "The Colorado River is vanishing. Can experts save the West's water?",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 90,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:03:07Z"
   },
   {
     "id": 567,
@@ -1170,6 +1391,19 @@
     "updated_at": "2026-12-07T23:02:21Z"
   },
   {
+    "id": 617,
+    "slug": "nasa-may-have-just-discovered-an-unknown-str",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "NASA may have just discovered an unknown structure at the edge of the solar system",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 89,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
     "id": 526,
     "slug": "low-vitamin-d-levels-may-be-costing-you-slee",
     "source": "sciencedaily_mind",
@@ -1324,6 +1558,19 @@
     "topic_verdict": "viral_gold",
     "status": "approved",
     "updated_at": "2026-11-29T03:40:01Z"
+  },
+  {
+    "id": 609,
+    "slug": "bionic-eyes-inspired-by-carp-could-help-robo",
+    "source": "livescience",
+    "pillar": "brain_body",
+    "title": "Bionic eyes inspired by carp could help robots see with 4 times the pixel density of an iPhone 18 Pro",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 88,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:03:07Z"
   },
   {
     "id": 561,
@@ -1690,6 +1937,32 @@
     "updated_at": "2026-11-29T04:18:23Z"
   },
   {
+    "id": 614,
+    "slug": "chinas-oldest-complete-iron-armor-discovered",
+    "source": "livescience",
+    "pillar": "history",
+    "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 85,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
+    "id": 613,
+    "slug": "largest-ever-search-for-alien-life-ends-on-h",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "Largest-ever search for alien life ends on hopeful note: 'There's no reason to stop.'",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 85,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
     "id": 570,
     "slug": "why-some-animals-appear-unusually-calm-while",
     "source": "weekly_outlier_radar_v2",
@@ -1846,6 +2119,32 @@
     "updated_at": "2026-11-29T04:56:22Z"
   },
   {
+    "id": 648,
+    "slug": "the-real-reason-why-twin-cyclones-spin-in-op",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "history",
+    "title": "The Real Reason Why Twin Cyclones Spin in Opposite Directions",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 84,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
+    "id": 641,
+    "slug": "why-kodak-is-bringing-back-microfilm-in-the",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "history",
+    "title": "Why Kodak is Bringing Back Microfilm in the Age of AI",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 84,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
     "id": 468,
     "slug": "the-tiny-island-that-switches-countries-ever",
     "source": "studio_research_seed",
@@ -1937,6 +2236,19 @@
     "updated_at": "2026-11-29T04:56:22Z"
   },
   {
+    "id": 645,
+    "slug": "why-scientists-discovered-a-disappearing-sco",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "mysteries",
+    "title": "Why Scientists Discovered a 'Disappearing' Scorching Planet",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 83,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
     "id": 575,
     "slug": "why-appalachia-hides-more-undiscovered-histo",
     "source": "weekly_outlier_radar_v2",
@@ -2015,6 +2327,19 @@
     "updated_at": "2026-11-29T03:40:02Z"
   },
   {
+    "id": 642,
+    "slug": "why-plesiosaurs-swam-to-shallow-waters-to-vo",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "animals",
+    "title": "Why Plesiosaurs Swam to Shallow Waters to Vomit",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 82,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
     "id": 536,
     "slug": "a-rift-system-in-southern-africa-was-frozen",
     "source": "livescience",
@@ -2067,6 +2392,32 @@
     "updated_at": "2026-11-29T04:56:22Z"
   },
   {
+    "id": 647,
+    "slug": "why-your-body-needs-creatine-even-when-you-d",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "brain_body",
+    "title": "Why Your Body Needs Creatine Even When You Don't Exercise",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 81,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
+    "id": 582,
+    "slug": "the-guardian-described-taylor-swifts-clevela",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "The Guardian described Taylor Swift's \" Cleveland! \" as a \"cut-and-shut of two of her worst songs ever\"?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 81,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
     "id": 529,
     "slug": "a-tiny-electronic-device-that-learns-like-th",
     "source": "sciencedaily_mind",
@@ -2091,6 +2442,19 @@
     "topic_verdict": "approve",
     "status": "approved",
     "updated_at": "2026-11-29T09:02:10Z"
+  },
+  {
+    "id": 611,
+    "slug": "what-happened-to-nefertiti",
+    "source": "livescience",
+    "pillar": "history",
+    "title": "What happened to Nefertiti?",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 80,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:03:07Z"
   },
   {
     "id": 576,
@@ -2145,6 +2509,19 @@
     "updated_at": "2026-12-02T08:11:42Z"
   },
   {
+    "id": 637,
+    "slug": "the-real-reason-why-scientists-engineered-to",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "science",
+    "title": "The Real Reason Why Scientists Engineered Tobacco to Grow Drugs",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 79,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
     "id": 573,
     "slug": "why-the-human-body-features-three-or-four-co",
     "source": "weekly_outlier_radar_v2",
@@ -2195,6 +2572,32 @@
     "topic_verdict": "approve",
     "status": "approved",
     "updated_at": "2026-12-06T12:01:42Z"
+  },
+  {
+    "id": 653,
+    "slug": "why-your-ovaries-hold-secrets-to-your-biolog",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "brain_body",
+    "title": "Why Your Ovaries Hold Secrets to Your Biological Aging",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 78,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
+    "id": 619,
+    "slug": "rare-traces-of-charlemagnes-ninth-century-in",
+    "source": "livescience",
+    "pillar": "history",
+    "title": "Rare traces of Charlemagne's ninth-century invasions of Bohemia discovered in Czech Republic",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 78,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:03:07Z"
   },
   {
     "id": 554,
@@ -2301,6 +2704,19 @@
     "updated_at": "2026-11-29T09:02:10Z"
   },
   {
+    "id": 607,
+    "slug": "geminid-meteor-shower-peaks-under-moonless-s",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "Geminid meteor shower peaks under moonless skies: How to spot up to 120 shooting stars per hour",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 77,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
     "id": 556,
     "slug": "yates-mill-in-raleigh-north-carolina",
     "source": "atlas_obscura",
@@ -2351,6 +2767,19 @@
     "topic_verdict": "approve",
     "status": "uploaded",
     "updated_at": "2026-12-02T18:08:22Z"
+  },
+  {
+    "id": 581,
+    "slug": "chen-le-han-helped-to-crack-down-on-her-coun",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Chen Le-han helped to crack down on her country's largest amphetamine lab?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 75,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:03:07Z"
   },
   {
     "id": 544,
@@ -2418,6 +2847,32 @@
     "updated_at": "2026-11-29T15:17:46Z"
   },
   {
+    "id": 643,
+    "slug": "the-real-reason-why-some-fish-live-over-130",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "animals",
+    "title": "The Real Reason Why Some Fish Live Over 130 Years",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 73,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
+    "id": 640,
+    "slug": "the-real-reason-why-ancient-tunnels-exist-un",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "history",
+    "title": "The Real Reason Why Ancient Tunnels Exist Under Hagia Sophia",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 73,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
     "id": 553,
     "slug": "son-long-pagoda-in-quy-nhn-vietnam",
     "source": "atlas_obscura",
@@ -2455,6 +2910,19 @@
     "topic_verdict": "approve",
     "status": "approved",
     "updated_at": "2026-12-06T15:25:43Z"
+  },
+  {
+    "id": 636,
+    "slug": "why-nasas-new-telescope-captures-2-million-s",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "science",
+    "title": "Why NASA’s New Telescope Captures 2 Million Stars at Once",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 72,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-13T12:02:56Z"
   },
   {
     "id": 566,
@@ -2496,6 +2964,19 @@
     "updated_at": "2026-12-06T12:02:15Z"
   },
   {
+    "id": 616,
+    "slug": "for-the-ancient-egyptians-their-name-was-so",
+    "source": "livescience",
+    "pillar": "animals",
+    "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 71,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
     "id": 414,
     "slug": "scientists-discover-a-surprising-link-betwee",
     "source": "sciencedaily_mind",
@@ -2507,6 +2988,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-12-02T08:11:41Z"
+  },
+  {
+    "id": 620,
+    "slug": "novembers-2-c-of-global-warming-is-a-stark-p",
+    "source": "livescience",
+    "pillar": "history",
+    "title": "November's 2 C of global warming is a 'stark preview of where our climate is heading'",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 70,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:03:07Z"
   },
   {
     "id": 518,
@@ -2533,6 +3027,32 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 628,
+    "slug": "kurukuru-wanko-in-tokyo-japan",
+    "source": "atlas_obscura",
+    "pillar": "animals",
+    "title": "Kurukuru Wanko in Tokyo, Japan",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 69,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
+    "id": 618,
+    "slug": "special-dna-test-could-help-find-cause-of-ep",
+    "source": "livescience",
+    "pillar": "brain_body",
+    "title": "Special DNA test could help find cause of epilepsy in many babies with the disorder, study finds",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 69,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:03:07Z"
   },
   {
     "id": 520,
@@ -2613,6 +3133,19 @@
     "updated_at": "2026-11-29T15:17:46Z"
   },
   {
+    "id": 590,
+    "slug": "a-forgotten-part-of-the-female-body-may-hold",
+    "source": "sciencedaily_strange",
+    "pillar": "animals",
+    "title": "A forgotten part of the female body may hold clues to infertility and cancer",
+    "lang": "en",
+    "popularity": 780000,
+    "viral_topic_score": 66,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
     "id": 549,
     "slug": "is-post-quantum-cryptography-still-unhackabl",
     "source": "livescience",
@@ -2637,6 +3170,32 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 612,
+    "slug": "inflammation-linked-to-mitochondria-may-expl",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "Inflammation linked to mitochondria may explain lupus and Crohn's disease, early study hints",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 65,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
+    "id": 610,
+    "slug": "winter-solstice-2026-when-does-winter-begin",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "Winter solstice 2026: When does winter begin in the Northern Hemisphere?",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 65,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:03:07Z"
   },
   {
     "id": 562,
@@ -2691,6 +3250,32 @@
     "updated_at": "2026-11-29T15:17:46Z"
   },
   {
+    "id": 634,
+    "slug": "stone-knoll-henge-in-chapel-hill-north-carol",
+    "source": "atlas_obscura",
+    "pillar": "mysteries",
+    "title": "Stone Knoll Henge in Chapel Hill, North Carolina",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 62,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
+    "id": 632,
+    "slug": "the-black-madonna-of-marija-bistrica-in-mari",
+    "source": "atlas_obscura",
+    "pillar": "animals",
+    "title": "The Black Madonna of Marija Bistrica in Marija Bistrica, Croatia",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 62,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
     "id": 537,
     "slug": "hes-almost-remedying-a-past-evil-archaeologi",
     "source": "livescience",
@@ -2704,6 +3289,19 @@
     "updated_at": "2026-12-06T12:02:15Z"
   },
   {
+    "id": 635,
+    "slug": "twin-champa-towers-thp-i-in-quy-nhon-vietnam",
+    "source": "atlas_obscura",
+    "pillar": "animals",
+    "title": "Twin Champa Towers (Tháp Đôi) in Quy Nhon, Vietnam",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 61,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
     "id": 506,
     "slug": "the-ryukyuan-government-directed-its-citizen",
     "source": "wikipedia_dyk",
@@ -2715,6 +3313,32 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-12-06T15:25:43Z"
+  },
+  {
+    "id": 630,
+    "slug": "stoney-hill-school-in-fredonia-wisconsin",
+    "source": "atlas_obscura",
+    "pillar": "animals",
+    "title": "Stoney Hill School in Fredonia, Wisconsin",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 59,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
+    "id": 615,
+    "slug": "a-new-study-shows-how-male-hormones-protect",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "A new study shows how male hormones protect the prostate — and it may help improve cancer therapy",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 59,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:03:07Z"
   },
   {
     "id": 446,
@@ -2754,6 +3378,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 631,
+    "slug": "light-circus-nevada-neon-museum-in-reno-neva",
+    "source": "atlas_obscura",
+    "pillar": "brain_body",
+    "title": "Light Circus Nevada Neon Museum in Reno, Nevada",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 55,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:03:07Z"
   },
   {
     "id": 559,
@@ -2834,6 +3471,19 @@
     "updated_at": "2026-11-29T15:17:46Z"
   },
   {
+    "id": 633,
+    "slug": "tay-son-heaven-and-earth-esplanade-in-binh-p",
+    "source": "atlas_obscura",
+    "pillar": "history",
+    "title": "Tay Son Heaven and Earth Esplanade in Binh Phu, Vietnam",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 53,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:03:07Z"
+  },
+  {
     "id": 405,
     "slug": "this-dietary-supplement-may-have-an-unexpect",
     "source": "sciencedaily_mind",
@@ -2858,6 +3508,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T04:35:57Z"
+  },
+  {
+    "id": 626,
+    "slug": "tikaboo-valley-in-nevada",
+    "source": "atlas_obscura",
+    "pillar": "brain_body",
+    "title": "Tikaboo Valley in Nevada",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 51,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:02:56Z"
   },
   {
     "id": 442,
@@ -2899,6 +3562,19 @@
     "updated_at": "2026-11-29T04:56:22Z"
   },
   {
+    "id": 627,
+    "slug": "museu-da-fbrica-da-baleia-do-boqueiro-in-san",
+    "source": "atlas_obscura",
+    "pillar": "mysteries",
+    "title": "Museu da Fábrica da Baleia do Boqueirão in Santa Cruz das Flores, Portugal",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 49,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
     "id": 445,
     "slug": "historic-park-theatre-in-estes-park-colorado",
     "source": "atlas_obscura",
@@ -2925,6 +3601,19 @@
     "updated_at": "2026-11-29T04:56:22Z"
   },
   {
+    "id": 629,
+    "slug": "hong-kong-railway-museum-in-hong-kong",
+    "source": "atlas_obscura",
+    "pillar": "animals",
+    "title": "Hong Kong Railway Museum in Hong Kong",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 45,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:02:56Z"
+  },
+  {
     "id": 560,
     "slug": "written-by-the-wild-how-alberta-inspired-som",
     "source": "atlas_obscura",
@@ -2936,6 +3625,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-12-06T12:02:15Z"
+  },
+  {
+    "id": 625,
+    "slug": "chu-dang-ya-volcano-in-bien-ho-vietnam",
+    "source": "atlas_obscura",
+    "pillar": "animals",
+    "title": "Chu Dang Ya Volcano in Bien Ho, Vietnam",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 44,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:02:56Z"
   },
   {
     "id": 439,
@@ -3001,6 +3703,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 624,
+    "slug": "puppy-farm-nng-tri-cn-in-lang-biang-lt-vietn",
+    "source": "atlas_obscura",
+    "pillar": "animals",
+    "title": "Puppy Farm (Nông Trại Cún) in Lang Biang - Đà Lạt, Vietnam",
+    "lang": "en",
+    "popularity": 790000,
+    "viral_topic_score": 39,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-13T12:02:56Z"
   },
   {
     "id": 548,
@@ -3287,6 +4002,240 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 606,
+    "slug": "your-brain-has-a-hidden-filter-that-helps-de",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Your brain has a hidden filter that helps decide which memories to keep",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:14Z"
+  },
+  {
+    "id": 605,
+    "slug": "ai-reveals-a-hidden-weakness-in-the-deadlies",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:14Z"
+  },
+  {
+    "id": 604,
+    "slug": "people-with-dementia-who-carry-extra-weight",
+    "source": "sciencedaily_mind",
+    "pillar": "animals",
+    "title": "People with dementia who carry extra weight may live longer",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:13Z"
+  },
+  {
+    "id": 603,
+    "slug": "tiny-magnets-implanted-in-muscles-could-make",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Tiny magnets implanted in muscles could make prosthetic hands feel real",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:13Z"
+  },
+  {
+    "id": 602,
+    "slug": "the-secret-to-better-brain-stimulation-may-b",
+    "source": "sciencedaily_mind",
+    "pillar": "mysteries",
+    "title": "The secret to better brain stimulation may be all in the timing",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:13Z"
+  },
+  {
+    "id": 601,
+    "slug": "scientists-link-popular-childhood-foods-to-a",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:13Z"
+  },
+  {
+    "id": 600,
+    "slug": "a-simple-pill-could-dramatically-improve-rec",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "A simple pill could dramatically improve recovery after a stroke",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:13Z"
+  },
+  {
+    "id": 599,
+    "slug": "a-seemingly-obvious-way-to-reverse-cognitive",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "A seemingly obvious way to reverse cognitive decline just failed a major test",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:13Z"
+  },
+  {
+    "id": 598,
+    "slug": "this-simple-weekly-habit-is-linked-to-up-to",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "This simple weekly habit is linked to up to 67% lower dementia risk",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:13Z"
+  },
+  {
+    "id": 597,
+    "slug": "our-obsession-with-perfect-sleep-may-be-what",
+    "source": "sciencedaily_mind",
+    "pillar": "mysteries",
+    "title": "Our obsession with perfect sleep may be what’s keeping us awake",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:13Z"
+  },
+  {
+    "id": 596,
+    "slug": "ai-beats-humans-at-creative-writing-but-has",
+    "source": "sciencedaily_mind",
+    "pillar": "history",
+    "title": "AI beats humans at creative writing but has one surprising weakness",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:13Z"
+  },
+  {
+    "id": 595,
+    "slug": "cannabis-may-be-ruining-your-sleep-without-y",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Cannabis may be ruining your sleep without you even realizing it",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:13Z"
+  },
+  {
+    "id": 594,
+    "slug": "creatine-may-help-build-muscle-and-strength",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Creatine may help build muscle and strength even without exercise",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:12Z"
+  },
+  {
+    "id": 588,
+    "slug": "a-monument-to-a-poet-was-installed-on-a-repu",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "A monument to a poet was installed on a repurposed industrial chimney?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:12Z"
+  },
+  {
+    "id": 587,
+    "slug": "marble-racing-has-become-a-competitive-pheno",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Marble racing has become a competitive phenomenon since 2020, with organized leagues, official teams, and a massive global fanbase?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:12Z"
+  },
+  {
+    "id": 586,
+    "slug": "nol-eadie-s-performance-as-the-queen-of-the",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Noël Eadie 's performance as the Queen of the Night at the Royal Opera House was recorded for the first radio broadcast of an opera transmitted from Europe to America?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:11Z"
+  },
+  {
+    "id": 585,
+    "slug": "florida-a-nontraditional-hockey-market-has-t",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Florida , a nontraditional hockey market , has the third highest number of registered adult hockey players in the US?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:11Z"
+  },
+  {
+    "id": 584,
+    "slug": "a-2010-rally-against-dinosaur-judges-in-taip",
+    "source": "wikipedia_dyk",
+    "pillar": "animals",
+    "title": "A 2010 rally against \"dinosaur judges\" in Taipei helped bring about Taiwan's Judges Act ?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": -1,
+    "topic_verdict": "pending",
+    "status": "new",
+    "updated_at": "2026-12-13T12:01:11Z"
   },
   {
     "id": 378,
