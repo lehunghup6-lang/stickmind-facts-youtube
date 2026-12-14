@@ -1521,5 +1521,25 @@
       "post_id": "976792485512330",
       "url": "https://www.facebook.com/reel/1820836245864554"
     }
+  },
+  "20261214_160258_s2_why-physicists-tied-a-laser-into": {
+    "updated_at": "2026-12-14T16:05:22Z",
+    "video_title": "Why Physicists Tied a Laser Into a Knot #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1496579539239940",
+      "post_id": "977017092156536",
+      "url": "https://www.facebook.com/reel/1496579539239940"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7719191388570912788"
+    }
   }
 }
