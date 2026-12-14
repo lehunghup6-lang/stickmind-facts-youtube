@@ -460,5 +460,28 @@
     "fb_post_id": "116752784845309_975783312279914",
     "fb_post_url": "https://www.facebook.com/116752784845309_975783312279914",
     "fb_posted_at": "2026-12-13T12:11:55Z"
+  },
+  {
+    "id": "poll_0022",
+    "created_at": "2026-12-14T12:03:09Z",
+    "pillar": "mysteries",
+    "source_title": "The Deadliest Bird Sound in the Village #Shorts",
+    "related_url": "https://youtube.com/shorts/KcFj7s1W7_g",
+    "question": "Mysterious village mystery! 🐦 What terrifying trick do palm cockatoos use with wooden sticks to scare rivals?",
+    "options": [
+      "They sharpen them into spear weapons",
+      "They drum loud beats against hollow trees",
+      "They weave them into giant trap nests",
+      "They fling them high into the air"
+    ],
+    "correct_index": 1,
+    "correct_option": "They drum loud beats against hollow trees",
+    "answer_reveal_comment": "They drum loud rhythmic beats using heavy sticks on hollow trunks! This booming acoustic display can echo through the forest for hundreds of feet to warn off intruders.\n🎬 Watch the animated story: https://youtube.com/shorts/KcFj7s1W7_g",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0022.png",
+    "fb_post_id": "116752784845309_976792662178979",
+    "fb_post_url": "https://www.facebook.com/116752784845309_976792662178979",
+    "fb_posted_at": "2026-12-14T12:03:15Z"
   }
 ]
