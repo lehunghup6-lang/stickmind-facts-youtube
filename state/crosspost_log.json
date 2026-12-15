@@ -1639,5 +1639,18 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7719562825216002055"
     }
+  },
+  "20261215_180403_long_the-real-reason-fake-atms-use-hi": {
+    "updated_at": "2026-12-15T18:12:33Z",
+    "video_title": "The Real Reason Fake ATMs Use Hidden Glass Bombs",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "video",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "2180056066031928",
+      "url": "https://www.facebook.com/116752784845309/videos/2180056066031928"
+    }
   }
 }
