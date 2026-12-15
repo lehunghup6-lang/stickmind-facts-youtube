@@ -1,202 +1,202 @@
 {
-  "updated_at": "2026-12-14T12:01:15Z",
+  "updated_at": "2026-12-15T12:01:24Z",
   "channel_snapshot": {
     "channel_id": "UC1lLqs297A1j1wnriP8rF9Q",
-    "synced_at": "2026-12-14T12:01:14Z",
+    "synced_at": "2026-12-15T12:01:24Z",
     "title": "StickMind Facts",
     "subscribers": 75,
-    "total_views": 45815,
-    "video_count": 93
+    "total_views": 47448,
+    "video_count": 99
   },
-  "videos_tracked": 94,
-  "videos_synced_live": 94,
+  "videos_tracked": 100,
+  "videos_synced_live": 100,
   "optimizer_mode": "exploit_70_explore_30",
   "top_hooks": [
     {
       "id": "secret_blueprint",
       "videos": 15,
-      "total_views": 10690,
-      "avg_views": 712.7,
-      "total_likes": 114,
+      "total_views": 10741,
+      "avg_views": 716.1,
+      "total_likes": 115,
       "total_comments": 3,
       "avg_qc": 98.9,
-      "composite_score": 964.1
+      "composite_score": 969.17
     },
     {
       "id": "what_if_disaster",
-      "videos": 13,
-      "total_views": 8433,
-      "avg_views": 648.7,
-      "total_likes": 90,
+      "videos": 14,
+      "total_views": 8510,
+      "avg_views": 607.9,
+      "total_likes": 91,
       "total_comments": 0,
-      "avg_qc": 98.2,
-      "composite_score": 870.85
+      "avg_qc": 98.3,
+      "composite_score": 819.5
     },
     {
       "id": "weird_everyday_object",
-      "videos": 11,
-      "total_views": 6794,
-      "avg_views": 617.6,
-      "total_likes": 72,
+      "videos": 12,
+      "total_views": 7312,
+      "avg_views": 609.3,
+      "total_likes": 73,
       "total_comments": 0,
-      "avg_qc": 97.3,
-      "composite_score": 829.91
+      "avg_qc": 97.2,
+      "composite_score": 810.04
     },
     {
       "id": "shocking_number",
-      "videos": 11,
-      "total_views": 6337,
-      "avg_views": 576.1,
-      "total_likes": 70,
+      "videos": 12,
+      "total_views": 6476,
+      "avg_views": 539.7,
+      "total_likes": 71,
       "total_comments": 5,
-      "avg_qc": 99.2,
-      "composite_score": 812.05
+      "avg_qc": 99.0,
+      "composite_score": 762.08
     },
     {
       "id": "you_were_lied_to",
-      "videos": 9,
-      "total_views": 4110,
-      "avg_views": 456.7,
-      "total_likes": 40,
+      "videos": 10,
+      "total_views": 4927,
+      "avg_views": 492.7,
+      "total_likes": 43,
       "total_comments": 2,
-      "avg_qc": 98.9,
-      "composite_score": 630.56
+      "avg_qc": 98.7,
+      "composite_score": 661.55
     },
     {
       "id": "time_capsule_moment",
       "videos": 7,
-      "total_views": 2889,
-      "avg_views": 412.7,
+      "total_views": 2888,
+      "avg_views": 412.6,
       "total_likes": 23,
       "total_comments": 2,
       "avg_qc": 97.3,
-      "composite_score": 560.64
+      "composite_score": 560.5
     }
   ],
   "top_voices": [
     {
-      "id": "en-US-BrianNeural",
-      "videos": 14,
-      "total_views": 7743,
-      "avg_views": 553.1,
-      "total_likes": 60,
-      "total_comments": 8,
-      "avg_qc": 97.4,
-      "composite_score": 743.21
-    },
-    {
       "id": "en-US-GuyNeural",
-      "videos": 25,
-      "total_views": 13662,
-      "avg_views": 546.5,
-      "total_likes": 133,
+      "videos": 27,
+      "total_views": 14589,
+      "avg_views": 540.3,
+      "total_likes": 137,
       "total_comments": 3,
       "avg_qc": 98.6,
-      "composite_score": 736.0
+      "composite_score": 723.17
     },
     {
       "id": "en-GB-RyanNeural",
       "videos": 17,
-      "total_views": 8272,
-      "avg_views": 486.6,
-      "total_likes": 98,
+      "total_views": 8601,
+      "avg_views": 505.9,
+      "total_likes": 102,
       "total_comments": 0,
       "avg_qc": 98.2,
-      "composite_score": 679.79
+      "composite_score": 705.03
+    },
+    {
+      "id": "en-US-BrianNeural",
+      "videos": 16,
+      "total_views": 8264,
+      "avg_views": 516.5,
+      "total_likes": 61,
+      "total_comments": 8,
+      "avg_qc": 97.6,
+      "composite_score": 690.59
     },
     {
       "id": "en-US-AndrewNeural",
-      "videos": 30,
-      "total_views": 14195,
-      "avg_views": 473.2,
-      "total_likes": 141,
+      "videos": 31,
+      "total_views": 14435,
+      "avg_views": 465.6,
+      "total_likes": 143,
       "total_comments": 5,
-      "avg_qc": 98.6,
-      "composite_score": 649.95
+      "avg_qc": 98.5,
+      "composite_score": 639.9
     },
     {
       "id": "en-US-ChristopherNeural",
-      "videos": 7,
-      "total_views": 2634,
-      "avg_views": 376.3,
+      "videos": 8,
+      "total_views": 2641,
+      "avg_views": 330.1,
       "total_likes": 23,
       "total_comments": 0,
-      "avg_qc": 98.4,
-      "composite_score": 507.64
+      "avg_qc": 98.6,
+      "composite_score": 451.31
     }
   ],
   "top_pillars": [
     {
       "id": "animals",
-      "videos": 16,
-      "total_views": 10837,
-      "avg_views": 677.3,
-      "total_likes": 106,
+      "videos": 17,
+      "total_views": 11676,
+      "avg_views": 686.8,
+      "total_likes": 110,
       "total_comments": 4,
       "avg_qc": 98.4,
-      "composite_score": 907.16
+      "composite_score": 911.88
     },
     {
       "id": "history",
-      "videos": 18,
-      "total_views": 9891,
-      "avg_views": 549.5,
+      "videos": 19,
+      "total_views": 9897,
+      "avg_views": 520.9,
       "total_likes": 99,
       "total_comments": 2,
-      "avg_qc": 98.5,
-      "composite_score": 742.92
+      "avg_qc": 98.6,
+      "composite_score": 706.76
     },
     {
       "id": "brain_body",
-      "videos": 18,
-      "total_views": 8774,
-      "avg_views": 487.4,
-      "total_likes": 101,
+      "videos": 19,
+      "total_views": 9292,
+      "avg_views": 489.1,
+      "total_likes": 102,
       "total_comments": 8,
       "avg_qc": 98.1,
-      "composite_score": 703.44
+      "composite_score": 697.55
     },
     {
       "id": "science",
-      "videos": 19,
-      "total_views": 9947,
-      "avg_views": 523.5,
-      "total_likes": 80,
+      "videos": 20,
+      "total_views": 10097,
+      "avg_views": 504.9,
+      "total_likes": 81,
       "total_comments": 2,
-      "avg_qc": 97.9,
-      "composite_score": 684.08
+      "avg_qc": 98.0,
+      "composite_score": 661.12
     },
     {
       "id": "mysteries",
-      "videos": 23,
-      "total_views": 7132,
-      "avg_views": 310.1,
-      "total_likes": 73,
+      "videos": 25,
+      "total_views": 7643,
+      "avg_views": 305.7,
+      "total_likes": 78,
       "total_comments": 0,
       "avg_qc": 98.6,
-      "composite_score": 438.72
+      "composite_score": 433.0
     }
   ],
   "format_breakdown": [
     {
       "id": "short",
-      "videos": 66,
-      "total_views": 44685,
-      "avg_views": 677.0,
-      "total_likes": 431,
+      "videos": 70,
+      "total_views": 46645,
+      "avg_views": 666.4,
+      "total_likes": 441,
       "total_comments": 14,
       "avg_qc": 97.8,
-      "composite_score": 901.95
+      "composite_score": 884.77
     },
     {
       "id": "short_long",
-      "videos": 12,
-      "total_views": 1867,
-      "avg_views": 155.6,
-      "total_likes": 28,
+      "videos": 13,
+      "total_views": 1923,
+      "avg_views": 147.9,
+      "total_likes": 29,
       "total_comments": 2,
       "avg_qc": 99.8,
-      "composite_score": 273.79
+      "composite_score": 262.81
     },
     {
       "id": "compilation",
@@ -210,13 +210,13 @@
     },
     {
       "id": "long",
-      "videos": 13,
-      "total_views": 18,
-      "avg_views": 1.4,
+      "videos": 14,
+      "total_views": 26,
+      "avg_views": 1.9,
       "total_likes": 0,
       "total_comments": 0,
       "avg_qc": 99.1,
-      "composite_score": 50.92
+      "composite_score": 51.43
     }
   ],
   "top_videos": [
@@ -229,7 +229,7 @@
       "hook_id": "what_if_disaster",
       "voice_id": "en-GB-RyanNeural",
       "title": "Why Suit Jackets Still Have Useless Buttons #Shorts",
-      "views": 1761,
+      "views": 1762,
       "likes": 19,
       "comments": 0,
       "viral_qc_score": 97
@@ -299,7 +299,7 @@
       "hook_id": "shocking_number",
       "voice_id": "en-US-GuyNeural",
       "title": "Crows Teach Their Kids To Hate You Forever #Shorts",
-      "views": 1212,
+      "views": 1213,
       "likes": 16,
       "comments": 0,
       "viral_qc_score": 100
@@ -313,7 +313,7 @@
       "hook_id": "secret_blueprint",
       "voice_id": "en-US-AndrewNeural",
       "title": "The Lawyer Who Was Fined For Pure Sarcasm #Shorts",
-      "views": 1222,
+      "views": 1223,
       "likes": 15,
       "comments": 0,
       "viral_qc_score": 100

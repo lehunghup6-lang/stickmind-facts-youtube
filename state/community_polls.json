@@ -483,5 +483,28 @@
     "fb_post_id": "116752784845309_976792662178979",
     "fb_post_url": "https://www.facebook.com/116752784845309_976792662178979",
     "fb_posted_at": "2026-12-14T12:03:15Z"
+  },
+  {
+    "id": "poll_0023",
+    "created_at": "2026-12-15T12:03:26Z",
+    "pillar": "animals",
+    "source_title": "Why This Toad Bodyguard Slaps Venomous Snakes #Shorts",
+    "related_url": "https://youtube.com/shorts/A3YUWYOymj4",
+    "question": "Wild animal defense! Why do certain toad species employ specialized 'bodyguards' to slap venomous snakes away?",
+    "options": [
+      "To protect their vulnerable unhatched eggs",
+      "To steal the snake's stored venom supply",
+      "To clear a path for seasonal migration",
+      "To defend symbiotic beetle roommates"
+    ],
+    "correct_index": 0,
+    "correct_option": "To protect their vulnerable unhatched eggs",
+    "answer_reveal_comment": "These tiny toads act as fierce maternal bodyguards, literally slapping away predators to protect their delicate egg clutches! Nature is wild.\n🎬 Watch the animated story: https://youtube.com/shorts/A3YUWYOymj4",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0023.png",
+    "fb_post_id": "116752784845309_977823442075901",
+    "fb_post_url": "https://www.facebook.com/116752784845309_977823442075901",
+    "fb_posted_at": "2026-12-15T12:03:31Z"
   }
 ]
