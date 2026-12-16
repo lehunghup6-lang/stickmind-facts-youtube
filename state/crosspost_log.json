@@ -1765,5 +1765,24 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7719994859729373192"
     }
+  },
+  "20261216_230140_s4_the-real-reason-a-giant-planet-j": {
+    "updated_at": "2026-12-16T23:09:47Z",
+    "video_title": "The Real Reason a Giant Planet Just Vanished #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "video",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "975669295631025",
+      "url": "https://www.facebook.com/116752784845309/videos/975669295631025"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7720042619783415826"
+    }
   }
 }
