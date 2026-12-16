@@ -1686,5 +1686,24 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7719670283317200914"
     }
+  },
+  "20261216_020200_s5_the-real-reason-t-rex-teeth-are": {
+    "updated_at": "2026-12-16T02:07:41Z",
+    "video_title": "The Real Reason T-Rex Teeth Are Actually Steak Knives #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "video",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "2995004494196389",
+      "url": "https://www.facebook.com/116752784845309/videos/2995004494196389"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7719717378740881409"
+    }
   }
 }
