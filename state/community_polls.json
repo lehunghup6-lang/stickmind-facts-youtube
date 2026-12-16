@@ -506,5 +506,28 @@
     "fb_post_id": "116752784845309_977823442075901",
     "fb_post_url": "https://www.facebook.com/116752784845309_977823442075901",
     "fb_posted_at": "2026-12-15T12:03:31Z"
+  },
+  {
+    "id": "poll_0024",
+    "created_at": "2026-12-16T12:04:17Z",
+    "pillar": "brain_body",
+    "source_title": "Your Couch is Actually a Secret Gym #Shorts",
+    "related_url": "https://youtube.com/shorts/749iJkrKbdw",
+    "question": "Did you know your living room couch can act like a secret gym? What hidden body benefit does daily couch-sitting accidentally ruin?",
+    "options": [
+      "It permanently weakens your grip strength",
+      "It deactivates your gluteal muscles",
+      "It severely restricts lung capacity",
+      "It destroys your natural balance reflex"
+    ],
+    "correct_index": 1,
+    "correct_option": "It deactivates your gluteal muscles",
+    "answer_reveal_comment": "Bumping the couch into a gym helps wake up those sleepy glutes! Sitting for hours actually puts your gluteal muscles to sleep, but simple micro-workouts reverse it fast.\n🎬 Watch the animated story: https://youtube.com/shorts/749iJkrKbdw",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0024.png",
+    "fb_post_id": "116752784845309_978846698640242",
+    "fb_post_url": "https://www.facebook.com/116752784845309_978846698640242",
+    "fb_posted_at": "2026-12-16T12:04:21Z"
   }
 ]

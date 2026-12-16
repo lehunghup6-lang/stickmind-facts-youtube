@@ -1705,5 +1705,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7719717378740881409"
     }
+  },
+  "20261216_120137_s1_your-couch-is-actually-a-secret": {
+    "updated_at": "2026-12-16T12:04:12Z",
+    "video_title": "Your Couch is Actually a Secret Gym #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1176848468533696",
+      "post_id": "978846505306928",
+      "url": "https://www.facebook.com/reel/1176848468533696"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7719871432578091014"
+    }
   }
 }

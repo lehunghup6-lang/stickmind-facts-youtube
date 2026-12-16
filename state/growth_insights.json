@@ -1,202 +1,202 @@
 {
-  "updated_at": "2026-12-15T12:01:24Z",
+  "updated_at": "2026-12-16T12:01:08Z",
   "channel_snapshot": {
     "channel_id": "UC1lLqs297A1j1wnriP8rF9Q",
-    "synced_at": "2026-12-15T12:01:24Z",
+    "synced_at": "2026-12-16T12:01:07Z",
     "title": "StickMind Facts",
-    "subscribers": 75,
-    "total_views": 47448,
-    "video_count": 99
+    "subscribers": 76,
+    "total_views": 48933,
+    "video_count": 105
   },
-  "videos_tracked": 100,
-  "videos_synced_live": 100,
+  "videos_tracked": 106,
+  "videos_synced_live": 106,
   "optimizer_mode": "exploit_70_explore_30",
   "top_hooks": [
     {
       "id": "secret_blueprint",
-      "videos": 15,
-      "total_views": 10741,
-      "avg_views": 716.1,
+      "videos": 16,
+      "total_views": 11066,
+      "avg_views": 691.6,
       "total_likes": 115,
       "total_comments": 3,
       "avg_qc": 98.9,
-      "composite_score": 969.17
+      "composite_score": 932.03
     },
     {
       "id": "what_if_disaster",
-      "videos": 14,
-      "total_views": 8510,
-      "avg_views": 607.9,
-      "total_likes": 91,
+      "videos": 15,
+      "total_views": 8525,
+      "avg_views": 568.3,
+      "total_likes": 92,
       "total_comments": 0,
-      "avg_qc": 98.3,
-      "composite_score": 819.5
-    },
-    {
-      "id": "weird_everyday_object",
-      "videos": 12,
-      "total_views": 7312,
-      "avg_views": 609.3,
-      "total_likes": 73,
-      "total_comments": 0,
-      "avg_qc": 97.2,
-      "composite_score": 810.04
+      "avg_qc": 98.4,
+      "composite_score": 770.87
     },
     {
       "id": "shocking_number",
       "videos": 12,
-      "total_views": 6476,
-      "avg_views": 539.7,
+      "total_views": 6532,
+      "avg_views": 544.3,
       "total_likes": 71,
       "total_comments": 5,
       "avg_qc": 99.0,
-      "composite_score": 762.08
+      "composite_score": 766.75
+    },
+    {
+      "id": "weird_everyday_object",
+      "videos": 13,
+      "total_views": 7358,
+      "avg_views": 566.0,
+      "total_likes": 74,
+      "total_comments": 0,
+      "avg_qc": 97.5,
+      "composite_score": 757.04
     },
     {
       "id": "you_were_lied_to",
       "videos": 10,
-      "total_views": 4927,
-      "avg_views": 492.7,
-      "total_likes": 43,
+      "total_views": 5140,
+      "avg_views": 514.0,
+      "total_likes": 45,
       "total_comments": 2,
       "avg_qc": 98.7,
-      "composite_score": 661.55
+      "composite_score": 687.85
     },
     {
       "id": "time_capsule_moment",
-      "videos": 7,
-      "total_views": 2888,
-      "avg_views": 412.6,
-      "total_likes": 23,
-      "total_comments": 2,
-      "avg_qc": 97.3,
-      "composite_score": 560.5
+      "videos": 8,
+      "total_views": 3031,
+      "avg_views": 378.9,
+      "total_likes": 24,
+      "total_comments": 4,
+      "avg_qc": 97.6,
+      "composite_score": 532.69
     }
   ],
   "top_voices": [
     {
       "id": "en-US-GuyNeural",
-      "videos": 27,
-      "total_views": 14589,
-      "avg_views": 540.3,
-      "total_likes": 137,
+      "videos": 28,
+      "total_views": 14817,
+      "avg_views": 529.2,
+      "total_likes": 140,
       "total_comments": 3,
-      "avg_qc": 98.6,
-      "composite_score": 723.17
+      "avg_qc": 98.7,
+      "composite_score": 709.95
     },
     {
       "id": "en-GB-RyanNeural",
-      "videos": 17,
-      "total_views": 8601,
-      "avg_views": 505.9,
+      "videos": 18,
+      "total_views": 8721,
+      "avg_views": 484.5,
       "total_likes": 102,
       "total_comments": 0,
-      "avg_qc": 98.2,
-      "composite_score": 705.03
+      "avg_qc": 98.3,
+      "composite_score": 675.31
     },
     {
       "id": "en-US-BrianNeural",
-      "videos": 16,
-      "total_views": 8264,
-      "avg_views": 516.5,
-      "total_likes": 61,
+      "videos": 18,
+      "total_views": 8556,
+      "avg_views": 475.3,
+      "total_likes": 62,
       "total_comments": 8,
-      "avg_qc": 97.6,
-      "composite_score": 690.59
+      "avg_qc": 97.8,
+      "composite_score": 637.03
     },
     {
       "id": "en-US-AndrewNeural",
-      "videos": 31,
-      "total_views": 14435,
-      "avg_views": 465.6,
+      "videos": 32,
+      "total_views": 14836,
+      "avg_views": 463.6,
       "total_likes": 143,
       "total_comments": 5,
-      "avg_qc": 98.5,
-      "composite_score": 639.9
+      "avg_qc": 98.6,
+      "composite_score": 634.0
     },
     {
       "id": "en-US-ChristopherNeural",
-      "videos": 8,
-      "total_views": 2641,
-      "avg_views": 330.1,
-      "total_likes": 23,
-      "total_comments": 0,
-      "avg_qc": 98.6,
-      "composite_score": 451.31
+      "videos": 9,
+      "total_views": 2786,
+      "avg_views": 309.6,
+      "total_likes": 24,
+      "total_comments": 2,
+      "avg_qc": 98.8,
+      "composite_score": 438.94
     }
   ],
   "top_pillars": [
     {
       "id": "animals",
-      "videos": 17,
-      "total_views": 11676,
-      "avg_views": 686.8,
-      "total_likes": 110,
+      "videos": 18,
+      "total_views": 11980,
+      "avg_views": 665.6,
+      "total_likes": 112,
       "total_comments": 4,
       "avg_qc": 98.4,
-      "composite_score": 911.88
+      "composite_score": 883.67
     },
     {
       "id": "history",
-      "videos": 19,
-      "total_views": 9897,
-      "avg_views": 520.9,
+      "videos": 20,
+      "total_views": 10220,
+      "avg_views": 511.0,
       "total_likes": 99,
       "total_comments": 2,
-      "avg_qc": 98.6,
-      "composite_score": 706.76
+      "avg_qc": 98.7,
+      "composite_score": 690.08
     },
     {
       "id": "brain_body",
-      "videos": 19,
-      "total_views": 9292,
-      "avg_views": 489.1,
-      "total_likes": 102,
+      "videos": 20,
+      "total_views": 9497,
+      "avg_views": 474.9,
+      "total_likes": 103,
       "total_comments": 8,
-      "avg_qc": 98.1,
-      "composite_score": 697.55
+      "avg_qc": 98.2,
+      "composite_score": 676.68
     },
     {
       "id": "science",
-      "videos": 20,
-      "total_views": 10097,
-      "avg_views": 504.9,
-      "total_likes": 81,
+      "videos": 22,
+      "total_views": 10157,
+      "avg_views": 461.7,
+      "total_likes": 83,
       "total_comments": 2,
-      "avg_qc": 98.0,
-      "composite_score": 661.12
+      "avg_qc": 98.2,
+      "composite_score": 610.57
     },
     {
       "id": "mysteries",
-      "videos": 25,
-      "total_views": 7643,
-      "avg_views": 305.7,
+      "videos": 26,
+      "total_views": 7937,
+      "avg_views": 305.3,
       "total_likes": 78,
-      "total_comments": 0,
+      "total_comments": 2,
       "avg_qc": 98.6,
-      "composite_score": 433.0
+      "composite_score": 434.19
     }
   ],
   "format_breakdown": [
     {
       "id": "short",
-      "videos": 70,
-      "total_views": 46645,
-      "avg_views": 666.4,
-      "total_likes": 441,
-      "total_comments": 14,
-      "avg_qc": 97.8,
-      "composite_score": 884.77
+      "videos": 73,
+      "total_views": 47710,
+      "avg_views": 653.6,
+      "total_likes": 445,
+      "total_comments": 16,
+      "avg_qc": 97.9,
+      "composite_score": 868.07
     },
     {
       "id": "short_long",
-      "videos": 13,
-      "total_views": 1923,
-      "avg_views": 147.9,
-      "total_likes": 29,
+      "videos": 15,
+      "total_views": 2043,
+      "avg_views": 136.2,
+      "total_likes": 30,
       "total_comments": 2,
       "avg_qc": 99.8,
-      "composite_score": 262.81
+      "composite_score": 244.1
     },
     {
       "id": "compilation",
@@ -210,13 +210,13 @@
     },
     {
       "id": "long",
-      "videos": 14,
-      "total_views": 26,
-      "avg_views": 1.9,
+      "videos": 15,
+      "total_views": 27,
+      "avg_views": 1.8,
       "total_likes": 0,
       "total_comments": 0,
-      "avg_qc": 99.1,
-      "composite_score": 51.43
+      "avg_qc": 99.2,
+      "composite_score": 51.4
     }
   ],
   "top_videos": [
