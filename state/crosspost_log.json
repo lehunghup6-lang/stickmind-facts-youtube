@@ -1857,5 +1857,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7720366018027194388"
     }
+  },
+  "20261217_230129_s4_your-friends-face-just-turned-in": {
+    "updated_at": "2026-12-17T23:03:20Z",
+    "video_title": "Your Friend's Face Just Turned Into a Dragon #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "2370871120121904",
+      "post_id": "980357451822500",
+      "url": "https://www.facebook.com/reel/2370871120121904"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7720412378885621781"
+    }
   }
 }
