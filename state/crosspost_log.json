@@ -1837,5 +1837,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7720304952723326977"
     }
+  },
+  "20261217_200158_s3_why-nasa-banned-pencils-it-wasnt": {
+    "updated_at": "2026-12-17T20:03:40Z",
+    "video_title": "Why NASA Banned Pencils (It Wasn't the Cost) #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "2111835119470723",
+      "post_id": "980254268499485",
+      "url": "https://www.facebook.com/reel/2111835119470723"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7720366018027194388"
+    }
   }
 }
