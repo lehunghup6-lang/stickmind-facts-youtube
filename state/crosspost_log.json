@@ -1798,5 +1798,25 @@
       "post_id": "979470241911221",
       "url": "https://www.facebook.com/reel/1546429887537462"
     }
+  },
+  "20261217_120119_s1_the-surprising-benefit-of-being": {
+    "updated_at": "2026-12-17T12:02:55Z",
+    "video_title": "The Surprising Benefit of Being a Bad Cook #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "2100233747362670",
+      "post_id": "979871761871069",
+      "url": "https://www.facebook.com/reel/2100233747362670"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7720242147806660626"
+    }
   }
 }
