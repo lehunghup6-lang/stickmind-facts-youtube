@@ -552,5 +552,28 @@
     "fb_post_id": "116752784845309_979871968537715",
     "fb_post_url": "https://www.facebook.com/116752784845309_979871968537715",
     "fb_posted_at": "2026-12-17T12:03:03Z"
+  },
+  {
+    "id": "poll_0026",
+    "created_at": "2026-12-18T12:09:45Z",
+    "pillar": "mysteries",
+    "source_title": "Your Friend's Face Just Turned Into a Dragon #Shorts",
+    "related_url": "https://youtube.com/shorts/Ki8TaeOqxGA",
+    "question": "If your friend's face suddenly shifted into a mythical dragon in a bizarre hallucination, what rare medical syndrome might be secretly causing it?",
+    "options": [
+      "Alice in Wonderland syndrome",
+      "Capgras delusion",
+      "Prosopometamorphopsia",
+      "Cotard's delusion"
+    ],
+    "correct_index": 2,
+    "correct_option": "Prosopometamorphopsia",
+    "answer_reveal_comment": "It's Prosopometamorphopsia! This bizarre neurological condition actually makes human faces warp into dragon-like shapes, demons, or grotesque features right before your eyes!\n🎬 Watch the animated story: https://youtube.com/shorts/Ki8TaeOqxGA",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0026.png",
+    "fb_post_id": "116752784845309_980857015105877",
+    "fb_post_url": "https://www.facebook.com/116752784845309_980857015105877",
+    "fb_posted_at": "2026-12-18T12:09:49Z"
   }
 ]
