@@ -1877,5 +1877,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7720412378885621781"
     }
+  },
+  "20261218_020118_s5_your-bed-is-actually-a-flying-bi": {
+    "updated_at": "2026-12-18T02:02:39Z",
+    "video_title": "Your Bed Is Actually a Flying Bird #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "2468765593887947",
+      "post_id": "980456318479280",
+      "url": "https://www.facebook.com/reel/2468765593887947"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7720458511825586194"
+    }
   }
 }
