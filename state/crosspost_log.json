@@ -1916,5 +1916,19 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7720614883162802197"
     }
+  },
+  "20261218_160252_s2_the-zombie-star-that-refused-to": {
+    "updated_at": "2026-12-18T16:04:14Z",
+    "video_title": "The Zombie Star That Refused To Die #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1854260509155290",
+      "post_id": "981058898419022",
+      "url": "https://www.facebook.com/reel/1854260509155290"
+    }
   }
 }
