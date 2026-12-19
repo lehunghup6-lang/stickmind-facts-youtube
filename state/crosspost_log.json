@@ -1969,5 +1969,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7720784268997380097"
     }
+  },
+  "20261219_020122_s5_they-just-sent-a-message-through": {
+    "updated_at": "2026-12-19T02:02:46Z",
+    "video_title": "They Just Sent a Message Through a Solid Wall Using Gravity #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "4757043881196009",
+      "post_id": "981457898379122",
+      "url": "https://www.facebook.com/reel/4757043881196009"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7720829618491721734"
+    }
   }
 }
