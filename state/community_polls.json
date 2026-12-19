@@ -575,5 +575,28 @@
     "fb_post_id": "116752784845309_980857015105877",
     "fb_post_url": "https://www.facebook.com/116752784845309_980857015105877",
     "fb_posted_at": "2026-12-18T12:09:49Z"
+  },
+  {
+    "id": "poll_0027",
+    "created_at": "2026-12-19T12:02:56Z",
+    "pillar": "animals",
+    "source_title": "They Just Sent a Message Through a Solid Wall Using Gravity #Shorts",
+    "related_url": "https://youtube.com/shorts/rb9FaT0BGDA",
+    "question": "Wild animal fact: How do male cheetahs dramatically boost their chances of successfully catching swift prey?",
+    "options": [
+      "They hunt in massive family packs",
+      "They form permanent coalitions with brothers",
+      "They hunt exclusively during midnight hours",
+      "They ambush prey from tall treetop branches"
+    ],
+    "correct_index": 1,
+    "correct_option": "They form permanent coalitions with brothers",
+    "answer_reveal_comment": "Unlike solitary females, male cheetahs team up with brothers to form tight-knit coalitions, allowing them to take down much larger prey! Subscribe for more wild animal facts.\n🎬 Watch the animated story: https://youtube.com/shorts/rb9FaT0BGDA",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0027.png",
+    "fb_post_id": "116752784845309_981859031672342",
+    "fb_post_url": "https://www.facebook.com/116752784845309_981859031672342",
+    "fb_posted_at": "2026-12-19T12:03:03Z"
   }
 ]
