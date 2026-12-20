@@ -231,6 +231,27 @@
     }
   },
   {
+    "id": 725,
+    "pillar": "brain_body",
+    "title": "Why Your Face Has Exactly Three Facial Holes",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 97,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 97,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 24,
+        "visualizability": 19,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Why does your face have the exact number of holes it does?",
+      "reason": "Perfect 'Why Your Body...' outlier archetype blending mild shock with human biology."
+    }
+  },
+  {
     "id": 313,
     "pillar": "animals",
     "title": "Video: Rắn hai đầu cùng lúc nuốt chửng hai con chuột",
@@ -441,6 +462,27 @@
     }
   },
   {
+    "id": 316,
+    "pillar": "animals",
+    "title": "Video: Rắn hổ mang lao thẳng vào chuồng mèo để săn mồi, cái kết sẽ ra sao?",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 95,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 95,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 20,
+        "safety": 15
+      },
+      "english_angle": "Cobra bursts into a cat's den—what happens next will shock you.",
+      "reason": "Animal showdown survival narrative with extreme comment and share triggers."
+    }
+  },
+  {
     "id": 458,
     "pillar": "science",
     "title": "Why Airplane Windows Are Rounded Instead of Square",
@@ -630,6 +672,27 @@
     }
   },
   {
+    "id": 724,
+    "pillar": "history",
+    "title": "The Real Reason Why Old Walls Contained Razor Blades",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 95,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 95,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 19,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 20,
+        "safety": 15
+      },
+      "english_angle": "Why old house walls are secretly packed with razor blades.",
+      "reason": "Weird historical home quirk with massive shock value and comment engagement."
+    }
+  },
+  {
     "id": 2,
     "pillar": "mysteries",
     "title": "The Quietest Room on Earth Where People Hallucinate After 45 Minutes",
@@ -732,6 +795,27 @@
       },
       "english_angle": "When a cat brings a toad bodyguard to slap a venomous snake.",
       "reason": "Wild animal comedy dynamic that guarantees high shares and laughs."
+    }
+  },
+  {
+    "id": 315,
+    "pillar": "animals",
+    "title": "17 cách giúp nhà của bạn mát mẻ hơn trong những ngày nắng nóng",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 94,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 94,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 20,
+        "safety": 15
+      },
+      "english_angle": "17 clever ways to keep your house cool without AC.",
+      "reason": "Everyday life hack with massive practical utility and viral comment engagement."
     }
   },
   {
@@ -1029,6 +1113,48 @@
     }
   },
   {
+    "id": 689,
+    "pillar": "science",
+    "title": "Harvard professor claims mysterious spheres on ocean floor are of interstellar origin — but others aren't convinced",
+    "source": "livescience",
+    "viral_topic_score": 94,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 94,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Did alien meteorites really land on the Pacific ocean floor?",
+      "reason": "High-interest space mystery involving interstellar spheres sparks intense debate."
+    }
+  },
+  {
+    "id": 727,
+    "pillar": "science",
+    "title": "The Real Purpose Behind Everyday Household Objects",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 94,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 94,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "The hidden engineering purpose behind everyday objects in your house.",
+      "reason": "Directly hits our top performing hidden engineering everyday objects archetype."
+    }
+  },
+  {
     "id": 1,
     "pillar": "mysteries",
     "title": "Why There Are Two Real Graves Buried Inside an Active US Airport Runway",
@@ -1134,6 +1260,27 @@
     }
   },
   {
+    "id": 46,
+    "pillar": "mysteries",
+    "title": "Những sự kiện bí ẩn đến rùng mình có thật nhưng chưa có lời giải",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 18,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Unsolved eerie mysteries that actually happened in real life.",
+      "reason": "Spooky mystery archetype with high curiosity gap and comment engagement."
+    }
+  },
+  {
     "id": 112,
     "pillar": "science",
     "title": "Lần đầu tiên trong lịch sử, đập thủy điện TQ mở toàn bộ cửa xả, khiến cá bay đầy trời",
@@ -1173,6 +1320,27 @@
       },
       "english_angle": "Why you never swim in murky water after seeing this giant river monster.",
       "reason": "Classic high-view wild nature survival shocker with extreme visual impact."
+    }
+  },
+  {
+    "id": 317,
+    "pillar": "animals",
+    "title": "Đi bắt rắn ráo, ngờ đâu suýt tóm nhầm sinh vật nguy hiểm hơn cả rắn hổ mang chúa",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 19,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "He tried catching a normal snake, but almost grabbed a deadlier monster.",
+      "reason": "Wild animal near-miss narrative with high suspense and visual payoff."
     }
   },
   {
@@ -1470,6 +1638,90 @@
     }
   },
   {
+    "id": 677,
+    "pillar": "brain_body",
+    "title": "Your voice may reveal how fast your brain and body are aging",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Your voice actually reveals how fast your brain is aging.",
+      "reason": "Body paradox and personal health curiosity with high comment potential."
+    }
+  },
+  {
+    "id": 690,
+    "pillar": "animals",
+    "title": "Watch out, this bird can spit acid up to 10 feet!",
+    "source": "livescience",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Why this gross bird can violently spit acid 10 feet away.",
+      "reason": "Shocking animal defense mechanism delivers instant visual humor and curiosity."
+    }
+  },
+  {
+    "id": 720,
+    "pillar": "brain_body",
+    "title": "What Happens If You Live on a One-Day Planet",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "What If You Lived on a Planet With a 1-Hour Year?",
+      "reason": "Fits the proven 'What If You' survival archetype with extreme visual potential."
+    }
+  },
+  {
+    "id": 721,
+    "pillar": "animals",
+    "title": "Why Cheetahs Sound Nothing Like Other Big Cats",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Why do cheetahs chirp like tiny birds instead of roaring?",
+      "reason": "Classic counterintuitive animal fact that instantly drives comments and shares."
+    }
+  },
+  {
     "id": 36,
     "pillar": "animals",
     "title": "Why Wombats Are the Only Animals on Earth That Poop Perfect Cubes",
@@ -1488,6 +1740,27 @@
       },
       "english_angle": "Why wombats are the only animals that poop perfect cubes.",
       "reason": "The bizarre nature of the fact guarantees comments and shares for its sheer 'weirdness' factor."
+    }
+  },
+  {
+    "id": 47,
+    "pillar": "mysteries",
+    "title": "Nghi vấn mới về \"Nàng tiên cá\" có thật trong lịch sử",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 92,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 92,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "New historical evidence suggests real mermaids actually existed.",
+      "reason": "Classic cryptozoology mystery that sparks immediate debate and curiosity."
     }
   },
   {
@@ -1740,6 +2013,48 @@
       },
       "english_angle": "Meet Wisdom: The 70-year-old wild bird who refuses to stop breeding.",
       "reason": "Wholesome, record-breaking animal fact with massive emotional share trigger."
+    }
+  },
+  {
+    "id": 679,
+    "pillar": "mysteries",
+    "title": "The secret to deeper, more restorative sleep may begin long before bedtime",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 92,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 92,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 20,
+        "visualizability": 18,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "The secret to better sleep starts with morning light, not bedtime.",
+      "reason": "Actionable everyday life hack backed by science with massive universal appeal."
+    }
+  },
+  {
+    "id": 686,
+    "pillar": "history",
+    "title": "Are some trees immortal?",
+    "source": "livescience",
+    "viral_topic_score": 92,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 92,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Can some ancient trees actually live forever?",
+      "reason": "Classic timeless science mystery that triggers high curiosity and watch time."
     }
   },
   {
@@ -2541,6 +2856,27 @@
     }
   },
   {
+    "id": 661,
+    "pillar": "history",
+    "title": "The Arctic Continental Divide intersects the watershed of Wollaston Lake , the world's largest lake that naturally drains in two directions?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 90,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 90,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 19,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "Meet the giant lake that naturally drains in two opposite directions.",
+      "reason": "Geography paradox that instantly triggers map-based visualization."
+    }
+  },
+  {
     "id": 666,
     "pillar": "mysteries",
     "title": "Honeybee semen contains a secret weapon against a deadly parasite",
@@ -2580,6 +2916,27 @@
       },
       "english_angle": "This bizarre hairy snail has rocked the same punk hairstyle for 99 million years.",
       "reason": "Quirky pop-culture reference combined with prehistoric amber animal trivia guarantees high engagement."
+    }
+  },
+  {
+    "id": 681,
+    "pillar": "brain_body",
+    "title": "Scientists uncover a surprising reason why some children struggle with math",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 90,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 90,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 19,
+        "visualizability": 17,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 20,
+        "safety": 15
+      },
+      "english_angle": "Why struggling with math might actually be a language problem.",
+      "reason": "Relatable cognitive surprise that triggers viewer comments and debates."
     }
   },
   {
@@ -3276,6 +3633,48 @@
     }
   },
   {
+    "id": 713,
+    "pillar": "science",
+    "title": "Why A 'Farting' Comet Stunned Astronomers",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 88,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 88,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 17,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "Why did this bizarre space rock suddenly start 'farting' gas?",
+      "reason": "Strong space curiosity hook with hilarious conceptual stickman animations."
+    }
+  },
+  {
+    "id": 722,
+    "pillar": "mysteries",
+    "title": "How Underwater Chainsaws Cut Solid Steel",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 88,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 88,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 18,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "How do industrial divers use diamond chainsaws underwater?",
+      "reason": "Extreme tool mechanics appeal directly to the engineering curiosity archetype."
+    }
+  },
+  {
     "id": 4,
     "pillar": "mysteries",
     "title": "The Desert Where 700-Pound Boulders Move Across Dry Mud By Themselves",
@@ -3444,6 +3843,27 @@
     }
   },
   {
+    "id": 695,
+    "pillar": "science",
+    "title": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours",
+    "source": "livescience",
+    "viral_topic_score": 87,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 87,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 20,
+        "visualizability": 17,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "China just smashed the nuclear fusion record by running a mini-sun.",
+      "reason": "High-tech breakthrough energy news that translates well to cartoon physics."
+    }
+  },
+  {
     "id": 7,
     "pillar": "mysteries",
     "title": "The Giant Yellow Concrete Arrows Hidden Across the American Desert",
@@ -3609,6 +4029,27 @@
       },
       "english_angle": "Ancient humans were way smarter than we thought 146,000 years ago.",
       "reason": "Challenges common historical assumptions with clear stickman ancient-builder visualizations."
+    }
+  },
+  {
+    "id": 716,
+    "pillar": "animals",
+    "title": "The Secret Weapon Hiding in Honeybee Semen",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 86,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 86,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 17,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "The deadly microscopic shield hidden inside honeybee semen.",
+      "reason": "Weird biology fact triggers immediate intrigue and solid shareability."
     }
   },
   {
@@ -3906,6 +4347,27 @@
     }
   },
   {
+    "id": 664,
+    "pillar": "history",
+    "title": "Justin Timberlake developed much of the material for his first two albums without first writing down the lyrics?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 85,
+    "verdict": "approve",
+    "details": {
+      "total_score": 85,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 19,
+        "visualizability": 15,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Justin Timberlake wrote his first two hit albums without writing lyrics.",
+      "reason": "Celebrity trivia myth-buster that captures mainstream viewer attention."
+    }
+  },
+  {
     "id": 682,
     "pillar": "history",
     "title": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth",
@@ -3924,6 +4386,48 @@
       },
       "english_angle": "Watch what Earth looks like through NASA's infrared spacecraft cameras.",
       "reason": "Cool space footage appeal, though slightly less punchy than a high-tension curiosity paradox."
+    }
+  },
+  {
+    "id": 691,
+    "pillar": "history",
+    "title": "Astronomer searches for true source of biblical 'Star of Bethlehem' in study of 1.5 billion orbits",
+    "source": "livescience",
+    "viral_topic_score": 85,
+    "verdict": "approve",
+    "details": {
+      "total_score": 85,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 19,
+        "visualizability": 17,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "The Star of Bethlehem never actually moved across the sky!",
+      "reason": "Intriguing historical astronomy mystery with good visual simulator potential."
+    }
+  },
+  {
+    "id": 696,
+    "pillar": "history",
+    "title": "We've cracked the physics of flying cars — so why haven't they taken off?",
+    "source": "livescience",
+    "viral_topic_score": 85,
+    "verdict": "approve",
+    "details": {
+      "total_score": 85,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 19,
+        "visualizability": 16,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "We cracked the physics of flying cars—so why don't we have them?",
+      "reason": "Taps into a classic childhood dream and explains why it's a nightmare."
     }
   },
   {
@@ -3966,6 +4470,27 @@
       },
       "english_angle": "Why woodpeckers don't get concussions from slamming their heads.",
       "reason": "High visual potential for showing the 'shock absorber' mechanism in a funny way."
+    }
+  },
+  {
+    "id": 114,
+    "pillar": "science",
+    "title": "Những nhà khoa học lỗi lạc nhất trong lịch sử",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 84,
+    "verdict": "approve",
+    "details": {
+      "total_score": 84,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 17,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "The weird habits of history's most brilliant scientific minds.",
+      "reason": "Classic evergreen biographical listicle that works well in cartoon format."
     }
   },
   {
@@ -4113,6 +4638,69 @@
       },
       "english_angle": "The Rare Mirror Storms Where Twin Cyclones Spin Opposite Ways",
       "reason": "Visually striking meteorological oddity with clear split-screen animation."
+    }
+  },
+  {
+    "id": 684,
+    "pillar": "brain_body",
+    "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
+    "source": "livescience",
+    "viral_topic_score": 84,
+    "verdict": "approve",
+    "details": {
+      "total_score": 84,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 20,
+        "visualizability": 16,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "What happens deep inside your brainstem when you feel maternal love.",
+      "reason": "Deep brain science hook with strong emotional resonance for general audiences."
+    }
+  },
+  {
+    "id": 697,
+    "pillar": "animals",
+    "title": "What if the fundamental constants of the universe aren't constant? Nuclear clocks could detect tiny changes set to unravel reality.",
+    "source": "livescience",
+    "viral_topic_score": 84,
+    "verdict": "approve",
+    "details": {
+      "total_score": 84,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 15,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "What if the fundamental laws of physics are actually changing?",
+      "reason": "Mind-bending existential concept that hooks physics nerds instantly."
+    }
+  },
+  {
+    "id": 723,
+    "pillar": "science",
+    "title": "Why Green Mammals Refuse to Evolve in Nature",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 84,
+    "verdict": "approve",
+    "details": {
+      "total_score": 84,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 20,
+        "visualizability": 16,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "Why are there zero green mammals walking around on Earth?",
+      "reason": "Smart nature rule question that prompts an immediate 'wait, why actually?' moment."
     }
   },
   {
@@ -4284,6 +4872,69 @@
     }
   },
   {
+    "id": 694,
+    "pillar": "animals",
+    "title": "Physicists are planning a new, giant telescope beneath Antarctica to search for mysterious 'ghost' particles — and it's 8 times bigger than the last one",
+    "source": "livescience",
+    "viral_topic_score": 83,
+    "verdict": "approve",
+    "details": {
+      "total_score": 83,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 17,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "We are building a giant telescope under Antarctica to catch ghost particles.",
+      "reason": "Sci-fi concept made real under the ice makes for strong visual hook."
+    }
+  },
+  {
+    "id": 715,
+    "pillar": "brain_body",
+    "title": "What Happens If Your Brain Experiences Deep Maternal Love",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 83,
+    "verdict": "approve",
+    "details": {
+      "total_score": 83,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 20,
+        "visualizability": 15,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "What happens to your brainstem during deep maternal love?",
+      "reason": "Emotional brain science holds strong universal appeal but lacks instant shock value."
+    }
+  },
+  {
+    "id": 729,
+    "pillar": "animals",
+    "title": "Why Nature Designed Animals to Prepare for Combat",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 83,
+    "verdict": "approve",
+    "details": {
+      "total_score": 83,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 17,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "Why animals hold complex stare-down battles before fighting.",
+      "reason": "Fascinating behavioral rule of nature that translates well to stickman comedy."
+    }
+  },
+  {
     "id": 21,
     "pillar": "history",
     "title": "Why Oxford University Is Older Than the Aztec Empire",
@@ -4407,6 +5058,27 @@
       },
       "english_angle": "NASA is about to find 100,000 new planets!",
       "reason": "Strong space exploration appeal with clear cosmic stickman scaling visuals."
+    }
+  },
+  {
+    "id": 687,
+    "pillar": "science",
+    "title": "Forests may be adapting to rising levels of CO2 in the atmosphere — and that's a good thing",
+    "source": "livescience",
+    "viral_topic_score": 82,
+    "verdict": "approve",
+    "details": {
+      "total_score": 82,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 19,
+        "visualizability": 17,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 14,
+        "safety": 15
+      },
+      "english_angle": "How global forests are secretly fighting back against rising CO2.",
+      "reason": "Engaging ecological adaptation fact with clean visual mechanics."
     }
   },
   {
@@ -4620,6 +5292,69 @@
     }
   },
   {
+    "id": 693,
+    "pillar": "science",
+    "title": "Humans settled in Arabia more than 100,000 years ago, stone tools suggest — but a climatic shift doomed them to fail",
+    "source": "livescience",
+    "viral_topic_score": 80,
+    "verdict": "approve",
+    "details": {
+      "total_score": 80,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 17,
+        "visualizability": 16,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "Humans already settled Arabia 100,000 years ago before climate doom.",
+      "reason": "Fascinating prehistoric migration twist with clear map visuals."
+    }
+  },
+  {
+    "id": 717,
+    "pillar": "mysteries",
+    "title": "The Real Reason Why Deep Earth Bores Get Stuck",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 80,
+    "verdict": "approve",
+    "details": {
+      "total_score": 80,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 19,
+        "visualizability": 16,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 14,
+        "safety": 15
+      },
+      "english_angle": "Why do deep Earth drills suddenly get stuck at the bottom?",
+      "reason": "Engaging engineering mystery with clear vertical visual potential."
+    }
+  },
+  {
+    "id": 719,
+    "pillar": "history",
+    "title": "The Real Reason Why Historical Clocks Use 'O'Clock'",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 80,
+    "verdict": "approve",
+    "details": {
+      "total_score": 80,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 15,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "The real reason we say 'O'Clock' instead of actual time.",
+      "reason": "Etymology curiosity that makes viewers rethink everyday language."
+    }
+  },
+  {
     "id": 555,
     "pillar": "mysteries",
     "title": "The Swinery in Bedford, Pennsylvania",
@@ -4722,6 +5457,27 @@
       },
       "english_angle": "Why Scientists Are Growing Cancer Drugs Inside Tobacco Plants",
       "reason": "Strong shock factor combining everyday crops with advanced medicine."
+    }
+  },
+  {
+    "id": 698,
+    "pillar": "brain_body",
+    "title": "New robotic heart can mimics one of the most common and least understood forms of heart failure",
+    "source": "livescience",
+    "viral_topic_score": 79,
+    "verdict": "approve",
+    "details": {
+      "total_score": 79,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 16,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 15,
+        "safety": 13
+      },
+      "english_angle": "Scientists built a robotic heart to mimic mysterious heart failure.",
+      "reason": "Medical engineering angle with clear stickman organ animation potential."
     }
   },
   {
@@ -5019,6 +5775,48 @@
     }
   },
   {
+    "id": 663,
+    "pillar": "animals",
+    "title": "Hopecore , a TikTok trend intended to inspire optimism, has also been used to ironically share personal problems?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 77,
+    "verdict": "approve",
+    "details": {
+      "total_score": 77,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 14,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "How TikTok's positive trend secretly became a cry for help.",
+      "reason": "Relatable modern internet trend breakdown with high shareability."
+    }
+  },
+  {
+    "id": 115,
+    "pillar": "science",
+    "title": "Kỹ thuật gieo trồng cây mướp cho năng suất cao",
+    "source": "khoahocfull_sheet",
+    "viral_topic_score": 76,
+    "verdict": "approve",
+    "details": {
+      "total_score": 76,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 17,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 14,
+        "safety": 15
+      },
+      "english_angle": "How to grow massive luffa gourds with this simple trick.",
+      "reason": "Garden utility hack with decent visual props for stickman animation."
+    }
+  },
+  {
     "id": 175,
     "pillar": "history",
     "title": "Thi hài tân nương 5 tuổi trong mộ cổ hé lộ giai đoạn lịch sử đầy thương tâm của Trung Quốc cổ đại",
@@ -5208,6 +6006,27 @@
     }
   },
   {
+    "id": 726,
+    "pillar": "mysteries",
+    "title": "How Ancient Civilizations Solved Lost Cold Cases",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 74,
+    "verdict": "approve",
+    "details": {
+      "total_score": 74,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 17,
+        "visualizability": 14,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 13,
+        "safety": 15
+      },
+      "english_angle": "How ancient detectives solved impossible cold cases without DNA.",
+      "reason": "Decent mystery hook, though a bit broad compared to specific engineering or body facts."
+    }
+  },
+  {
     "id": 504,
     "pillar": "animals",
     "title": "A brick kiln in California became a restaurant?",
@@ -5331,6 +6150,48 @@
       },
       "english_angle": "The Real Reason Why These Fish Live for 130 Years",
       "reason": "Interesting biological longevity trivia, though slightly standard nature documentary fare."
+    }
+  },
+  {
+    "id": 658,
+    "pillar": "history",
+    "title": "Country singer Zach Top won the first Grammy Award for Best Traditional Country Album after dropping out of a mechanical-engineering degree?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 73,
+    "verdict": "approve",
+    "details": {
+      "total_score": 73,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 14,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 14,
+        "safety": 15
+      },
+      "english_angle": "How an engineering dropout became a Grammy-winning country star.",
+      "reason": "Interesting career pivot trivia suitable for quick storytelling."
+    }
+  },
+  {
+    "id": 718,
+    "pillar": "science",
+    "title": "How African Smartphone Makers Beat Tech Giants",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 73,
+    "verdict": "approve",
+    "details": {
+      "total_score": 73,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 16,
+        "visualizability": 14,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 13,
+        "safety": 15
+      },
+      "english_angle": "How African engineers outsmarted Western smartphone design limits.",
+      "reason": "Interesting tech innovation angle, though slightly leaning into business/regional policy."
     }
   },
   {
@@ -5460,6 +6321,48 @@
     }
   },
   {
+    "id": 665,
+    "pillar": "mysteries",
+    "title": "Robert Short 's campaign slogan was \"Make the Secretary of State's Office boring again\"?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 71,
+    "verdict": "reject",
+    "details": {
+      "total_score": 71,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 13,
+        "global_tier1_appeal": 14,
+        "comment_share_trigger": 14,
+        "safety": 15
+      },
+      "english_angle": "The politician whose campaign slogan was literally to make things boring.",
+      "reason": "Amusing political irony that makes for a quick punchy short."
+    }
+  },
+  {
+    "id": 728,
+    "pillar": "history",
+    "title": "How Historical Investigators Cracked Unsolved Cold Cases",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 71,
+    "verdict": "reject",
+    "details": {
+      "total_score": 71,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 16,
+        "visualizability": 13,
+        "global_tier1_appeal": 15,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "How modern archivists finally cracked centuries-old missing person mysteries.",
+      "reason": "A bit repetitive with historical cold cases and lacks high visual pop."
+    }
+  },
+  {
     "id": 434,
     "pillar": "science",
     "title": "Scientists may have discovered new branch on the human family tree, 100,000-year-old tooth in China suggests",
@@ -5583,6 +6486,48 @@
       },
       "english_angle": "The Extreme Japanese Soba Eating Custom Where Bowls Never Stop",
       "reason": "Fun cultural quirk, but better suited for food channels than StickMind Facts."
+    }
+  },
+  {
+    "id": 660,
+    "pillar": "history",
+    "title": "Harry W. Low , the first Chinese-American judge in Northern California, also won an Emmy Award?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 69,
+    "verdict": "reject",
+    "details": {
+      "total_score": 69,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 14,
+        "global_tier1_appeal": 13,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "The first Chinese-American judge who also won an Emmy Award.",
+      "reason": "Cool historical trivia fact with niche biographical appeal."
+    }
+  },
+  {
+    "id": 662,
+    "pillar": "history",
+    "title": "Max Hovey titled his debut book No Fats, No Fems as it was controversial and got people's attention?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 69,
+    "verdict": "reject",
+    "details": {
+      "total_score": 69,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 14,
+        "visualizability": 12,
+        "global_tier1_appeal": 13,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "Why this controversial book title deliberately shocked internet algorithms.",
+      "reason": "Touches on internet culture and social media strategy."
     }
   },
   {
@@ -6027,6 +6972,27 @@
     }
   },
   {
+    "id": 714,
+    "pillar": "history",
+    "title": "The Real Reason Why Ancient Fortresses Guarded Rivers",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 65,
+    "verdict": "reject",
+    "details": {
+      "total_score": 65,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 14,
+        "visualizability": 14,
+        "global_tier1_appeal": 12,
+        "comment_share_trigger": 10,
+        "safety": 15
+      },
+      "english_angle": "The hidden geometric strategy behind ancient river fortresses.",
+      "reason": "A bit dry for a short-form hook compared to body or everyday object archetypes."
+    }
+  },
+  {
     "id": 379,
     "pillar": "history",
     "title": "Jules Maincave 's commitment to good food may have led to his death?",
@@ -6066,6 +7032,48 @@
       },
       "english_angle": "How a neglected Indian riverfront transformed into a stunning tourist hotspot.",
       "reason": "Urban revitalization is visually satisfying, but lacks the core hook factor for short-form virality."
+    }
+  },
+  {
+    "id": 659,
+    "pillar": "history",
+    "title": "Some climbers use walkie-talkies to communicate when multi-pitch climbing ?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 63,
+    "verdict": "reject",
+    "details": {
+      "total_score": 63,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 11,
+        "visualizability": 13,
+        "global_tier1_appeal": 14,
+        "comment_share_trigger": 10,
+        "safety": 15
+      },
+      "english_angle": "Why extreme rock climbers use walkie-talkies on vertical cliffs.",
+      "reason": "A bit too mundane to drive massive comment or share engagement."
+    }
+  },
+  {
+    "id": 712,
+    "pillar": "mysteries",
+    "title": "Brunnslockspoesi in Gothenburg, Sweden",
+    "source": "weekly_outlier_radar_v2",
+    "viral_topic_score": 63,
+    "verdict": "reject",
+    "details": {
+      "total_score": 63,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 12,
+        "global_tier1_appeal": 10,
+        "comment_share_trigger": 11,
+        "safety": 15
+      },
+      "english_angle": "Why this city secretly hid poetry inside its manhole covers.",
+      "reason": "Too niche and localized to Sweden to achieve mass US/UK viral traction."
     }
   },
   {
@@ -6699,6 +7707,27 @@
     }
   },
   {
+    "id": 657,
+    "pillar": "history",
+    "title": "The Danube Flats became the tallest residential building in Austria upon its completion in 2024?",
+    "source": "wikipedia_dyk",
+    "viral_topic_score": 51,
+    "verdict": "reject",
+    "details": {
+      "total_score": 51,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 10,
+        "visualizability": 10,
+        "global_tier1_appeal": 8,
+        "comment_share_trigger": 8,
+        "safety": 15
+      },
+      "english_angle": "Austria's tallest residential building just finished!",
+      "reason": "Too localized and lacks a strong viral curiosity hook."
+    }
+  },
+  {
     "id": 438,
     "pillar": "animals",
     "title": "The Hidden Spiegeltent in Chicago, Illinois",
@@ -7095,6 +8124,27 @@
       },
       "english_angle": "The Spanish poet who challenged translators with impossible wordplay games.",
       "reason": "Linguistic topic that relies heavily on text rather than engaging visuals."
+    }
+  },
+  {
+    "id": 688,
+    "pillar": "science",
+    "title": "Get your favorite Live Science stories on the go with our new app",
+    "source": "livescience",
+    "viral_topic_score": 32,
+    "verdict": "reject",
+    "details": {
+      "total_score": 32,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 5,
+        "visualizability": 5,
+        "global_tier1_appeal": 5,
+        "comment_share_trigger": 2,
+        "safety": 15
+      },
+      "english_angle": "Get your favorite science stories on the go right now!",
+      "reason": "Promotional app announcement with zero viral content value."
     }
   },
   {
@@ -7515,6 +8565,111 @@
       },
       "english_angle": "How AI just cracked the code on brain cancer.",
       "reason": "Cancer treatment content violates health and safety monetization policies."
+    }
+  },
+  {
+    "id": 676,
+    "pillar": "animals",
+    "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 17,
+        "visualizability": 15,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 16,
+        "safety": 0
+      },
+      "english_angle": "A simple amino acid supplement reduces Alzheimer's damage in mice.",
+      "reason": "Unsafe due to medical claims about Alzheimer's disease treatment."
+    }
+  },
+  {
+    "id": 678,
+    "pillar": "brain_body",
+    "title": "Nearly 3 in 4 deceased NFL players had a degenerative brain disease, study estimates",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 15,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 16,
+        "safety": 0
+      },
+      "english_angle": "Nearly 3 in 4 deceased NFL players had a degenerative brain disease.",
+      "reason": "Unsafe due to sports brain trauma and degenerative disease topics."
+    }
+  },
+  {
+    "id": 680,
+    "pillar": "mysteries",
+    "title": "Scientists discover the brain’s secret weapon against cancer",
+    "source": "sciencedaily_mind",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 16,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 15,
+        "safety": 0
+      },
+      "english_angle": "Scientists discovered the brain's secret defense weapon against cancer.",
+      "reason": "Unsafe due to medical cancer treatment and disease cure implications."
+    }
+  },
+  {
+    "id": 685,
+    "pillar": "science",
+    "title": "'We'll be able to expand that horizon': New study aims to analyze the ways people are using psychedelics 'in the wild'",
+    "source": "livescience",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 15,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 17,
+        "safety": 0
+      },
+      "english_angle": "What scientists learned studying how humans use psychedelics in the wild.",
+      "reason": "Violates advertiser safety guidelines regarding substance use and controlled topics."
+    }
+  },
+  {
+    "id": 692,
+    "pillar": "history",
+    "title": "7,000-year-old skull reveals man was beaten and scalped in Stone Age Germany",
+    "source": "livescience",
+    "viral_topic_score": 0,
+    "verdict": "reject",
+    "details": {
+      "total_score": 0,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 16,
+        "visualizability": 12,
+        "global_tier1_appeal": 14,
+        "comment_share_trigger": 12,
+        "safety": 0
+      },
+      "english_angle": "A 7,000-year-old skull reveals brutal Stone Age violence.",
+      "reason": "Unsafe due to graphic descriptions of scalping and physical violence."
     }
   }
 ]

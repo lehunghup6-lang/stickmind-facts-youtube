@@ -65,6 +65,19 @@
     "updated_at": "2026-11-29T04:36:47Z"
   },
   {
+    "id": 725,
+    "slug": "why-your-face-has-exactly-three-facial-holes",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "brain_body",
+    "title": "Why Your Face Has Exactly Three Facial Holes",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 97,
+    "topic_verdict": "viral_gold",
+    "status": "uploaded",
+    "updated_at": "2026-12-20T12:07:57Z"
+  },
+  {
     "id": 670,
     "slug": "one-of-earths-toughest-creatures-could-survi",
     "source": "sciencedaily_strange",
@@ -234,6 +247,19 @@
     "updated_at": "2026-12-14T02:08:21Z"
   },
   {
+    "id": 724,
+    "slug": "the-real-reason-why-old-walls-contained-razo",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "history",
+    "title": "The Real Reason Why Old Walls Contained Razor Blades",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 95,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
     "id": 671,
     "slug": "a-scorpion-the-size-of-a-coffee-table-roamed",
     "source": "sciencedaily_strange",
@@ -351,6 +377,19 @@
     "updated_at": "2026-12-05T16:02:47Z"
   },
   {
+    "id": 316,
+    "slug": "video-rn-h-mang-lao-thng-vo-chung-mo-sn-mi-c",
+    "source": "khoahocfull_sheet",
+    "pillar": "animals",
+    "title": "Video: Rắn hổ mang lao thẳng vào chuồng mèo để săn mồi, cái kết sẽ ra sao?",
+    "lang": "vi",
+    "popularity": 257735,
+    "viral_topic_score": 95,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
     "id": 113,
     "slug": "c-g-bn-trong-con-p-tam-hip-ln-nht-th-gii",
     "source": "khoahocfull_sheet",
@@ -388,6 +427,32 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-11-29T04:58:56Z"
+  },
+  {
+    "id": 727,
+    "slug": "the-real-purpose-behind-everyday-household-o",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "science",
+    "title": "The Real Purpose Behind Everyday Household Objects",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 94,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
+    "id": 689,
+    "slug": "harvard-professor-claims-mysterious-spheres",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "Harvard professor claims mysterious spheres on ocean floor are of interstellar origin — but others aren't convinced",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 94,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
   },
   {
     "id": 650,
@@ -572,6 +637,19 @@
     "updated_at": "2026-11-30T20:02:22Z"
   },
   {
+    "id": 315,
+    "slug": "17-cch-gip-nh-ca-bn-mt-m-hn-trong-nhng-ngy-n",
+    "source": "khoahocfull_sheet",
+    "pillar": "animals",
+    "title": "17 cách giúp nhà của bạn mát mẻ hơn trong những ngày nắng nóng",
+    "lang": "vi",
+    "popularity": 261787,
+    "viral_topic_score": 94,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
     "id": 314,
     "slug": "cy-c-cc-bo-k-mo-khoang-tt-rn-c-ny-om-m-mt",
     "source": "khoahocfull_sheet",
@@ -635,6 +713,58 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-11-29T04:18:22Z"
+  },
+  {
+    "id": 721,
+    "slug": "why-cheetahs-sound-nothing-like-other-big-ca",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "animals",
+    "title": "Why Cheetahs Sound Nothing Like Other Big Cats",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 93,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
+    "id": 720,
+    "slug": "what-happens-if-you-live-on-a-one-day-planet",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "brain_body",
+    "title": "What Happens If You Live on a One-Day Planet",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 93,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
+    "id": 690,
+    "slug": "watch-out-this-bird-can-spit-acid-up-to-10-f",
+    "source": "livescience",
+    "pillar": "animals",
+    "title": "Watch out, this bird can spit acid up to 10 feet!",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 93,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
+    "id": 677,
+    "slug": "your-voice-may-reveal-how-fast-your-brain-an",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Your voice may reveal how fast your brain and body are aging",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 93,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
   },
   {
     "id": 669,
@@ -819,6 +949,19 @@
     "updated_at": "2026-12-10T16:11:58Z"
   },
   {
+    "id": 317,
+    "slug": "i-bt-rn-ro-ng-u-sut-tm-nhm-sinh-vt-nguy-him",
+    "source": "khoahocfull_sheet",
+    "pillar": "animals",
+    "title": "Đi bắt rắn ráo, ngờ đâu suýt tóm nhầm sinh vật nguy hiểm hơn cả rắn hổ mang chúa",
+    "lang": "vi",
+    "popularity": 256514,
+    "viral_topic_score": 93,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
     "id": 312,
     "slug": "video-vi-en-khng-l-bt-ng-vt-ln-t-di-nc-ot-mn",
     "source": "khoahocfull_sheet",
@@ -843,6 +986,19 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-12-02T16:08:15Z"
+  },
+  {
+    "id": 46,
+    "slug": "nhng-s-kin-b-n-n-rng-mnh-c-tht-nhng-cha-c-li",
+    "source": "khoahocfull_sheet",
+    "pillar": "mysteries",
+    "title": "Những sự kiện bí ẩn đến rùng mình có thật nhưng chưa có lời giải",
+    "lang": "vi",
+    "popularity": 258164,
+    "viral_topic_score": 93,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
   },
   {
     "id": 45,
@@ -908,6 +1064,32 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-11-30T23:02:42Z"
+  },
+  {
+    "id": 686,
+    "slug": "are-some-trees-immortal",
+    "source": "livescience",
+    "pillar": "history",
+    "title": "Are some trees immortal?",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 92,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
+    "id": 679,
+    "slug": "the-secret-to-deeper-more-restorative-sleep",
+    "source": "sciencedaily_mind",
+    "pillar": "mysteries",
+    "title": "The secret to deeper, more restorative sleep may begin long before bedtime",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 92,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
   },
   {
     "id": 623,
@@ -1064,6 +1246,19 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-12-01T20:13:57Z"
+  },
+  {
+    "id": 47,
+    "slug": "nghi-vn-mi-v-nng-tin-c-c-tht-trong-lch-s",
+    "source": "khoahocfull_sheet",
+    "pillar": "mysteries",
+    "title": "Nghi vấn mới về \"Nàng tiên cá\" có thật trong lịch sử",
+    "lang": "vi",
+    "popularity": 256099,
+    "viral_topic_score": 92,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
   },
   {
     "id": 36,
@@ -1352,6 +1547,19 @@
     "updated_at": "2026-12-04T23:03:33Z"
   },
   {
+    "id": 681,
+    "slug": "scientists-uncover-a-surprising-reason-why-s",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Scientists uncover a surprising reason why some children struggle with math",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 90,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
     "id": 675,
     "slug": "this-bizarre-snail-has-been-rocking-the-same",
     "source": "sciencedaily_strange",
@@ -1376,6 +1584,19 @@
     "topic_verdict": "viral_gold",
     "status": "approved",
     "updated_at": "2026-12-20T11:48:46Z"
+  },
+  {
+    "id": 661,
+    "slug": "the-arctic-continental-divide-intersects-the",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "The Arctic Continental Divide intersects the watershed of Wollaston Lake , the world's largest lake that naturally drains in two directions?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 90,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
   },
   {
     "id": 646,
@@ -1794,6 +2015,32 @@
     "updated_at": "2026-11-29T03:40:01Z"
   },
   {
+    "id": 722,
+    "slug": "how-underwater-chainsaws-cut-solid-steel",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "mysteries",
+    "title": "How Underwater Chainsaws Cut Solid Steel",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 88,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
+    "id": 713,
+    "slug": "why-a-farting-comet-stunned-astronomers",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "science",
+    "title": "Why A 'Farting' Comet Stunned Astronomers",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 88,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
     "id": 683,
     "slug": "what-do-animals-do-before-going-to-war",
     "source": "livescience",
@@ -2028,6 +2275,19 @@
     "updated_at": "2026-11-29T03:40:01Z"
   },
   {
+    "id": 695,
+    "slug": "nuclear-fusion-record-smashed-as-chinese-com",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 87,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
     "id": 673,
     "slug": "45000-year-old-bones-reveal-we-may-have-had",
     "source": "sciencedaily_strange",
@@ -2130,6 +2390,19 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-12-12T23:02:09Z"
+  },
+  {
+    "id": 716,
+    "slug": "the-secret-weapon-hiding-in-honeybee-semen",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "animals",
+    "title": "The Secret Weapon Hiding in Honeybee Semen",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 86,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
   },
   {
     "id": 668,
@@ -2236,6 +2509,32 @@
     "updated_at": "2026-11-29T04:18:23Z"
   },
   {
+    "id": 696,
+    "slug": "weve-cracked-the-physics-of-flying-cars-so-w",
+    "source": "livescience",
+    "pillar": "history",
+    "title": "We've cracked the physics of flying cars — so why haven't they taken off?",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 85,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
+    "id": 691,
+    "slug": "astronomer-searches-for-true-source-of-bibli",
+    "source": "livescience",
+    "pillar": "history",
+    "title": "Astronomer searches for true source of biblical 'Star of Bethlehem' in study of 1.5 billion orbits",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 85,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
     "id": 682,
     "slug": "nasas-europa-clipper-spacecraft-snaps-mesmer",
     "source": "livescience",
@@ -2247,6 +2546,19 @@
     "topic_verdict": "approve",
     "status": "approved",
     "updated_at": "2026-12-20T11:48:46Z"
+  },
+  {
+    "id": 664,
+    "slug": "justin-timberlake-developed-much-of-the-mate",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Justin Timberlake developed much of the material for his first two albums without first writing down the lyrics?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 85,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
   },
   {
     "id": 614,
@@ -2431,6 +2743,45 @@
     "updated_at": "2026-12-17T20:03:26Z"
   },
   {
+    "id": 723,
+    "slug": "why-green-mammals-refuse-to-evolve-in-nature",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "science",
+    "title": "Why Green Mammals Refuse to Evolve in Nature",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 84,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
+    "id": 697,
+    "slug": "what-if-the-fundamental-constants-of-the-uni",
+    "source": "livescience",
+    "pillar": "animals",
+    "title": "What if the fundamental constants of the universe aren't constant? Nuclear clocks could detect tiny changes set to unravel reality.",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 84,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
+    "id": 684,
+    "slug": "embedded-deep-within-the-brainstem-how-mater",
+    "source": "livescience",
+    "pillar": "brain_body",
+    "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 84,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
     "id": 648,
     "slug": "the-real-reason-why-twin-cyclones-spin-in-op",
     "source": "weekly_outlier_radar_v2",
@@ -2522,6 +2873,19 @@
     "updated_at": "2026-11-29T09:02:10Z"
   },
   {
+    "id": 114,
+    "slug": "nhng-nh-khoa-hc-li-lc-nht-trong-lch-s",
+    "source": "khoahocfull_sheet",
+    "pillar": "science",
+    "title": "Những nhà khoa học lỗi lạc nhất trong lịch sử",
+    "lang": "vi",
+    "popularity": 261602,
+    "viral_topic_score": 84,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
     "id": 39,
     "slug": "why-woodpeckers-dont-get-concussions-slammin",
     "source": "evergreen_en",
@@ -2546,6 +2910,45 @@
     "topic_verdict": "approve",
     "status": "approved",
     "updated_at": "2026-11-29T04:56:22Z"
+  },
+  {
+    "id": 729,
+    "slug": "why-nature-designed-animals-to-prepare-for-c",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "animals",
+    "title": "Why Nature Designed Animals to Prepare for Combat",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 83,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
+    "id": 715,
+    "slug": "what-happens-if-your-brain-experiences-deep",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "brain_body",
+    "title": "What Happens If Your Brain Experiences Deep Maternal Love",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 83,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
+    "id": 694,
+    "slug": "physicists-are-planning-a-new-giant-telescop",
+    "source": "livescience",
+    "pillar": "animals",
+    "title": "Physicists are planning a new, giant telescope beneath Antarctica to search for mysterious 'ghost' particles — and it's 8 times bigger than the last one",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 83,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
   },
   {
     "id": 667,
@@ -2650,6 +3053,19 @@
     "topic_verdict": "approve",
     "status": "approved",
     "updated_at": "2026-11-29T03:40:02Z"
+  },
+  {
+    "id": 687,
+    "slug": "forests-may-be-adapting-to-rising-levels-of",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "Forests may be adapting to rising levels of CO2 in the atmosphere — and that's a good thing",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 82,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
   },
   {
     "id": 656,
@@ -2782,6 +3198,45 @@
     "updated_at": "2026-11-29T09:02:10Z"
   },
   {
+    "id": 719,
+    "slug": "the-real-reason-why-historical-clocks-use-oc",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "history",
+    "title": "The Real Reason Why Historical Clocks Use 'O'Clock'",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 80,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
+    "id": 717,
+    "slug": "the-real-reason-why-deep-earth-bores-get-stu",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "mysteries",
+    "title": "The Real Reason Why Deep Earth Bores Get Stuck",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 80,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
+    "id": 693,
+    "slug": "humans-settled-in-arabia-more-than-100000-ye",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "Humans settled in Arabia more than 100,000 years ago, stone tools suggest — but a climatic shift doomed them to fail",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 80,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
     "id": 611,
     "slug": "what-happened-to-nefertiti",
     "source": "livescience",
@@ -2858,6 +3313,19 @@
     "topic_verdict": "approve",
     "status": "approved",
     "updated_at": "2026-12-02T08:11:42Z"
+  },
+  {
+    "id": 698,
+    "slug": "new-robotic-heart-can-mimics-one-of-the-most",
+    "source": "livescience",
+    "pillar": "brain_body",
+    "title": "New robotic heart can mimics one of the most common and least understood forms of heart failure",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 79,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
   },
   {
     "id": 637,
@@ -3068,6 +3536,19 @@
     "updated_at": "2026-11-29T09:02:10Z"
   },
   {
+    "id": 663,
+    "slug": "hopecore-a-tiktok-trend-intended-to-inspire",
+    "source": "wikipedia_dyk",
+    "pillar": "animals",
+    "title": "Hopecore , a TikTok trend intended to inspire optimism, has also been used to ironically share personal problems?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 77,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
     "id": 607,
     "slug": "geminid-meteor-shower-peaks-under-moonless-s",
     "source": "livescience",
@@ -3146,6 +3627,19 @@
     "updated_at": "2026-12-02T18:08:22Z"
   },
   {
+    "id": 115,
+    "slug": "k-thut-gieo-trng-cy-mp-cho-nng-sut-cao",
+    "source": "khoahocfull_sheet",
+    "pillar": "science",
+    "title": "Kỹ thuật gieo trồng cây mướp cho năng suất cao",
+    "lang": "vi",
+    "popularity": 261457,
+    "viral_topic_score": 76,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
     "id": 581,
     "slug": "chen-le-han-helped-to-crack-down-on-her-coun",
     "source": "wikipedia_dyk",
@@ -3185,6 +3679,19 @@
     "updated_at": "2026-11-30T16:02:08Z"
   },
   {
+    "id": 726,
+    "slug": "how-ancient-civilizations-solved-lost-cold-c",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "mysteries",
+    "title": "How Ancient Civilizations Solved Lost Cold Cases",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 74,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
     "id": 578,
     "slug": "the-real-reason-why-kansas-planners-created",
     "source": "weekly_outlier_radar_v2",
@@ -3222,6 +3729,32 @@
     "topic_verdict": "approve",
     "status": "approved",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 718,
+    "slug": "how-african-smartphone-makers-beat-tech-gian",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "science",
+    "title": "How African Smartphone Makers Beat Tech Giants",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 73,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
+    "id": 658,
+    "slug": "country-singer-zach-top-won-the-first-grammy",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Country singer Zach Top won the first Grammy Award for Best Traditional Country Album after dropping out of a mechanical-engineering degree?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 73,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-20T12:01:36Z"
   },
   {
     "id": 643,
@@ -3354,6 +3887,32 @@
     "updated_at": "2026-12-06T12:02:15Z"
   },
   {
+    "id": 728,
+    "slug": "how-historical-investigators-cracked-unsolve",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "history",
+    "title": "How Historical Investigators Cracked Unsolved Cold Cases",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 71,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
+    "id": 665,
+    "slug": "robert-short-s-campaign-slogan-was-make-the",
+    "source": "wikipedia_dyk",
+    "pillar": "mysteries",
+    "title": "Robert Short 's campaign slogan was \"Make the Secretary of State's Office boring again\"?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 71,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
     "id": 616,
     "slug": "for-the-ancient-egyptians-their-name-was-so",
     "source": "livescience",
@@ -3417,6 +3976,32 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 662,
+    "slug": "max-hovey-titled-his-debut-book-no-fats-no-f",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Max Hovey titled his debut book No Fats, No Fems as it was controversial and got people's attention?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 69,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
+    "id": 660,
+    "slug": "harry-w-low-the-first-chinese-american-judge",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Harry W. Low , the first Chinese-American judge in Northern California, also won an Emmy Award?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 69,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-20T12:01:36Z"
   },
   {
     "id": 628,
@@ -3653,6 +4238,19 @@
     "updated_at": "2026-11-29T15:17:46Z"
   },
   {
+    "id": 714,
+    "slug": "the-real-reason-why-ancient-fortresses-guard",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "history",
+    "title": "The Real Reason Why Ancient Fortresses Guarded Rivers",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 65,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
     "id": 709,
     "slug": "shackleford-banks-in-north-carolina",
     "source": "atlas_obscura",
@@ -3755,6 +4353,32 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 712,
+    "slug": "brunnslockspoesi-in-gothenburg-sweden",
+    "source": "weekly_outlier_radar_v2",
+    "pillar": "mysteries",
+    "title": "Brunnslockspoesi in Gothenburg, Sweden",
+    "lang": "en",
+    "popularity": 970000,
+    "viral_topic_score": 63,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
+    "id": 659,
+    "slug": "some-climbers-use-walkie-talkies-to-communic",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Some climbers use walkie-talkies to communicate when multi-pitch climbing ?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 63,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-20T12:01:36Z"
   },
   {
     "id": 634,
@@ -4121,6 +4745,19 @@
     "updated_at": "2026-11-29T04:35:57Z"
   },
   {
+    "id": 657,
+    "slug": "the-danube-flats-became-the-tallest-resident",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "The Danube Flats became the tallest residential building in Austria upon its completion in 2024?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 51,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
     "id": 626,
     "slug": "tikaboo-valley-in-nevada",
     "source": "atlas_obscura",
@@ -4394,6 +5031,19 @@
     "updated_at": "2026-11-29T15:17:46Z"
   },
   {
+    "id": 688,
+    "slug": "get-your-favorite-live-science-stories-on-th",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "Get your favorite Live Science stories on the go with our new app",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 32,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
     "id": 541,
     "slug": "cern-physicists-glimpse-first-evidence-of-bi",
     "source": "livescience",
@@ -4418,6 +5068,71 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 692,
+    "slug": "7000-year-old-skull-reveals-man-was-beaten-a",
+    "source": "livescience",
+    "pillar": "history",
+    "title": "7,000-year-old skull reveals man was beaten and scalped in Stone Age Germany",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
+    "id": 685,
+    "slug": "well-be-able-to-expand-that-horizon-new-stud",
+    "source": "livescience",
+    "pillar": "science",
+    "title": "'We'll be able to expand that horizon': New study aims to analyze the ways people are using psychedelics 'in the wild'",
+    "lang": "en",
+    "popularity": 770000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-20T12:01:28Z"
+  },
+  {
+    "id": 680,
+    "slug": "scientists-discover-the-brains-secret-weapon",
+    "source": "sciencedaily_mind",
+    "pillar": "mysteries",
+    "title": "Scientists discover the brain’s secret weapon against cancer",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
+    "id": 678,
+    "slug": "nearly-3-in-4-deceased-nfl-players-had-a-deg",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Nearly 3 in 4 deceased NFL players had a degenerative brain disease, study estimates",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-20T12:01:36Z"
+  },
+  {
+    "id": 676,
+    "slug": "simple-amino-acid-supplement-dramatically-re",
+    "source": "sciencedaily_mind",
+    "pillar": "animals",
+    "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-20T12:01:36Z"
   },
   {
     "id": 605,
@@ -4652,396 +5367,6 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
-  },
-  {
-    "id": 698,
-    "slug": "new-robotic-heart-can-mimics-one-of-the-most",
-    "source": "livescience",
-    "pillar": "brain_body",
-    "title": "New robotic heart can mimics one of the most common and least understood forms of heart failure",
-    "lang": "en",
-    "popularity": 770000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:38Z"
-  },
-  {
-    "id": 697,
-    "slug": "what-if-the-fundamental-constants-of-the-uni",
-    "source": "livescience",
-    "pillar": "animals",
-    "title": "What if the fundamental constants of the universe aren't constant? Nuclear clocks could detect tiny changes set to unravel reality.",
-    "lang": "en",
-    "popularity": 770000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:38Z"
-  },
-  {
-    "id": 696,
-    "slug": "weve-cracked-the-physics-of-flying-cars-so-w",
-    "source": "livescience",
-    "pillar": "history",
-    "title": "We've cracked the physics of flying cars — so why haven't they taken off?",
-    "lang": "en",
-    "popularity": 770000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:38Z"
-  },
-  {
-    "id": 695,
-    "slug": "nuclear-fusion-record-smashed-as-chinese-com",
-    "source": "livescience",
-    "pillar": "science",
-    "title": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours",
-    "lang": "en",
-    "popularity": 770000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:38Z"
-  },
-  {
-    "id": 694,
-    "slug": "physicists-are-planning-a-new-giant-telescop",
-    "source": "livescience",
-    "pillar": "animals",
-    "title": "Physicists are planning a new, giant telescope beneath Antarctica to search for mysterious 'ghost' particles — and it's 8 times bigger than the last one",
-    "lang": "en",
-    "popularity": 770000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:38Z"
-  },
-  {
-    "id": 693,
-    "slug": "humans-settled-in-arabia-more-than-100000-ye",
-    "source": "livescience",
-    "pillar": "science",
-    "title": "Humans settled in Arabia more than 100,000 years ago, stone tools suggest — but a climatic shift doomed them to fail",
-    "lang": "en",
-    "popularity": 770000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:37Z"
-  },
-  {
-    "id": 692,
-    "slug": "7000-year-old-skull-reveals-man-was-beaten-a",
-    "source": "livescience",
-    "pillar": "history",
-    "title": "7,000-year-old skull reveals man was beaten and scalped in Stone Age Germany",
-    "lang": "en",
-    "popularity": 770000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:37Z"
-  },
-  {
-    "id": 691,
-    "slug": "astronomer-searches-for-true-source-of-bibli",
-    "source": "livescience",
-    "pillar": "history",
-    "title": "Astronomer searches for true source of biblical 'Star of Bethlehem' in study of 1.5 billion orbits",
-    "lang": "en",
-    "popularity": 770000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:37Z"
-  },
-  {
-    "id": 690,
-    "slug": "watch-out-this-bird-can-spit-acid-up-to-10-f",
-    "source": "livescience",
-    "pillar": "animals",
-    "title": "Watch out, this bird can spit acid up to 10 feet!",
-    "lang": "en",
-    "popularity": 770000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:37Z"
-  },
-  {
-    "id": 689,
-    "slug": "harvard-professor-claims-mysterious-spheres",
-    "source": "livescience",
-    "pillar": "science",
-    "title": "Harvard professor claims mysterious spheres on ocean floor are of interstellar origin — but others aren't convinced",
-    "lang": "en",
-    "popularity": 770000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:37Z"
-  },
-  {
-    "id": 688,
-    "slug": "get-your-favorite-live-science-stories-on-th",
-    "source": "livescience",
-    "pillar": "science",
-    "title": "Get your favorite Live Science stories on the go with our new app",
-    "lang": "en",
-    "popularity": 770000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:37Z"
-  },
-  {
-    "id": 687,
-    "slug": "forests-may-be-adapting-to-rising-levels-of",
-    "source": "livescience",
-    "pillar": "science",
-    "title": "Forests may be adapting to rising levels of CO2 in the atmosphere — and that's a good thing",
-    "lang": "en",
-    "popularity": 770000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:37Z"
-  },
-  {
-    "id": 686,
-    "slug": "are-some-trees-immortal",
-    "source": "livescience",
-    "pillar": "history",
-    "title": "Are some trees immortal?",
-    "lang": "en",
-    "popularity": 770000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:36Z"
-  },
-  {
-    "id": 685,
-    "slug": "well-be-able-to-expand-that-horizon-new-stud",
-    "source": "livescience",
-    "pillar": "science",
-    "title": "'We'll be able to expand that horizon': New study aims to analyze the ways people are using psychedelics 'in the wild'",
-    "lang": "en",
-    "popularity": 770000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:36Z"
-  },
-  {
-    "id": 684,
-    "slug": "embedded-deep-within-the-brainstem-how-mater",
-    "source": "livescience",
-    "pillar": "brain_body",
-    "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
-    "lang": "en",
-    "popularity": 770000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:36Z"
-  },
-  {
-    "id": 681,
-    "slug": "scientists-uncover-a-surprising-reason-why-s",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Scientists uncover a surprising reason why some children struggle with math",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:36Z"
-  },
-  {
-    "id": 680,
-    "slug": "scientists-discover-the-brains-secret-weapon",
-    "source": "sciencedaily_mind",
-    "pillar": "mysteries",
-    "title": "Scientists discover the brain’s secret weapon against cancer",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:36Z"
-  },
-  {
-    "id": 679,
-    "slug": "the-secret-to-deeper-more-restorative-sleep",
-    "source": "sciencedaily_mind",
-    "pillar": "mysteries",
-    "title": "The secret to deeper, more restorative sleep may begin long before bedtime",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:35Z"
-  },
-  {
-    "id": 678,
-    "slug": "nearly-3-in-4-deceased-nfl-players-had-a-deg",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Nearly 3 in 4 deceased NFL players had a degenerative brain disease, study estimates",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:35Z"
-  },
-  {
-    "id": 677,
-    "slug": "your-voice-may-reveal-how-fast-your-brain-an",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Your voice may reveal how fast your brain and body are aging",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:35Z"
-  },
-  {
-    "id": 676,
-    "slug": "simple-amino-acid-supplement-dramatically-re",
-    "source": "sciencedaily_mind",
-    "pillar": "animals",
-    "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:35Z"
-  },
-  {
-    "id": 665,
-    "slug": "robert-short-s-campaign-slogan-was-make-the",
-    "source": "wikipedia_dyk",
-    "pillar": "mysteries",
-    "title": "Robert Short 's campaign slogan was \"Make the Secretary of State's Office boring again\"?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:34Z"
-  },
-  {
-    "id": 664,
-    "slug": "justin-timberlake-developed-much-of-the-mate",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "Justin Timberlake developed much of the material for his first two albums without first writing down the lyrics?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:34Z"
-  },
-  {
-    "id": 663,
-    "slug": "hopecore-a-tiktok-trend-intended-to-inspire",
-    "source": "wikipedia_dyk",
-    "pillar": "animals",
-    "title": "Hopecore , a TikTok trend intended to inspire optimism, has also been used to ironically share personal problems?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:33Z"
-  },
-  {
-    "id": 662,
-    "slug": "max-hovey-titled-his-debut-book-no-fats-no-f",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "Max Hovey titled his debut book No Fats, No Fems as it was controversial and got people's attention?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:33Z"
-  },
-  {
-    "id": 661,
-    "slug": "the-arctic-continental-divide-intersects-the",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "The Arctic Continental Divide intersects the watershed of Wollaston Lake , the world's largest lake that naturally drains in two directions?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:33Z"
-  },
-  {
-    "id": 660,
-    "slug": "harry-w-low-the-first-chinese-american-judge",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "Harry W. Low , the first Chinese-American judge in Northern California, also won an Emmy Award?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:33Z"
-  },
-  {
-    "id": 659,
-    "slug": "some-climbers-use-walkie-talkies-to-communic",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "Some climbers use walkie-talkies to communicate when multi-pitch climbing ?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:33Z"
-  },
-  {
-    "id": 658,
-    "slug": "country-singer-zach-top-won-the-first-grammy",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "Country singer Zach Top won the first Grammy Award for Best Traditional Country Album after dropping out of a mechanical-engineering degree?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:33Z"
-  },
-  {
-    "id": 657,
-    "slug": "the-danube-flats-became-the-tallest-resident",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "The Danube Flats became the tallest residential building in Austria upon its completion in 2024?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-20T11:48:32Z"
   },
   {
     "id": 378,
@@ -5831,45 +6156,6 @@
     "title": "Những điều cần biết về vắc xin 5 trong 1 và vắc xin 6 trong 1",
     "lang": "vi",
     "popularity": 228775,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:38:18Z"
-  },
-  {
-    "id": 317,
-    "slug": "i-bt-rn-ro-ng-u-sut-tm-nhm-sinh-vt-nguy-him",
-    "source": "khoahocfull_sheet",
-    "pillar": "animals",
-    "title": "Đi bắt rắn ráo, ngờ đâu suýt tóm nhầm sinh vật nguy hiểm hơn cả rắn hổ mang chúa",
-    "lang": "vi",
-    "popularity": 256514,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:38:18Z"
-  },
-  {
-    "id": 316,
-    "slug": "video-rn-h-mang-lao-thng-vo-chung-mo-sn-mi-c",
-    "source": "khoahocfull_sheet",
-    "pillar": "animals",
-    "title": "Video: Rắn hổ mang lao thẳng vào chuồng mèo để săn mồi, cái kết sẽ ra sao?",
-    "lang": "vi",
-    "popularity": 257735,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:38:18Z"
-  },
-  {
-    "id": 315,
-    "slug": "17-cch-gip-nh-ca-bn-mt-m-hn-trong-nhng-ngy-n",
-    "source": "khoahocfull_sheet",
-    "pillar": "animals",
-    "title": "17 cách giúp nhà của bạn mát mẻ hơn trong những ngày nắng nóng",
-    "lang": "vi",
-    "popularity": 261787,
     "viral_topic_score": -1,
     "topic_verdict": "pending",
     "status": "new",
@@ -8398,32 +8684,6 @@
     "updated_at": "2026-11-29T03:37:37Z"
   },
   {
-    "id": 115,
-    "slug": "k-thut-gieo-trng-cy-mp-cho-nng-sut-cao",
-    "source": "khoahocfull_sheet",
-    "pillar": "science",
-    "title": "Kỹ thuật gieo trồng cây mướp cho năng suất cao",
-    "lang": "vi",
-    "popularity": 261457,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:37:36Z"
-  },
-  {
-    "id": 114,
-    "slug": "nhng-nh-khoa-hc-li-lc-nht-trong-lch-s",
-    "source": "khoahocfull_sheet",
-    "pillar": "science",
-    "title": "Những nhà khoa học lỗi lạc nhất trong lịch sử",
-    "lang": "vi",
-    "popularity": 261602,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:37:36Z"
-  },
-  {
     "id": 108,
     "slug": "b-mt-n-che-giu-ngn-nm-nhng-cu-hi-kh-cho-nh-k",
     "source": "khoahocfull_sheet",
@@ -9211,32 +9471,6 @@
     "title": "Phơi bày bí mật Tam giác quỷ Bermuda",
     "lang": "vi",
     "popularity": 246976,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:37:26Z"
-  },
-  {
-    "id": 47,
-    "slug": "nghi-vn-mi-v-nng-tin-c-c-tht-trong-lch-s",
-    "source": "khoahocfull_sheet",
-    "pillar": "mysteries",
-    "title": "Nghi vấn mới về \"Nàng tiên cá\" có thật trong lịch sử",
-    "lang": "vi",
-    "popularity": 256099,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:37:26Z"
-  },
-  {
-    "id": 46,
-    "slug": "nhng-s-kin-b-n-n-rng-mnh-c-tht-nhng-cha-c-li",
-    "source": "khoahocfull_sheet",
-    "pillar": "mysteries",
-    "title": "Những sự kiện bí ẩn đến rùng mình có thật nhưng chưa có lời giải",
-    "lang": "vi",
-    "popularity": 258164,
     "viral_topic_score": -1,
     "topic_verdict": "pending",
     "status": "new",

@@ -598,5 +598,28 @@
     "fb_post_id": "116752784845309_981859031672342",
     "fb_post_url": "https://www.facebook.com/116752784845309_981859031672342",
     "fb_posted_at": "2026-12-19T12:03:03Z"
+  },
+  {
+    "id": "poll_0028",
+    "created_at": "2026-12-20T12:08:15Z",
+    "pillar": "animals",
+    "source_title": "Why Octopuses Are Basically Real Aliens #Shorts",
+    "related_url": "https://youtube.com/shorts/GejBZ22WQsw",
+    "question": "Alien vibes! Besides having three hearts and blue blood, what other bizarre trait makes octopuses feel truly extraterrestrial?",
+    "options": [
+      "Two-thirds of their neurons live in their arms",
+      "They can regenerate a brand-new head in days",
+      "Their skin changes color using solar power",
+      "They communicate solely through radio waves"
+    ],
+    "correct_index": 0,
+    "correct_option": "Two-thirds of their neurons live in their arms",
+    "answer_reveal_comment": "Wild alien biology! Each of an octopus's arms can taste, touch, and practically think on its own without waiting for the brain. Check out our Short for more mind-blowing facts!\n🎬 Watch the animated story: https://youtube.com/shorts/GejBZ22WQsw",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0028.png",
+    "fb_post_id": "116752784845309_982831758241736",
+    "fb_post_url": "https://www.facebook.com/116752784845309_982831758241736",
+    "fb_posted_at": "2026-12-20T12:08:19Z"
   }
 ]
