@@ -210,6 +210,27 @@
     }
   },
   {
+    "id": 670,
+    "pillar": "animals",
+    "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 97,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 97,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 24,
+        "visualizability": 19,
+        "global_tier1_appeal": 20,
+        "comment_share_trigger": 19,
+        "safety": 15
+      },
+      "english_angle": "Why Earth's toughest animal could easily survive on Mars for 1,000 years.",
+      "reason": "Classic space survival paradox involving tardigrades—massive engagement and view potential."
+    }
+  },
+  {
     "id": 313,
     "pillar": "animals",
     "title": "Video: Rắn hai đầu cùng lúc nuốt chửng hai con chuột",
@@ -585,6 +606,27 @@
       },
       "english_angle": "What If You Lived on a Planet That Never Stopped Raining?",
       "reason": "Classic 'What If' survival survival-world archetype with stunning visual concepts."
+    }
+  },
+  {
+    "id": 671,
+    "pillar": "mysteries",
+    "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 95,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 95,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 24,
+        "visualizability": 19,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "A coffee-table-sized scorpion ruled Earth before trees even existed.",
+      "reason": "Mind-blowing prehistoric scale comparison that hooks viewers instantly in the first 2 seconds."
     }
   },
   {
@@ -1407,6 +1449,27 @@
     }
   },
   {
+    "id": 669,
+    "pillar": "mysteries",
+    "title": "This australian frog has a hidden color-shifting superpower",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 93,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 93,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 19,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "This endangered frog has a hidden superpower: color-shifting skin.",
+      "reason": "Visual animal superpowers are top-tier performers with instant visual payoff in stickman animation."
+    }
+  },
+  {
     "id": 36,
     "pillar": "animals",
     "title": "Why Wombats Are the Only Animals on Earth That Poop Perfect Cubes",
@@ -2100,6 +2163,27 @@
     }
   },
   {
+    "id": 674,
+    "pillar": "mysteries",
+    "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 91,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 91,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 23,
+        "visualizability": 18,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Meet the bizarre 'fire amoeba' that thrives in boiling hot springs.",
+      "reason": "Extreme biology shocker that hooks science lovers and casual viewers alike."
+    }
+  },
+  {
     "id": 5,
     "pillar": "mysteries",
     "title": "The Town in Australia Where Almost Everyone Lives Underground",
@@ -2454,6 +2538,48 @@
       },
       "english_angle": "How Dinosaurs Used Their Teeth Like Electric Steak Knives",
       "reason": "Sharp engineering-meets-nature comparison that fits our proven wild nature rules."
+    }
+  },
+  {
+    "id": 666,
+    "pillar": "mysteries",
+    "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 90,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 90,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Male honeybees carry a secret weapon in their DNA to destroy parasites.",
+      "reason": "Fascinating biological secret with strong animal-survival curiosity and clean animation potential."
+    }
+  },
+  {
+    "id": 675,
+    "pillar": "mysteries",
+    "title": "This bizarre snail has been rocking the same hairdo for 99 million years",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 90,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 90,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 18,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 18,
+        "safety": 15
+      },
+      "english_angle": "This bizarre hairy snail has rocked the same punk hairstyle for 99 million years.",
+      "reason": "Quirky pop-culture reference combined with prehistoric amber animal trivia guarantees high engagement."
     }
   },
   {
@@ -3129,6 +3255,27 @@
     }
   },
   {
+    "id": 683,
+    "pillar": "animals",
+    "title": "What do animals do before going to 'war'?",
+    "source": "livescience",
+    "viral_topic_score": 88,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 88,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 20,
+        "visualizability": 18,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "What animals actually do before going to war will shock you.",
+      "reason": "Relatable animal behavior comparison with strong behavioral psychology curiosity."
+    }
+  },
+  {
     "id": 4,
     "pillar": "mysteries",
     "title": "The Desert Where 700-Pound Boulders Move Across Dry Mud By Themselves",
@@ -3252,6 +3399,48 @@
       },
       "english_angle": "Some birds just instinctively know deadly snakes without ever seeing one.",
       "reason": "Fascinating animal instinct fact that's easy to visualize."
+    }
+  },
+  {
+    "id": 672,
+    "pillar": "mysteries",
+    "title": "Ancient Romans may have loved this mysterious plant into extinction",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 87,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 87,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 22,
+        "visualizability": 16,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 17,
+        "safety": 15
+      },
+      "english_angle": "Did ancient Romans literally eat this mysterious plant into total extinction?",
+      "reason": "Intriguing historical mystery about a lost plant with wild ancient uses."
+    }
+  },
+  {
+    "id": 673,
+    "pillar": "animals",
+    "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 87,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 87,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 17,
+        "global_tier1_appeal": 18,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "Ancient Australians had our prehistoric diets completely wrong 45,000 years ago.",
+      "reason": "Reverses common historical misconceptions using clever stickman hunter animations."
     }
   },
   {
@@ -3399,6 +3588,27 @@
       },
       "english_angle": "600 years of research proved this is the secret to happiness.",
       "reason": "Universal life advice topic that triggers massive comment and share activity."
+    }
+  },
+  {
+    "id": 668,
+    "pillar": "history",
+    "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 86,
+    "verdict": "viral_gold",
+    "details": {
+      "total_score": 86,
+      "verdict": "viral_gold",
+      "breakdown": {
+        "curiosity_gap": 21,
+        "visualizability": 17,
+        "global_tier1_appeal": 17,
+        "comment_share_trigger": 16,
+        "safety": 15
+      },
+      "english_angle": "Ancient humans were way smarter than we thought 146,000 years ago.",
+      "reason": "Challenges common historical assumptions with clear stickman ancient-builder visualizations."
     }
   },
   {
@@ -3693,6 +3903,27 @@
       },
       "english_angle": "China's oldest iron armor was just found buried near the Terracotta Army.",
       "reason": "Great archaeology artifact reveal with high visual props potential."
+    }
+  },
+  {
+    "id": 682,
+    "pillar": "history",
+    "title": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth",
+    "source": "livescience",
+    "viral_topic_score": 85,
+    "verdict": "approve",
+    "details": {
+      "total_score": 85,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 18,
+        "visualizability": 18,
+        "global_tier1_appeal": 19,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "Watch what Earth looks like through NASA's infrared spacecraft cameras.",
+      "reason": "Cool space footage appeal, though slightly less punchy than a high-tension curiosity paradox."
     }
   },
   {
@@ -4029,6 +4260,27 @@
       },
       "english_angle": "Why Scientists Just Found a Planet Falling Into Its Sun",
       "reason": "High cosmic drama with dramatic visual animation potential."
+    }
+  },
+  {
+    "id": 667,
+    "pillar": "mysteries",
+    "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+    "source": "sciencedaily_strange",
+    "viral_topic_score": 83,
+    "verdict": "approve",
+    "details": {
+      "total_score": 83,
+      "verdict": "approve",
+      "breakdown": {
+        "curiosity_gap": 20,
+        "visualizability": 17,
+        "global_tier1_appeal": 16,
+        "comment_share_trigger": 15,
+        "safety": 15
+      },
+      "english_angle": "What ancient 540-million-year-old 'penis worms' reveal about human evolution.",
+      "reason": "Whimsical prehistoric creature name drives high curiosity and immediate shareability."
     }
   },
   {
@@ -5376,6 +5628,69 @@
     }
   },
   {
+    "id": 702,
+    "pillar": "brain_body",
+    "title": "Typewriter Muse in Riverside, California",
+    "source": "atlas_obscura",
+    "viral_topic_score": 68,
+    "verdict": "reject",
+    "details": {
+      "total_score": 68,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 12,
+        "visualizability": 15,
+        "global_tier1_appeal": 14,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "The hidden workshop keeping vintage manual typewriters alive today.",
+      "reason": "Nostalgic and satisfying, but lacks the high-shock curiosity gap needed for major viral reach."
+    }
+  },
+  {
+    "id": 706,
+    "pillar": "mysteries",
+    "title": "Atlas Obscura’s Destination of the Year Is Antarctica",
+    "source": "atlas_obscura",
+    "viral_topic_score": 68,
+    "verdict": "reject",
+    "details": {
+      "total_score": 68,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 15,
+        "visualizability": 12,
+        "global_tier1_appeal": 14,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "Why Antarctica is the most desired yet inaccessible destination on Earth.",
+      "reason": "Interesting travel trivia, but harder to animate dynamically compared to body or object hacks."
+    }
+  },
+  {
+    "id": 710,
+    "pillar": "mysteries",
+    "title": "Maple Leaf Gardens in Toronto, Ontario",
+    "source": "atlas_obscura",
+    "viral_topic_score": 68,
+    "verdict": "reject",
+    "details": {
+      "total_score": 68,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 13,
+        "visualizability": 14,
+        "global_tier1_appeal": 14,
+        "comment_share_trigger": 12,
+        "safety": 15
+      },
+      "english_angle": "Why there is a giant hockey logo hidden under a grocery store floor.",
+      "reason": "Fun historical Easter egg for hockey fans, though slightly limited for non-sports viewers."
+    }
+  },
+  {
     "id": 429,
     "pillar": "brain_body",
     "title": "Your risk of heart attack and stroke could be forecasted 30 years in advance, study suggests",
@@ -5478,6 +5793,27 @@
       },
       "english_angle": "How Einstein lost the biggest scientific fight of his life.",
       "reason": "More suited to long-form history deep dives than quick short viral shocks."
+    }
+  },
+  {
+    "id": 703,
+    "pillar": "animals",
+    "title": "Model of the Grand Hotel in Scarborough, England",
+    "source": "atlas_obscura",
+    "viral_topic_score": 67,
+    "verdict": "reject",
+    "details": {
+      "total_score": 67,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 14,
+        "visualizability": 16,
+        "global_tier1_appeal": 12,
+        "comment_share_trigger": 10,
+        "safety": 15
+      },
+      "english_angle": "Inside the grand hotel that hides a miniature hotel inside itself.",
+      "reason": "Cool nesting concept, but lacks the universal 'what if' or mechanical wonder of top-tier ideas."
     }
   },
   {
@@ -5670,6 +6006,27 @@
     }
   },
   {
+    "id": 709,
+    "pillar": "mysteries",
+    "title": "Shackleford Banks in North Carolina",
+    "source": "atlas_obscura",
+    "viral_topic_score": 65,
+    "verdict": "reject",
+    "details": {
+      "total_score": 65,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 14,
+        "visualizability": 14,
+        "global_tier1_appeal": 12,
+        "comment_share_trigger": 10,
+        "safety": 15
+      },
+      "english_angle": "The wild island beach that feels like it's on another planet.",
+      "reason": "Scenic and remote, but lacks a sharp factual paradox or engineering hook."
+    }
+  },
+  {
     "id": 379,
     "pillar": "history",
     "title": "Jules Maincave 's commitment to good food may have led to his death?",
@@ -5688,6 +6045,27 @@
       },
       "english_angle": "The French chef whose obsession with tasty food got him killed.",
       "reason": "Intriguing premise but lacks detailed context in the historical reference."
+    }
+  },
+  {
+    "id": 708,
+    "pillar": "animals",
+    "title": "Riverfront in Kota, India",
+    "source": "atlas_obscura",
+    "viral_topic_score": 64,
+    "verdict": "reject",
+    "details": {
+      "total_score": 64,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 12,
+        "visualizability": 15,
+        "global_tier1_appeal": 12,
+        "comment_share_trigger": 10,
+        "safety": 15
+      },
+      "english_angle": "How a neglected Indian riverfront transformed into a stunning tourist hotspot.",
+      "reason": "Urban revitalization is visually satisfying, but lacks the core hook factor for short-form virality."
     }
   },
   {
@@ -5793,6 +6171,27 @@
       },
       "english_angle": "Ancient 1,000-year-old towers trapped inside a modern city.",
       "reason": "Cool visual contrast, but lacks a high-impact behavioral or survival hook."
+    }
+  },
+  {
+    "id": 711,
+    "pillar": "history",
+    "title": "Loblaw Groceterias Building in Toronto, Ontario",
+    "source": "atlas_obscura",
+    "viral_topic_score": 60,
+    "verdict": "reject",
+    "details": {
+      "total_score": 60,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 12,
+        "visualizability": 13,
+        "global_tier1_appeal": 11,
+        "comment_share_trigger": 9,
+        "safety": 15
+      },
+      "english_angle": "Inside the Art Moderne warehouse that built Canada's biggest grocery empire.",
+      "reason": "Too niche in architectural and corporate history to drive massive viral shares."
     }
   },
   {
@@ -5922,6 +6321,69 @@
     }
   },
   {
+    "id": 707,
+    "pillar": "animals",
+    "title": "The Grange Starbucks in Tumwater, Washington",
+    "source": "atlas_obscura",
+    "viral_topic_score": 57,
+    "verdict": "reject",
+    "details": {
+      "total_score": 57,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 11,
+        "visualizability": 12,
+        "global_tier1_appeal": 10,
+        "comment_share_trigger": 9,
+        "safety": 15
+      },
+      "english_angle": "How an old 1908 Grange hall turned into a surprising Starbucks.",
+      "reason": "An amusing local oddity, but lacks strong visual or global stickman potential."
+    }
+  },
+  {
+    "id": 700,
+    "pillar": "brain_body",
+    "title": "The Old Brick in Ste. Genevieve, Missouri",
+    "source": "atlas_obscura",
+    "viral_topic_score": 56,
+    "verdict": "reject",
+    "details": {
+      "total_score": 56,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 12,
+        "visualizability": 12,
+        "global_tier1_appeal": 9,
+        "comment_share_trigger": 8,
+        "safety": 15
+      },
+      "english_angle": "Inside the oldest brick house west of the Mississippi River.",
+      "reason": "Lacks a strong curiosity gap or broad appeal beyond local US history buffs."
+    }
+  },
+  {
+    "id": 701,
+    "pillar": "animals",
+    "title": "Pearl S. Buck National Historic Landmark in Perkasie, Pennsylvania",
+    "source": "atlas_obscura",
+    "viral_topic_score": 56,
+    "verdict": "reject",
+    "details": {
+      "total_score": 56,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 11,
+        "visualizability": 12,
+        "global_tier1_appeal": 10,
+        "comment_share_trigger": 8,
+        "safety": 15
+      },
+      "english_angle": "How Pearl S. Buck turned an 1825 farmhouse into a Chinese sanctuary.",
+      "reason": "Too niche and biographical for a fast-paced stickman facts channel."
+    }
+  },
+  {
     "id": 432,
     "pillar": "history",
     "title": "'Like designing a new key to open a defective lock': AI-designed protein tricks defective insulin receptors into working",
@@ -6006,6 +6468,27 @@
     }
   },
   {
+    "id": 699,
+    "pillar": "mysteries",
+    "title": "Fort de Chartres in Prairie Du Rocher, Illinois",
+    "source": "atlas_obscura",
+    "viral_topic_score": 55,
+    "verdict": "reject",
+    "details": {
+      "total_score": 55,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 10,
+        "visualizability": 12,
+        "global_tier1_appeal": 10,
+        "comment_share_trigger": 8,
+        "safety": 15
+      },
+      "english_angle": "Why a massive French stone fortress was buried deep inside Illinois.",
+      "reason": "Too localized to a specific historical site to achieve high global tier-1 viral engagement."
+    }
+  },
+  {
     "id": 433,
     "pillar": "history",
     "title": "California braces for triple flooding threat as 'king tides' overlap with 'super' El Niño",
@@ -6069,6 +6552,27 @@
     }
   },
   {
+    "id": 704,
+    "pillar": "mysteries",
+    "title": "A Holiday Guest’s Guide to Vancouver: What to Do and What to Bring",
+    "source": "atlas_obscura",
+    "viral_topic_score": 54,
+    "verdict": "reject",
+    "details": {
+      "total_score": 54,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 10,
+        "visualizability": 10,
+        "global_tier1_appeal": 11,
+        "comment_share_trigger": 8,
+        "safety": 15
+      },
+      "english_angle": "Why Vancouver is the ultimate holiday destination for nature lovers.",
+      "reason": "Reads too much like a travel blog post rather than a gripping factual short."
+    }
+  },
+  {
     "id": 405,
     "pillar": "brain_body",
     "title": "This dietary supplement may have an unexpected benefit for the brain",
@@ -6108,6 +6612,27 @@
       },
       "english_angle": "Inside the secret mountain altar where ancient emperors worshipped the heavens.",
       "reason": "Too localized and historic for a mass-market English viral short."
+    }
+  },
+  {
+    "id": 705,
+    "pillar": "animals",
+    "title": "Frog Painted Rock in Columbia, Maine",
+    "source": "atlas_obscura",
+    "viral_topic_score": 53,
+    "verdict": "reject",
+    "details": {
+      "total_score": 53,
+      "verdict": "reject",
+      "breakdown": {
+        "curiosity_gap": 10,
+        "visualizability": 11,
+        "global_tier1_appeal": 9,
+        "comment_share_trigger": 8,
+        "safety": 15
+      },
+      "english_angle": "The secret giant frog painted rock hiding in Maine blueberry fields.",
+      "reason": "Too localized and obscure to pull massive numbers from Tier-1 global audiences."
     }
   },
   {
