@@ -621,5 +621,28 @@
     "fb_post_id": "116752784845309_982831758241736",
     "fb_post_url": "https://www.facebook.com/116752784845309_982831758241736",
     "fb_posted_at": "2026-12-20T12:08:19Z"
+  },
+  {
+    "id": "poll_0029",
+    "created_at": "2026-12-21T12:03:44Z",
+    "pillar": "brain_body",
+    "source_title": "Your Birthday Happens Every Hour Here #Shorts",
+    "related_url": "https://youtube.com/shorts/Q1kgVdgo-aA",
+    "question": "If you stood right on the North Pole, how often would you technically cross into a brand-new calendar day?",
+    "options": [
+      "Once every 24 hours",
+      "Once every hour",
+      "Once every minute",
+      "You never change days"
+    ],
+    "correct_index": 1,
+    "correct_option": "Once every hour",
+    "answer_reveal_comment": "You would enter a new day every single hour! Because all lines of longitude converge at the poles, you can literally walk through all 24 time zones in seconds.\n🎬 Watch the animated story: https://youtube.com/shorts/Q1kgVdgo-aA",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0029.png",
+    "fb_post_id": "116752784845309_983785378146374",
+    "fb_post_url": "https://www.facebook.com/116752784845309_983785378146374",
+    "fb_posted_at": "2026-12-21T12:03:48Z"
   }
 ]
