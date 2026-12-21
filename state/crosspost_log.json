@@ -2174,5 +2174,24 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7721525456071215156"
     }
+  },
+  "20261221_020128_s5_the-real-reason-your-cat-slaps-d": {
+    "updated_at": "2026-12-21T02:10:34Z",
+    "video_title": "The Real Reason Your Cat Slaps Deadly Snakes #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "video",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1225538253140004",
+      "url": "https://www.facebook.com/116752784845309/videos/1225538253140004"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7721573747270699060"
+    }
   }
 }
