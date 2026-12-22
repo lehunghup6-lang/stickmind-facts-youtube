@@ -2297,5 +2297,24 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7722097943372810241"
     }
+  },
+  "20261222_160403_s2_the-real-reason-your-house-is-fu": {
+    "updated_at": "2026-12-22T16:09:41Z",
+    "video_title": "The Real Reason Your House Is Full Of Hidden Gadgets #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "video",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1830275011568360",
+      "url": "https://www.facebook.com/116752784845309/videos/1830275011568360"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7722161091068938292"
+    }
   }
 }
