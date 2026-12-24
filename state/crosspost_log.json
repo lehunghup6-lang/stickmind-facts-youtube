@@ -2466,5 +2466,25 @@
       "post_id": "986371467887765",
       "url": "https://www.facebook.com/reel/1200824126175724"
     }
+  },
+  "20261224_120126_s1_why-your-bathtub-fingers-arent-a": {
+    "updated_at": "2026-12-24T12:03:20Z",
+    "video_title": "Why Your Bathtub Fingers Aren't Actually Absorbing Water #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "3120256288322825",
+      "post_id": "986772737847638",
+      "url": "https://www.facebook.com/reel/3120256288322825"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7722839921655859252"
+    }
   }
 }

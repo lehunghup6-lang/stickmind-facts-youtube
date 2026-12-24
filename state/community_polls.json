@@ -690,5 +690,28 @@
     "fb_post_id": "116752784845309_985792144612364",
     "fb_post_url": "https://www.facebook.com/116752784845309_985792144612364",
     "fb_posted_at": "2026-12-23T12:03:28Z"
+  },
+  {
+    "id": "poll_0032",
+    "created_at": "2026-12-24T12:03:21Z",
+    "pillar": "animals",
+    "source_title": "Your Hand is One Inch From No Cure #Shorts",
+    "related_url": "https://youtube.com/shorts/glMZu0TVCNg",
+    "question": "What happens when a cone snail—one of the ocean's deadliest animals—hunts fish using its modified tooth?",
+    "options": [
+      "It fires a barbed harpoon loaded with fast-acting insulin",
+      "It shoots a venomous dart that induces instant paralysis",
+      "It sprays a sticky web that completely immobilizes prey",
+      "It injects a neurotoxin that turns prey inside out"
+    ],
+    "correct_index": 0,
+    "correct_option": "It fires a barbed harpoon loaded with fast-acting insulin",
+    "answer_reveal_comment": "It fires a modified tooth like a harpoon loaded with insulin! This causes the fish's blood sugar to crash instantly, sending it into a coma. Check out our Short to see why your hand is one inch from no cure!\n🎬 Watch the animated story: https://youtube.com/shorts/glMZu0TVCNg",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0032.png",
+    "fb_post_id": "116752784845309_986772881180957",
+    "fb_post_url": "https://www.facebook.com/116752784845309_986772881180957",
+    "fb_posted_at": "2026-12-24T12:03:24Z"
   }
 ]
