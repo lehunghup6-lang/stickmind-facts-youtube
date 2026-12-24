@@ -2496,5 +2496,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7722902931682363393"
     }
+  },
+  "20261224_200119_s3_the-star-of-bethlehem-never-actu": {
+    "updated_at": "2026-12-24T20:03:15Z",
+    "video_title": "The Star of Bethlehem Never Actually Moved #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1645785146851891",
+      "post_id": "987169424474636",
+      "url": "https://www.facebook.com/reel/1645785146851891"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7722963078267045896"
+    }
   }
 }
