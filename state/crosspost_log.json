@@ -2589,5 +2589,25 @@
       "post_id": "988039827720929",
       "url": "https://www.facebook.com/reel/4746500238954894"
     }
+  },
+  "20261225_200104_s3_why-flying-cars-will-never-actua": {
+    "updated_at": "2026-12-25T20:02:25Z",
+    "video_title": "Why Flying Cars Will Never Actually Happen #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1834190221034151",
+      "post_id": "988222634369315",
+      "url": "https://www.facebook.com/reel/1834190221034151"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7723334399739201544"
+    }
   }
 }
