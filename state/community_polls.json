@@ -713,5 +713,28 @@
     "fb_post_id": "116752784845309_986772881180957",
     "fb_post_url": "https://www.facebook.com/116752784845309_986772881180957",
     "fb_posted_at": "2026-12-24T12:03:24Z"
+  },
+  {
+    "id": "poll_0033",
+    "created_at": "2026-12-25T12:08:52Z",
+    "pillar": "animals",
+    "source_title": "Why Cheetahs Sound Like Pet House Cats #Shorts",
+    "related_url": "https://youtube.com/shorts/H7I7UMWKVQw",
+    "question": "Cheetahs are fierce hunters, yet they chirp and purr just like house cats. What physical trait prevents them from roaring?",
+    "options": [
+      "A lack of lung capacity",
+      "A fully hardened hyoid bone",
+      "Thicker vocal cord padding",
+      "A smaller larynx size"
+    ],
+    "correct_index": 1,
+    "correct_option": "A fully hardened hyoid bone",
+    "answer_reveal_comment": "It's all in the throat! Unlike 'big cats' with flexible ligaments for roaring, cheetahs have a solid hyoid bone that allows them to purr and meow constantly. Watch our Short to hear the resemblance! 🐾\n🎬 Watch the animated story: https://youtube.com/shorts/H7I7UMWKVQw",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0033.png",
+    "fb_post_id": "116752784845309_987835044408074",
+    "fb_post_url": "https://www.facebook.com/116752784845309_987835044408074",
+    "fb_posted_at": "2026-12-25T12:08:56Z"
   }
 ]
