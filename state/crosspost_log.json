@@ -2688,5 +2688,24 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7723643973977278485"
     }
+  },
+  "20261226_200137_s3_the-real-reason-this-pop-legend": {
+    "updated_at": "2026-12-26T20:08:48Z",
+    "video_title": "The Real Reason This Pop Legend Never Used Paper #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "video",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "2067317600557233",
+      "url": "https://www.facebook.com/116752784845309/videos/2067317600557233"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7723706881327351828"
+    }
   }
 }
