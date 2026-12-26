@@ -736,5 +736,28 @@
     "fb_post_id": "116752784845309_987835044408074",
     "fb_post_url": "https://www.facebook.com/116752784845309_987835044408074",
     "fb_posted_at": "2026-12-25T12:08:56Z"
+  },
+  {
+    "id": "poll_0034",
+    "created_at": "2026-12-26T12:03:25Z",
+    "pillar": "mysteries",
+    "source_title": "The Secret Weapon Inside Honeybee Semen #Shorts",
+    "related_url": "https://youtube.com/shorts/DWixSPYBFLs",
+    "question": "What bizarre secret weapon do honeybee drones pack to ensure reproductive dominance in the hive?",
+    "options": [
+      "A chemical that puts rival sperm to sleep",
+      "A microscopic plug that blocks future mating",
+      "A venomous sting delivered internally",
+      "A scent that tricks the queen into ignoring rivals"
+    ],
+    "correct_index": 1,
+    "correct_option": "A microscopic plug that blocks future mating",
+    "answer_reveal_comment": "Drones leave behind a specialized mating sign that acts as a physical plug, blocking other males from siring future offspring! Nature is wild.\n🎬 Watch the animated story: https://youtube.com/shorts/DWixSPYBFLs",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0034.png",
+    "fb_post_id": "116752784845309_988840160974229",
+    "fb_post_url": "https://www.facebook.com/116752784845309_988840160974229",
+    "fb_posted_at": "2026-12-26T12:03:29Z"
   }
 ]
