@@ -1959,8 +1959,8 @@
     "popularity": 905000,
     "viral_topic_score": 89,
     "topic_verdict": "viral_gold",
-    "status": "approved",
-    "updated_at": "2026-11-29T04:56:22Z"
+    "status": "uploaded",
+    "updated_at": "2026-12-26T02:05:24Z"
   },
   {
     "id": 35,
@@ -1972,8 +1972,8 @@
     "popularity": 945000,
     "viral_topic_score": 89,
     "topic_verdict": "viral_gold",
-    "status": "approved",
-    "updated_at": "2026-11-29T04:56:22Z"
+    "status": "rendered",
+    "updated_at": "2026-12-26T02:03:37Z"
   },
   {
     "id": 34,
