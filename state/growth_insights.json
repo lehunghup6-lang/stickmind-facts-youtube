@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-26T12:01:05Z",
+  "updated_at": "2026-12-27T12:01:23Z",
   "channel_snapshot": {
     "channel_id": "UC1lLqs297A1j1wnriP8rF9Q",
-    "synced_at": "2026-12-26T12:01:04Z",
+    "synced_at": "2026-12-27T12:01:23Z",
     "title": "StickMind Facts",
-    "subscribers": 82,
-    "total_views": 68802,
-    "video_count": 165
+    "subscribers": 83,
+    "total_views": 69241,
+    "video_count": 171
   },
   "videos_tracked": 150,
   "videos_synced_live": 150,
@@ -15,188 +15,188 @@
     {
       "id": "you_were_lied_to",
       "videos": 19,
-      "total_views": 10168,
-      "avg_views": 535.2,
+      "total_views": 10178,
+      "avg_views": 535.7,
       "total_likes": 90,
       "total_comments": 2,
       "avg_qc": 98.7,
-      "composite_score": 709.26
-    },
-    {
-      "id": "secret_blueprint",
-      "videos": 22,
-      "total_views": 10802,
-      "avg_views": 491.0,
-      "total_likes": 95,
-      "total_comments": 2,
-      "avg_qc": 98.3,
-      "composite_score": 653.57
+      "composite_score": 709.79
     },
     {
       "id": "weird_everyday_object",
-      "videos": 21,
-      "total_views": 10165,
-      "avg_views": 484.0,
+      "videos": 22,
+      "total_views": 10167,
+      "avg_views": 462.1,
       "total_likes": 95,
       "total_comments": 0,
       "avg_qc": 98.0,
-      "composite_score": 646.17
+      "composite_score": 619.09
     },
     {
       "id": "what_if_disaster",
-      "videos": 19,
-      "total_views": 8566,
-      "avg_views": 450.8,
-      "total_likes": 91,
+      "videos": 18,
+      "total_views": 7727,
+      "avg_views": 429.3,
+      "total_likes": 85,
       "total_comments": 0,
       "avg_qc": 98.7,
-      "composite_score": 619.92
+      "composite_score": 596.69
     },
     {
-      "id": "shocking_number",
-      "videos": 15,
-      "total_views": 6129,
-      "avg_views": 408.6,
-      "total_likes": 73,
-      "total_comments": 4,
-      "avg_qc": 99.2,
-      "composite_score": 595.87
+      "id": "secret_blueprint",
+      "videos": 21,
+      "total_views": 9555,
+      "avg_views": 455.0,
+      "total_likes": 72,
+      "total_comments": 2,
+      "avg_qc": 98.2,
+      "composite_score": 595.55
     },
     {
       "id": "absurd_contradiction",
       "videos": 10,
-      "total_views": 4283,
-      "avg_views": 428.3,
+      "total_views": 4274,
+      "avg_views": 427.4,
       "total_likes": 29,
       "total_comments": 0,
       "avg_qc": 98.2,
-      "composite_score": 549.9
+      "composite_score": 549.0
+    },
+    {
+      "id": "shocking_number",
+      "videos": 15,
+      "total_views": 5119,
+      "avg_views": 341.3,
+      "total_likes": 59,
+      "total_comments": 4,
+      "avg_qc": 99.0,
+      "composite_score": 505.1
     }
   ],
   "top_voices": [
     {
       "id": "en-US-GuyNeural",
       "videos": 40,
-      "total_views": 19103,
-      "avg_views": 477.6,
-      "total_likes": 170,
+      "total_views": 18083,
+      "avg_views": 452.1,
+      "total_likes": 156,
       "total_comments": 2,
-      "avg_qc": 98.4,
-      "composite_score": 636.01
-    },
-    {
-      "id": "en-GB-RyanNeural",
-      "videos": 21,
-      "total_views": 8655,
-      "avg_views": 412.1,
-      "total_likes": 103,
-      "total_comments": 0,
-      "avg_qc": 98.5,
-      "composite_score": 584.02
+      "avg_qc": 98.3,
+      "composite_score": 601.73
     },
     {
       "id": "en-US-BrianNeural",
       "videos": 33,
-      "total_views": 13949,
-      "avg_views": 422.7,
+      "total_views": 13941,
+      "avg_views": 422.5,
       "total_likes": 102,
       "total_comments": 10,
-      "avg_qc": 98.4,
-      "composite_score": 567.33
+      "avg_qc": 98.5,
+      "composite_score": 567.14
+    },
+    {
+      "id": "en-GB-RyanNeural",
+      "videos": 21,
+      "total_views": 7803,
+      "avg_views": 371.6,
+      "total_likes": 97,
+      "total_comments": 0,
+      "avg_qc": 98.5,
+      "composite_score": 536.29
     },
     {
       "id": "en-US-AndrewNeural",
-      "videos": 43,
-      "total_views": 17090,
-      "avg_views": 397.4,
-      "total_likes": 168,
+      "videos": 42,
+      "total_views": 15860,
+      "avg_views": 377.6,
+      "total_likes": 144,
       "total_comments": 4,
-      "avg_qc": 98.7,
-      "composite_score": 550.02
+      "avg_qc": 98.6,
+      "composite_score": 518.33
     },
     {
       "id": "en-US-ChristopherNeural",
-      "videos": 13,
-      "total_views": 3001,
-      "avg_views": 230.8,
+      "videos": 14,
+      "total_views": 3004,
+      "avg_views": 214.6,
       "total_likes": 22,
       "total_comments": 2,
       "avg_qc": 99.4,
-      "composite_score": 332.08
+      "composite_score": 312.14
     }
   ],
   "top_pillars": [
     {
       "id": "animals",
       "videos": 29,
-      "total_views": 16592,
-      "avg_views": 572.1,
-      "total_likes": 170,
+      "total_views": 15447,
+      "avg_views": 532.7,
+      "total_likes": 155,
       "total_comments": 6,
       "avg_qc": 98.3,
-      "composite_score": 780.24
+      "composite_score": 727.83
     },
     {
       "id": "brain_body",
       "videos": 29,
-      "total_views": 12910,
-      "avg_views": 445.2,
-      "total_likes": 119,
+      "total_views": 13050,
+      "avg_views": 450.0,
+      "total_likes": 120,
       "total_comments": 6,
       "avg_qc": 98.3,
-      "composite_score": 609.33
+      "composite_score": 615.02
     },
     {
       "id": "science",
-      "videos": 29,
-      "total_views": 13389,
-      "avg_views": 461.7,
-      "total_likes": 105,
+      "videos": 28,
+      "total_views": 12844,
+      "avg_views": 458.7,
+      "total_likes": 101,
       "total_comments": 2,
-      "avg_qc": 98.8,
-      "composite_score": 605.74
+      "avg_qc": 98.6,
+      "composite_score": 602.5
     },
     {
       "id": "history",
       "videos": 29,
-      "total_views": 9813,
-      "avg_views": 338.4,
-      "total_likes": 95,
+      "total_views": 8977,
+      "avg_views": 309.6,
+      "total_likes": 90,
       "total_comments": 2,
-      "avg_qc": 98.5,
-      "composite_score": 473.67
+      "avg_qc": 98.6,
+      "composite_score": 440.57
     },
     {
       "id": "mysteries",
-      "videos": 34,
-      "total_views": 9094,
-      "avg_views": 267.5,
-      "total_likes": 76,
+      "videos": 35,
+      "total_views": 8373,
+      "avg_views": 239.2,
+      "total_likes": 55,
       "total_comments": 2,
-      "avg_qc": 98.9,
-      "composite_score": 376.31
+      "avg_qc": 98.8,
+      "composite_score": 331.36
     }
   ],
   "format_breakdown": [
     {
       "id": "short",
-      "videos": 96,
-      "total_views": 56951,
-      "avg_views": 593.2,
-      "total_likes": 490,
+      "videos": 95,
+      "total_views": 53810,
+      "avg_views": 566.4,
+      "total_likes": 445,
       "total_comments": 14,
       "avg_qc": 97.8,
-      "composite_score": 778.51
+      "composite_score": 741.25
     },
     {
       "id": "short_long",
-      "videos": 29,
-      "total_views": 4772,
-      "avg_views": 164.6,
-      "total_likes": 75,
+      "videos": 30,
+      "total_views": 4805,
+      "avg_views": 160.2,
+      "total_likes": 76,
       "total_comments": 4,
       "avg_qc": 99.8,
-      "composite_score": 287.4
+      "composite_score": 281.42
     },
     {
       "id": "compilation",
@@ -211,12 +211,12 @@
     {
       "id": "long",
       "videos": 22,
-      "total_views": 64,
-      "avg_views": 2.9,
+      "total_views": 65,
+      "avg_views": 3.0,
       "total_likes": 0,
       "total_comments": 0,
       "avg_qc": 99.9,
-      "composite_score": 52.86
+      "composite_score": 52.91
     }
   ],
   "top_videos": [
@@ -249,20 +249,6 @@
       "viral_qc_score": 98
     },
     {
-      "job_id": "20261201_230137_s4_why-a-single-tick-bite-can-ruin",
-      "youtube_video_id": "9Yb76_Vslok",
-      "youtube_url": "https://youtube.com/shorts/9Yb76_Vslok",
-      "format": "short",
-      "pillar": "mysteries",
-      "hook_id": "secret_blueprint",
-      "voice_id": "en-US-AndrewNeural",
-      "title": "Why A Single Tick Bite Can Ruin Red Meat For You #Shorts",
-      "views": 1251,
-      "likes": 23,
-      "comments": 0,
-      "viral_qc_score": 100
-    },
-    {
       "job_id": "20261203_020117_s5_why-your-bedroom-air-is-killing",
       "youtube_video_id": "sdooruoJOpQ",
       "youtube_url": "https://youtube.com/shorts/sdooruoJOpQ",
@@ -271,23 +257,9 @@
       "hook_id": "shocking_number",
       "voice_id": "en-US-GuyNeural",
       "title": "Why Your Bedroom Air is Killing Your Sleep #Shorts",
-      "views": 1188,
+      "views": 1189,
       "likes": 13,
       "comments": 2,
-      "viral_qc_score": 100
-    },
-    {
-      "job_id": "20261202_020110_s5_crows-teach-their-kids-to-hate-y",
-      "youtube_video_id": "Zfd8ohUsu-s",
-      "youtube_url": "https://youtube.com/shorts/Zfd8ohUsu-s",
-      "format": "short",
-      "pillar": "animals",
-      "hook_id": "shocking_number",
-      "voice_id": "en-US-GuyNeural",
-      "title": "Crows Teach Their Kids To Hate You Forever #Shorts",
-      "views": 1213,
-      "likes": 16,
-      "comments": 0,
       "viral_qc_score": 100
     },
     {
@@ -319,6 +291,20 @@
       "viral_qc_score": 97
     },
     {
+      "job_id": "20261225_021254_s5_why-cheetahs-sound-like-pet-hous",
+      "youtube_video_id": "H7I7UMWKVQw",
+      "youtube_url": "https://youtube.com/shorts/H7I7UMWKVQw",
+      "format": "short",
+      "pillar": "animals",
+      "hook_id": "shocking_number",
+      "voice_id": "en-US-AndrewNeural",
+      "title": "Why Cheetahs Sound Like Pet House Cats #Shorts",
+      "views": 1053,
+      "likes": 20,
+      "comments": 0,
+      "viral_qc_score": 100
+    },
+    {
       "job_id": "20261202_120113_s1_why-you-literally-cannot-tickle",
       "youtube_video_id": "ihbgAhwjQ14",
       "youtube_url": "https://youtube.com/shorts/ihbgAhwjQ14",
@@ -333,20 +319,6 @@
       "viral_qc_score": 95
     },
     {
-      "job_id": "20261225_021254_s5_why-cheetahs-sound-like-pet-hous",
-      "youtube_video_id": "H7I7UMWKVQw",
-      "youtube_url": "https://youtube.com/shorts/H7I7UMWKVQw",
-      "format": "short",
-      "pillar": "animals",
-      "hook_id": "shocking_number",
-      "voice_id": "en-US-AndrewNeural",
-      "title": "Why Cheetahs Sound Like Pet House Cats #Shorts",
-      "views": 994,
-      "likes": 19,
-      "comments": 0,
-      "viral_qc_score": 100
-    },
-    {
       "job_id": "20261217_120119_s1_the-surprising-benefit-of-being",
       "youtube_video_id": "e4Rgy7rg2xY",
       "youtube_url": "https://youtube.com/shorts/e4Rgy7rg2xY",
@@ -359,6 +331,34 @@
       "likes": 14,
       "comments": 0,
       "viral_qc_score": 97
+    },
+    {
+      "job_id": "20261204_020122_s5_why-wombats-are-the-only-animals",
+      "youtube_video_id": "N9mgs3PbmHM",
+      "youtube_url": "https://youtube.com/shorts/N9mgs3PbmHM",
+      "format": "short",
+      "pillar": "animals",
+      "hook_id": "shocking_number",
+      "voice_id": "en-US-GuyNeural",
+      "title": "Why Wombats Are the Only Animals That Poop Cubes #Shorts",
+      "views": 1047,
+      "likes": 15,
+      "comments": 0,
+      "viral_qc_score": 97
+    },
+    {
+      "job_id": "20261218_020118_s5_your-bed-is-actually-a-flying-bi",
+      "youtube_video_id": "xBU3WTWQdno",
+      "youtube_url": "https://youtube.com/shorts/xBU3WTWQdno",
+      "format": "short",
+      "pillar": "animals",
+      "hook_id": "absurd_contradiction",
+      "voice_id": "en-US-GuyNeural",
+      "title": "Your Bed Is Actually a Flying Bird #Shorts",
+      "views": 1093,
+      "likes": 13,
+      "comments": 0,
+      "viral_qc_score": 95
     }
   ]
 }

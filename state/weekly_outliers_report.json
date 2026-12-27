@@ -1,365 +1,365 @@
 {
-  "updated_at": "2026-12-20T12:01:28Z",
+  "updated_at": "2026-12-27T12:02:25Z",
   "watchlist_size": 48,
   "watchlist_outliers_detected": 176,
-  "global_unknown_breakouts": 7,
+  "global_unknown_breakouts": 9,
   "newly_promoted_channels": [
     {
-      "channel_id": "UC359rnzYXH-20Qq0-LXvHTw",
-      "name": "Discoveries Unexplained",
-      "pillar_hint": "mysteries",
+      "channel_id": "UCZ9jWH_8tJ-Nmaj8dSQdEYA",
+      "name": "Stefan Milo",
+      "pillar_hint": "brain_body",
       "format_focus": "long",
-      "seed_outlier_title": "8 Historical Mysteries Scientists STILL Can't Explain",
+      "seed_outlier_title": "Why did it take us 300,000 years to get going?",
       "discovered_via": "global_search",
-      "discovered_at": "2026-12-20",
-      "last_breakout_at": "2026-12-20"
+      "discovered_at": "2026-12-27",
+      "last_breakout_at": "2026-12-27"
     },
     {
-      "channel_id": "UCIXccIKvDXeCiotkUV_vKZw",
-      "name": "NEW Unsolved Mysteries",
-      "pillar_hint": "mysteries",
+      "channel_id": "UC5-QA1F8Ar95bWwjMJWJpqw",
+      "name": "Basically Primitive",
+      "pillar_hint": "brain_body",
       "format_focus": "long",
-      "seed_outlier_title": "What Does the Captain Know? The Search for the Bernstein Family",
+      "seed_outlier_title": "Why Didn't Evolution Make Everyone Attractive?",
       "discovered_via": "global_search",
-      "discovered_at": "2026-12-20",
-      "last_breakout_at": "2026-12-20"
+      "discovered_at": "2026-12-27",
+      "last_breakout_at": "2026-12-27"
     },
     {
-      "channel_id": "UChjc0HZTiBxm_rd7ludbeLQ",
-      "name": "Drawn In",
-      "pillar_hint": "mysteries",
+      "channel_id": "UCqFJWooRC0JknNH69of6WTA",
+      "name": "Final Question",
+      "pillar_hint": "brain_body",
       "format_focus": "long",
-      "seed_outlier_title": "Greatest Mysteries that were FINALLY Solved",
+      "seed_outlier_title": "If There Is No God, Why Did Humans Evolve To Believe In One? | Neil deGrasse Tyson",
       "discovered_via": "global_search",
-      "discovered_at": "2026-12-20",
-      "last_breakout_at": "2026-12-20"
+      "discovered_at": "2026-12-27",
+      "last_breakout_at": "2026-12-27"
     },
     {
-      "channel_id": "UCQYoDo7riUO4-W3Fk3GW1Pw",
-      "name": "tanman5123",
-      "pillar_hint": "mysteries",
+      "channel_id": "UCFaO5n4bqezwzAunXFXBv-Q",
+      "name": "MeshPeek",
+      "pillar_hint": "science",
       "format_focus": "long",
-      "seed_outlier_title": "The Ancient Unsolved Mysteries Iceberg Explained (No AI)",
+      "seed_outlier_title": "How Do You Stop a Starship Flying at 27 000 km/h (17,000 mph)? 🚀🔥 #howitworks #3danimation #Starship",
       "discovered_via": "global_search",
-      "discovered_at": "2026-12-20",
-      "last_breakout_at": "2026-12-20"
+      "discovered_at": "2026-12-27",
+      "last_breakout_at": "2026-12-27"
     },
     {
-      "channel_id": "UCt3JiNkefsfbA2N4SgEkoiQ",
-      "name": "Visual Venture",
-      "pillar_hint": "mysteries",
+      "channel_id": "UCUwQmBOM-tpGP13zx-vNpbQ",
+      "name": "Versed",
+      "pillar_hint": "science",
       "format_focus": "long",
-      "seed_outlier_title": "Impossible Cold Cases Solved On Accident",
+      "seed_outlier_title": "If Every Country is having a Housing Crisis... Who’s Buying the Homes?",
       "discovered_via": "global_search",
-      "discovered_at": "2026-12-20",
-      "last_breakout_at": "2026-12-20"
+      "discovered_at": "2026-12-27",
+      "last_breakout_at": "2026-12-27"
     }
   ],
   "pre_youtube_leads_harvested": 43,
   "top_live_outliers": [
     {
+      "video_id": "ai0sftfju0I",
+      "title": "If There Is No God, Why Did Humans Evolve To Believe In One? | Neil deGrasse Tyson",
+      "views": 596930,
+      "published": "2026-12-10T16:30:01+00:00",
+      "age_days": 16.8,
+      "channel_id": "UCqFJWooRC0JknNH69of6WTA",
+      "channel_name": "Final Question",
+      "pillar_hint": "brain_body",
+      "format_focus": "long",
+      "channel_median_views": 5898,
+      "outlier_ratio": 101.21,
+      "breakout_score": 462.07,
+      "newly_discovered_channel": true
+    },
+    {
+      "video_id": "OzVGnxenDAM",
+      "title": "From a Single Cell to Humans: 3.5 Billion Years of Evolution in 2 Minutes",
+      "views": 1235612,
+      "published": "2026-12-06T15:15:33+00:00",
+      "age_days": 20.9,
+      "channel_id": "UCqPd4uri72FZKlDpN-yxMLw",
+      "channel_name": "EvoFlow",
+      "pillar_hint": "brain_body",
+      "format_focus": "long",
+      "channel_median_views": 16338,
+      "outlier_ratio": 75.63,
+      "breakout_score": 460.73,
+      "newly_discovered_channel": true
+    },
+    {
+      "video_id": "DMA3gMlevbQ",
+      "title": "How Do You Stop a Starship Flying at 27 000 km/h (17,000 mph)? 🚀🔥 #howitworks #3danimation #Starship",
+      "views": 195454,
+      "published": "2026-12-20T18:00:05+00:00",
+      "age_days": 6.8,
+      "channel_id": "UCFaO5n4bqezwzAunXFXBv-Q",
+      "channel_name": "MeshPeek",
+      "pillar_hint": "science",
+      "format_focus": "long",
+      "channel_median_views": 2214,
+      "outlier_ratio": 88.28,
+      "breakout_score": 423.28,
+      "newly_discovered_channel": true
+    },
+    {
+      "video_id": "SLBEVwib5vU",
+      "title": "What If 2 Humans Evolved on 2 Earth-Like Planets for 1 Million Years",
+      "views": 120500,
+      "published": "2026-12-22T15:25:18+00:00",
+      "age_days": 4.9,
+      "channel_id": "UChkVJFDjJMOP0cWYmsWrybg",
+      "channel_name": "Nature Logic",
+      "pillar_hint": "brain_body",
+      "format_focus": "long",
+      "channel_median_views": 1500,
+      "outlier_ratio": 80.33,
+      "breakout_score": 406.48,
+      "newly_discovered_channel": true
+    },
+    {
+      "video_id": "OJBYaLzJGQU",
+      "title": "The Great Dying: Earth’s Deadliest Mass Extinction Explained | SLICE SCIENCE | FULL DOC",
+      "views": 47453,
+      "published": "2026-12-17T14:30:20+00:00",
+      "age_days": 9.9,
+      "channel_id": "UCe50ibE3yQqiltqllDOn3jQ",
+      "channel_name": "SLICE Science",
+      "pillar_hint": "brain_body",
+      "format_focus": "long",
+      "channel_median_views": 1500,
+      "outlier_ratio": 31.64,
+      "breakout_score": 147.96,
+      "newly_discovered_channel": true
+    },
+    {
+      "video_id": "jHKvXiyC2rQ",
+      "title": "Why Didn't Evolution Make Everyone Attractive?",
+      "views": 706075,
+      "published": "2026-12-21T10:00:01+00:00",
+      "age_days": 6.1,
+      "channel_id": "UC5-QA1F8Ar95bWwjMJWJpqw",
+      "channel_name": "Basically Primitive",
+      "pillar_hint": "brain_body",
+      "format_focus": "long",
+      "channel_median_views": 32155,
+      "outlier_ratio": 21.96,
+      "breakout_score": 128.44,
+      "newly_discovered_channel": true
+    },
+    {
       "video_id": "4zuVZDPrZJA",
       "title": "Greatest Mysteries that were FINALLY Solved",
-      "views": 1764226,
+      "views": 1997880,
       "published": "2026-11-26T00:44:05+00:00",
-      "age_days": 24.5,
+      "age_days": 31.5,
       "channel_id": "UChjc0HZTiBxm_rd7ludbeLQ",
       "channel_name": "Drawn In",
       "pillar_hint": "mysteries",
       "format_focus": "long",
-      "channel_median_views": 13452,
-      "outlier_ratio": 131.14,
-      "breakout_score": 499.72,
-      "newly_discovered_channel": true
+      "channel_median_views": 14962,
+      "outlier_ratio": 133.53,
+      "breakout_score": 504.05
     },
     {
-      "video_id": "RlnayyhgX4g",
-      "title": "The Ancient Unsolved Mysteries Iceberg Explained (No AI)",
-      "views": 166705,
-      "published": "2026-11-28T16:00:18+00:00",
-      "age_days": 21.8,
-      "channel_id": "UCQYoDo7riUO4-W3Fk3GW1Pw",
-      "channel_name": "tanman5123",
-      "pillar_hint": "mysteries",
+      "video_id": "xkW3lhCWOPE",
+      "title": "Why Do Some Animals Look Calm While Being Eaten Alive?",
+      "views": 1291735,
+      "published": "2026-11-26T19:08:42+00:00",
+      "age_days": 30.7,
+      "channel_id": "UCw50uhS7NdIrTz4Ob70M-vQ",
+      "channel_name": "Wildvious",
+      "pillar_hint": "animals",
       "format_focus": "long",
-      "channel_median_views": 11617,
-      "outlier_ratio": 14.35,
-      "breakout_score": 74.93,
-      "newly_discovered_channel": true
-    },
-    {
-      "video_id": "bciOSI7SwYE",
-      "title": "STRANGE & SCARY Mysteries of The Month - Nov. 2026",
-      "views": 200128,
-      "published": "2026-11-30T18:48:49+00:00",
-      "age_days": 19.7,
-      "channel_id": "UCiE86yS_VM7qjiICqRPmwLQ",
-      "channel_name": "Scary Mysteries",
-      "pillar_hint": "mysteries",
-      "format_focus": "long",
-      "channel_median_views": 14529,
-      "outlier_ratio": 13.77,
-      "breakout_score": 73.0,
-      "newly_discovered_channel": true
-    },
-    {
-      "video_id": "FuTuq4Wc01g",
-      "title": "26 Things In Your House That Have A Secret Purpose You Never Knew!",
-      "views": 505938,
-      "published": "2026-12-03T20:21:14+00:00",
-      "age_days": 16.7,
-      "channel_id": "UCVKFs0cesQUEGtn8gQmhbHw",
-      "channel_name": "Brittany Vasseur",
-      "pillar_hint": "science",
-      "format_focus": "long",
-      "channel_median_views": 46826,
-      "outlier_ratio": 10.8,
-      "breakout_score": 61.6,
-      "newly_discovered_channel": true
-    },
-    {
-      "video_id": "uU-3DsnGbOo",
-      "title": "What Does the Captain Know? The Search for the Bernstein Family",
-      "views": 628253,
-      "published": "2026-11-05T19:00:26+00:00",
-      "age_days": 44.7,
-      "channel_id": "UCIXccIKvDXeCiotkUV_vKZw",
-      "channel_name": "NEW Unsolved Mysteries",
-      "pillar_hint": "mysteries",
-      "format_focus": "long",
-      "channel_median_views": 96999,
-      "outlier_ratio": 6.48,
-      "breakout_score": 37.57,
-      "newly_discovered_channel": true
-    },
-    {
-      "video_id": "Hajr1uz7rNk",
-      "title": "8 Historical Mysteries Scientists STILL Can't Explain",
-      "views": 378808,
-      "published": "2026-11-26T19:00:00+00:00",
-      "age_days": 23.7,
-      "channel_id": "UC359rnzYXH-20Qq0-LXvHTw",
-      "channel_name": "Discoveries Unexplained",
-      "pillar_hint": "mysteries",
-      "format_focus": "long",
-      "channel_median_views": 60209,
-      "outlier_ratio": 6.29,
-      "breakout_score": 35.09,
-      "newly_discovered_channel": true
-    },
-    {
-      "video_id": "jy95mci9egU",
-      "title": "The Real Reason Why the Soviets Abandoned Earth’s Deepest Hole",
-      "views": 3208076,
-      "published": "2026-11-05T16:00:36+00:00",
-      "age_days": 44.8,
-      "channel_id": "UCSTAsRH85wPdUHYeBNDaf7A",
-      "channel_name": "Zoufry",
-      "pillar_hint": "mysteries",
-      "format_focus": "long",
-      "channel_median_views": 19477,
-      "outlier_ratio": 164.71,
-      "breakout_score": 520.5
-    },
-    {
-      "video_id": "w7fAsiHJNRk",
-      "title": "Africa's #1 phone you've never heard of",
-      "views": 2099715,
-      "published": "2026-12-08T10:57:57+00:00",
-      "age_days": 12.0,
-      "channel_id": "UCM9sb2EHsPe0-zLLfVC3vgw",
-      "channel_name": "MossBox",
-      "pillar_hint": "brain_body",
-      "format_focus": "shorts",
-      "channel_median_views": 14331,
-      "outlier_ratio": 146.52,
-      "breakout_score": 505.77
-    },
-    {
-      "video_id": "LBm_kUDfzwU",
-      "title": "Even Dictators Are Girl Dads 🎀",
-      "views": 1066414,
-      "published": "2026-11-30T17:06:10+00:00",
-      "age_days": 19.8,
-      "channel_id": "UCu2gsGUuKkyyF6Y1D-kLVvg",
-      "channel_name": "FactLayer",
-      "pillar_hint": "mysteries",
-      "format_focus": "shorts",
-      "channel_median_views": 13520,
-      "outlier_ratio": 78.88,
-      "breakout_score": 475.48
-    },
-    {
-      "video_id": "y4fw5E9Mn4E",
-      "title": "What does the “O” in O’clock mean? #facts #history #didyouknow",
-      "views": 680200,
-      "published": "2026-11-09T14:00:22+00:00",
-      "age_days": 40.9,
-      "channel_id": "UCXbwF95WVsqu4W1g5Mgd52Q",
-      "channel_name": "Austin Knows 🤯",
-      "pillar_hint": "history",
-      "format_focus": "shorts",
-      "channel_median_views": 6577,
-      "outlier_ratio": 103.42,
-      "breakout_score": 466.61
-    },
-    {
-      "video_id": "Fo78rr-C3Dw",
-      "title": "Survive 1 Year on a Planet Where Aliens Live Only 1 Day",
-      "views": 786719,
-      "published": "2026-11-30T12:22:55+00:00",
-      "age_days": 20.0,
-      "channel_id": "UCN1Gw2EGeoTe-iKfohGaENg",
-      "channel_name": "Lost Signal Space",
-      "pillar_hint": "mysteries",
-      "format_focus": "long",
-      "channel_median_views": 10387,
-      "outlier_ratio": 75.74,
-      "breakout_score": 446.55
-    },
-    {
-      "video_id": "grCjzl0jJMg",
-      "title": "How an Underwater Chainsaw Works",
-      "views": 238556,
-      "published": "2026-12-13T09:00:30+00:00",
-      "age_days": 7.1,
-      "channel_id": "UCJoZwwAVNXzw77ny18iMadw",
-      "channel_name": "Daily Curiously",
-      "pillar_hint": "science",
-      "format_focus": "shorts",
-      "channel_median_views": 2260,
-      "outlier_ratio": 105.56,
-      "breakout_score": 430.21
+      "channel_median_views": 1500,
+      "outlier_ratio": 861.16,
+      "breakout_score": 488.89
     },
     {
       "video_id": "wfGo-1kM9OQ",
       "title": "Why Do We Have 3 Or 4 Holes?",
-      "views": 2612219,
+      "views": 2659018,
       "published": "2026-11-13T18:32:06+00:00",
-      "age_days": 36.7,
+      "age_days": 43.7,
       "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
       "channel_name": "MinuteEarth",
       "pillar_hint": "animals",
       "format_focus": "long",
-      "channel_median_views": 46572,
-      "outlier_ratio": 56.09,
-      "breakout_score": 359.93
+      "channel_median_views": 35777,
+      "outlier_ratio": 74.32,
+      "breakout_score": 477.49
     },
     {
-      "video_id": "bBzMyZ2HOfc",
-      "title": "How Would You Prove You're From the Future? ⏳",
-      "views": 784041,
-      "published": "2026-12-18T22:00:38+00:00",
-      "age_days": 1.6,
-      "channel_id": "UCm17VXHNs8VhKOzVrnAmPCw",
-      "channel_name": "One Wild Story",
-      "pillar_hint": "animals",
-      "format_focus": "shorts",
-      "channel_median_views": 13996,
-      "outlier_ratio": 56.02,
-      "breakout_score": 330.2
+      "video_id": "Fo78rr-C3Dw",
+      "title": "Survive 1 Year on a Planet Where Aliens Live Only 1 Day",
+      "views": 821743,
+      "published": "2026-11-30T12:22:55+00:00",
+      "age_days": 27.0,
+      "channel_id": "UCN1Gw2EGeoTe-iKfohGaENg",
+      "channel_name": "Lost Signal Space",
+      "pillar_hint": "mysteries",
+      "format_focus": "long",
+      "channel_median_views": 10697,
+      "outlier_ratio": 76.82,
+      "breakout_score": 454.37
     },
     {
-      "video_id": "DCE1JLmyBWk",
-      "title": "The Fruit That Looks Like Caviar",
-      "views": 134756,
-      "published": "2026-12-11T21:00:24+00:00",
-      "age_days": 8.6,
+      "video_id": "moXDstEdE68",
+      "title": "Welding Metal Without Electricity",
+      "views": 208117,
+      "published": "2026-12-17T21:00:12+00:00",
+      "age_days": 9.6,
       "channel_id": "UCJoZwwAVNXzw77ny18iMadw",
       "channel_name": "Daily Curiously",
       "pillar_hint": "science",
       "format_focus": "shorts",
-      "channel_median_views": 2260,
-      "outlier_ratio": 59.63,
-      "breakout_score": 305.87
+      "channel_median_views": 1905,
+      "outlier_ratio": 109.25,
+      "breakout_score": 425.46
     },
     {
-      "video_id": "e6C-LkAI5Rc",
-      "title": "Cheetahs Sound Nothing Like Other Big Cats.",
-      "views": 243806,
-      "published": "2026-12-10T06:30:25+00:00",
-      "age_days": 10.2,
-      "channel_id": "UCOG1DuW9BI_pm8-J_uT0C1w",
-      "channel_name": "TheEssencea",
+      "video_id": "rXba_rlNCjo",
+      "title": "Why Green Mammals Don’t Exist",
+      "views": 2093191,
+      "published": "2026-11-30T19:14:05+00:00",
+      "age_days": 26.7,
+      "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
+      "channel_name": "MinuteEarth",
       "pillar_hint": "animals",
+      "format_focus": "long",
+      "channel_median_views": 35777,
+      "outlier_ratio": 58.51,
+      "breakout_score": 369.83
+    },
+    {
+      "video_id": "iEm-VpCAufI",
+      "title": "400 Hours Inside a Trash Can: Where Do Gnats Actually Come From?",
+      "views": 1942798,
+      "published": "2026-11-14T09:00:00+00:00",
+      "age_days": 43.1,
+      "channel_id": "UC41l_Utsx2TEx3LbWFhtO0w",
+      "channel_name": "Fishy Science",
+      "pillar_hint": "animals",
+      "format_focus": "long",
+      "channel_median_views": 33743,
+      "outlier_ratio": 57.58,
+      "breakout_score": 362.09
+    },
+    {
+      "video_id": "ZDQDAQTtrtU",
+      "title": "Trains Fighting Blizzards — Heavy Snowplows Smashing Through Deep Snow ❄️🚂",
+      "views": 107908,
+      "published": "2026-12-24T13:00:47+00:00",
+      "age_days": 3.0,
+      "channel_id": "UCu2gsGUuKkyyF6Y1D-kLVvg",
+      "channel_name": "FactLayer",
+      "pillar_hint": "mysteries",
       "format_focus": "shorts",
-      "channel_median_views": 4312,
-      "outlier_ratio": 56.54,
-      "breakout_score": 304.58
+      "channel_median_views": 1500,
+      "outlier_ratio": 71.94,
+      "breakout_score": 362.08
+    },
+    {
+      "video_id": "hlAebHaZDEI",
+      "title": "Why Old Walls Are Full Of Razor Blades 😮",
+      "views": 22760434,
+      "published": "2026-12-01T14:39:18+00:00",
+      "age_days": 25.9,
+      "channel_id": "UCRjAkxgaKK_XUNGBLqCF3tQ",
+      "channel_name": "Pastifact",
+      "pillar_hint": "history",
+      "format_focus": "shorts",
+      "channel_median_views": 520364,
+      "outlier_ratio": 43.74,
+      "breakout_score": 321.8
+    },
+    {
+      "video_id": "4BAqEMmdiKM",
+      "title": "He's Stuck in the Limo's Sunroof, and There's a Low Bridge Coming",
+      "views": 4722732,
+      "published": "2026-12-26T15:19:18+00:00",
+      "age_days": 0.9,
+      "channel_id": "UCddVZwTYz8dZrrwcf8JgMmA",
+      "channel_name": "Mildly Elsewhere",
+      "pillar_hint": "science",
+      "format_focus": "shorts",
+      "channel_median_views": 126566,
+      "outlier_ratio": 37.31,
+      "breakout_score": 249.01
     }
   ],
   "sample_pre_youtube_leads": [
     {
-      "source": "AtlasObscura",
-      "pillar_hint": "mysteries",
-      "title": "The Top 10 Foods of 2026",
-      "summary": "At Gastro Obscura, we’ve been seeking out and sharing the world’s most wondrous food for almost ten years now. In that time, we’ve amassed a collection of nearly 1,400 drinks, dishes, condiments, and produce from around the globe — many of which get shared in "
-    },
-    {
-      "source": "AtlasObscura",
-      "pillar_hint": "mysteries",
-      "title": "Fort de Chartres in Prairie Du Rocher, Illinois",
-      "summary": "Long before Illinois became a state, French soldiers guarded the Mississippi River from a massive stone fortress known as Fort de Chartres. Established in 1720 as the seat of French government in the Illinois Country, the fort was eventually rebuilt in limesto"
-    },
-    {
-      "source": "AtlasObscura",
-      "pillar_hint": "mysteries",
-      "title": "The Old Brick in Ste. Genevieve, Missouri",
-      "summary": "In the heart of Sainte Geneviève, Missouri, a building rumored to be the oldest brick house west of the Mississippi River serves an unlikely regional delicacy: liver dumplings. The Old Brick House stands at the corner of Third and Market Streets, where its han"
-    },
-    {
-      "source": "AtlasObscura",
-      "pillar_hint": "mysteries",
-      "title": "Brunnslockspoesi in Gothenburg, Sweden",
-      "summary": "“Manhole Cover Poetry” was started in Gothenburg in 2019 for the city’s 400th anniversary, based on the idea of ​​doing something with the manhole covers that are cast and installed across the city regularly. The aim of the project is to draw attention to the "
-    },
-    {
-      "source": "AtlasObscura",
-      "pillar_hint": "mysteries",
-      "title": "Pearl S. Buck National Historic Landmark in Perkasie, Pennsylvania",
-      "summary": "Purchased by Pearl S. Buck in 1934, this 1825 stone farmhouse became a radical experiment in cultural synthesis, serving as a sanctuary where she brought her deep love for China to the rolling hills of Bucks County. Inside its walls, she famously wrote The Goo"
-    },
-    {
-      "source": "AtlasObscura",
-      "pillar_hint": "mysteries",
-      "title": "Typewriter Muse in Riverside, California",
-      "summary": "Typewriter Muse is a place with a single devotion: reconditioning manual typewriters. Visitors are greeted by the smell of fresh coffee, the symphony of tinkering from the line of workbenches in the back, and a showroom featuring row upon row of fully function"
-    },
-    {
-      "source": "Wikipedia_DYK",
+      "source": "Smithsonian_SmartNews",
       "pillar_hint": "history",
-      "title": "That the Danube Flats (pictured) became the tallest residential building in Austria upon its completion in 2024?",
-      "summary": "the Danube Flats (pictured) became the tallest residential building in Austria upon its completion in 2024?"
+      "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+      "summary": "The floor's design is \"one of the finest, if not the finest\" of its kind, per Greece's culture minister. It decorated a banquet hall where Alexander and other students paired dining with debate"
     },
     {
-      "source": "Wikipedia_DYK",
+      "source": "Smithsonian_SmartNews",
       "pillar_hint": "history",
-      "title": "That country singer Zach Top won the first Grammy Award for Best Traditional Country Album after dropping out of a mechanical-engineering degree?",
-      "summary": "country singer Zach Top won the first Grammy Award for Best Traditional Country Album after dropping out of a mechanical-engineering degree?"
+      "title": "Squishies Are at the Top of Kids' Christmas Lists, but Poison Control Logged 21,007 Potentially Dangerous Exposures to the Toys in 2026",
+      "summary": "A viral trend encourages children to microwave the gel-filled toys, which can cause them to explode. The U.S. Consumer Product Safety Commission has issued a warning against attempting or imitating the videos after an increase in gel-related burns"
     },
     {
-      "source": "Wikipedia_DYK",
+      "source": "Smithsonian_SmartNews",
       "pillar_hint": "history",
-      "title": "That some climbers use walkie-talkies to communicate when multi-pitch climbing ?",
-      "summary": "some climbers use walkie-talkies to communicate when multi-pitch climbing ?"
+      "title": "Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a People. After a Century, His 20 Grand Canvases Are Finally Getting a Permanent Home in Prague",
+      "summary": "Mucha gifted his series of paintings to the city of Prague on the condition that they be displayed in a purpose-built exhibition hall. After legal disputes, a plan is taking shape, but an opening remains years away"
     },
     {
-      "source": "Wikipedia_DYK",
+      "source": "Smithsonian_SmartNews",
       "pillar_hint": "history",
-      "title": "That Harry W. Low , the first Chinese-American judge in Northern California, also won an Emmy Award?",
-      "summary": "Harry W. Low , the first Chinese-American judge in Northern California, also won an Emmy Award?"
+      "title": "Could the Star of Bethlehem Have Been a Real Celestial Object? A New Study Suggests It Would Have Defied the Laws of Physics",
+      "summary": "For centuries, astronomers have proposed various explanations for the Christmas Star, including comets, exploding stars and planetary alignments. Now, a physicist is casting doubt on all of them"
     },
     {
-      "source": "Wikipedia_DYK",
+      "source": "Smithsonian_SmartNews",
       "pillar_hint": "history",
-      "title": "That the Arctic Continental Divide intersects the watershed of Wollaston Lake , the world's largest lake that naturally drains in two directions?",
-      "summary": "the Arctic Continental Divide intersects the watershed of Wollaston Lake , the world's largest lake that naturally drains in two directions?"
+      "title": "Party Hard, Get Bitten: Mosquitoes Seem to Favor Festivalgoers Who Let Loose by Drinking Beer, Smoking Weed and Sharing Beds",
+      "summary": "An unconventional study conducted at a three-day summer music festival in the Netherlands offers fresh clues about mosquito attraction"
     },
     {
-      "source": "Wikipedia_DYK",
+      "source": "Smithsonian_SmartNews",
       "pillar_hint": "history",
-      "title": "That Max Hovey titled his debut book No Fats, No Fems as it was controversial and got people's attention?",
-      "summary": "Max Hovey titled his debut book No Fats, No Fems as it was controversial and got people's attention?"
+      "title": "A Tour Guide Spotted Patches of White Grime Spreading on the Frescoes of the Sistine Chapel, Months After Michelangelo's 'Last Judgment' Was Cleaned",
+      "summary": "Restorers at the Vatican are working to determine if the spots were caused by the same source as the earlier buildup: sweat from tourists mixing with calcium carbonate in the walls"
+    },
+    {
+      "source": "LiveScience",
+      "pillar_hint": "brain_body",
+      "title": "'We're trying to understand what we can anticipate in tubes on another planet': Meet the volcanologist studying lava tubes on Earth for the moon's future base",
+      "summary": "Brent Garry, a volcanologist at NASA who creates 3D scans of lava tubes on Earth, tells Live Science how the same process can be done on the moon for future lunar missions."
+    },
+    {
+      "source": "LiveScience",
+      "pillar_hint": "brain_body",
+      "title": "NASA's Roman telescope captures 10 million stars sparkling in the biggest galaxy bound to the Milky Way — Space photo of the week",
+      "summary": "The Roman Space Telescope imaged the Large Magellanic Cloud, a satellite galaxy of the Milky Way."
+    },
+    {
+      "source": "LiveScience",
+      "pillar_hint": "brain_body",
+      "title": "What sort of contacts did ancient Rome and China have?",
+      "summary": "China and the Roman Empire both flourished around 2,000 years ago, but what sort of contacts did they have?"
+    },
+    {
+      "source": "LiveScience",
+      "pillar_hint": "brain_body",
+      "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
+      "summary": "Archaeological treasures discovered in 2026 include the largest Viking Age hoards in Denmark, Norway and Finland."
+    },
+    {
+      "source": "LiveScience",
+      "pillar_hint": "brain_body",
+      "title": "Have you ever seen a funnier set of animal videos than this?",
+      "summary": "Nikon's Comedy Wildlife Awards had us cracking up this year — check out the finalists from the video category."
+    },
+    {
+      "source": "LiveScience",
+      "pillar_hint": "brain_body",
+      "title": "What does 'coelacanth' mean?",
+      "summary": "Pronunciation: SEE'-luh-kanth"
     }
   ],
   "curated_inserted": 0,
@@ -367,176 +367,176 @@
   "skipped_duplicates": 0,
   "new_topics": [
     {
-      "id": 712,
-      "pillar": "mysteries",
-      "title": "Brunnslockspoesi in Gothenburg, Sweden",
-      "inspired_by": "Stream3: AtlasObscura"
+      "id": 783,
+      "pillar": "history",
+      "title": "The Real Reason Why Aristotle Built a Secret Flower Floor",
+      "inspired_by": "Stream3: Smithsonian_SmartNews"
     },
     {
-      "id": 713,
-      "pillar": "science",
-      "title": "Why A 'Farting' Comet Stunned Astronomers",
+      "id": 784,
+      "pillar": "history",
+      "title": "Why the Sistine Chapel Is Suddenly Turning White",
+      "inspired_by": "Stream3: Smithsonian_SmartNews"
+    },
+    {
+      "id": 785,
+      "pillar": "history",
+      "title": "How Ancient Rome and China Secretly Contacted Each Other",
       "inspired_by": "Stream3: LiveScience"
     },
     {
-      "id": 714,
+      "id": 786,
       "pillar": "history",
-      "title": "The Real Reason Why Ancient Fortresses Guarded Rivers",
-      "inspired_by": "Stream3: AtlasObscura"
+      "title": "The Unusual Design of Medieval 'Breathing' Helmets",
+      "inspired_by": "Stream1: OutlierDNA"
     },
     {
-      "id": 715,
-      "pillar": "brain_body",
-      "title": "What Happens If Your Brain Experiences Deep Maternal Love",
+      "id": 787,
+      "pillar": "science",
+      "title": "What the Moon’s Secret Underground Cities Will Look Like",
       "inspired_by": "Stream3: LiveScience"
     },
     {
-      "id": 716,
-      "pillar": "animals",
-      "title": "The Secret Weapon Hiding in Honeybee Semen",
-      "inspired_by": "Stream3: ScienceDaily_Strange"
-    },
-    {
-      "id": 717,
-      "pillar": "mysteries",
-      "title": "The Real Reason Why Deep Earth Bores Get Stuck",
-      "inspired_by": "Stream1: Zoufry"
-    },
-    {
-      "id": 718,
+      "id": 788,
       "pillar": "science",
-      "title": "How African Smartphone Makers Beat Tech Giants",
-      "inspired_by": "Stream1: MossBox"
+      "title": "The Real Reason the Star of Bethlehem Defied Physics",
+      "inspired_by": "Stream3: Smithsonian_SmartNews"
     },
     {
-      "id": 719,
-      "pillar": "history",
-      "title": "The Real Reason Why Historical Clocks Use 'O'Clock'",
-      "inspired_by": "Stream1: Austin Knows 🤯"
+      "id": 789,
+      "pillar": "science",
+      "title": "How Spacecraft Actually Stop Without Using Brakes",
+      "inspired_by": "Stream2: NewChannel"
     },
     {
-      "id": 720,
+      "id": 790,
+      "pillar": "science",
+      "title": "Why Honeybees Are Better Engineers Than Humans",
+      "inspired_by": "Stream3: PhysOrg_Animals"
+    },
+    {
+      "id": 791,
+      "pillar": "animals",
+      "title": "Why This Lemur Eats 48 Times the Lethal Dose of Cyanide",
+      "inspired_by": "Stream3: Wikipedia_DYK"
+    },
+    {
+      "id": 792,
+      "pillar": "animals",
+      "title": "The Unusual Reason Mosquitoes Target People Who Drink Beer",
+      "inspired_by": "Stream3: Smithsonian_SmartNews"
+    },
+    {
+      "id": 793,
+      "pillar": "animals",
+      "title": "Why Some Animals Stay Calm While Being Eaten Alive",
+      "inspired_by": "Stream1: OutlierDNA"
+    },
+    {
+      "id": 794,
+      "pillar": "animals",
+      "title": "The Real Reason Evolution Didn’t Make Everyone Attractive",
+      "inspired_by": "Stream2: NewChannel"
+    },
+    {
+      "id": 795,
       "pillar": "brain_body",
-      "title": "What Happens If You Live on a One-Day Planet",
-      "inspired_by": "Stream1: Lost Signal Space"
+      "title": "Why You Should Never Microwave Your Squishy Toys",
+      "inspired_by": "Stream3: Smithsonian_SmartNews"
     },
     {
-      "id": 721,
-      "pillar": "animals",
-      "title": "Why Cheetahs Sound Nothing Like Other Big Cats",
-      "inspired_by": "Stream1: TheEssencea"
-    },
-    {
-      "id": 722,
-      "pillar": "mysteries",
-      "title": "How Underwater Chainsaws Cut Solid Steel",
-      "inspired_by": "Stream1: Daily Curiously"
-    },
-    {
-      "id": 723,
-      "pillar": "science",
-      "title": "Why Green Mammals Refuse to Evolve in Nature",
-      "inspired_by": "Stream1: MinuteEarth"
-    },
-    {
-      "id": 724,
-      "pillar": "history",
-      "title": "The Real Reason Why Old Walls Contained Razor Blades",
-      "inspired_by": "Stream1: Pastifact"
-    },
-    {
-      "id": 725,
+      "id": 796,
       "pillar": "brain_body",
-      "title": "Why Your Face Has Exactly Three Facial Holes",
-      "inspired_by": "Stream1: MinuteEarth"
+      "title": "Why Your Ear Has a Secret Extra Hole",
+      "inspired_by": "Stream1: OutlierDNA"
     },
     {
-      "id": 726,
+      "id": 797,
+      "pillar": "brain_body",
+      "title": "Everything We Know About Your Body’s 3-Billion-Year Journey",
+      "inspired_by": "Stream2: NewChannel"
+    },
+    {
+      "id": 798,
+      "pillar": "brain_body",
+      "title": "How Your Brain Recognizes 'Hidden' Patterns in Art",
+      "inspired_by": "Stream3: Smithsonian_SmartNews"
+    },
+    {
+      "id": 799,
       "pillar": "mysteries",
-      "title": "How Ancient Civilizations Solved Lost Cold Cases",
-      "inspired_by": "Stream2: Visual Venture"
+      "title": "The Real Reason Why the 'Sailing Stones' Finally Moved",
+      "inspired_by": "Stream1: OutlierDNA"
     },
     {
-      "id": 727,
-      "pillar": "science",
-      "title": "The Real Purpose Behind Everyday Household Objects",
-      "inspired_by": "Stream2: Brittany Vasseur"
-    },
-    {
-      "id": 728,
-      "pillar": "history",
-      "title": "How Historical Investigators Cracked Unsolved Cold Cases",
-      "inspired_by": "Stream2: Drawn In"
-    },
-    {
-      "id": 729,
-      "pillar": "animals",
-      "title": "Why Nature Designed Animals to Prepare for Combat",
-      "inspired_by": "Stream3: LiveScience"
+      "id": 800,
+      "pillar": "mysteries",
+      "title": "How Trains Actually Survive 20-Foot Snow Drifts",
+      "inspired_by": "Stream1: OutlierDNA"
     }
   ],
   "eval_summary": {
     "stage": "02_evaluate_topics",
     "evaluated": 25,
-    "viral_gold": 11,
-    "approved": 20,
-    "rejected": 5,
+    "viral_gold": 13,
+    "approved": 14,
+    "rejected": 11,
     "top_topics": [
       {
-        "id": 725,
+        "id": 796,
         "pillar": "brain_body",
+        "score": 100,
+        "verdict": "viral_gold",
+        "title": "Why Your Ear Has a Secret Extra Hole"
+      },
+      {
+        "id": 792,
+        "pillar": "animals",
         "score": 97,
         "verdict": "viral_gold",
-        "title": "Why Your Face Has Exactly Three Facial Holes"
+        "title": "The Unusual Reason Mosquitoes Target People Who Drink Beer"
       },
       {
-        "id": 724,
-        "pillar": "history",
+        "id": 795,
+        "pillar": "brain_body",
+        "score": 96,
+        "verdict": "viral_gold",
+        "title": "Why You Should Never Microwave Your Squishy Toys"
+      },
+      {
+        "id": 800,
+        "pillar": "mysteries",
         "score": 95,
         "verdict": "viral_gold",
-        "title": "The Real Reason Why Old Walls Contained Razor Blades"
+        "title": "How Trains Actually Survive 20-Foot Snow Drifts"
       },
       {
-        "id": 727,
-        "pillar": "science",
-        "score": 94,
-        "verdict": "viral_gold",
-        "title": "The Real Purpose Behind Everyday Household Objects"
-      },
-      {
-        "id": 689,
-        "pillar": "science",
-        "score": 94,
-        "verdict": "viral_gold",
-        "title": "Harvard professor claims mysterious spheres on ocean floor are of inte"
-      },
-      {
-        "id": 720,
-        "pillar": "brain_body",
-        "score": 93,
-        "verdict": "viral_gold",
-        "title": "What Happens If You Live on a One-Day Planet"
-      },
-      {
-        "id": 721,
-        "pillar": "animals",
-        "score": 93,
-        "verdict": "viral_gold",
-        "title": "Why Cheetahs Sound Nothing Like Other Big Cats"
-      },
-      {
-        "id": 690,
-        "pillar": "animals",
-        "score": 93,
-        "verdict": "viral_gold",
-        "title": "Watch out, this bird can spit acid up to 10 feet!"
-      },
-      {
-        "id": 686,
+        "id": 786,
         "pillar": "history",
+        "score": 94,
+        "verdict": "viral_gold",
+        "title": "The Unusual Design of Medieval 'Breathing' Helmets"
+      },
+      {
+        "id": 789,
+        "pillar": "science",
+        "score": 93,
+        "verdict": "viral_gold",
+        "title": "How Spacecraft Actually Stop Without Using Brakes"
+      },
+      {
+        "id": 791,
+        "pillar": "animals",
         "score": 92,
         "verdict": "viral_gold",
-        "title": "Are some trees immortal?"
+        "title": "Why This Lemur Eats 48 Times the Lethal Dose of Cyanide"
+      },
+      {
+        "id": 797,
+        "pillar": "brain_body",
+        "score": 92,
+        "verdict": "viral_gold",
+        "title": "Everything We Know About Your Body’s 3-Billion-Year Journey"
       }
     ]
   }
