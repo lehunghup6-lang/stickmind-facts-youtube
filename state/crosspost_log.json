@@ -2813,5 +2813,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7724076606117169172"
     }
+  },
+  "20261227_230113_s4_what-happens-if-you-step-inside": {
+    "updated_at": "2026-12-27T23:03:05Z",
+    "video_title": "What Happens If You Step Inside the Bermuda Triangle #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1155670273895487",
+      "post_id": "990344794157099",
+      "url": "https://www.facebook.com/reel/1155670273895487"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7724123181526698036"
+    }
   }
 }
