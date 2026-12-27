@@ -351,6 +351,19 @@
     "updated_at": "2026-12-27T12:02:25Z"
   },
   {
+    "id": 749,
+    "slug": "these-3-common-sleep-habits-may-be-quietly-a",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "These 3 common sleep habits may be quietly aging your brain",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 95,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-27T12:52:11Z"
+  },
+  {
     "id": 724,
     "slug": "the-real-reason-why-old-walls-contained-razo",
     "source": "weekly_outlier_radar_v2",
@@ -858,6 +871,19 @@
     "updated_at": "2026-12-27T12:02:25Z"
   },
   {
+    "id": 753,
+    "slug": "losing-muscle-as-you-age-could-signal-a-42-h",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 93,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-27T12:52:11Z"
+  },
+  {
     "id": 739,
     "slug": "a-bizarre-contagious-cancer-is-spreading-fro",
     "source": "sciencedaily_strange",
@@ -1131,6 +1157,19 @@
     "updated_at": "2026-12-07T02:08:35Z"
   },
   {
+    "id": 245,
+    "slug": "19-cch-d-i-vo-gic-ng",
+    "source": "khoahocfull_sheet",
+    "pillar": "brain_body",
+    "title": "19 cách dễ đi vào giấc ngủ",
+    "lang": "vi",
+    "popularity": 222551,
+    "viral_topic_score": 93,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-27T12:52:11Z"
+  },
+  {
     "id": 112,
     "slug": "ln-u-tin-trong-lch-s-p-thy-in-tq-m-ton-b-ca",
     "source": "khoahocfull_sheet",
@@ -1259,6 +1298,19 @@
     "topic_verdict": "viral_gold",
     "status": "approved",
     "updated_at": "2026-12-27T12:02:25Z"
+  },
+  {
+    "id": 746,
+    "slug": "just-5-minutes-with-ai-changed-nearly-1-in-3",
+    "source": "sciencedaily_mind",
+    "pillar": "animals",
+    "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 92,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-27T12:52:11Z"
   },
   {
     "id": 743,
@@ -1690,6 +1742,32 @@
     "updated_at": "2026-11-29T09:07:36Z"
   },
   {
+    "id": 50,
+    "slug": "b-n-b-tc-khng-u-c-tht-trn-tri-t",
+    "source": "khoahocfull_sheet",
+    "pillar": "mysteries",
+    "title": "Bí ẩn bộ tộc không đầu có thật trên Trái đất",
+    "lang": "vi",
+    "popularity": 214204,
+    "viral_topic_score": 91,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-27T12:52:11Z"
+  },
+  {
+    "id": 48,
+    "slug": "phi-by-b-mt-tam-gic-qu-bermuda",
+    "source": "khoahocfull_sheet",
+    "pillar": "mysteries",
+    "title": "Phơi bày bí mật Tam giác quỷ Bermuda",
+    "lang": "vi",
+    "popularity": 246976,
+    "viral_topic_score": 91,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-27T12:52:11Z"
+  },
+  {
     "id": 32,
     "slug": "why-your-brain-refuses-to-let-you-tickle-you",
     "source": "evergreen_en",
@@ -1794,6 +1872,19 @@
     "updated_at": "2026-12-27T12:02:25Z"
   },
   {
+    "id": 750,
+    "slug": "stanford-scientists-discover-a-surprising-wa",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 90,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-27T12:52:11Z"
+  },
+  {
     "id": 745,
     "slug": "a-single-volcanic-eruption-could-plunge-eart",
     "source": "sciencedaily_strange",
@@ -1805,6 +1896,19 @@
     "topic_verdict": "viral_gold",
     "status": "approved",
     "updated_at": "2026-12-27T12:02:52Z"
+  },
+  {
+    "id": 738,
+    "slug": "a-hawaii-radio-station-played-the-same-song",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "A Hawaii radio station played the same song all day and told listeners, \"This is bad radio. And this is the last time you'll hear it\"?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 90,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-27T12:52:11Z"
   },
   {
     "id": 681,
@@ -2026,6 +2130,19 @@
     "topic_verdict": "viral_gold",
     "status": "uploaded",
     "updated_at": "2026-11-29T09:05:58Z"
+  },
+  {
+    "id": 49,
+    "slug": "kim-t-thp-cng-trnh-kin-trc-b-n-nht-ca-loi-ng",
+    "source": "khoahocfull_sheet",
+    "pillar": "mysteries",
+    "title": "Kim Tự Tháp - Công trình kiến trúc bí ẩn nhất của loài người",
+    "lang": "vi",
+    "popularity": 227074,
+    "viral_topic_score": 90,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-27T12:52:11Z"
   },
   {
     "id": 38,
@@ -2678,6 +2795,19 @@
     "updated_at": "2026-12-27T12:02:52Z"
   },
   {
+    "id": 751,
+    "slug": "eating-less-sugar-early-in-life-may-protect",
+    "source": "sciencedaily_mind",
+    "pillar": "animals",
+    "title": "Eating less sugar early in life may protect your mental health for decades",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 86,
+    "topic_verdict": "viral_gold",
+    "status": "approved",
+    "updated_at": "2026-12-27T12:52:11Z"
+  },
+  {
     "id": 716,
     "slug": "the-secret-weapon-hiding-in-honeybee-semen",
     "source": "weekly_outlier_radar_v2",
@@ -3055,6 +3185,19 @@
     "updated_at": "2026-12-17T20:03:26Z"
   },
   {
+    "id": 747,
+    "slug": "scientists-discover-a-surprisingly-human-tra",
+    "source": "sciencedaily_mind",
+    "pillar": "animals",
+    "title": "Scientists discover a surprisingly human trait in baboons",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 84,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-27T12:52:11Z"
+  },
+  {
     "id": 723,
     "slug": "why-green-mammals-refuse-to-evolve-in-nature",
     "source": "weekly_outlier_radar_v2",
@@ -3185,6 +3328,19 @@
     "updated_at": "2026-11-29T09:02:10Z"
   },
   {
+    "id": 244,
+    "slug": "top-10-ngi-c-ch-s-iq-cao-nht-th-gii",
+    "source": "khoahocfull_sheet",
+    "pillar": "brain_body",
+    "title": "Top 10 người có chỉ số IQ cao nhất thế giới",
+    "lang": "vi",
+    "popularity": 223951,
+    "viral_topic_score": 84,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-27T12:52:11Z"
+  },
+  {
     "id": 114,
     "slug": "nhng-nh-khoa-hc-li-lc-nht-trong-lch-s",
     "source": "khoahocfull_sheet",
@@ -3222,6 +3378,19 @@
     "topic_verdict": "approve",
     "status": "approved",
     "updated_at": "2026-11-29T04:56:22Z"
+  },
+  {
+    "id": 734,
+    "slug": "a-high-speed-train-with-450-people-on-board",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "A high-speed train with 450 people on board derailed at Northallerton railway station in 1979, but only one person was hospitalised?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 83,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-27T12:52:11Z"
   },
   {
     "id": 729,
@@ -3482,6 +3651,19 @@
     "topic_verdict": "approve",
     "status": "approved",
     "updated_at": "2026-11-29T04:56:22Z"
+  },
+  {
+    "id": 733,
+    "slug": "christopher-mellon-helped-to-bring-the-penta",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Christopher Mellon helped to bring the Pentagon UFO videos to The New York Times after working for the United States Senate and the Department of Defense?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 81,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-27T12:52:11Z"
   },
   {
     "id": 647,
@@ -4225,6 +4407,32 @@
     "updated_at": "2026-12-06T15:25:43Z"
   },
   {
+    "id": 177,
+    "slug": "chn-dung-nhng-v-tng-v-i-trong-lch-s-th-gii",
+    "source": "khoahocfull_sheet",
+    "pillar": "history",
+    "title": "Chân dung những vị tướng vĩ đại trong lịch sử thế giới",
+    "lang": "vi",
+    "popularity": 224165,
+    "viral_topic_score": 73,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-27T12:52:11Z"
+  },
+  {
+    "id": 116,
+    "slug": "k-thut-trng-v-chm-sc-cho-cy-bu-nhiu-qu",
+    "source": "khoahocfull_sheet",
+    "pillar": "science",
+    "title": "Kỹ thuật trồng và chăm sóc cho cây bầu nhiều quả",
+    "lang": "vi",
+    "popularity": 249296,
+    "viral_topic_score": 73,
+    "topic_verdict": "approve",
+    "status": "approved",
+    "updated_at": "2026-12-27T12:52:11Z"
+  },
+  {
     "id": 741,
     "slug": "scientists-found-the-missing-nutrients-bees",
     "source": "sciencedaily_strange",
@@ -4314,6 +4522,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-12-27T12:02:25Z"
+  },
+  {
+    "id": 735,
+    "slug": "lilian-hale-was-sworn-into-the-washington-ho",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Lilian Hale was sworn into the Washington House of Representatives on her 18th birthday?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 71,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-27T12:52:11Z"
   },
   {
     "id": 728,
@@ -4418,6 +4639,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-12-27T12:02:25Z"
+  },
+  {
+    "id": 737,
+    "slug": "mexico-replaced-its-autonomous-transparency",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Mexico replaced its autonomous transparency institute in 2025 with a government agency that rejected 99.6 percent of transparency requests later that year?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 69,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-27T12:52:11Z"
   },
   {
     "id": 662,
@@ -4743,6 +4977,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-11-29T15:17:46Z"
+  },
+  {
+    "id": 176,
+    "slug": "lch-s-v-ngha-ngy-quc-t-ph-n-83",
+    "source": "khoahocfull_sheet",
+    "pillar": "history",
+    "title": "Lịch sử và ý nghĩa ngày Quốc tế Phụ Nữ 8/3",
+    "lang": "vi",
+    "popularity": 231763,
+    "viral_topic_score": 66,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-27T12:52:11Z"
   },
   {
     "id": 714,
@@ -5395,6 +5642,32 @@
     "updated_at": "2026-11-29T04:56:22Z"
   },
   {
+    "id": 736,
+    "slug": "lin-biao-was-the-only-marshal-of-the-peoples",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Lin Biao was the only marshal of the People's Republic of China who did not die in Beijing?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 50,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-27T12:52:11Z"
+  },
+  {
+    "id": 731,
+    "slug": "momosuzu-nene-once-built-a-custom-made-keybo",
+    "source": "wikipedia_dyk",
+    "pillar": "history",
+    "title": "Momosuzu Nene once built a custom-made keyboard live?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 50,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-27T12:52:11Z"
+  },
+  {
     "id": 558,
     "slug": "two-cultures-in-love-in-madrid-spain",
     "source": "atlas_obscura",
@@ -5536,6 +5809,19 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-12-27T12:02:25Z"
+  },
+  {
+    "id": 732,
+    "slug": "ashima-the-first-colour-widescreen-stereo-mu",
+    "source": "wikipedia_dyk",
+    "pillar": "animals",
+    "title": "Ashima , the first colour widescreen stereo musical produced in the People's Republic of China, was attacked as a \"poisonous weed\" during the Cultural Revolution?",
+    "lang": "en",
+    "popularity": 760000,
+    "viral_topic_score": 44,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-27T12:52:11Z"
   },
   {
     "id": 625,
@@ -5770,6 +6056,32 @@
     "topic_verdict": "reject",
     "status": "rejected",
     "updated_at": "2026-12-27T12:02:52Z"
+  },
+  {
+    "id": 752,
+    "slug": "scientists-may-have-found-a-way-to-stop-park",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-27T12:52:11Z"
+  },
+  {
+    "id": 748,
+    "slug": "boosting-one-protein-helps-the-brain-clear-i",
+    "source": "sciencedaily_mind",
+    "pillar": "brain_body",
+    "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+    "lang": "en",
+    "popularity": 750000,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-27T12:52:11Z"
   },
   {
     "id": 744,
@@ -6084,212 +6396,17 @@
     "updated_at": "2026-11-29T15:17:46Z"
   },
   {
-    "id": 753,
-    "slug": "losing-muscle-as-you-age-could-signal-a-42-h",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-27T12:01:27Z"
-  },
-  {
-    "id": 752,
-    "slug": "scientists-may-have-found-a-way-to-stop-park",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-27T12:01:27Z"
-  },
-  {
-    "id": 751,
-    "slug": "eating-less-sugar-early-in-life-may-protect",
-    "source": "sciencedaily_mind",
+    "id": 318,
+    "slug": "nhng-iu-cn-bit-v-vc-xin-5-trong-1-v-vc-xin-6",
+    "source": "khoahocfull_sheet",
     "pillar": "animals",
-    "title": "Eating less sugar early in life may protect your mental health for decades",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-27T12:01:27Z"
-  },
-  {
-    "id": 750,
-    "slug": "stanford-scientists-discover-a-surprising-wa",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-27T12:01:27Z"
-  },
-  {
-    "id": 749,
-    "slug": "these-3-common-sleep-habits-may-be-quietly-a",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "These 3 common sleep habits may be quietly aging your brain",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-27T12:01:27Z"
-  },
-  {
-    "id": 748,
-    "slug": "boosting-one-protein-helps-the-brain-clear-i",
-    "source": "sciencedaily_mind",
-    "pillar": "brain_body",
-    "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-27T12:01:26Z"
-  },
-  {
-    "id": 747,
-    "slug": "scientists-discover-a-surprisingly-human-tra",
-    "source": "sciencedaily_mind",
-    "pillar": "animals",
-    "title": "Scientists discover a surprisingly human trait in baboons",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-27T12:01:26Z"
-  },
-  {
-    "id": 746,
-    "slug": "just-5-minutes-with-ai-changed-nearly-1-in-3",
-    "source": "sciencedaily_mind",
-    "pillar": "animals",
-    "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-    "lang": "en",
-    "popularity": 750000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-27T12:01:26Z"
-  },
-  {
-    "id": 738,
-    "slug": "a-hawaii-radio-station-played-the-same-song",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "A Hawaii radio station played the same song all day and told listeners, \"This is bad radio. And this is the last time you'll hear it\"?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-27T12:01:25Z"
-  },
-  {
-    "id": 737,
-    "slug": "mexico-replaced-its-autonomous-transparency",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "Mexico replaced its autonomous transparency institute in 2025 with a government agency that rejected 99.6 percent of transparency requests later that year?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-27T12:01:25Z"
-  },
-  {
-    "id": 736,
-    "slug": "lin-biao-was-the-only-marshal-of-the-peoples",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "Lin Biao was the only marshal of the People's Republic of China who did not die in Beijing?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-27T12:01:25Z"
-  },
-  {
-    "id": 735,
-    "slug": "lilian-hale-was-sworn-into-the-washington-ho",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "Lilian Hale was sworn into the Washington House of Representatives on her 18th birthday?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-27T12:01:25Z"
-  },
-  {
-    "id": 734,
-    "slug": "a-high-speed-train-with-450-people-on-board",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "A high-speed train with 450 people on board derailed at Northallerton railway station in 1979, but only one person was hospitalised?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-27T12:01:25Z"
-  },
-  {
-    "id": 733,
-    "slug": "christopher-mellon-helped-to-bring-the-penta",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "Christopher Mellon helped to bring the Pentagon UFO videos to The New York Times after working for the United States Senate and the Department of Defense?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-27T12:01:25Z"
-  },
-  {
-    "id": 732,
-    "slug": "ashima-the-first-colour-widescreen-stereo-mu",
-    "source": "wikipedia_dyk",
-    "pillar": "animals",
-    "title": "Ashima , the first colour widescreen stereo musical produced in the People's Republic of China, was attacked as a \"poisonous weed\" during the Cultural Revolution?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-27T12:01:25Z"
-  },
-  {
-    "id": 731,
-    "slug": "momosuzu-nene-once-built-a-custom-made-keybo",
-    "source": "wikipedia_dyk",
-    "pillar": "history",
-    "title": "Momosuzu Nene once built a custom-made keyboard live?",
-    "lang": "en",
-    "popularity": 760000,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-12-27T12:01:24Z"
+    "title": "Những điều cần biết về vắc xin 5 trong 1 và vắc xin 6 trong 1",
+    "lang": "vi",
+    "popularity": 228775,
+    "viral_topic_score": 0,
+    "topic_verdict": "reject",
+    "status": "rejected",
+    "updated_at": "2026-12-27T12:52:11Z"
   },
   {
     "id": 378,
@@ -7070,19 +7187,6 @@
     "topic_verdict": "pending",
     "status": "new",
     "updated_at": "2026-11-29T03:38:19Z"
-  },
-  {
-    "id": 318,
-    "slug": "nhng-iu-cn-bit-v-vc-xin-5-trong-1-v-vc-xin-6",
-    "source": "khoahocfull_sheet",
-    "pillar": "animals",
-    "title": "Những điều cần biết về vắc xin 5 trong 1 và vắc xin 6 trong 1",
-    "lang": "vi",
-    "popularity": 228775,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:38:18Z"
   },
   {
     "id": 310,
@@ -7928,32 +8032,6 @@
     "topic_verdict": "pending",
     "status": "new",
     "updated_at": "2026-11-29T03:38:02Z"
-  },
-  {
-    "id": 245,
-    "slug": "19-cch-d-i-vo-gic-ng",
-    "source": "khoahocfull_sheet",
-    "pillar": "brain_body",
-    "title": "19 cách dễ đi vào giấc ngủ",
-    "lang": "vi",
-    "popularity": 222551,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:38:01Z"
-  },
-  {
-    "id": 244,
-    "slug": "top-10-ngi-c-ch-s-iq-cao-nht-th-gii",
-    "source": "khoahocfull_sheet",
-    "pillar": "brain_body",
-    "title": "Top 10 người có chỉ số IQ cao nhất thế giới",
-    "lang": "vi",
-    "popularity": 223951,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:38:01Z"
   },
   {
     "id": 243,
@@ -8814,32 +8892,6 @@
     "updated_at": "2026-11-29T03:37:48Z"
   },
   {
-    "id": 177,
-    "slug": "chn-dung-nhng-v-tng-v-i-trong-lch-s-th-gii",
-    "source": "khoahocfull_sheet",
-    "pillar": "history",
-    "title": "Chân dung những vị tướng vĩ đại trong lịch sử thế giới",
-    "lang": "vi",
-    "popularity": 224165,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:37:48Z"
-  },
-  {
-    "id": 176,
-    "slug": "lch-s-v-ngha-ngy-quc-t-ph-n-83",
-    "source": "khoahocfull_sheet",
-    "pillar": "history",
-    "title": "Lịch sử và ý nghĩa ngày Quốc tế Phụ Nữ 8/3",
-    "lang": "vi",
-    "popularity": 231763,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:37:47Z"
-  },
-  {
     "id": 174,
     "slug": "eusapia-palladino-ngi-gi-hn-gy-tranh-ci-tron",
     "source": "khoahocfull_sheet",
@@ -9594,19 +9646,6 @@
     "updated_at": "2026-11-29T03:37:37Z"
   },
   {
-    "id": 116,
-    "slug": "k-thut-trng-v-chm-sc-cho-cy-bu-nhiu-qu",
-    "source": "khoahocfull_sheet",
-    "pillar": "science",
-    "title": "Kỹ thuật trồng và chăm sóc cho cây bầu nhiều quả",
-    "lang": "vi",
-    "popularity": 249296,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:37:37Z"
-  },
-  {
     "id": 108,
     "slug": "b-mt-n-che-giu-ngn-nm-nhng-cu-hi-kh-cho-nh-k",
     "source": "khoahocfull_sheet",
@@ -10355,45 +10394,6 @@
     "title": "Những bức ảnh ma nổi tiếng thế giới",
     "lang": "vi",
     "popularity": 195562,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:37:26Z"
-  },
-  {
-    "id": 50,
-    "slug": "b-n-b-tc-khng-u-c-tht-trn-tri-t",
-    "source": "khoahocfull_sheet",
-    "pillar": "mysteries",
-    "title": "Bí ẩn bộ tộc không đầu có thật trên Trái đất",
-    "lang": "vi",
-    "popularity": 214204,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:37:26Z"
-  },
-  {
-    "id": 49,
-    "slug": "kim-t-thp-cng-trnh-kin-trc-b-n-nht-ca-loi-ng",
-    "source": "khoahocfull_sheet",
-    "pillar": "mysteries",
-    "title": "Kim Tự Tháp - Công trình kiến trúc bí ẩn nhất của loài người",
-    "lang": "vi",
-    "popularity": 227074,
-    "viral_topic_score": -1,
-    "topic_verdict": "pending",
-    "status": "new",
-    "updated_at": "2026-11-29T03:37:26Z"
-  },
-  {
-    "id": 48,
-    "slug": "phi-by-b-mt-tam-gic-qu-bermuda",
-    "source": "khoahocfull_sheet",
-    "pillar": "mysteries",
-    "title": "Phơi bày bí mật Tam giác quỷ Bermuda",
-    "lang": "vi",
-    "popularity": 246976,
     "viral_topic_score": -1,
     "topic_verdict": "pending",
     "status": "new",
