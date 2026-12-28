@@ -782,5 +782,28 @@
     "fb_post_id": "116752784845309_989858497539062",
     "fb_post_url": "https://www.facebook.com/116752784845309_989858497539062",
     "fb_posted_at": "2026-12-27T12:09:02Z"
+  },
+  {
+    "id": "poll_0036",
+    "created_at": "2026-12-28T12:04:45Z",
+    "pillar": "brain_body",
+    "source_title": "Why Counting Sheep Actually Keeps You Awake #Shorts",
+    "related_url": "https://youtube.com/shorts/PatvP-iMHTA",
+    "question": "Trying to fall asleep by counting sheep actually backfires because it triggers which unexpected brain reaction?",
+    "options": [
+      "It causes visual boredom that spikes anxiety",
+      "It overworks the working memory and keeps you alert",
+      "It triggers a hunting instinct that raises adrenaline",
+      "It mimics a math test and spikes cortisol levels"
+    ],
+    "correct_index": 1,
+    "correct_option": "It overworks the working memory and keeps you alert",
+    "answer_reveal_comment": "Counting sheep actually demands too much cognitive effort from your working memory! Instead of soothing your brain, it keeps your mind active. Watch our short to see what works instead!\n🎬 Watch the animated story: https://youtube.com/shorts/PatvP-iMHTA",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0036.png",
+    "fb_post_id": "116752784845309_990921047432807",
+    "fb_post_url": "https://www.facebook.com/116752784845309_990921047432807",
+    "fb_posted_at": "2026-12-28T12:04:49Z"
   }
 ]

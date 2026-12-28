@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27T12:01:23Z",
+  "updated_at": "2026-12-28T12:01:31Z",
   "channel_snapshot": {
     "channel_id": "UC1lLqs297A1j1wnriP8rF9Q",
-    "synced_at": "2026-12-27T12:01:23Z",
+    "synced_at": "2026-12-28T12:01:30Z",
     "title": "StickMind Facts",
     "subscribers": 83,
-    "total_views": 69241,
-    "video_count": 171
+    "total_views": 70274,
+    "video_count": 177
   },
   "videos_tracked": 150,
   "videos_synced_live": 150,
@@ -15,208 +15,208 @@
     {
       "id": "you_were_lied_to",
       "videos": 19,
-      "total_views": 10178,
-      "avg_views": 535.7,
-      "total_likes": 90,
+      "total_views": 9136,
+      "avg_views": 480.8,
+      "total_likes": 79,
       "total_comments": 2,
-      "avg_qc": 98.7,
-      "composite_score": 709.79
+      "avg_qc": 98.9,
+      "composite_score": 640.55
+    },
+    {
+      "id": "absurd_contradiction",
+      "videos": 9,
+      "total_views": 4274,
+      "avg_views": 474.9,
+      "total_likes": 29,
+      "total_comments": 0,
+      "avg_qc": 98.2,
+      "composite_score": 604.56
     },
     {
       "id": "weird_everyday_object",
-      "videos": 22,
-      "total_views": 10167,
-      "avg_views": 462.1,
-      "total_likes": 95,
+      "videos": 23,
+      "total_views": 10315,
+      "avg_views": 448.5,
+      "total_likes": 96,
       "total_comments": 0,
-      "avg_qc": 98.0,
-      "composite_score": 619.09
-    },
-    {
-      "id": "what_if_disaster",
-      "videos": 18,
-      "total_views": 7727,
-      "avg_views": 429.3,
-      "total_likes": 85,
-      "total_comments": 0,
-      "avg_qc": 98.7,
-      "composite_score": 596.69
+      "avg_qc": 97.9,
+      "composite_score": 601.76
     },
     {
       "id": "secret_blueprint",
       "videos": 21,
-      "total_views": 9555,
-      "avg_views": 455.0,
+      "total_views": 9685,
+      "avg_views": 461.2,
       "total_likes": 72,
       "total_comments": 2,
       "avg_qc": 98.2,
-      "composite_score": 595.55
+      "composite_score": 601.74
     },
     {
-      "id": "absurd_contradiction",
-      "videos": 10,
-      "total_views": 4274,
-      "avg_views": 427.4,
-      "total_likes": 29,
+      "id": "what_if_disaster",
+      "videos": 18,
+      "total_views": 6578,
+      "avg_views": 365.4,
+      "total_likes": 57,
       "total_comments": 0,
-      "avg_qc": 98.2,
-      "composite_score": 549.0
+      "avg_qc": 98.7,
+      "composite_score": 493.94
     },
     {
       "id": "shocking_number",
-      "videos": 15,
-      "total_views": 5119,
-      "avg_views": 341.3,
-      "total_likes": 59,
-      "total_comments": 4,
-      "avg_qc": 99.0,
-      "composite_score": 505.1
+      "videos": 14,
+      "total_views": 3967,
+      "avg_views": 283.4,
+      "total_likes": 46,
+      "total_comments": 2,
+      "avg_qc": 98.9,
+      "composite_score": 423.54
     }
   ],
   "top_voices": [
     {
       "id": "en-US-GuyNeural",
       "videos": 40,
-      "total_views": 18083,
-      "avg_views": 452.1,
-      "total_likes": 156,
+      "total_views": 17081,
+      "avg_views": 427.0,
+      "total_likes": 144,
       "total_comments": 2,
       "avg_qc": 98.3,
-      "composite_score": 601.73
+      "composite_score": 569.17
     },
     {
       "id": "en-US-BrianNeural",
       "videos": 33,
-      "total_views": 13941,
-      "avg_views": 422.5,
-      "total_likes": 102,
-      "total_comments": 10,
+      "total_views": 12744,
+      "avg_views": 386.2,
+      "total_likes": 98,
+      "total_comments": 8,
       "avg_qc": 98.5,
-      "composite_score": 567.14
-    },
-    {
-      "id": "en-GB-RyanNeural",
-      "videos": 21,
-      "total_views": 7803,
-      "avg_views": 371.6,
-      "total_likes": 97,
-      "total_comments": 0,
-      "avg_qc": 98.5,
-      "composite_score": 536.29
+      "composite_score": 524.23
     },
     {
       "id": "en-US-AndrewNeural",
       "videos": 42,
-      "total_views": 15860,
-      "avg_views": 377.6,
-      "total_likes": 144,
+      "total_views": 15098,
+      "avg_views": 359.5,
+      "total_likes": 135,
       "total_comments": 4,
       "avg_qc": 98.6,
-      "composite_score": 518.33
+      "composite_score": 494.83
+    },
+    {
+      "id": "en-GB-RyanNeural",
+      "videos": 21,
+      "total_views": 6583,
+      "avg_views": 313.5,
+      "total_likes": 68,
+      "total_comments": 0,
+      "avg_qc": 98.3,
+      "composite_score": 443.6
     },
     {
       "id": "en-US-ChristopherNeural",
       "videos": 14,
-      "total_views": 3004,
-      "avg_views": 214.6,
+      "total_views": 3006,
+      "avg_views": 214.7,
       "total_likes": 22,
       "total_comments": 2,
       "avg_qc": 99.4,
-      "composite_score": 312.14
+      "composite_score": 312.29
     }
   ],
   "top_pillars": [
     {
       "id": "animals",
       "videos": 29,
-      "total_views": 15447,
-      "avg_views": 532.7,
-      "total_likes": 155,
-      "total_comments": 6,
+      "total_views": 14304,
+      "avg_views": 493.2,
+      "total_likes": 142,
+      "total_comments": 4,
       "avg_qc": 98.3,
-      "composite_score": 727.83
+      "composite_score": 673.07
     },
     {
       "id": "brain_body",
       "videos": 29,
-      "total_views": 13050,
-      "avg_views": 450.0,
-      "total_likes": 120,
-      "total_comments": 6,
-      "avg_qc": 98.3,
-      "composite_score": 615.02
+      "total_views": 11905,
+      "avg_views": 410.5,
+      "total_likes": 115,
+      "total_comments": 4,
+      "avg_qc": 98.4,
+      "composite_score": 567.14
     },
     {
       "id": "science",
       "videos": 28,
-      "total_views": 12844,
-      "avg_views": 458.7,
-      "total_likes": 101,
+      "total_views": 11945,
+      "avg_views": 426.6,
+      "total_likes": 91,
       "total_comments": 2,
       "avg_qc": 98.6,
-      "composite_score": 602.5
+      "composite_score": 561.43
     },
     {
       "id": "history",
-      "videos": 29,
-      "total_views": 8977,
-      "avg_views": 309.6,
-      "total_likes": 90,
-      "total_comments": 2,
-      "avg_qc": 98.6,
-      "composite_score": 440.57
+      "videos": 28,
+      "total_views": 7798,
+      "avg_views": 278.5,
+      "total_likes": 62,
+      "total_comments": 4,
+      "avg_qc": 98.5,
+      "composite_score": 391.68
     },
     {
       "id": "mysteries",
-      "videos": 35,
-      "total_views": 8373,
-      "avg_views": 239.2,
-      "total_likes": 55,
+      "videos": 36,
+      "total_views": 8560,
+      "avg_views": 237.8,
+      "total_likes": 57,
       "total_comments": 2,
       "avg_qc": 98.8,
-      "composite_score": 331.36
+      "composite_score": 330.11
     }
   ],
   "format_breakdown": [
     {
       "id": "short",
-      "videos": 95,
-      "total_views": 53810,
-      "avg_views": 566.4,
-      "total_likes": 445,
-      "total_comments": 14,
-      "avg_qc": 97.8,
-      "composite_score": 741.25
+      "videos": 93,
+      "total_views": 49450,
+      "avg_views": 531.7,
+      "total_likes": 390,
+      "total_comments": 10,
+      "avg_qc": 97.7,
+      "composite_score": 691.87
     },
     {
       "id": "short_long",
-      "videos": 30,
-      "total_views": 4805,
-      "avg_views": 160.2,
-      "total_likes": 76,
-      "total_comments": 4,
+      "videos": 32,
+      "total_views": 4982,
+      "avg_views": 155.7,
+      "total_likes": 77,
+      "total_comments": 6,
       "avg_qc": 99.8,
-      "composite_score": 281.42
-    },
-    {
-      "id": "compilation",
-      "videos": 3,
-      "total_views": 11,
-      "avg_views": 3.7,
-      "total_likes": 0,
-      "total_comments": 0,
-      "avg_qc": 100.0,
-      "composite_score": 53.67
+      "composite_score": 276.98
     },
     {
       "id": "long",
-      "videos": 22,
-      "total_views": 65,
-      "avg_views": 3.0,
+      "videos": 21,
+      "total_views": 69,
+      "avg_views": 3.3,
       "total_likes": 0,
       "total_comments": 0,
-      "avg_qc": 99.9,
-      "composite_score": 52.91
+      "avg_qc": 100.0,
+      "composite_score": 53.29
+    },
+    {
+      "id": "compilation",
+      "videos": 4,
+      "total_views": 11,
+      "avg_views": 2.8,
+      "total_likes": 0,
+      "total_comments": 0,
+      "avg_qc": 100.0,
+      "composite_score": 52.75
     }
   ],
   "top_videos": [
@@ -235,31 +235,17 @@
       "viral_qc_score": 97
     },
     {
-      "job_id": "20261202_200139_s3_why-medieval-castle-stairs-were",
-      "youtube_video_id": "cvBW4n14FEw",
-      "youtube_url": "https://youtube.com/shorts/cvBW4n14FEw",
-      "format": "short",
-      "pillar": "history",
-      "hook_id": "what_if_disaster",
-      "voice_id": "en-GB-RyanNeural",
-      "title": "Why Medieval Castle Stairs Were Built Clockwise #Shorts",
-      "views": 1225,
-      "likes": 29,
-      "comments": 0,
-      "viral_qc_score": 98
-    },
-    {
-      "job_id": "20261203_020117_s5_why-your-bedroom-air-is-killing",
-      "youtube_video_id": "sdooruoJOpQ",
-      "youtube_url": "https://youtube.com/shorts/sdooruoJOpQ",
+      "job_id": "20261225_021254_s5_why-cheetahs-sound-like-pet-hous",
+      "youtube_video_id": "H7I7UMWKVQw",
+      "youtube_url": "https://youtube.com/shorts/H7I7UMWKVQw",
       "format": "short",
       "pillar": "animals",
       "hook_id": "shocking_number",
-      "voice_id": "en-US-GuyNeural",
-      "title": "Why Your Bedroom Air is Killing Your Sleep #Shorts",
-      "views": 1189,
-      "likes": 13,
-      "comments": 2,
+      "voice_id": "en-US-AndrewNeural",
+      "title": "Why Cheetahs Sound Like Pet House Cats #Shorts",
+      "views": 1085,
+      "likes": 20,
+      "comments": 0,
       "viral_qc_score": 100
     },
     {
@@ -289,34 +275,6 @@
       "likes": 16,
       "comments": 2,
       "viral_qc_score": 97
-    },
-    {
-      "job_id": "20261225_021254_s5_why-cheetahs-sound-like-pet-hous",
-      "youtube_video_id": "H7I7UMWKVQw",
-      "youtube_url": "https://youtube.com/shorts/H7I7UMWKVQw",
-      "format": "short",
-      "pillar": "animals",
-      "hook_id": "shocking_number",
-      "voice_id": "en-US-AndrewNeural",
-      "title": "Why Cheetahs Sound Like Pet House Cats #Shorts",
-      "views": 1053,
-      "likes": 20,
-      "comments": 0,
-      "viral_qc_score": 100
-    },
-    {
-      "job_id": "20261202_120113_s1_why-you-literally-cannot-tickle",
-      "youtube_video_id": "ihbgAhwjQ14",
-      "youtube_url": "https://youtube.com/shorts/ihbgAhwjQ14",
-      "format": "short",
-      "pillar": "brain_body",
-      "hook_id": "time_capsule_moment",
-      "voice_id": "en-US-BrianNeural",
-      "title": "Why You Literally Cannot Tickle Yourself #Shorts",
-      "views": 1278,
-      "likes": 5,
-      "comments": 2,
-      "viral_qc_score": 95
     },
     {
       "job_id": "20261217_120119_s1_the-surprising-benefit-of-being",
@@ -359,6 +317,48 @@
       "likes": 13,
       "comments": 0,
       "viral_qc_score": 95
+    },
+    {
+      "job_id": "20261206_160106_s2_inside-the-mega-dam-that-slows-e",
+      "youtube_video_id": "kYhVple2SyA",
+      "youtube_url": "https://youtube.com/shorts/kYhVple2SyA",
+      "format": "short",
+      "pillar": "science",
+      "hook_id": "weird_everyday_object",
+      "voice_id": "en-US-GuyNeural",
+      "title": "Inside the Mega Dam That Slows Earth #Shorts",
+      "views": 1009,
+      "likes": 15,
+      "comments": 0,
+      "viral_qc_score": 97
+    },
+    {
+      "job_id": "20261218_120151_s1_the-real-reason-romans-built-thi",
+      "youtube_video_id": "RJfW2dYXwo0",
+      "youtube_url": "https://youtube.com/shorts/RJfW2dYXwo0",
+      "format": "short_long",
+      "pillar": "brain_body",
+      "hook_id": "you_were_lied_to",
+      "voice_id": "en-US-AndrewNeural",
+      "title": "The Real Reason Romans Built This Well #Shorts",
+      "views": 917,
+      "likes": 17,
+      "comments": 0,
+      "viral_qc_score": 100
+    },
+    {
+      "job_id": "20261206_020145_s5_why-giraffes-never-get-dizzy-whe",
+      "youtube_video_id": "cAQ9WQXDtT8",
+      "youtube_url": "https://youtube.com/shorts/cAQ9WQXDtT8",
+      "format": "short",
+      "pillar": "animals",
+      "hook_id": "secret_blueprint",
+      "voice_id": "en-US-BrianNeural",
+      "title": "Why Giraffes Never Get Dizzy When They Drink Water #Shorts",
+      "views": 1056,
+      "likes": 11,
+      "comments": 0,
+      "viral_qc_score": 97
     }
   ]
 }
