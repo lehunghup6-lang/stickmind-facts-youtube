@@ -2886,5 +2886,24 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7724386121325529095"
     }
+  },
+  "20261228_200137_s3_the-real-reason-this-lemur-eats": {
+    "updated_at": "2026-12-28T20:09:24Z",
+    "video_title": "The Real Reason This Lemur Eats Pure Cyanide #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "video",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1128562663535376",
+      "url": "https://www.facebook.com/116752784845309/videos/1128562663535376"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7724449067258038293"
+    }
   }
 }
