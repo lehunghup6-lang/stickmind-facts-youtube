@@ -805,5 +805,28 @@
     "fb_post_id": "116752784845309_990921047432807",
     "fb_post_url": "https://www.facebook.com/116752784845309_990921047432807",
     "fb_posted_at": "2026-12-28T12:04:49Z"
+  },
+  {
+    "id": "poll_0037",
+    "created_at": "2026-12-29T12:04:37Z",
+    "pillar": "brain_body",
+    "source_title": "Eating This Weird Sea Creature Reverses Aging #Shorts",
+    "related_url": "https://youtube.com/shorts/A8QIVt7aHAQ",
+    "question": "What immortal ocean creature can biologically reverse its aging process back to a baby state when stressed?",
+    "options": [
+      "Immortal jellyfish",
+      "Green Greenland shark",
+      "Giant deep-sea tube worm",
+      "Colossal red sea urchin"
+    ],
+    "correct_index": 0,
+    "correct_option": "Immortal jellyfish",
+    "answer_reveal_comment": "The immortal jellyfish can literally hit the biological reset button and transform back into a polyp! Check out our Short to see how it defies death.\n🎬 Watch the animated story: https://youtube.com/shorts/A8QIVt7aHAQ",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0037.png",
+    "fb_post_id": "116752784845309_991931320665113",
+    "fb_post_url": "https://www.facebook.com/116752784845309_991931320665113",
+    "fb_posted_at": "2026-12-29T12:04:40Z"
   }
 ]
