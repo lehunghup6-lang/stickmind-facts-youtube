@@ -2925,5 +2925,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7724494211622488085"
     }
+  },
+  "20261229_020119_s5_why-beer-actually-makes-mosquito": {
+    "updated_at": "2026-12-29T02:02:59Z",
+    "video_title": "Why Beer Actually Makes Mosquitoes Hunt You Down #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1738956944334646",
+      "post_id": "991503970707848",
+      "url": "https://www.facebook.com/reel/1738956944334646"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7724540580818192405"
+    }
   }
 }
