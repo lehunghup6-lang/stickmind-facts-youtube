@@ -3077,5 +3077,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7725128261281548295"
     }
+  },
+  "20261230_200133_s3_the-hawaiian-radio-station-that": {
+    "updated_at": "2026-12-30T20:02:51Z",
+    "video_title": "The Hawaiian Radio Station That Played One Song All Day #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1042822705564989",
+      "post_id": "993359330522312",
+      "url": "https://www.facebook.com/reel/1042822705564989"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7725189893537941556"
+    }
   }
 }
