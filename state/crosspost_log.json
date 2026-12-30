@@ -3018,5 +3018,24 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7724865315363915782"
     }
+  },
+  "20261230_020129_s5_why-this-lemur-eats-48-times-the": {
+    "updated_at": "2026-12-30T02:06:34Z",
+    "video_title": "Why This Lemur Eats 48 Times the Lethal Dose of Cyanide #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "video",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "2997761744084931",
+      "url": "https://www.facebook.com/116752784845309/videos/2997761744084931"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7724912306064410644"
+    }
   }
 }
