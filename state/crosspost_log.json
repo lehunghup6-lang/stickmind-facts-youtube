@@ -3037,5 +3037,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7724912306064410644"
     }
+  },
+  "20261230_120117_s1_why-einstein-wasnt-the-smartest": {
+    "updated_at": "2026-12-30T12:04:13Z",
+    "video_title": "Why Einstein Wasn't the Smartest Human #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1169792209285007",
+      "post_id": "992957160562529",
+      "url": "https://www.facebook.com/reel/1169792209285007"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7725066659618179079"
+    }
   }
 }

@@ -828,5 +828,28 @@
     "fb_post_id": "116752784845309_991931320665113",
     "fb_post_url": "https://www.facebook.com/116752784845309_991931320665113",
     "fb_posted_at": "2026-12-29T12:04:40Z"
+  },
+  {
+    "id": "poll_0038",
+    "created_at": "2026-12-30T12:04:18Z",
+    "pillar": "brain_body",
+    "source_title": "Why Einstein Wasn't the Smartest Human #Shorts",
+    "related_url": "https://youtube.com/shorts/jf6msy-vKtg",
+    "question": "Albert Einstein’s IQ was legendary, but which historical figure is estimated to have reached a mind-blowing IQ of 250–300?",
+    "options": [
+      "Stephen Hawking",
+      "William James Sidis",
+      "Leonardo da Vinci",
+      "Isaac Newton"
+    ],
+    "correct_index": 1,
+    "correct_option": "William James Sidis",
+    "answer_reveal_comment": "William James Sidis entered Harvard at age 11 and spoke over 25 languages! While Einstein changed physics, Sidis holds the record for raw IQ. 🧠 Watch the full breakdown: https://youtube.com/shorts/jf6msy-vKtg",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0038.png",
+    "fb_post_id": "116752784845309_992957353895843",
+    "fb_post_url": "https://www.facebook.com/116752784845309_992957353895843",
+    "fb_posted_at": "2026-12-30T12:04:24Z"
   }
 ]
