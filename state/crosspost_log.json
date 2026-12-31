@@ -3182,5 +3182,25 @@
       "video_id": "2771299889984144",
       "url": "https://www.facebook.com/116752784845309/videos/2771299889984144"
     }
+  },
+  "20261231_200121_s3_why-kodak-is-bringing-back-1950s": {
+    "updated_at": "2026-12-31T20:03:21Z",
+    "video_title": "Why Kodak Is Bringing Back 1950s Microfilm #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "2125346871461043",
+      "post_id": "994501907074721",
+      "url": "https://www.facebook.com/reel/2125346871461043"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7725561150464608277"
+    }
   }
 }
