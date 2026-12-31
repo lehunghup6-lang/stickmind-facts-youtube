@@ -851,5 +851,28 @@
     "fb_post_id": "116752784845309_992957353895843",
     "fb_post_url": "https://www.facebook.com/116752784845309_992957353895843",
     "fb_posted_at": "2026-12-30T12:04:24Z"
+  },
+  {
+    "id": "poll_0039",
+    "created_at": "2026-12-31T12:02:38Z",
+    "pillar": "brain_body",
+    "source_title": "Why Microwaving Squishy Toys Causes Massive Explosions #Shorts",
+    "related_url": "https://youtube.com/shorts/LmhJrk4Pbgo",
+    "question": "What hidden hazard inside trendy squishy toys turns a simple microwave trip into a catastrophic mini-explosion?",
+    "options": [
+      "Trapped micro-bubbles of hydrogen gas",
+      "Hidden water pockets turning to steam",
+      "Chemically unstable polyurethane foam",
+      "Expanding metallic glitter particles"
+    ],
+    "correct_index": 1,
+    "correct_option": "Hidden water pockets turning to steam",
+    "answer_reveal_comment": "Squishies contain hidden microscopic water pockets that instantly vaporize into high-pressure steam! Want to see the slow-mo blast? Check our channel!\n🎬 Watch the animated story: https://youtube.com/shorts/LmhJrk4Pbgo",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0039.png",
+    "fb_post_id": "116752784845309_994019850456260",
+    "fb_post_url": "https://www.facebook.com/116752784845309_994019850456260",
+    "fb_posted_at": "2026-12-31T12:02:42Z"
   }
 ]

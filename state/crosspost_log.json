@@ -3130,5 +3130,25 @@
       "post_id": "993588177166094",
       "url": "https://www.facebook.com/reel/1132441073155025"
     }
+  },
+  "20261231_120115_s1_why-microwaving-squishy-toys-cau": {
+    "updated_at": "2026-12-31T12:02:37Z",
+    "video_title": "Why Microwaving Squishy Toys Causes Massive Explosions #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1700144128157275",
+      "post_id": "994019720456273",
+      "url": "https://www.facebook.com/reel/1700144128157275"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7725437335474702356"
+    }
   }
 }
