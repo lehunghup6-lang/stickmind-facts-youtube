@@ -3202,5 +3202,25 @@
       "mode": "inbox",
       "publish_id": "v_inbox_file~v2.7725561150464608277"
     }
+  },
+  "20261231_230128_s4_why-death-valley-rocks-move-alon": {
+    "updated_at": "2026-12-31T23:02:49Z",
+    "video_title": "Why Death Valley Rocks Move Alone #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1792783552267420",
+      "post_id": "994632100395035",
+      "url": "https://www.facebook.com/reel/1792783552267420"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7725607442096195602"
+    }
   }
 }
