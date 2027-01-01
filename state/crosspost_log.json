@@ -3266,5 +3266,25 @@
       "post_id": "995451746979737",
       "url": "https://www.facebook.com/reel/4568091410121274"
     }
+  },
+  "20270101_200132_s3_why-twin-storms-spin-in-opposite": {
+    "updated_at": "2027-01-01T20:03:10Z",
+    "video_title": "Why Twin Storms Spin in Opposite Directions #Shorts",
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "kind": "reel",
+      "video_state": "PUBLISHED",
+      "scheduled_for": "",
+      "video_id": "1156400333861944",
+      "post_id": "995623906962521",
+      "url": "https://www.facebook.com/reel/1156400333861944"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "mode": "inbox",
+      "publish_id": "v_inbox_file~v2.7725932124259469333"
+    }
   }
 }
