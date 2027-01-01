@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31T12:01:08Z",
+  "updated_at": "2027-01-01T12:00:57Z",
   "channel_snapshot": {
     "channel_id": "UC1lLqs297A1j1wnriP8rF9Q",
-    "synced_at": "2026-12-31T12:01:07Z",
+    "synced_at": "2027-01-01T12:00:56Z",
     "title": "StickMind Facts",
     "subscribers": 84,
-    "total_views": 73084,
-    "video_count": 195
+    "total_views": 73701,
+    "video_count": 201
   },
   "videos_tracked": 150,
   "videos_synced_live": 150,
@@ -15,42 +15,32 @@
     {
       "id": "you_were_lied_to",
       "videos": 21,
-      "total_views": 9245,
-      "avg_views": 440.2,
-      "total_likes": 80,
+      "total_views": 9211,
+      "avg_views": 438.6,
+      "total_likes": 78,
       "total_comments": 2,
-      "avg_qc": 98.9,
-      "composite_score": 590.62
+      "avg_qc": 98.7,
+      "composite_score": 586.55
     },
     {
       "id": "absurd_contradiction",
-      "videos": 11,
-      "total_views": 4241,
-      "avg_views": 385.5,
-      "total_likes": 31,
+      "videos": 12,
+      "total_views": 4755,
+      "avg_views": 396.2,
+      "total_likes": 33,
       "total_comments": 0,
       "avg_qc": 97.7,
-      "composite_score": 504.86
+      "composite_score": 513.83
     },
     {
       "id": "secret_blueprint",
       "videos": 20,
-      "total_views": 7620,
-      "avg_views": 381.0,
-      "total_likes": 51,
+      "total_views": 7161,
+      "avg_views": 358.1,
+      "total_likes": 46,
       "total_comments": 2,
-      "avg_qc": 98.2,
-      "composite_score": 499.85
-    },
-    {
-      "id": "weird_everyday_object",
-      "videos": 22,
-      "total_views": 7322,
-      "avg_views": 332.8,
-      "total_likes": 62,
-      "total_comments": 0,
       "avg_qc": 98.0,
-      "composite_score": 452.27
+      "composite_score": 470.57
     },
     {
       "id": "forbidden_or_illegal_feel",
@@ -63,160 +53,170 @@
       "composite_score": 451.75
     },
     {
+      "id": "weird_everyday_object",
+      "videos": 21,
+      "total_views": 6327,
+      "avg_views": 301.3,
+      "total_likes": 47,
+      "total_comments": 0,
+      "avg_qc": 98.0,
+      "composite_score": 406.26
+    },
+    {
       "id": "time_capsule_moment",
-      "videos": 10,
-      "total_views": 2480,
-      "avg_views": 248.0,
+      "videos": 11,
+      "total_views": 2504,
+      "avg_views": 227.6,
       "total_likes": 20,
       "total_comments": 2,
-      "avg_qc": 98.7,
-      "composite_score": 359.35
+      "avg_qc": 98.5,
+      "composite_score": 333.27
     }
   ],
   "top_voices": [
     {
       "id": "en-US-GuyNeural",
-      "videos": 41,
-      "total_views": 16218,
-      "avg_views": 395.6,
-      "total_likes": 132,
+      "videos": 42,
+      "total_views": 15744,
+      "avg_views": 374.9,
+      "total_likes": 119,
       "total_comments": 2,
       "avg_qc": 98.3,
-      "composite_score": 528.12
+      "composite_score": 497.68
     },
     {
       "id": "en-US-AndrewNeural",
-      "videos": 42,
-      "total_views": 12122,
-      "avg_views": 288.6,
-      "total_likes": 113,
+      "videos": 41,
+      "total_views": 11614,
+      "avg_views": 283.3,
+      "total_likes": 106,
       "total_comments": 4,
-      "avg_qc": 98.5,
-      "composite_score": 410.85
+      "avg_qc": 98.4,
+      "composite_score": 402.95
     },
     {
       "id": "en-US-BrianNeural",
-      "videos": 37,
-      "total_views": 10933,
-      "avg_views": 295.5,
+      "videos": 38,
+      "total_views": 10945,
+      "avg_views": 288.0,
       "total_likes": 81,
       "total_comments": 6,
-      "avg_qc": 98.5,
-      "composite_score": 409.22
+      "avg_qc": 98.6,
+      "composite_score": 400.08
     },
     {
       "id": "en-GB-RyanNeural",
-      "videos": 19,
-      "total_views": 2934,
-      "avg_views": 154.4,
-      "total_likes": 24,
+      "videos": 18,
+      "total_views": 2208,
+      "avg_views": 122.7,
+      "total_likes": 18,
       "total_comments": 0,
-      "avg_qc": 98.8,
-      "composite_score": 235.42
+      "avg_qc": 98.9,
+      "composite_score": 197.14
     },
     {
       "id": "en-US-ChristopherNeural",
       "videos": 11,
-      "total_views": 973,
-      "avg_views": 88.5,
+      "total_views": 847,
+      "avg_views": 77.0,
       "total_likes": 2,
       "total_comments": 2,
-      "avg_qc": 99.5,
-      "composite_score": 153.68
+      "avg_qc": 99.3,
+      "composite_score": 142.09
     }
   ],
   "top_pillars": [
     {
       "id": "animals",
       "videos": 28,
-      "total_views": 12361,
-      "avg_views": 441.5,
-      "total_likes": 117,
+      "total_views": 11927,
+      "avg_views": 426.0,
+      "total_likes": 112,
       "total_comments": 4,
-      "avg_qc": 98.3,
-      "composite_score": 603.66
+      "avg_qc": 98.2,
+      "composite_score": 583.64
     },
     {
       "id": "brain_body",
-      "videos": 28,
-      "total_views": 9843,
-      "avg_views": 351.5,
+      "videos": 29,
+      "total_views": 10289,
+      "avg_views": 354.8,
       "total_likes": 85,
       "total_comments": 2,
-      "avg_qc": 98.4,
-      "composite_score": 480.91
+      "avg_qc": 98.3,
+      "composite_score": 481.38
     },
     {
       "id": "science",
       "videos": 29,
-      "total_views": 8985,
-      "avg_views": 309.8,
-      "total_likes": 72,
+      "total_views": 7978,
+      "avg_views": 275.1,
+      "total_likes": 57,
       "total_comments": 2,
-      "avg_qc": 98.6,
-      "composite_score": 425.31
+      "avg_qc": 98.7,
+      "composite_score": 377.71
+    },
+    {
+      "id": "mysteries",
+      "videos": 35,
+      "total_views": 6607,
+      "avg_views": 188.8,
+      "total_likes": 37,
+      "total_comments": 2,
+      "avg_qc": 98.8,
+      "composite_score": 268.03
     },
     {
       "id": "history",
       "videos": 29,
-      "total_views": 5258,
-      "avg_views": 181.3,
-      "total_likes": 41,
+      "total_views": 4557,
+      "avg_views": 157.1,
+      "total_likes": 35,
       "total_comments": 4,
       "avg_qc": 98.6,
-      "composite_score": 274.22
-    },
-    {
-      "id": "mysteries",
-      "videos": 36,
-      "total_views": 6733,
-      "avg_views": 187.0,
-      "total_likes": 37,
-      "total_comments": 2,
-      "avg_qc": 98.9,
-      "composite_score": 265.51
+      "composite_score": 244.88
     }
   ],
   "format_breakdown": [
     {
       "id": "short",
-      "videos": 89,
-      "total_views": 37624,
-      "avg_views": 422.7,
-      "total_likes": 265,
+      "videos": 90,
+      "total_views": 36345,
+      "avg_views": 403.8,
+      "total_likes": 246,
       "total_comments": 8,
       "avg_qc": 97.7,
-      "composite_score": 551.42
+      "composite_score": 526.33
     },
     {
       "id": "short_long",
-      "videos": 36,
-      "total_views": 5468,
-      "avg_views": 151.9,
-      "total_likes": 87,
+      "videos": 35,
+      "total_views": 4932,
+      "avg_views": 140.9,
+      "total_likes": 80,
       "total_comments": 6,
-      "avg_qc": 99.8,
-      "composite_score": 272.18
+      "avg_qc": 99.7,
+      "composite_score": 258.21
     },
     {
       "id": "long",
-      "videos": 21,
-      "total_views": 77,
-      "avg_views": 3.7,
+      "videos": 22,
+      "total_views": 78,
+      "avg_views": 3.5,
       "total_likes": 0,
       "total_comments": 0,
       "avg_qc": 100.0,
-      "composite_score": 53.67
+      "composite_score": 53.55
     },
     {
       "id": "compilation",
-      "videos": 4,
-      "total_views": 11,
-      "avg_views": 2.8,
+      "videos": 3,
+      "total_views": 3,
+      "avg_views": 1.0,
       "total_likes": 0,
       "total_comments": 0,
       "avg_qc": 100.0,
-      "composite_score": 52.75
+      "composite_score": 51.0
     }
   ],
   "top_videos": [
@@ -229,7 +229,7 @@
       "hook_id": "shocking_number",
       "voice_id": "en-US-AndrewNeural",
       "title": "Why Cheetahs Sound Like Pet House Cats #Shorts",
-      "views": 1139,
+      "views": 1140,
       "likes": 20,
       "comments": 0,
       "viral_qc_score": 100
@@ -275,20 +275,6 @@
       "likes": 13,
       "comments": 0,
       "viral_qc_score": 95
-    },
-    {
-      "job_id": "20261206_160106_s2_inside-the-mega-dam-that-slows-e",
-      "youtube_video_id": "kYhVple2SyA",
-      "youtube_url": "https://youtube.com/shorts/kYhVple2SyA",
-      "format": "short",
-      "pillar": "science",
-      "hook_id": "weird_everyday_object",
-      "voice_id": "en-US-GuyNeural",
-      "title": "Inside the Mega Dam That Slows Earth #Shorts",
-      "views": 1009,
-      "likes": 15,
-      "comments": 0,
-      "viral_qc_score": 97
     },
     {
       "job_id": "20261218_120151_s1_the-real-reason-romans-built-thi",
@@ -357,6 +343,20 @@
       "title": "This Australian Frog Changes Color To Survive #Shorts",
       "views": 1011,
       "likes": 7,
+      "comments": 0,
+      "viral_qc_score": 97
+    },
+    {
+      "job_id": "20261220_020115_s5_why-octopuses-are-basically-real",
+      "youtube_video_id": "GejBZ22WQsw",
+      "youtube_url": "https://youtube.com/shorts/GejBZ22WQsw",
+      "format": "short",
+      "pillar": "animals",
+      "hook_id": "what_if_disaster",
+      "voice_id": "en-US-GuyNeural",
+      "title": "Why Octopuses Are Basically Real Aliens #Shorts",
+      "views": 1020,
+      "likes": 6,
       "comments": 0,
       "viral_qc_score": 97
     }

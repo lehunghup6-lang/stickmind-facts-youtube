@@ -874,5 +874,28 @@
     "fb_post_id": "116752784845309_994019850456260",
     "fb_post_url": "https://www.facebook.com/116752784845309_994019850456260",
     "fb_posted_at": "2026-12-31T12:02:42Z"
+  },
+  {
+    "id": "poll_0040",
+    "created_at": "2027-01-01T12:08:31Z",
+    "pillar": "animals",
+    "source_title": "The Brutal Reason Evolution Didn't Make You a Model #Shorts",
+    "related_url": "https://youtube.com/shorts/LWArTs-y2Ik",
+    "question": "Evolution favors survival over perfection, but why didn't human backs evolve to be completely immune to chronic pain?",
+    "options": [
+      "Energy trade-offs prioritized brain size",
+      "Bipedalism happened too fast for genes",
+      "Ancient humans rarely lived past age 30",
+      "Spines are repurposed fish backbone parts"
+    ],
+    "correct_index": 1,
+    "correct_option": "Bipedalism happened too fast for genes",
+    "answer_reveal_comment": "Switching to walking upright happened so fast in evolutionary history that our spine design is basically a rushed quick-fix! Watch our latest Short to see why nature loves a messy shortcut.\n🎬 Watch the animated story: https://youtube.com/shorts/LWArTs-y2Ik",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0040.png",
+    "fb_post_id": "116752784845309_995252886999623",
+    "fb_post_url": "https://www.facebook.com/116752784845309_995252886999623",
+    "fb_posted_at": "2027-01-01T12:08:34Z"
   }
 ]
