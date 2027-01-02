@@ -897,5 +897,28 @@
     "fb_post_id": "116752784845309_995252886999623",
     "fb_post_url": "https://www.facebook.com/116752784845309_995252886999623",
     "fb_posted_at": "2027-01-01T12:08:34Z"
+  },
+  {
+    "id": "poll_0041",
+    "created_at": "2027-01-02T12:03:19Z",
+    "pillar": "brain_body",
+    "source_title": "Your Muscle Loss Reveals a Hidden Dementia Risk #Shorts",
+    "related_url": "https://youtube.com/shorts/ueozq6dTyKo",
+    "question": "Your legs might hold the secret to your mind! What unexpected bodily sign is linked to a higher hidden dementia risk?",
+    "options": [
+      "Rapid muscle loss",
+      "Chronic foot cramping",
+      "Sudden calf twitching",
+      "Loss of ankle flexibility"
+    ],
+    "correct_index": 0,
+    "correct_option": "Rapid muscle loss",
+    "answer_reveal_comment": "Rapid muscle loss in your limbs can signal declining neurological protection! Watch our new Short to see how your body strength safeguards your brain.\n🎬 Watch the animated story: https://youtube.com/shorts/ueozq6dTyKo",
+    "posted": false,
+    "fb_posted": true,
+    "quiz_card_path": "state/quiz_cards/poll_0041.png",
+    "fb_post_id": "116752784845309_996209750237270",
+    "fb_post_url": "https://www.facebook.com/116752784845309_996209750237270",
+    "fb_posted_at": "2027-01-02T12:03:24Z"
   }
 ]
